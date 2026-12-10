@@ -2,7 +2,7 @@
 
 | کد وظیفه | ایجنت مسئول | شرح وظیفه | وضعیت دقیق | شاهد واقعی |
 |---|---|---|---|---|
-| **T-01** | Agent 1 (Forensic GitHub Auditor) | ممیزی زنده GitHub، بررسی کامیت‌های `932cdae` و `7536074`، بررسی ZIP و محاسبه SHA-256 | **TESTED** | `HANDOFF_INVENTORY.md`, `ZIP_INTEGRITY_REPORT.md` |
+| **T-01** | Agent 1 (Forensic GitHub Auditor) | ممیزی زنده GitHub، بررسی کامیت‌های `932cdae` و `7536074`، بررسی ZIP و محاسبه SHA-256 | **TESTED** | `docs/handoff/HANDOFF_INVENTORY.md`, `docs/handoff/ZIP_INTEGRITY_REPORT.md` |
 | **T-02** | Agent 2 (Android Native Architect) | حفظ Flutter در `legacy/`، استقرار معماری Kotlin + Compose + Room v3 + DataStore | **TESTED** | کامیت‌های `144b429` و `d5d2bd3` در شاخه `feat/android-native-v2` |
 | **T-03** | Agent 3 & 6 (Educational & Content) | بازنویسی و غنی‌سازی ۲۳۵ فایل JSON (حذف `EX_ANS_` و `(صحیح)`، افزودن گزینه‌های واقعی و فعالیت هدایت‌شده) | **TESTED** | کامیت `0515cd9` + تست `contentV2_all39LessonsAndBanksPassFullAudit` |
 | **T-04** | Agent 4 & 5 (Interactions & Child UX) | بازطراحی ترازوی دوکفه‌ای، محور اعداد، چوب‌خط، الگو، سبد شمارش و چندگزینه‌ای با RTL کامل | **TESTED** | `InteractionRouter.kt`, `InteractionValidator.kt` |
