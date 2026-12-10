@@ -1,258 +1,171 @@
 {
   "lesson_id": "G1-L04",
-  "section": "remedial_practice",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
   "questions": [
     {
       "question_id": "G1-L04-REM-01",
       "lesson_id": "G1-L04",
-      "section": "remedial_practice",
-      "counts_toward_30_quota": false,
-      "target_misconception_code": "OVERCOUNT_BY_ONE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۱ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر ۶ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ],
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_4",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
-      },
       "skill_code": "G1_SN04",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      }
-    },
-    {
-      "question_id": "G1-L04-REM-02",
-      "lesson_id": "G1-L04",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "UNDERCOUNT_BY_ONE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۲ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر ۷ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ],
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
-      },
-      "skill_code": "G1_SN04",
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "روی میز کلاس ترازوی آموزشی کفه چپ را با ۳ ماشین اسباب‌بازی نشان می‌دهد؛ کفه راست را برای تعادل با پویا تنظیم کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      }
-    },
-    {
-      "question_id": "G1-L04-REM-03",
-      "lesson_id": "G1-L04",
-      "section": "remedial_practice",
-      "counts_toward_30_quota": false,
-      "target_misconception_code": "COUNTING_START_NODE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۳ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر ۸ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
-        }
-      ],
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_2",
-        "canonical_form": "VAL_9"
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "تعادل ۳"
       },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
-      },
-      "skill_code": "G1_SN04",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      }
-    },
-    {
-      "question_id": "G1-L04-REM-04",
-      "lesson_id": "G1-L04",
-      "section": "remedial_practice",
-      "counts_toward_30_quota": false,
-      "target_misconception_code": "UNBUNDLED_FIVE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۴ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر ۱ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
-        }
-      ],
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
-      },
-      "skill_code": "G1_SN04",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      }
-    },
-    {
-      "question_id": "G1-L04-REM-05",
-      "lesson_id": "G1-L04",
-      "section": "remedial_practice",
-      "counts_toward_30_quota": false,
-      "target_misconception_code": "OFF_BY_ONE_BALANCE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۵ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر ۲ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
-        }
-      ],
       "correct_answer": {
         "value": 3,
-        "option_id": "opt_4",
+        "option_id": null,
         "canonical_form": "VAL_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۳ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۳ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۳ برقرار شد."
       },
+      "target_misconception_code": "EQUILIBRIUM_ERROR"
+    },
+    {
+      "question_id": "G1-L04-REM-02",
+      "lesson_id": "G1-L04",
       "skill_code": "G1_SN04",
+      "section": "remedial_practice",
+      "counts_toward_30_quota": false,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در سبد پیک‌نیک ترازوی آموزشی کفه چپ را با ۴ بادکنک رنگی نشان می‌دهد؛ کفه راست را برای تعادل با ترانه تنظیم کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 3,
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "تعادل ۴"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۴ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۴ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۴ برقرار شد."
+      },
+      "target_misconception_code": "EQUILIBRIUM_ERROR"
+    },
+    {
+      "question_id": "G1-L04-REM-03",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "remedial_practice",
+      "counts_toward_30_quota": false,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در قفسه کتابخانه ترازوی آموزشی کفه چپ را با ۵ گردو نشان می‌دهد؛ کفه راست را برای تعادل با {{STUDENT_NAME}} تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 8,
+        "criteria": "تعادل ۵"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۵ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۵ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۵ برقرار شد."
+      },
+      "target_misconception_code": "EQUILIBRIUM_ERROR"
+    },
+    {
+      "question_id": "G1-L04-REM-04",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "remedial_practice",
+      "counts_toward_30_quota": false,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در باغچه مدرسه ترازوی آموزشی کفه چپ را با ۱ گیلاس نشان می‌دهد؛ کفه راست را برای تعادل با مینا تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تعادل ۱"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۱ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۱ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۱ برقرار شد."
+      },
+      "target_misconception_code": "EQUILIBRIUM_ERROR"
+    },
+    {
+      "question_id": "G1-L04-REM-05",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "remedial_practice",
+      "counts_toward_30_quota": false,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در جعبه کاردستی ترازوی آموزشی کفه چپ را با ۲ پرتقال نشان می‌دهد؛ کفه راست را برای تعادل با امیر تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
         "items_count": 5,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      }
+        "criteria": "تعادل ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۲ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۲ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۲ برقرار شد."
+      },
+      "target_misconception_code": "EQUILIBRIUM_ERROR"
     }
   ]
 }

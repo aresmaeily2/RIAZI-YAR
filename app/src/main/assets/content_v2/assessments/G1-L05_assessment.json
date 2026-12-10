@@ -1,176 +1,273 @@
 {
   "lesson_id": "G1-L05",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L05-ASM-01",
       "lesson_id": "G1-L05",
+      "skill_code": "G1_SN05",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (آشنایی با مفهوم نظم و ترتیب در چیدمان): حاصل ترکیب ۷ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «آشنایی با مفهوم نظم و ترتیب در چیدمان»، مقدار هدف ۹ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN05",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با مفهوم نظم و ترتیب در چیدمان"
-      },
+      "prompt_fa": "ترانه در سبد پیک‌نیک ردیفِ از چپ به راستِ «کوچک، متوسط، بزرگ، کوچک، متوسط، ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "نقطه‌ای",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
+          "label_fa": "بزرگ",
+          "value": 1
         },
         {
           "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "کوچک",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
+          "label_fa": "متوسط",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "کوچک، متوسط، بزرگ، کوچک، متوسط، ؟"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
+        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «بزرگ» می‌رسد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «بزرگ» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «بزرگ» کامل شد."
+      }
     },
     {
       "question_id": "G1-L05-ASM-02",
       "lesson_id": "G1-L05",
+      "skill_code": "G1_SN05",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (آشنایی با مفهوم نظم و ترتیب در چیدمان): به تعداد ۲ سیب داخل سبد قرار بده.",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "مینا در ویترین اسباب‌بازی ردیفِ از چپ به راستِ «کوتاه، بلند، کوتاه، بلند، کوتاه، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "نازک",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "بلند",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "کوتاه",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "خمیده",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "کوتاه، بلند، کوتاه، بلند، کوتاه، ؟"
+      },
       "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «آشنایی با مفهوم نظم و ترتیب در چیدمان»، مقدار هدف ۲ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN05",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم نظم و ترتیب در چیدمان"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
+        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «بلند» می‌رسد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «بلند» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «بلند» کامل شد."
+      }
     },
     {
       "question_id": "G1-L05-ASM-03",
       "lesson_id": "G1-L05",
+      "skill_code": "G1_SN05",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (آشنایی با مفهوم نظم و ترتیب در چیدمان): عدد ۴ را با چوب‌خط استاندارد نشان بده.",
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا در کارگاه ریاضی ردیفِ از چپ به راستِ «◯ △ □ ◯ △ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "◇ لوزی",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "□ مربع",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "◯ دایره",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "△ مثلث",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "◯ △ □ ◯ △ ؟"
+      },
       "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «آشنایی با مفهوم نظم و ترتیب در چیدمان»، مقدار هدف ۴ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN05",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با مفهوم نظم و ترتیب در چیدمان"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
+        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «□ مربع» می‌رسد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «□ مربع» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «□ مربع» کامل شد."
+      }
     },
     {
       "question_id": "G1-L05-ASM-04",
       "lesson_id": "G1-L05",
+      "skill_code": "G1_SN05",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (آشنایی با مفهوم نظم و ترتیب در چیدمان): مهره را روی محور اعداد به عدد ۶ برسان.",
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "نرگس در جعبه کاردستی ردیفِ از چپ به راستِ «△ □ □ △ □ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "□ مربع",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "△ مثلث",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "◯ دایره",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⬠ پنج‌ضلعی",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "△ □ □ △ □ ؟"
+      },
       "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «آشنایی با مفهوم نظم و ترتیب در چیدمان»، مقدار هدف ۶ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN05",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با مفهوم نظم و ترتیب در چیدمان"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
+        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «□ مربع» می‌رسد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «□ مربع» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «□ مربع» کامل شد."
+      }
     },
     {
       "question_id": "G1-L05-ASM-05",
       "lesson_id": "G1-L05",
+      "skill_code": "G1_SN05",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (آشنایی با مفهوم نظم و ترتیب در چیدمان): ترازو را برای وزنه هدف ۸ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "رها روی نیمکت حیاط ردیفِ از چپ به راستِ «🌸 🌸 🍃 🌸 🌸 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "🌸 شکوفه صورتی",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "🌵 کاکتوس",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "🍄 قارچ",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "🍃 برگ سبز",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "🌸 🌸 🍃 🌸 🌸 ؟"
+      },
       "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «آشنایی با مفهوم نظم و ترتیب در چیدمان»، مقدار هدف ۸ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN05",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با مفهوم نظم و ترتیب در چیدمان"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
+        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «🍃 برگ سبز» می‌رسد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🍃 برگ سبز» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «🍃 برگ سبز» کامل شد."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

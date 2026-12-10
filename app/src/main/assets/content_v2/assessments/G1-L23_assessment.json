@@ -1,176 +1,231 @@
 {
   "lesson_id": "G1-L23",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L23-ASM-01",
       "lesson_id": "G1-L23",
+      "skill_code": "G1_SN23",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)): حاصل ترکیب ۷ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)»، مقدار هدف ۹ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN23",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)"
-      },
+      "prompt_fa": "در مشاهده وسایل در باغچه مدرسه توسط ترانه، شکلِ «تابلوی احتیاط جاده» که دقیقاً ۳ ضلع صاف و ۳ گوشه دارد چه نام دارد؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "مثلث",
+          "value": 2
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
+          "label_fa": "دایره",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "مربع",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
+          "label_fa": "مستطیل",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 4,
+        "criteria": "مثلث"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تعداد گوشه‌ها و گرد یا صاف بودن ضلع‌ها را بررسی کن.",
+        "scaffolded_hint_fa": "نام این شکل هندسی «مثلث» است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! تابلوی احتیاط جاده به شکل «مثلث» است.",
+        "post_submit_feedback_fa": "درست است! تابلوی احتیاط جاده به شکل «مثلث» است."
+      }
     },
     {
       "question_id": "G1-L23-ASM-02",
       "lesson_id": "G1-L23",
+      "skill_code": "G1_SN23",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)): به تعداد ۲ سیب داخل سبد قرار بده.",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "{{STUDENT_NAME}} در ویترین اسباب‌بازی به «کاشی چهارگوش برابر» نگاه می‌کند که ۴ ضلع کاملاً مساوی و ۴ گوشه دارد؛ شکل هندسی «مربع» را روی تخته هندسه انتخاب کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 5,
+        "criteria": "شکل:مربع"
+      },
       "correct_answer": {
-        "value": 2,
+        "value": 3,
         "option_id": null,
-        "canonical_form": "VAL_2"
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)»، مقدار هدف ۲ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN23",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ویژگی «مربع»: ۴ ضلع کاملاً مساوی و ۴ گوشه دارد.",
+        "scaffolded_hint_fa": "روی دکمه شکل «مربع» کلیک کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل «مربع» مشابه کاشی چهارگوش برابر به‌درستی انتخاب شد.",
+        "post_submit_feedback_fa": "شکل «مربع» مشابه کاشی چهارگوش برابر به‌درستی انتخاب شد."
+      }
     },
     {
       "question_id": "G1-L23-ASM-03",
       "lesson_id": "G1-L23",
+      "skill_code": "G1_SN23",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)): عدد ۴ را با چوب‌خط استاندارد نشان بده.",
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)»، مقدار هدف ۴ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN23",
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در مشاهده وسایل روی نیمکت حیاط توسط مینا، شکلِ «جلد کتاب داستان» که ۴ گوشه دارد و ضلع‌های روبه‌روی آن هم‌اندازه‌اند چه نام دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "مستطیل",
+          "value": 4
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دایره",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مثلث",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "پنج‌ضلعی",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
         "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)"
+        "items_count": 6,
+        "criteria": "مستطیل"
       },
-      "options": []
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تعداد گوشه‌ها و گرد یا صاف بودن ضلع‌ها را بررسی کن.",
+        "scaffolded_hint_fa": "نام این شکل هندسی «مستطیل» است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! جلد کتاب داستان به شکل «مستطیل» است.",
+        "post_submit_feedback_fa": "درست است! جلد کتاب داستان به شکل «مستطیل» است."
+      }
     },
     {
       "question_id": "G1-L23-ASM-04",
       "lesson_id": "G1-L23",
+      "skill_code": "G1_SN23",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)): مهره را روی محور اعداد به عدد ۶ برسان.",
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "امیر روی میز کلاس به «بشقاب گرد» نگاه می‌کند که کاملاً گرد است و هیچ گوشه‌ای ندارد؛ شکل هندسی «دایره» را روی تخته هندسه انتخاب کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "شکل:دایره"
+      },
       "correct_answer": {
-        "value": 6,
+        "value": 1,
         "option_id": null,
-        "canonical_form": "VAL_6"
+        "canonical_form": "VAL_1"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)»، مقدار هدف ۶ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN23",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ویژگی «دایره»: کاملاً گرد است و هیچ گوشه‌ای ندارد.",
+        "scaffolded_hint_fa": "روی دکمه شکل «دایره» کلیک کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل «دایره» مشابه بشقاب گرد به‌درستی انتخاب شد.",
+        "post_submit_feedback_fa": "شکل «دایره» مشابه بشقاب گرد به‌درستی انتخاب شد."
+      }
     },
     {
       "question_id": "G1-L23-ASM-05",
       "lesson_id": "G1-L23",
+      "skill_code": "G1_SN23",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)): ترازو را برای وزنه هدف ۸ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در مشاهده وسایل در باغچه مدرسه توسط سارا، شکلِ «برش سه‌گوش پیتزا» که دقیقاً ۳ ضلع صاف و ۳ گوشه دارد چه نام دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "مثلث",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دایره",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مربع",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "مستطیل",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 4,
+        "criteria": "مثلث"
+      },
       "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
+        "value": 2,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)»، مقدار هدف ۸ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN23",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تعداد گوشه‌ها و گرد یا صاف بودن ضلع‌ها را بررسی کن.",
+        "scaffolded_hint_fa": "نام این شکل هندسی «مثلث» است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! برش سه‌گوش پیتزا به شکل «مثلث» است.",
+        "post_submit_feedback_fa": "درست است! برش سه‌گوش پیتزا به شکل «مثلث» است."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

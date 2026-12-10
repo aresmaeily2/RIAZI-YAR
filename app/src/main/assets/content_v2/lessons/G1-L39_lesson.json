@@ -2,424 +2,230 @@
   "lesson_id": "G1-L39",
   "lesson_number": 39,
   "chapter_number": 8,
-  "title_fa": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان",
+  "term_number": 3,
   "grade": 1,
+  "title_fa": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان",
+  "skill_code": "G1_SN39",
+  "visual_model_type": "comprehensive_mastery_map",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PRODUCTION_READY_V3",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» با مدل تصویری زنده (comprehensive_mastery_map)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L38: آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۸ (ترم ۳) می‌خواهیم با هم راز شیرین «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L39-DISC-01",
+    "visual_model_type": "comprehensive_mastery_map",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۳۹ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۳۹: در «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان",
-      "کاربرد عملی مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» (ترم ۳ - فصل ۸)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۳۹"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 39: یادگیری گام‌به‌گام مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۳۹: تسلط گام‌به‌گام بر «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L39-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): اگر در سبد اول ۱ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» به عدد کل می‌رسیم؟",
+      "prompt_fa": "{{STUDENT_NAME}} روی میز کلاس ۸ عدد سیب سرخ و کنارش ۵ عدد دیگر دارد (⁦۸ + ۵ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۱ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۲ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» مشخص می‌کنیم (⁦۸ + ۲ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): ۸ برای رسیدن به ۱۰ به ۲ یکی نیاز دارد. ۱ بسته ده‌تایی و ۳ یکی (جمعاً ۱۳) بساز.",
+        "گام ۳ (نتیجه و کنترل درستی): جمع با کامل کردن ۱۰ عالی بود: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩."
       ],
-      "final_answer": "۲ شیء (پاسخ عددی: ۲)"
+      "final_answer": "۱۳"
     },
     {
       "example_id": "G1-L39-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): اگر در سبد اول ۲ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» به عدد کل می‌رسیم؟",
+      "prompt_fa": "{{STUDENT_NAME}} روی میز کلاس از روی عدد ۱۳ به اندازه ۶ واحد به چپ برمی‌گردد تا تفریق ⁦۱۳ − ۶ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۲ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۳ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» مشخص می‌کنیم (⁦۱۳ − ۶ = ۷⁩).",
+        "گام ۲ (راهبرد حل با ابزار): ابتدا روی عدد اول قرار بگیر و به چپ برگرد. پاسخ روی عدد ۷ قرار دارد.",
+        "گام ۳ (نتیجه و کنترل درستی): تفریق روی محور تا ۲۰: ⁦۱۳ − ۶ = ۷⁩."
       ],
-      "final_answer": "۳ شیء (پاسخ عددی: ۳)"
+      "final_answer": "۷"
     },
     {
       "example_id": "G1-L39-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): اگر در سبد اول ۳ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» به عدد کل می‌رسیم؟",
+      "prompt_fa": "برنامه روزانهِ {{STUDENT_NAME}} برای «استراحت کوتاه بعدازظهر» (در اتاق مطالعه) رأس ساعت ۱ تمام است؛ ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۳ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۴ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» مشخص می‌کنیم (ساعت ۱:۰۰).",
+        "گام ۲ (راهبرد حل با ابزار): در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد. عقربه کوتاه ساعت‌شمار را روی عدد ۱ قرار بده.",
+        "گام ۳ (نتیجه و کنترل درستی): ساعت ۱ تمام (⁦۱:۰۰⁩) به‌درستی تنظیم شد."
       ],
-      "final_answer": "۴ شیء (پاسخ عددی: ۴)"
+      "final_answer": "۱"
+    }
+  ],
+  "guided_activities": [
+    {
+      "question_id": "G1-L39-GUIDED-01",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "{{STUDENT_NAME}} می‌خواهد با چوب‌کبریت بی‌خطر یک «مثلث» بسازد؛ شکلی را که دارای ۳ ضلع است روی ابزار هندسه فعال کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "اضلاع:مثلث:3"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اضلاع و گوشه‌های مثلث را یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "گزینه مربوط به ۳ ضلع (مثلث) را انتخاب کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مثلث دارای ۳ ضلع است.",
+        "post_submit_feedback_fa": "آفرین! مثلث دارای ۳ ضلع است."
+      }
+    },
+    {
+      "question_id": "G1-L39-GUIDED-02",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "{{STUDENT_NAME}} برای خرید «مداد مشکی» سکه‌های «سکه ۱۰ واحدی، سکه ۵ واحدی» را روی میز گذاشت؛ مجموع ارزش این سکه‌ها را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "مجموع ارزش سکه‌ها برابر ۱۵ واحد است (⁦۱۰ + ۵ = ۱۵⁩).",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۵ واحد است (⁦۱۰ + ۵ = ۱۵⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۵ واحد است (⁦۱۰ + ۵ = ۱۵⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L39-GUIDED-03",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "{{STUDENT_NAME}} تعداد ۱ سیب سرخ را با ۱ سیب سرخ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۱ < ۱⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۱ = ۲⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۱ = ۱⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۱ > ۱⁩",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 20,
+        "criteria": "⁦۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۱ عبارت ⁦۱ = ۱⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است."
+      }
     }
   ],
   "independent_practice_questions": [
     {
       "question_id": "G1-L39-IND-01",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): اگر در دسته اول ۱ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L39-IND-02",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): در کفه چپ ترازو وزنه ۳ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-03",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۳ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): دقیقاً ۴ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-04",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۴ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-05",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۵ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): عدد ۶ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-06",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۶ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L39-IND-07",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۷ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): اگر در دسته اول ۴ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L39-IND-08",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۸ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): در کفه چپ ترازو وزنه ۹ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-09",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۹ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): دقیقاً ۱۰ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-10",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۰ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): روی محور اعداد از صفر شروع کن، ابتدا ۰ واحد و سپس ۱ واحد به راست بپر.",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "در جدول شطرنجیِ {{STUDENT_NAME}} (روی میز کلاس)، سمت چپ خط تقارن ۱ خانه آبی رنگ شده است؛ قرینه آن (۱ خانه در راست) را روشن کن.",
+      "options": [],
       "interaction_payload": {
         "target_value": 1,
-        "items_count": 6,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
+        "items_count": 4,
+        "criteria": "تقارن:1"
       },
       "correct_answer": {
         "value": 1,
@@ -427,196 +233,31 @@
         "canonical_form": "VAL_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
+        "hint_on_first_error_fa": "فاصله هر خانه رنگی در راست باید با قرینه‌اش در چپ برابر باشد.",
+        "scaffolded_hint_fa": "در سمت راست خط تقارن دقیقاً ۱ خانه متناظر روشن کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی آبی با ۱ خانه قرینه کاملاً متقارن شد.",
+        "post_submit_feedback_fa": "الگوی آبی با ۱ خانه قرینه کاملاً متقارن شد."
+      }
     },
     {
-      "question_id": "G1-L39-IND-11",
+      "question_id": "G1-L39-IND-02",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۱ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): عدد ۲ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-12",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۲ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L39-IND-13",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۳ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): اگر در دسته اول ۲ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۶ شکل",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L39-IND-14",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۴ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): در کفه چپ ترازو وزنه ۵ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-15",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۵ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): دقیقاً ۶ سیب را به داخل سبد بکش یا لمس کن.",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "{{STUDENT_NAME}} هنگام چیدن سیب سرخ، الگوی شمارش دوتا دوتا (⁦۰ ، ۲ ، ۴ ، ؟⁩) را روی محور دنبال می‌کند؛ عدد بعدی را روی محور نشان بده.",
+      "options": [],
       "interaction_payload": {
         "target_value": 6,
-        "items_count": 9,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
+        "items_count": 20,
+        "criteria": "⁦۰ ، ۲ ، ۴ ، ؟⁩"
       },
       "correct_answer": {
         "value": 6,
@@ -624,289 +265,1168 @@
         "canonical_form": "VAL_6"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "حاصل ⁦۴ + ۲ = ۶⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۶ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۶ رسید."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-03",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ در سبد پیک‌نیک با مینا، برای محاسبه ⁦۹ + ۴ = ؟⁩ ابتدا از ۹ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
       },
-      "skill_code": "G1_SN08",
-      "options": []
+      "correct_answer": {
+        "value": 13,
+        "option_id": null,
+        "canonical_form": "VAL_13"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۹ با +۱ به ۱۰ می‌رسی و بعد +۳ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۳ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۹ + ۴ = ۱۳⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۹ + ۴ = ۱۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-04",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "مینا در سبد پیک‌نیک از ۱۴ عدد مداد رنگی، تعداد ۵ عدد را به دوستش بخشید (⁦۱۴ − ۵ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۱۴ − ۵ = ۹⁩"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۴ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۴ − ۵ = ۹⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۴ − ۵ = ۹⁩."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-05",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "ساعت دیواری در اتاق مطالعه هنگام «شروع کاردستی و نقاشی» برای {{STUDENT_NAME}} عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۲ نشان می‌دهد؛ ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۱۰ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۲ تمام",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۴ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۷ تمام",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 12,
+        "criteria": "ساعت ۲ تمام"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۲ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۲ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۲ تمام» است."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-06",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "وقتی مینا شکل «مثلث» را با چوب‌کبریت بی‌خطر می‌سازد، این شکل چند گوشه دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ گوشه",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۵ گوشه",
+          "value": 5
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ گوشه",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ گوشه",
+          "value": 4
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "مثلث:۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دور تا دور شکل «مثلث» را در تصویر دنبال کن.",
+        "scaffolded_hint_fa": "تعداد گوشه در مثلث برابر ۳ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مثلث دقیقاً ۳ گوشه دارد.",
+        "post_submit_feedback_fa": "شکل مثلث دقیقاً ۳ گوشه دارد."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-07",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "قیمت یک «برچسب ستاره‌ای» برای مینا برابر با مجموع «سکه ۱۰ واحدی، سکه ۲ واحدی، سکه ۱ واحدی» است؛ این مبلغ را با بسته‌های ۱۰ و ۱ واحدی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ + ۱ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": null,
+        "canonical_form": "VAL_13"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "مبلغ ۱۳ واحد را روی ابزار بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۳ واحد (⁦۱۰ + ۲ + ۱ = ۱۳⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۱۳ واحد (⁦۱۰ + ۲ + ۱ = ۱۳⁩) درست پرداخت شد."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-08",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا تعداد ۴ مداد رنگی را با ۱۱ مداد رنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۴ = ۱۱⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۱۱ = ۵⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۴ < ۱۱⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۴ > ۱۱⁩",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 20,
+        "criteria": "⁦۴ < ۱۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۱۱ عبارت ⁦۴ < ۱۱⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ < ۱۱⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ < ۱۱⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-09",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا در سبد پیک‌نیک به دنبال شکلی می‌گردد که با تا کردن از خط وسط دو نیمه‌اش کاملاً روی هم بیفتد؛ کدام گزینه متقارن است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ابر نامنظم در آسمان",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "کفش تکی کج",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "شاخه شکسته نامساوی",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "پروانه رنگارنگ با دو بال هم‌شکل",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تشخیص تقارن محوری"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تصور کن شکل را از وسط تا می‌کنی؛ آیا دو نیمه هم‌اندازه‌اند؟",
+        "scaffolded_hint_fa": "گزینه «پروانه رنگارنگ با دو بال هم‌شکل» دارای خط تقارن است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! «پروانه رنگارنگ با دو بال هم‌شکل» کاملاً متقارن است.",
+        "post_submit_feedback_fa": "درست است! «پروانه رنگارنگ با دو بال هم‌شکل» کاملاً متقارن است."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-10",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا مداد رنگیها را با نظم دوتا دوتا به صورت ⁦۲ ، ۴ ، ۶ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۰ مداد",
+          "value": 10
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۸ مداد",
+          "value": 8
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۹ مداد",
+          "value": 9
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۷ مداد",
+          "value": 7
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۲ ، ۴ ، ۶ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۶ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "پاسخ درست ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۸ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۸ است."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-11",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "امیر در قفسه کتابخانه برای جمع زدن ۷ و ۶ عدد ستاره طلایی (⁦۷ + ۶ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند ستاره است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۲ ستاره",
+          "value": 12
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۵ ستاره",
+          "value": 15
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۳ ستاره",
+          "value": 13
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۴ ستاره",
+          "value": 14
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۷ + ۳ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۶ تعداد ۳ بردار تا ۷ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۳ = ۱۳⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-12",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ در قفسه کتابخانه، امیر ۱۵ عدد ستاره طلایی داشت و ۷ عدد را برداشت (⁦۱۵ − ۷ = ؟⁩)؛ چند ستاره برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ ستاره",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ ستاره",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ ستاره",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ ستاره",
+          "value": 9
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۵ − ۷ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۵ − ۷ = ۸⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۵ − ۷ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-13",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "برنامه روزانهِ مینا برای «خوردن میوه عصرانه» (در اتاق مطالعه) رأس ساعت ۳ تمام است؛ ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 12,
+        "criteria": "ساعت ۳:۰۰"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۳ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۳ تمام (⁦۳:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۳ تمام (⁦۳:۰۰⁩) به‌درستی تنظیم شد."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-14",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "امیر می‌خواهد با نی رنگی یک «مربع» بسازد؛ شکلی را که دارای ۴ ضلع برابر است روی ابزار هندسه فعال کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "اضلاع:مربع:4"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اضلاع و گوشه‌های مربع را یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "گزینه مربوط به ۴ ضلع برابر (مربع) را انتخاب کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مربع دارای ۴ ضلع برابر است.",
+        "post_submit_feedback_fa": "آفرین! مربع دارای ۴ ضلع برابر است."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-15",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کیف پولِ امیر برای خرید «کارت تبریک»، سکه‌های «سکه ۵ واحدی، سکه ۵ واحدی، سکه ۲ واحدی» وجود دارد؛ او در مجموع چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۲ واحد",
+          "value": 12
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۳ واحد",
+          "value": 13
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۱ واحد",
+          "value": 11
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۴ واحد",
+          "value": 14
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۵ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "محاسبه سکه‌ها: ⁦۵ + ۵ + ۲ = ۱۲⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۲ واحد است (⁦۵ + ۵ + ۲ = ۱۲⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۲ واحد است (⁦۵ + ۵ + ۲ = ۱۲⁩)."
+      }
     },
     {
       "question_id": "G1-L39-IND-16",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 16,
       "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۶ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۴ واحد به راست بپر.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "امیر تعداد ۷ ستاره طلایی را با ۱۸ ستاره طلایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۷ > ۱۸⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۷ = ۱۸⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۱۸ = ۸⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۷ < ۱۸⁩",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
+        "target_value": 1,
+        "items_count": 20,
+        "criteria": "⁦۷ < ۱۸⁩"
       },
       "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۷ و ۱۸ عبارت ⁦۷ < ۱۸⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۷ < ۱۸⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۷ < ۱۸⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L39-IND-17",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 17,
       "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۷ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): عدد ۸ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "در جدول شطرنجیِ امیر (در قفسه کتابخانه)، سمت چپ خط تقارن ۳ خانه قرمز رنگ شده است؛ قرینه آن (۳ خانه در راست) را روشن کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
+        "target_value": 3,
+        "items_count": 5,
+        "criteria": "تقارن:3"
       },
       "correct_answer": {
-        "value": 8,
+        "value": 3,
         "option_id": null,
-        "canonical_form": "VAL_8"
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
+        "hint_on_first_error_fa": "فاصله هر خانه رنگی در راست باید با قرینه‌اش در چپ برابر باشد.",
+        "scaffolded_hint_fa": "در سمت راست خط تقارن دقیقاً ۳ خانه متناظر روشن کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی قرمز با ۳ خانه قرینه کاملاً متقارن شد.",
+        "post_submit_feedback_fa": "الگوی قرمز با ۳ خانه قرینه کاملاً متقارن شد."
+      }
     },
     {
       "question_id": "G1-L39-IND-18",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۸ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "prompt_fa": "امیر ستاره طلاییها را با نظم دوتا دوتا به صورت ⁦۴ ، ۶ ، ۸ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۲ ستاره",
+          "value": 12
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ ستاره",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۱ ستاره",
+          "value": 11
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ ستاره",
+          "value": 9
+        }
+      ],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
+        "target_value": 10,
+        "items_count": 20,
+        "criteria": "⁦۴ ، ۶ ، ۸ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 9,
+        "value": 10,
         "option_id": "opt_2",
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 12
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 13
-        }
-      ]
+        "hint_on_first_error_fa": "به عدد ۸ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "پاسخ درست ۱۰ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۰ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۰ است."
+      }
     },
     {
       "question_id": "G1-L39-IND-19",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 19,
       "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۹ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): اگر در دسته اول ۵ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "سارا در باغچه مدرسه ۸ عدد پروانه آبی و کنارش ۴ عدد دیگر دارد (⁦۸ + ۴ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩"
       },
       "correct_answer": {
-        "value": 10,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_10"
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۲ شکل",
-          "value": 12
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        }
-      ]
+        "hint_on_first_error_fa": "۸ برای رسیدن به ۱۰ به ۲ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۲ یکی (جمعاً ۱۲) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩."
+      }
     },
     {
       "question_id": "G1-L39-IND-20",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 20,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۰ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): در کفه چپ ترازو وزنه ۱ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا در باغچه مدرسه از روی عدد ۱۲ به اندازه ۴ واحد به چپ برمی‌گردد تا تفریق ⁦۱۲ − ۴ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۲ − ۴ = ۸⁩"
       },
       "correct_answer": {
-        "value": 1,
+        "value": 8,
         "option_id": null,
-        "canonical_form": "VAL_1"
+        "canonical_form": "VAL_8"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۸ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۲ − ۴ = ۸⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۲ − ۴ = ۸⁩."
+      }
     },
     {
       "question_id": "G1-L39-IND-21",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 21,
       "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۱ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): دقیقاً ۲ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "ساعت دیواری در کلاس درس هنگام «دوچرخه‌سواری در حیاط» برای مینا عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۴ نشان می‌دهد؛ ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۴ تمام",
+          "value": 4
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۶ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۹ تمام",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
+        "target_value": 4,
+        "items_count": 12,
+        "criteria": "ساعت ۴ تمام"
       },
       "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
+        "value": 4,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۴ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۴ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۴ تمام» است."
+      }
     },
     {
       "question_id": "G1-L39-IND-22",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 22,
       "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۲ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۲ واحد به راست بپر.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "وقتی سارا شکل «مربع» را با نی رنگی می‌سازد، این شکل چند گوشه دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۵ گوشه",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ گوشه",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۶ گوشه",
+          "value": 6
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ گوشه",
+          "value": 4
+        }
+      ],
       "interaction_payload": {
-        "target_value": 3,
+        "target_value": 4,
         "items_count": 6,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
+        "criteria": "مربع:۴"
       },
       "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
+        "value": 4,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
+        "hint_on_first_error_fa": "دور تا دور شکل «مربع» را در تصویر دنبال کن.",
+        "scaffolded_hint_fa": "تعداد گوشه در مربع برابر ۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مربع دقیقاً ۴ گوشه دارد.",
+        "post_submit_feedback_fa": "شکل مربع دقیقاً ۴ گوشه دارد."
+      }
     },
     {
       "question_id": "G1-L39-IND-23",
       "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 23,
       "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۳ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): عدد ۴ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "سارا برای خرید «دفترچه یادداشت» سکه‌های «سکه ۱۰ واحدی، سکه ۵ واحدی، سکه ۲ واحدی» را روی میز گذاشت؛ مجموع ارزش این سکه‌ها را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 17,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۲ = ۱۷⁩"
+      },
+      "correct_answer": {
+        "value": 17,
+        "option_id": null,
+        "canonical_form": "VAL_17"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "مجموع ارزش سکه‌ها برابر ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩).",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-24",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا دو کارت عدد ۱۰ و ۴ (پروانه) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 10,
+        "items_count": 20,
+        "criteria": "بزرگ‌تر بین ۱۰ و ۴"
+      },
+      "correct_answer": {
+        "value": 10,
+        "option_id": null,
+        "canonical_form": "VAL_10"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۰ ببر.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۱۰ در سمت راستِ ۴ قرار دارد و بزرگ‌تر است.",
+        "post_submit_feedback_fa": "عدد ۱۰ در سمت راستِ ۴ قرار دارد و بزرگ‌تر است."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-25",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا در باغچه مدرسه به دنبال شکلی می‌گردد که با تا کردن از خط وسط دو نیمه‌اش کاملاً روی هم بیفتد؛ کدام گزینه متقارن است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "سنگ رودخانه نامنظم",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "بریدگی کج کاغذ",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "خط زیگزاگ تصادفی",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "کاشی مربعی تاشده از خط وسط",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تشخیص تقارن محوری"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تصور کن شکل را از وسط تا می‌کنی؛ آیا دو نیمه هم‌اندازه‌اند؟",
+        "scaffolded_hint_fa": "گزینه «کاشی مربعی تاشده از خط وسط» دارای خط تقارن است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! «کاشی مربعی تاشده از خط وسط» کاملاً متقارن است.",
+        "post_submit_feedback_fa": "درست است! «کاشی مربعی تاشده از خط وسط» کاملاً متقارن است."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-26",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا هنگام چیدن پروانه آبی، الگوی شمارش دوتا دوتا (⁦۶ ، ۸ ، ۱۰ ، ؟⁩) را روی محور دنبال می‌کند؛ عدد بعدی را روی محور نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۶ ، ۸ ، ۱۰ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "حاصل ⁦۱۰ + ۲ = ۱۲⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۲ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۲ رسید."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-27",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ در جعبه کاردستی با آرش، برای محاسبه ⁦۹ + ۶ = ؟⁩ ابتدا از ۹ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۹ با +۱ به ۱۰ می‌رسی و بعد +۵ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۵ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۹ + ۶ = ۱۵⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۹ + ۶ = ۱۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-28",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "آرش در جعبه کاردستی از ۱۶ عدد گل لاله، تعداد ۸ عدد را جدا کرد (⁦۱۶ − ۸ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۶ − ۸ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۶ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۶ − ۸ = ۸⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۶ − ۸ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-29",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "برنامه روزانهِ امیر برای «خواندن کتاب داستان» (در کلاس درس) رأس ساعت ۵ تمام است؛ ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 12,
+        "criteria": "ساعت ۵:۰۰"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۵ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۵ تمام (⁦۵:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۵ تمام (⁦۵:۰۰⁩) به‌درستی تنظیم شد."
+      }
+    },
+    {
+      "question_id": "G1-L39-IND-30",
+      "lesson_id": "G1-L39",
+      "skill_code": "G1_SN39",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "آرش می‌خواهد با نوار کاغذی یک «مستطیل» بسازد؛ شکلی را که دارای ۴ ضلع است روی ابزار هندسه فعال کن.",
+      "options": [],
       "interaction_payload": {
         "target_value": 4,
-        "items_count": 7,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
+        "items_count": 6,
+        "criteria": "اضلاع:مستطیل:4"
       },
       "correct_answer": {
         "value": 4,
@@ -914,412 +1434,17 @@
         "canonical_form": "VAL_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-24",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۴ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L39-IND-25",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۵ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): اگر در دسته اول ۳ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L39-IND-26",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۶ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): در کفه چپ ترازو وزنه ۷ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-27",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۷ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): دقیقاً ۸ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-28",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۸ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-29",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۹ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): عدد ۱۰ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": []
-    },
-    {
-      "question_id": "G1-L39-IND-30",
-      "lesson_id": "G1-L39",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۳۰ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN08",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 1
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 5
-        }
-      ]
+        "hint_on_first_error_fa": "اضلاع و گوشه‌های مستطیل را یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "گزینه مربوط به ۴ ضلع (مستطیل) را انتخاب کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مستطیل دارای ۴ ضلع است.",
+        "post_submit_feedback_fa": "آفرین! مستطیل دارای ۴ ضلع است."
+      }
     }
   ],
   "remedial_questions_ref": "remedial/G1-L39_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L39_assessment.json",
-  "skill_code": "G1_SN08",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۳۹: سینا و مینا در باغ ریاضی با چالش «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L39-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۳۹: سینا و مینا در باغ ریاضی با چالش «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 39: یادگیری گام‌به‌گام مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان با کمک اشیاء ملموس."
-  },
-  "guided_activities": [
-    {
-      "question_id": "G1-L39-GUIDED-01",
-      "lesson_id": "G1-L39",
-      "skill_code": "G1_SN08",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): با راهنمایی گام‌به‌گام، مقدار ۷ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    },
-    {
-      "question_id": "G1-L39-GUIDED-02",
-      "lesson_id": "G1-L39",
-      "skill_code": "G1_SN08",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): با راهنمایی گام‌به‌گام، مقدار ۸ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    },
-    {
-      "question_id": "G1-L39-GUIDED-03",
-      "lesson_id": "G1-L39",
-      "skill_code": "G1_SN08",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان): با راهنمایی گام‌به‌گام، مقدار ۲ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    }
-  ]
+  "assessment_questions_ref": "assessments/G1-L39_assessment.json"
 }

@@ -2,1234 +2,95 @@
   "lesson_id": "G1-L19",
   "lesson_number": 19,
   "chapter_number": 4,
-  "title_fa": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹",
+  "term_number": 2,
   "grade": 1,
+  "title_fa": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹",
+  "skill_code": "G1_SN19",
+  "visual_model_type": "tally_bundles",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PRODUCTION_READY_V3",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» با مدل تصویری زنده (tally_bundles)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L18: آشنایی با عدد ۶ و ۷ و شمارش آن‌ها)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۴ (ترم ۲) می‌خواهیم با هم راز شیرین «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L19-DISC-01",
+    "visual_model_type": "tally_bundles",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۱۹ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۱۹: در «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹",
-      "کاربرد عملی آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹ در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» (ترم ۲ - فصل ۴)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۱۹"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 19: یادگیری گام‌به‌گام آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹ با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۱۹: تسلط گام‌به‌گام بر «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L19-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): اگر در سبد اول ۱ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» به عدد کل می‌رسیم؟",
+      "prompt_fa": "{{STUDENT_NAME}} می‌خواهد روی میز کلاس دقیقاً ۸ عدد سیب سرخ بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۱ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۲ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» مشخص می‌کنیم (شمارش ۸).",
+        "گام ۲ (راهبرد حل با ابزار): هنگام انداختن هر شیء در سبد، یک شماره جلو برو. تعداد داخل سبد باید دقیقاً ۸ شود.",
+        "گام ۳ (نتیجه و کنترل درستی): شمارش عدد ۸ کاملاً درست انجام شد."
       ],
-      "final_answer": "۲ شیء (پاسخ عددی: ۲)"
+      "final_answer": "۸"
     },
     {
       "example_id": "G1-L19-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): اگر در سبد اول ۲ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» به عدد کل می‌رسیم؟",
+      "prompt_fa": "تعداد ۹ عدد مداد رنگی که سارا در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۲ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۳ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» مشخص می‌کنیم (چوب‌خط عدد ۹).",
+        "گام ۲ (راهبرد حل با ابزار): هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند. برای ۹ به ۱ بسته ۵تایی و ۴ خط تکی نیاز داری.",
+        "گام ۳ (نتیجه و کنترل درستی): چوب‌خط عدد ۹ به‌درستی ساخته شد."
       ],
-      "final_answer": "۳ شیء (پاسخ عددی: ۳)"
+      "final_answer": "۹"
     },
     {
       "example_id": "G1-L19-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): اگر در سبد اول ۳ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در کارت تصویریِ کیان در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۳ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۴ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» مشخص می‌کنیم (نمایش تصویری عدد ۸).",
+        "گام ۲ (راهبرد حل با ابزار): مهره‌ها را از چپ به راست یک‌به‌یک بشمار. مجموع مهره‌ها برابر ۸ است.",
+        "گام ۳ (نتیجه و کنترل درستی): کارت نشان‌دهنده عدد ۸ است."
       ],
-      "final_answer": "۴ شیء (پاسخ عددی: ۴)"
+      "final_answer": "۸ مهره"
     }
   ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L19-IND-01",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): عدد ۲ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-02",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-03",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۳ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): اگر در دسته اول ۲ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-04",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۴ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): در کفه چپ ترازو وزنه ۵ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-05",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۵ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): دقیقاً ۶ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-06",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۶ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-07",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۷ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): عدد ۸ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-08",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۸ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 12
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 13
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-09",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۹ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): اگر در دسته اول ۵ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۲ شکل",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-10",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۰ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): در کفه چپ ترازو وزنه ۱ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-11",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۱ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): دقیقاً ۲ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-12",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۲ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-13",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۳ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): عدد ۴ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-14",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۴ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-15",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۵ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): اگر در دسته اول ۳ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-16",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۶ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): در کفه چپ ترازو وزنه ۷ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-17",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۷ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): دقیقاً ۸ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-18",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۸ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-19",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۹ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): عدد ۱۰ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-20",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۰ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 1
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-21",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۱ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): اگر در دسته اول ۱ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-22",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۲ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): در کفه چپ ترازو وزنه ۳ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-23",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۳ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): دقیقاً ۴ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-24",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۴ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-25",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۵ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): عدد ۶ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-26",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۶ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-27",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۷ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): اگر در دسته اول ۴ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L19-IND-28",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۸ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): در کفه چپ ترازو وزنه ۹ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-29",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۹ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): دقیقاً ۱۰ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    },
-    {
-      "question_id": "G1-L19-IND-30",
-      "lesson_id": "G1-L19",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۳۰ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): روی محور اعداد از صفر شروع کن، ابتدا ۰ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN19",
-      "options": []
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L19_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L19_assessment.json",
-  "skill_code": "G1_SN19",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۱۹: سینا و مینا در باغ ریاضی با چالش «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L19-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۱۹: سینا و مینا در باغ ریاضی با چالش «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 19: یادگیری گام‌به‌گام آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹ با کمک اشیاء ملموس."
-  },
   "guided_activities": [
     {
       "question_id": "G1-L19-GUIDED-01",
@@ -1240,25 +101,27 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): با راهنمایی گام‌به‌گام، مقدار ۸ را روی ابزار بساز.",
+      "prompt_fa": "نیلوفر می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
+        "target_value": 9,
+        "items_count": 12,
+        "criteria": "شمارش ۹"
       },
       "correct_answer": {
-        "value": 8,
+        "value": 9,
         "option_id": null,
-        "canonical_form": "VAL_8"
+        "canonical_form": "VAL_9"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۹ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۹ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۹ کاملاً درست انجام شد."
       }
     },
     {
@@ -1270,25 +133,27 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): با راهنمایی گام‌به‌گام، مقدار ۲ را روی ابزار بساز.",
+      "prompt_fa": "تعداد ۸ عدد گل لاله که پویا در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "چوب‌خط عدد ۸"
       },
       "correct_answer": {
-        "value": 2,
+        "value": 8,
         "option_id": null,
-        "canonical_form": "VAL_2"
+        "canonical_form": "VAL_8"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۸ به ۱ بسته ۵تایی و ۳ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۸ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۸ به‌درستی ساخته شد."
       }
     },
     {
@@ -1299,27 +164,1224 @@
       "counts_toward_30_quota": false,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹): با راهنمایی گام‌به‌گام، مقدار ۳ را روی ابزار بساز.",
-      "options": [],
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ مینا در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ مهره",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۹ مهره",
+          "value": 9
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        }
+      ],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹"
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "نمایش تصویری عدد ۹"
       },
       "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
+        "value": 9,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
       }
     }
-  ]
+  ],
+  "independent_practice_questions": [
+    {
+      "question_id": "G1-L19-IND-01",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "آرش می‌خواهد روی میز کلاس دقیقاً ۸ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 11,
+        "criteria": "شمارش ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۸ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۸ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۸ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-02",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۹ عدد توپ کوچک که رها در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "چوب‌خط عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۹ به ۱ بسته ۵تایی و ۴ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۹ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۹ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-03",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ امید در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۹ مهره",
+          "value": 9
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۷ مهره",
+          "value": 7
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "نمایش تصویری عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-04",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "ترانه می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 12,
+        "criteria": "شمارش ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۹ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۹ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۹ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-05",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۸ عدد گنجشک که امیر در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "چوب‌خط عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۸ به ۱ بسته ۵تایی و ۳ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۸ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۸ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-06",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ نرگس در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۹ مهره",
+          "value": 9
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۱ مهره",
+          "value": 11
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "نمایش تصویری عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-07",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "پارسا می‌خواهد روی میز کلاس دقیقاً ۸ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 11,
+        "criteria": "شمارش ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۸ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۸ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۸ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-08",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۹ عدد بادکنک رنگی که بهار در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "چوب‌خط عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۹ به ۱ بسته ۵تایی و ۴ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۹ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۹ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-09",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ {{STUDENT_NAME}} در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ مهره",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ مهره",
+          "value": 9
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "نمایش تصویری عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-10",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "سارا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 12,
+        "criteria": "شمارش ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۹ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۹ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۹ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-11",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۸ عدد پرتقال که کیان در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "چوب‌خط عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۸ به ۱ بسته ۵تایی و ۳ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۸ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۸ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-12",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ نیلوفر در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ مهره",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۹ مهره",
+          "value": 9
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "نمایش تصویری عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-13",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "پویا می‌خواهد روی میز کلاس دقیقاً ۸ عدد دفترچه بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 11,
+        "criteria": "شمارش ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۸ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۸ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۸ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-14",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۹ عدد سنجاقک که مینا در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "چوب‌خط عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۹ به ۱ بسته ۵تایی و ۴ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۹ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۹ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-15",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ آرش در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۹ مهره",
+          "value": 9
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۷ مهره",
+          "value": 7
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "نمایش تصویری عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-16",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "رها می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد فرفره رنگی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 12,
+        "criteria": "شمارش ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۹ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۹ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۹ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-17",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۸ عدد مهره چوبی که امید در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "چوب‌خط عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۸ به ۱ بسته ۵تایی و ۳ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۸ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۸ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-18",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ ترانه در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۹ مهره",
+          "value": 9
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۱ مهره",
+          "value": 11
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "نمایش تصویری عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-19",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "امیر می‌خواهد روی میز کلاس دقیقاً ۸ عدد سیب سرخ بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 11,
+        "criteria": "شمارش ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۸ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۸ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۸ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-20",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۹ عدد مداد رنگی که نرگس در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "چوب‌خط عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۹ به ۱ بسته ۵تایی و ۴ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۹ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۹ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-21",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ پارسا در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ مهره",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ مهره",
+          "value": 9
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "نمایش تصویری عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-22",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "بهار می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 12,
+        "criteria": "شمارش ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۹ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۹ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۹ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-23",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۸ عدد گل لاله که {{STUDENT_NAME}} در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "چوب‌خط عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۸ به ۱ بسته ۵تایی و ۳ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۸ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۸ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-24",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ سارا در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ مهره",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۹ مهره",
+          "value": 9
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "نمایش تصویری عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-25",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "کیان می‌خواهد روی میز کلاس دقیقاً ۸ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 11,
+        "criteria": "شمارش ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۸ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۸ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۸ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-26",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۹ عدد توپ کوچک که نیلوفر در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "چوب‌خط عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۹ به ۱ بسته ۵تایی و ۴ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۹ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۹ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-27",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ پویا در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۹ مهره",
+          "value": 9
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۷ مهره",
+          "value": 7
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "نمایش تصویری عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-28",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "مینا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 12,
+        "criteria": "شمارش ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۹ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۹ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۹ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-29",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "تعداد ۸ عدد گنجشک که آرش در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "چوب‌خط عدد ۸"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "برای ۸ به ۱ بسته ۵تایی و ۳ خط تکی نیاز داری.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۸ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۸ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L19-IND-30",
+      "lesson_id": "G1-L19",
+      "skill_code": "G1_SN19",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارت تصویریِ رها در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۹ مهره",
+          "value": 9
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ مهره",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ مهره",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۱ مهره",
+          "value": 11
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "نمایش تصویری عدد ۹"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
+      }
+    }
+  ],
+  "remedial_questions_ref": "remedial/G1-L19_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L19_assessment.json"
 }

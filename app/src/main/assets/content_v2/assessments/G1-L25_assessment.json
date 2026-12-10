@@ -1,176 +1,231 @@
 {
   "lesson_id": "G1-L25",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L25-ASM-01",
       "lesson_id": "G1-L25",
+      "skill_code": "G1_SN25",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (تقارن و رنگ‌آمیزی متقارن ساده): حاصل ترکیب ۰ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «تقارن و رنگ‌آمیزی متقارن ساده»، مقدار هدف ۲ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN25",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "تقارن و رنگ‌آمیزی متقارن ساده"
-      },
+      "prompt_fa": "ترانه روی فرش اتاق به دنبال شکلی می‌گردد که با تا کردن از خط وسط دو نیمه‌اش کاملاً روی هم بیفتد؛ کدام گزینه متقارن است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۱ شکل",
-          "value": 1
+          "label_fa": "ابر نامنظم در آسمان",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "کفش تکی کج",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
+          "label_fa": "شاخه شکسته نامساوی",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "پروانه رنگارنگ با دو بال هم‌شکل",
+          "value": 1
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تشخیص تقارن محوری"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تصور کن شکل را از وسط تا می‌کنی؛ آیا دو نیمه هم‌اندازه‌اند؟",
+        "scaffolded_hint_fa": "گزینه «پروانه رنگارنگ با دو بال هم‌شکل» دارای خط تقارن است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! «پروانه رنگارنگ با دو بال هم‌شکل» کاملاً متقارن است.",
+        "post_submit_feedback_fa": "درست است! «پروانه رنگارنگ با دو بال هم‌شکل» کاملاً متقارن است."
+      }
     },
     {
       "question_id": "G1-L25-ASM-02",
       "lesson_id": "G1-L25",
+      "skill_code": "G1_SN25",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (تقارن و رنگ‌آمیزی متقارن ساده): به تعداد ۴ سیب داخل سبد قرار بده.",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "در جدول شطرنجیِ {{STUDENT_NAME}} (در ویترین اسباب‌بازی)، سمت چپ خط تقارن ۳ خانه زرد رنگ شده است؛ قرینه آن (۳ خانه در راست) را روشن کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 5,
+        "criteria": "تقارن:3"
+      },
       "correct_answer": {
-        "value": 4,
+        "value": 3,
         "option_id": null,
-        "canonical_form": "VAL_4"
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «تقارن و رنگ‌آمیزی متقارن ساده»، مقدار هدف ۴ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN25",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "تقارن و رنگ‌آمیزی متقارن ساده"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "فاصله هر خانه رنگی در راست باید با قرینه‌اش در چپ برابر باشد.",
+        "scaffolded_hint_fa": "در سمت راست خط تقارن دقیقاً ۳ خانه متناظر روشن کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی زرد با ۳ خانه قرینه کاملاً متقارن شد.",
+        "post_submit_feedback_fa": "الگوی زرد با ۳ خانه قرینه کاملاً متقارن شد."
+      }
     },
     {
       "question_id": "G1-L25-ASM-03",
       "lesson_id": "G1-L25",
+      "skill_code": "G1_SN25",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (تقارن و رنگ‌آمیزی متقارن ساده): عدد ۶ را با چوب‌خط استاندارد نشان بده.",
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا کنار تخته کلاس به دنبال شکلی می‌گردد که با تا کردن از خط وسط دو نیمه‌اش کاملاً روی هم بیفتد؛ کدام گزینه متقارن است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "سنگ رودخانه نامنظم",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "بریدگی کج کاغذ",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "خط زیگزاگ تصادفی",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "کاشی مربعی تاشده از خط وسط",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تشخیص تقارن محوری"
+      },
       "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «تقارن و رنگ‌آمیزی متقارن ساده»، مقدار هدف ۶ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN25",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "تقارن و رنگ‌آمیزی متقارن ساده"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تصور کن شکل را از وسط تا می‌کنی؛ آیا دو نیمه هم‌اندازه‌اند؟",
+        "scaffolded_hint_fa": "گزینه «کاشی مربعی تاشده از خط وسط» دارای خط تقارن است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! «کاشی مربعی تاشده از خط وسط» کاملاً متقارن است.",
+        "post_submit_feedback_fa": "درست است! «کاشی مربعی تاشده از خط وسط» کاملاً متقارن است."
+      }
     },
     {
       "question_id": "G1-L25-ASM-04",
       "lesson_id": "G1-L25",
+      "skill_code": "G1_SN25",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (تقارن و رنگ‌آمیزی متقارن ساده): مهره را روی محور اعداد به عدد ۸ برسان.",
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "در جدول شطرنجیِ امیر (در کیف مدرسه)، سمت چپ خط تقارن ۱ خانه بنفش رنگ شده است؛ قرینه آن (۱ خانه در راست) را روشن کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تقارن:1"
+      },
       "correct_answer": {
-        "value": 8,
+        "value": 1,
         "option_id": null,
-        "canonical_form": "VAL_8"
+        "canonical_form": "VAL_1"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «تقارن و رنگ‌آمیزی متقارن ساده»، مقدار هدف ۸ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN25",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "تقارن و رنگ‌آمیزی متقارن ساده"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "فاصله هر خانه رنگی در راست باید با قرینه‌اش در چپ برابر باشد.",
+        "scaffolded_hint_fa": "در سمت راست خط تقارن دقیقاً ۱ خانه متناظر روشن کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی بنفش با ۱ خانه قرینه کاملاً متقارن شد.",
+        "post_submit_feedback_fa": "الگوی بنفش با ۱ خانه قرینه کاملاً متقارن شد."
+      }
     },
     {
       "question_id": "G1-L25-ASM-05",
       "lesson_id": "G1-L25",
+      "skill_code": "G1_SN25",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (تقارن و رنگ‌آمیزی متقارن ساده): ترازو را برای وزنه هدف ۱۰ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا روی نیمکت حیاط به دنبال شکلی می‌گردد که با تا کردن از خط وسط دو نیمه‌اش کاملاً روی هم بیفتد؛ کدام گزینه متقارن است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "پرچم سه‌گوش روی میله",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "برگ متقارن درخت چنار از رگبرگ میانی",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مداد تراش‌خورده یک‌طرفه",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "قوری دسته‌دار یک‌طرفه",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تشخیص تقارن محوری"
+      },
       "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «تقارن و رنگ‌آمیزی متقارن ساده»، مقدار هدف ۱۰ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN25",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "تقارن و رنگ‌آمیزی متقارن ساده"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تصور کن شکل را از وسط تا می‌کنی؛ آیا دو نیمه هم‌اندازه‌اند؟",
+        "scaffolded_hint_fa": "گزینه «برگ متقارن درخت چنار از رگبرگ میانی» دارای خط تقارن است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! «برگ متقارن درخت چنار از رگبرگ میانی» کاملاً متقارن است.",
+        "post_submit_feedback_fa": "درست است! «برگ متقارن درخت چنار از رگبرگ میانی» کاملاً متقارن است."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

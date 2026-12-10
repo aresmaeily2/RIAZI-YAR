@@ -1,176 +1,210 @@
 {
   "lesson_id": "G1-L35",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L35-ASM-01",
       "lesson_id": "G1-L35",
+      "skill_code": "G1_SN35",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (حل مسئله‌های دو مرحله‌ای ساده تا ۲۰): حاصل ترکیب ۱ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «حل مسئله‌های دو مرحله‌ای ساده تا ۲۰»، مقدار هدف ۳ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN04",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های دو مرحله‌ای ساده تا ۲۰"
-      },
+      "prompt_fa": "روی فرش اتاق در سبدِ ترانه ۱۲ عدد مدادشمعی بود؛ او ۴ عدد اضافه کرد و بعد ۴ عدد برداشت (⁦۱۲ + ۴ − ۴ = ؟⁩). چند مدادشمعی در سبد ماند؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "۱۲ مدادشمعی",
+          "value": 12
         },
         {
           "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "۱۳ مدادشمعی",
+          "value": 13
         },
         {
           "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
+          "label_fa": "۱۱ مدادشمعی",
+          "value": 11
         },
         {
           "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "۱۴ مدادشمعی",
+          "value": 14
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۱۲ + ۴ = ۱۶ ، ۱۶ − ۴ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول ۱۲ و ۴ را جمع کن و بعد ۴ کم کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۲ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق مسئله دومرحله‌ای: ⁦۱۲ + ۴ = ۱۶ ، ۱۶ − ۴ = ۱۲⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق مسئله دومرحله‌ای: ⁦۱۲ + ۴ = ۱۶ ، ۱۶ − ۴ = ۱۲⁩."
+      }
     },
     {
       "question_id": "G1-L35-ASM-02",
       "lesson_id": "G1-L35",
+      "skill_code": "G1_SN35",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (حل مسئله‌های دو مرحله‌ای ساده تا ۲۰): به تعداد ۵ سیب داخل سبد قرار بده.",
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «حل مسئله‌های دو مرحله‌ای ساده تا ۲۰»، مقدار هدف ۵ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN04",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "حل مسئله‌های دو مرحله‌ای ساده تا ۲۰"
-      },
-      "options": []
-    },
-    {
-      "question_id": "G1-L35-ASM-03",
-      "lesson_id": "G1-L35",
-      "section": "summative_assessment",
-      "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (حل مسئله‌های دو مرحله‌ای ساده تا ۲۰): عدد ۷ را با چوب‌خط استاندارد نشان بده.",
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «حل مسئله‌های دو مرحله‌ای ساده تا ۲۰»، مقدار هدف ۷ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN04",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "حل مسئله‌های دو مرحله‌ای ساده تا ۲۰"
-      },
-      "options": []
-    },
-    {
-      "question_id": "G1-L35-ASM-04",
-      "lesson_id": "G1-L35",
-      "section": "summative_assessment",
-      "counts_toward_30_quota": false,
+      "sequence_number": 2,
+      "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (حل مسئله‌های دو مرحله‌ای ساده تا ۲۰): مهره را روی محور اعداد به عدد ۹ برسان.",
+      "prompt_fa": "{{STUDENT_NAME}} در ویترین اسباب‌بازی ابتدا ۶ دفترچه داشت، ۶ عدد دیگر گرفت و سپس ۳ عدد بخشید (⁦۶ + ۶ − ۳ = ؟⁩)؛ عدد نهایی را روی محور نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۶ + ۶ = ۱۲ ، ۱۲ − ۳ = ۹⁩"
+      },
       "correct_answer": {
         "value": 9,
         "option_id": null,
         "canonical_form": "VAL_9"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «حل مسئله‌های دو مرحله‌ای ساده تا ۲۰»، مقدار هدف ۹ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN04",
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "گام اول ⁦۶ + ۶ = ۱۲⁩ و گام دوم کم کردن ۳ است.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۹ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! حل دومرحله‌ای روی محور: ⁦۶ + ۶ = ۱۲ ، ۱۲ − ۳ = ۹⁩.",
+        "post_submit_feedback_fa": "حل دومرحله‌ای روی محور: ⁦۶ + ۶ = ۱۲ ، ۱۲ − ۳ = ۹⁩."
+      }
+    },
+    {
+      "question_id": "G1-L35-ASM-03",
+      "lesson_id": "G1-L35",
+      "skill_code": "G1_SN35",
+      "section": "summative_assessment",
+      "counts_toward_30_quota": false,
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در چالش دومرحله‌ایِ مینا با سنجاقک (کنار تخته کلاس)، مقدار عبارت ⁦۷ + ۳ − ۲ = ؟⁩ را در کفه راست ترازو بساز.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "حل مسئله‌های دو مرحله‌ای ساده تا ۲۰"
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۷ + ۳ = ۱۰ ، ۱۰ − ۲ = ۸⁩"
       },
-      "options": []
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عبارت را از چپ به راست در دو گام حساب کن.",
+        "scaffolded_hint_fa": "مقدار نهایی برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترازوی دومرحله‌ای متعادل شد: ⁦۷ + ۳ = ۱۰ ، ۱۰ − ۲ = ۸⁩.",
+        "post_submit_feedback_fa": "ترازوی دومرحله‌ای متعادل شد: ⁦۷ + ۳ = ۱۰ ، ۱۰ − ۲ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L35-ASM-04",
+      "lesson_id": "G1-L35",
+      "skill_code": "G1_SN35",
+      "section": "summative_assessment",
+      "counts_toward_30_quota": false,
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کیف مدرسه در سبدِ امیر ۸ عدد صدف دریایی بود؛ او ۵ عدد اضافه کرد و بعد ۱ عدد برداشت (⁦۸ + ۵ − ۱ = ؟⁩). چند صدف در سبد ماند؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۲ صدف",
+          "value": 12
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۳ صدف",
+          "value": 13
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۱ صدف",
+          "value": 11
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۴ صدف",
+          "value": 14
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۵ = ۱۳ ، ۱۳ − ۱ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول ۸ و ۵ را جمع کن و بعد ۱ کم کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۲ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق مسئله دومرحله‌ای: ⁦۸ + ۵ = ۱۳ ، ۱۳ − ۱ = ۱۲⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق مسئله دومرحله‌ای: ⁦۸ + ۵ = ۱۳ ، ۱۳ − ۱ = ۱۲⁩."
+      }
     },
     {
       "question_id": "G1-L35-ASM-05",
       "lesson_id": "G1-L35",
+      "skill_code": "G1_SN35",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (حل مسئله‌های دو مرحله‌ای ساده تا ۲۰): ترازو را برای وزنه هدف ۲ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا روی نیمکت حیاط ابتدا ۹ فرفره رنگی داشت، ۲ عدد دیگر گرفت و سپس ۴ عدد بخشید (⁦۹ + ۲ − ۴ = ؟⁩)؛ عدد نهایی را روی محور نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۲ = ۱۱ ، ۱۱ − ۴ = ۷⁩"
+      },
       "correct_answer": {
-        "value": 2,
+        "value": 7,
         "option_id": null,
-        "canonical_form": "VAL_2"
+        "canonical_form": "VAL_7"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «حل مسئله‌های دو مرحله‌ای ساده تا ۲۰»، مقدار هدف ۲ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN04",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های دو مرحله‌ای ساده تا ۲۰"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "گام اول ⁦۹ + ۲ = ۱۱⁩ و گام دوم کم کردن ۴ است.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۷ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! حل دومرحله‌ای روی محور: ⁦۹ + ۲ = ۱۱ ، ۱۱ − ۴ = ۷⁩.",
+        "post_submit_feedback_fa": "حل دومرحله‌ای روی محور: ⁦۹ + ۲ = ۱۱ ، ۱۱ − ۴ = ۷⁩."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

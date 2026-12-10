@@ -20,8 +20,11 @@
     "number_line_jump",
     "tally_mark_builder",
     "pattern_completer",
+    "balance_scale_equation",
     "visual_multiple_choice",
-    "balance_scale_equation"
+    "geometry_shape_builder",
+    "analog_clock_setter",
+    "place_value_blocks"
   ],
   "question_sections": [
     "worked_example",

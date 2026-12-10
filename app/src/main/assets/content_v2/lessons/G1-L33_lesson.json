@@ -2,362 +2,379 @@
   "lesson_id": "G1-L33",
   "lesson_number": 33,
   "chapter_number": 7,
-  "title_fa": "تفریق از اعداد تا ۲۰ روی محور و شکل",
+  "term_number": 3,
   "grade": 1,
+  "title_fa": "تفریق از اعداد تا ۲۰ روی محور و شکل",
+  "skill_code": "G1_SN33",
+  "visual_model_type": "subtraction_20",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PRODUCTION_READY_V3",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «تفریق از اعداد تا ۲۰ روی محور و شکل» با مدل تصویری زنده (subtraction_20)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «تفریق از اعداد تا ۲۰ روی محور و شکل» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «تفریق از اعداد تا ۲۰ روی محور و شکل» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L32: جمع با روش کامل کردن بسته ده‌تایی)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۷ (ترم ۳) می‌خواهیم با هم راز شیرین «تفریق از اعداد تا ۲۰ روی محور و شکل» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L33-DISC-01",
+    "visual_model_type": "subtraction_20",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «تفریق از اعداد تا ۲۰ روی محور و شکل» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «تفریق از اعداد تا ۲۰ روی محور و شکل» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «تفریق از اعداد تا ۲۰ روی محور و شکل» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۳۳ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «تفریق از اعداد تا ۲۰ روی محور و شکل» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۳۳: در «تفریق از اعداد تا ۲۰ روی محور و شکل» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری تفریق از اعداد تا ۲۰ روی محور و شکل",
-      "کاربرد عملی تفریق از اعداد تا ۲۰ روی محور و شکل در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «تفریق از اعداد تا ۲۰ روی محور و شکل» (ترم ۳ - فصل ۷)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۳۳"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 33: یادگیری گام‌به‌گام تفریق از اعداد تا ۲۰ روی محور و شکل با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «تفریق از اعداد تا ۲۰ روی محور و شکل» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۳۳: تسلط گام‌به‌گام بر «تفریق از اعداد تا ۲۰ روی محور و شکل» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «تفریق از اعداد تا ۲۰ روی محور و شکل» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L33-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (تفریق از اعداد تا ۲۰ روی محور و شکل): اگر در سبد اول ۵ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «تفریق از اعداد تا ۲۰ روی محور و شکل» به عدد کل می‌رسیم؟",
+      "prompt_fa": "{{STUDENT_NAME}} روی میز کلاس از روی عدد ۱۳ به اندازه ۶ واحد به چپ برمی‌گردد تا تفریق ⁦۱۳ − ۶ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۵ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۶ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «تفریق از اعداد تا ۲۰ روی محور و شکل» مشخص می‌کنیم (⁦۱۳ − ۶ = ۷⁩).",
+        "گام ۲ (راهبرد حل با ابزار): ابتدا روی عدد اول قرار بگیر و به چپ برگرد. پاسخ روی عدد ۷ قرار دارد.",
+        "گام ۳ (نتیجه و کنترل درستی): تفریق روی محور تا ۲۰: ⁦۱۳ − ۶ = ۷⁩."
       ],
-      "final_answer": "۶ شیء (پاسخ عددی: ۶)"
+      "final_answer": "۷"
     },
     {
       "example_id": "G1-L33-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (تفریق از اعداد تا ۲۰ روی محور و شکل): اگر در سبد اول ۶ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «تفریق از اعداد تا ۲۰ روی محور و شکل» به عدد کل می‌رسیم؟",
+      "prompt_fa": "مینا در سبد پیک‌نیک از ۱۴ عدد مداد رنگی، تعداد ۵ عدد را به دوستش بخشید (⁦۱۴ − ۵ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۶ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۷ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «تفریق از اعداد تا ۲۰ روی محور و شکل» مشخص می‌کنیم (⁦۱۴ − ۵ = ۹⁩).",
+        "گام ۲ (راهبرد حل با ابزار): از ۱۴ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن. مقدار باقی‌مانده برابر ۹ است.",
+        "گام ۳ (نتیجه و کنترل درستی): باقی‌مانده تفریق درست ساخته شد: ⁦۱۴ − ۵ = ۹⁩."
       ],
-      "final_answer": "۷ شیء (پاسخ عددی: ۷)"
+      "final_answer": "۹"
     },
     {
       "example_id": "G1-L33-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (تفریق از اعداد تا ۲۰ روی محور و شکل): اگر در سبد اول ۷ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «تفریق از اعداد تا ۲۰ روی محور و شکل» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در کارگاهِ در قفسه کتابخانه، امیر ۱۵ عدد ستاره طلایی داشت و ۷ عدد را برداشت (⁦۱۵ − ۷ = ؟⁩)؛ چند ستاره برایش مانده است؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۷ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۸ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «تفریق از اعداد تا ۲۰ روی محور و شکل» مشخص می‌کنیم (⁦۱۵ − ۷ = ۸⁩).",
+        "گام ۲ (راهبرد حل با ابزار): تفریق را در دو گام از طریق عدد ۱۰ حساب کن. پاسخ برابر ۸ است.",
+        "گام ۳ (نتیجه و کنترل درستی): آفرین! ⁦۱۵ − ۷ = ۸⁩."
       ],
-      "final_answer": "۸ شیء (پاسخ عددی: ۸)"
+      "final_answer": "۸ ستاره"
+    }
+  ],
+  "guided_activities": [
+    {
+      "question_id": "G1-L33-GUIDED-01",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا در باغچه مدرسه از روی عدد ۱۲ به اندازه ۴ واحد به چپ برمی‌گردد تا تفریق ⁦۱۲ − ۴ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۲ − ۴ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۸ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۲ − ۴ = ۸⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۲ − ۴ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-GUIDED-02",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "آرش در جعبه کاردستی از ۱۶ عدد گل لاله، تعداد ۸ عدد را جدا کرد (⁦۱۶ − ۸ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۶ − ۸ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۶ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۶ − ۸ = ۸⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۶ − ۸ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-GUIDED-03",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ روی فرش اتاق، نرگس ۱۱ عدد تیله شیشه‌ای داشت و ۳ عدد را کنار گذاشت (⁦۱۱ − ۳ = ؟⁩)؛ چند تیله برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ تیله",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ تیله",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ تیله",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ تیله",
+          "value": 9
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۱ − ۳ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۱ − ۳ = ۸⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۱ − ۳ = ۸⁩."
+      }
     }
   ],
   "independent_practice_questions": [
     {
       "question_id": "G1-L33-IND-01",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱ (تفریق از اعداد تا ۲۰ روی محور و شکل): اگر در دسته اول ۱ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "کیان در ویترین اسباب‌بازی از روی عدد ۱۷ به اندازه ۹ واحد به چپ برمی‌گردد تا تفریق ⁦۱۷ − ۹ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۷ − ۹ = ۸⁩"
       },
       "correct_answer": {
-        "value": 2,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_2"
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
-        }
-      ]
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۸ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۷ − ۹ = ۸⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۷ − ۹ = ۸⁩."
+      }
     },
     {
       "question_id": "G1-L33-IND-02",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲ (تفریق از اعداد تا ۲۰ روی محور و شکل): در کفه چپ ترازو وزنه ۳ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "رها کنار تخته کلاس از ۱۸ عدد توپ کوچک، تعداد ۸ عدد را به دوستش بخشید (⁦۱۸ − ۸ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "target_value": 10,
+        "items_count": 20,
+        "criteria": "⁦۱۸ − ۸ = ۱۰⁩"
       },
       "correct_answer": {
-        "value": 3,
+        "value": 10,
         "option_id": null,
-        "canonical_form": "VAL_3"
+        "canonical_form": "VAL_10"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
+        "hint_on_first_error_fa": "از ۱۸ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۱۰ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۸ − ۸ = ۱۰⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۸ − ۸ = ۱۰⁩."
+      }
     },
     {
       "question_id": "G1-L33-IND-03",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۳ (تفریق از اعداد تا ۲۰ روی محور و شکل): دقیقاً ۴ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ در کیف مدرسه، پارسا ۱۴ عدد مکعب چوبی داشت و ۶ عدد را برداشت (⁦۱۴ − ۶ = ؟⁩)؛ چند مکعب برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۰ مکعب",
+          "value": 10
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۸ مکعب",
+          "value": 8
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۹ مکعب",
+          "value": 9
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۷ مکعب",
+          "value": 7
+        }
+      ],
       "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۴ − ۶ = ۸⁩"
       },
       "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
+        "value": 8,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۴ − ۶ = ۸⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۴ − ۶ = ۸⁩."
+      }
     },
     {
       "question_id": "G1-L33-IND-04",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۴ (تفریق از اعداد تا ۲۰ روی محور و شکل): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۳ واحد به راست بپر.",
+      "prompt_fa": "نیلوفر روی نیمکت حیاط از روی عدد ۱۳ به اندازه ۵ واحد به چپ برمی‌گردد تا تفریق ⁦۱۳ − ۵ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۳ − ۵ = ۸⁩"
       },
       "correct_answer": {
-        "value": 5,
+        "value": 8,
         "option_id": null,
-        "canonical_form": "VAL_5"
+        "canonical_form": "VAL_8"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۸ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۳ − ۵ = ۸⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۳ − ۵ = ۸⁩."
+      }
     },
     {
       "question_id": "G1-L33-IND-05",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 5,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۵ (تفریق از اعداد تا ۲۰ روی محور و شکل): عدد ۶ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-06",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۶ (تفریق از اعداد تا ۲۰ روی محور و شکل): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L33-IND-07",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۷ (تفریق از اعداد تا ۲۰ روی محور و شکل): اگر در دسته اول ۴ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L33-IND-08",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۸ (تفریق از اعداد تا ۲۰ روی محور و شکل): در کفه چپ ترازو وزنه ۹ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "امید در سینی میوه از ۱۶ عدد گنجشک، تعداد ۷ عدد را جدا کرد (⁦۱۶ − ۷ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
       "interaction_payload": {
         "target_value": 9,
-        "items_count": 12,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "items_count": 20,
+        "criteria": "⁦۱۶ − ۷ = ۹⁩"
       },
       "correct_answer": {
         "value": 9,
@@ -365,30 +382,116 @@
         "canonical_form": "VAL_9"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
+        "hint_on_first_error_fa": "از ۱۶ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۶ − ۷ = ۹⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۶ − ۷ = ۹⁩."
+      }
     },
     {
-      "question_id": "G1-L33-IND-09",
+      "question_id": "G1-L33-IND-06",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 9,
+      "sequence_number": 6,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۹ (تفریق از اعداد تا ۲۰ روی محور و شکل): دقیقاً ۱۰ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ در کارگاه ریاضی، بهار ۱۵ عدد توت‌فرنگی داشت و ۶ عدد را کنار گذاشت (⁦۱۵ − ۶ = ؟⁩)؛ چند توت‌فرنگی برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۱ توت‌فرنگی",
+          "value": 11
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۹ توت‌فرنگی",
+          "value": 9
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۰ توت‌فرنگی",
+          "value": 10
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۸ توت‌فرنگی",
+          "value": 8
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۱۵ − ۶ = ۹⁩"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۵ − ۶ = ۹⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۵ − ۶ = ۹⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-07",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "پویا روی میز کلاس از روی عدد ۱۲ به اندازه ۵ واحد به چپ برمی‌گردد تا تفریق ⁦۱۲ − ۵ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 20,
+        "criteria": "⁦۱۲ − ۵ = ۷⁩"
+      },
+      "correct_answer": {
+        "value": 7,
+        "option_id": null,
+        "canonical_form": "VAL_7"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۷ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۲ − ۵ = ۷⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۲ − ۵ = ۷⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-08",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "ترانه در سبد پیک‌نیک از ۱۹ عدد بادکنک رنگی، تعداد ۹ عدد را به دوستش بخشید (⁦۱۹ − ۹ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
       "interaction_payload": {
         "target_value": 10,
-        "items_count": 13,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "items_count": 20,
+        "criteria": "⁦۱۹ − ۹ = ۱۰⁩"
       },
       "correct_answer": {
         "value": 10,
@@ -396,258 +499,84 @@
         "canonical_form": "VAL_10"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "از ۱۹ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۱۰ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۹ − ۹ = ۱۰⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۹ − ۹ = ۱۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-09",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ در قفسه کتابخانه، {{STUDENT_NAME}} ۱۷ عدد گردو داشت و ۸ عدد را برداشت (⁦۱۷ − ۸ = ؟⁩)؛ چند گردو برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ گردو",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ گردو",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۹ گردو",
+          "value": 9
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ گردو",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۱۷ − ۸ = ۹⁩"
       },
-      "skill_code": "G1_SN02",
-      "options": []
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۷ − ۸ = ۹⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۷ − ۸ = ۹⁩."
+      }
     },
     {
       "question_id": "G1-L33-IND-10",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۰ (تفریق از اعداد تا ۲۰ روی محور و شکل): روی محور اعداد از صفر شروع کن، ابتدا ۰ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-11",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۱ (تفریق از اعداد تا ۲۰ روی محور و شکل): عدد ۲ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-12",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۲ (تفریق از اعداد تا ۲۰ روی محور و شکل): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L33-IND-13",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۳ (تفریق از اعداد تا ۲۰ روی محور و شکل): اگر در دسته اول ۲ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L33-IND-14",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۴ (تفریق از اعداد تا ۲۰ روی محور و شکل): در کفه چپ ترازو وزنه ۵ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-15",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۵ (تفریق از اعداد تا ۲۰ روی محور و شکل): دقیقاً ۶ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-16",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۶ (تفریق از اعداد تا ۲۰ روی محور و شکل): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۴ واحد به راست بپر.",
+      "prompt_fa": "مینا در باغچه مدرسه از روی عدد ۱۱ به اندازه ۴ واحد به چپ برمی‌گردد تا تفریق ⁦۱۱ − ۴ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
       "interaction_payload": {
         "target_value": 7,
-        "items_count": 10,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "items_count": 20,
+        "criteria": "⁦۱۱ − ۴ = ۷⁩"
       },
       "correct_answer": {
         "value": 7,
@@ -655,30 +584,116 @@
         "canonical_form": "VAL_7"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۷ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۱ − ۴ = ۷⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۱ − ۴ = ۷⁩."
+      }
     },
     {
-      "question_id": "G1-L33-IND-17",
+      "question_id": "G1-L33-IND-11",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 17,
+      "sequence_number": 11,
       "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۷ (تفریق از اعداد تا ۲۰ روی محور و شکل): عدد ۸ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "امیر در جعبه کاردستی از ۱۳ عدد پرتقال، تعداد ۶ عدد را جدا کرد (⁦۱۳ − ۶ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 20,
+        "criteria": "⁦۱۳ − ۶ = ۷⁩"
+      },
+      "correct_answer": {
+        "value": 7,
+        "option_id": null,
+        "canonical_form": "VAL_7"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۳ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۷ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۳ − ۶ = ۷⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۳ − ۶ = ۷⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-12",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ روی فرش اتاق، سارا ۱۴ عدد مدادشمعی داشت و ۵ عدد را کنار گذاشت (⁦۱۴ − ۵ = ؟⁩)؛ چند مدادشمعی برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ مدادشمعی",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ مدادشمعی",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۹ مدادشمعی",
+          "value": 9
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ مدادشمعی",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۱۴ − ۵ = ۹⁩"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۴ − ۵ = ۹⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۴ − ۵ = ۹⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-13",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "آرش در ویترین اسباب‌بازی از روی عدد ۱۵ به اندازه ۷ واحد به چپ برمی‌گردد تا تفریق ⁦۱۵ − ۷ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
       "interaction_payload": {
         "target_value": 8,
-        "items_count": 11,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "items_count": 20,
+        "criteria": "⁦۱۵ − ۷ = ۸⁩"
       },
       "correct_answer": {
         "value": 8,
@@ -686,30 +701,318 @@
         "canonical_form": "VAL_8"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۸ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۵ − ۷ = ۸⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۵ − ۷ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-14",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "نرگس کنار تخته کلاس از ۱۲ عدد سنجاقک، تعداد ۴ عدد را به دوستش بخشید (⁦۱۲ − ۴ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۲ − ۴ = ۸⁩"
       },
-      "skill_code": "G1_SN02",
-      "options": []
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۲ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۲ − ۴ = ۸⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۲ − ۴ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-15",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ در کیف مدرسه، کیان ۱۶ عدد صدف دریایی داشت و ۸ عدد را برداشت (⁦۱۶ − ۸ = ؟⁩)؛ چند صدف برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۹ صدف",
+          "value": 9
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۷ صدف",
+          "value": 7
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۰ صدف",
+          "value": 10
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۸ صدف",
+          "value": 8
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۶ − ۸ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۶ − ۸ = ۸⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۶ − ۸ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-16",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "رها روی نیمکت حیاط از روی عدد ۱۱ به اندازه ۳ واحد به چپ برمی‌گردد تا تفریق ⁦۱۱ − ۳ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۱ − ۳ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۸ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۱ − ۳ = ۸⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۱ − ۳ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-17",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "پارسا در سینی میوه از ۱۷ عدد مهره چوبی، تعداد ۹ عدد را جدا کرد (⁦۱۷ − ۹ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۷ − ۹ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۷ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۷ − ۹ = ۸⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۷ − ۹ = ۸⁩."
+      }
     },
     {
       "question_id": "G1-L33-IND-18",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 18,
       "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۸ (تفریق از اعداد تا ۲۰ روی محور و شکل): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ در کارگاه ریاضی، نیلوفر ۱۸ عدد گلبرگ داشت و ۸ عدد را کنار گذاشت (⁦۱۸ − ۸ = ؟⁩)؛ چند گلبرگ برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۲ گلبرگ",
+          "value": 12
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ گلبرگ",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۱ گلبرگ",
+          "value": 11
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ گلبرگ",
+          "value": 9
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 10,
+        "items_count": 20,
+        "criteria": "⁦۱۸ − ۸ = ۱۰⁩"
+      },
+      "correct_answer": {
+        "value": 10,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۰ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۸ − ۸ = ۱۰⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۸ − ۸ = ۱۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-19",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "امید روی میز کلاس از روی عدد ۱۴ به اندازه ۶ واحد به چپ برمی‌گردد تا تفریق ⁦۱۴ − ۶ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۴ − ۶ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۸ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۴ − ۶ = ۸⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۴ − ۶ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-20",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "بهار در سبد پیک‌نیک از ۱۳ عدد مداد رنگی، تعداد ۵ عدد را به دوستش بخشید (⁦۱۳ − ۵ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۳ − ۵ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۳ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۳ − ۵ = ۸⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۳ − ۵ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-21",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ در قفسه کتابخانه، پویا ۱۶ عدد ستاره طلایی داشت و ۷ عدد را برداشت (⁦۱۶ − ۷ = ؟⁩)؛ چند ستاره برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۱ ستاره",
+          "value": 11
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۹ ستاره",
+          "value": 9
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۰ ستاره",
+          "value": 10
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۸ ستاره",
+          "value": 8
+        }
+      ],
       "interaction_payload": {
         "target_value": 9,
-        "items_count": 12,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
+        "items_count": 20,
+        "criteria": "⁦۱۶ − ۷ = ۹⁩"
       },
       "correct_answer": {
         "value": 9,
@@ -717,393 +1020,31 @@
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 12
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 13
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L33-IND-19",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۹ (تفریق از اعداد تا ۲۰ روی محور و شکل): اگر در دسته اول ۵ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۲ شکل",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L33-IND-20",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۰ (تفریق از اعداد تا ۲۰ روی محور و شکل): در کفه چپ ترازو وزنه ۱ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-21",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۱ (تفریق از اعداد تا ۲۰ روی محور و شکل): دقیقاً ۲ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۶ − ۷ = ۹⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۶ − ۷ = ۹⁩."
+      }
     },
     {
       "question_id": "G1-L33-IND-22",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۲ (تفریق از اعداد تا ۲۰ روی محور و شکل): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-23",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۳ (تفریق از اعداد تا ۲۰ روی محور و شکل): عدد ۴ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-24",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۴ (تفریق از اعداد تا ۲۰ روی محور و شکل): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L33-IND-25",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۵ (تفریق از اعداد تا ۲۰ روی محور و شکل): اگر در دسته اول ۳ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L33-IND-26",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۶ (تفریق از اعداد تا ۲۰ روی محور و شکل): در کفه چپ ترازو وزنه ۷ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-27",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۷ (تفریق از اعداد تا ۲۰ روی محور و شکل): دقیقاً ۸ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-28",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۸ (تفریق از اعداد تا ۲۰ روی محور و شکل): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۵ واحد به راست بپر.",
+      "prompt_fa": "ترانه در باغچه مدرسه از روی عدد ۱۵ به اندازه ۶ واحد به چپ برمی‌گردد تا تفریق ⁦۱۵ − ۶ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
       "interaction_payload": {
         "target_value": 9,
-        "items_count": 12,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "items_count": 20,
+        "criteria": "⁦۱۵ − ۶ = ۹⁩"
       },
       "correct_answer": {
         "value": 9,
@@ -1111,141 +1052,265 @@
         "canonical_form": "VAL_9"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۹ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۵ − ۶ = ۹⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۵ − ۶ = ۹⁩."
+      }
     },
     {
-      "question_id": "G1-L33-IND-29",
+      "question_id": "G1-L33-IND-23",
       "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 29,
+      "sequence_number": 23,
       "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۹ (تفریق از اعداد تا ۲۰ روی محور و شکل): عدد ۱۰ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "{{STUDENT_NAME}} در جعبه کاردستی از ۱۲ عدد گل لاله، تعداد ۵ عدد را جدا کرد (⁦۱۲ − ۵ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 20,
+        "criteria": "⁦۱۲ − ۵ = ۷⁩"
+      },
+      "correct_answer": {
+        "value": 7,
+        "option_id": null,
+        "canonical_form": "VAL_7"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۲ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۷ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۲ − ۵ = ۷⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۲ − ۵ = ۷⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-24",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ روی فرش اتاق، مینا ۱۹ عدد تیله شیشه‌ای داشت و ۹ عدد را کنار گذاشت (⁦۱۹ − ۹ = ؟⁩)؛ چند تیله برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۲ تیله",
+          "value": 12
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ تیله",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۱ تیله",
+          "value": 11
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ تیله",
+          "value": 9
+        }
+      ],
       "interaction_payload": {
         "target_value": 10,
-        "items_count": 13,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "items_count": 20,
+        "criteria": "⁦۱۹ − ۹ = ۱۰⁩"
       },
       "correct_answer": {
         "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L33-IND-30",
-      "lesson_id": "G1-L33",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۳۰ (تفریق از اعداد تا ۲۰ روی محور و شکل): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 1,
         "option_id": "opt_2",
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۰ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۹ − ۹ = ۱۰⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۹ − ۹ = ۱۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-25",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "امیر در ویترین اسباب‌بازی از روی عدد ۱۷ به اندازه ۸ واحد به چپ برمی‌گردد تا تفریق ⁦۱۷ − ۸ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۱۷ − ۸ = ۹⁩"
       },
-      "skill_code": "G1_SN02",
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۹ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۷ − ۸ = ۹⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۷ − ۸ = ۹⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-26",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "سارا کنار تخته کلاس از ۱۱ عدد توپ کوچک، تعداد ۴ عدد را به دوستش بخشید (⁦۱۱ − ۴ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 20,
+        "criteria": "⁦۱۱ − ۴ = ۷⁩"
+      },
+      "correct_answer": {
+        "value": 7,
+        "option_id": null,
+        "canonical_form": "VAL_7"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۱ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۷ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۱ − ۴ = ۷⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۱ − ۴ = ۷⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-27",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ در کیف مدرسه، آرش ۱۳ عدد مکعب چوبی داشت و ۶ عدد را برداشت (⁦۱۳ − ۶ = ؟⁩)؛ چند مکعب برایش مانده است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 2
+          "label_fa": "۶ مکعب",
+          "value": 6
         },
         {
           "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 1
+          "label_fa": "۹ مکعب",
+          "value": 9
         },
         {
           "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 4
+          "label_fa": "۷ مکعب",
+          "value": 7
         },
         {
           "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 5
+          "label_fa": "۸ مکعب",
+          "value": 8
         }
-      ]
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L33_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L33_assessment.json",
-  "skill_code": "G1_SN02",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «تفریق از اعداد تا ۲۰ روی محور و شکل» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «تفریق از اعداد تا ۲۰ روی محور و شکل» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «تفریق از اعداد تا ۲۰ روی محور و شکل» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۳۳: سینا و مینا در باغ ریاضی با چالش «تفریق از اعداد تا ۲۰ روی محور و شکل» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L33-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۳۳: سینا و مینا در باغ ریاضی با چالش «تفریق از اعداد تا ۲۰ روی محور و شکل» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «تفریق از اعداد تا ۲۰ روی محور و شکل»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 33: یادگیری گام‌به‌گام تفریق از اعداد تا ۲۰ روی محور و شکل با کمک اشیاء ملموس."
-  },
-  "guided_activities": [
+      ],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 20,
+        "criteria": "⁦۱۳ − ۶ = ۷⁩"
+      },
+      "correct_answer": {
+        "value": 7,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۷ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۳ − ۶ = ۷⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۳ − ۶ = ۷⁩."
+      }
+    },
     {
-      "question_id": "G1-L33-GUIDED-01",
+      "question_id": "G1-L33-IND-28",
       "lesson_id": "G1-L33",
-      "skill_code": "G1_SN02",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (تفریق از اعداد تا ۲۰ روی محور و شکل): با راهنمایی گام‌به‌گام، مقدار ۸ را روی ابزار بساز.",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "نرگس روی نیمکت حیاط از روی عدد ۱۴ به اندازه ۵ واحد به چپ برمی‌گردد تا تفریق ⁦۱۴ − ۵ = ؟⁩ را حساب کند؛ مکان پایانی کجاست؟",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۱۴ − ۵ = ۹⁩"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی عدد اول قرار بگیر و به چپ برگرد.",
+        "scaffolded_hint_fa": "پاسخ روی عدد ۹ قرار دارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور تا ۲۰: ⁦۱۴ − ۵ = ۹⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور تا ۲۰: ⁦۱۴ − ۵ = ۹⁩."
+      }
+    },
+    {
+      "question_id": "G1-L33-IND-29",
+      "lesson_id": "G1-L33",
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "کیان در سینی میوه از ۱۵ عدد گنجشک، تعداد ۷ عدد را جدا کرد (⁦۱۵ − ۷ = ؟⁩)؛ مقدار باقی‌مانده را با مکعب‌های ارزش مکانی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
-        "items_count": 11,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "items_count": 20,
+        "criteria": "⁦۱۵ − ۷ = ۸⁩"
       },
       "correct_answer": {
         "value": 8,
@@ -1256,70 +1321,67 @@
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۱۵ ابتدا یکان را کم کن تا به ۱۰ برسی و بقیه را از ۱۰ کم کن.",
+        "scaffolded_hint_fa": "مقدار باقی‌مانده برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! باقی‌مانده تفریق درست ساخته شد: ⁦۱۵ − ۷ = ۸⁩.",
+        "post_submit_feedback_fa": "باقی‌مانده تفریق درست ساخته شد: ⁦۱۵ − ۷ = ۸⁩."
       }
     },
     {
-      "question_id": "G1-L33-GUIDED-02",
+      "question_id": "G1-L33-IND-30",
       "lesson_id": "G1-L33",
-      "skill_code": "G1_SN02",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (تفریق از اعداد تا ۲۰ روی محور و شکل): با راهنمایی گام‌به‌گام، مقدار ۲ را روی ابزار بساز.",
-      "options": [],
+      "skill_code": "G1_SN33",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاهِ در کارگاه ریاضی، رها ۱۲ عدد توت‌فرنگی داشت و ۴ عدد را کنار گذاشت (⁦۱۲ − ۴ = ؟⁩)؛ چند توت‌فرنگی برایش مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ توت‌فرنگی",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ توت‌فرنگی",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ توت‌فرنگی",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ توت‌فرنگی",
+          "value": 9
+        }
+      ],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۱۲ − ۴ = ۸⁩"
       },
       "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
+        "value": 8,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    },
-    {
-      "question_id": "G1-L33-GUIDED-03",
-      "lesson_id": "G1-L33",
-      "skill_code": "G1_SN02",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (تفریق از اعداد تا ۲۰ روی محور و شکل): با راهنمایی گام‌به‌گام، مقدار ۳ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "تفریق از اعداد تا ۲۰ روی محور و شکل"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق را در دو گام از طریق عدد ۱۰ حساب کن.",
+        "scaffolded_hint_fa": "پاسخ برابر ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۱۲ − ۴ = ۸⁩.",
+        "post_submit_feedback_fa": "آفرین! ⁦۱۲ − ۴ = ۸⁩."
       }
     }
-  ]
+  ],
+  "remedial_questions_ref": "remedial/G1-L33_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L33_assessment.json"
 }

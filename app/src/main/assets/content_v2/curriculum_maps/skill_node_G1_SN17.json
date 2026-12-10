@@ -1,8 +1,10 @@
 {
-  "skill_node_id": "G1-SN-17",
-  "linked_lesson_id": "G1-L17",
-  "mastery_threshold": 0.85,
-  "remedial_trigger_threshold": 0.5,
-  "technical_validation": "TECH_VALIDATED_PASS",
-  "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW"
+  "skill_code": "G1_SN17",
+  "lesson_id": "G1-L17",
+  "grade": 1,
+  "term": 1,
+  "chapter": 3,
+  "title_fa": "ارتباط جمع و تفریق تا ۵",
+  "visual_model_type": "fact_family_triangle",
+  "prerequisite_skill": "G1_SN16"
 }

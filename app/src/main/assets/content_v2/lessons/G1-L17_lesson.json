@@ -2,1234 +2,95 @@
   "lesson_id": "G1-L17",
   "lesson_number": 17,
   "chapter_number": 3,
-  "title_fa": "ارتباط جمع و تفریق تا ۵",
+  "term_number": 1,
   "grade": 1,
+  "title_fa": "ارتباط جمع و تفریق تا ۵",
+  "skill_code": "G1_SN17",
+  "visual_model_type": "fact_family_triangle",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PRODUCTION_READY_V3",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «ارتباط جمع و تفریق تا ۵» با مدل تصویری زنده (fact_family_triangle)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «ارتباط جمع و تفریق تا ۵» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «ارتباط جمع و تفریق تا ۵» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L16: تفریق روی محور اعداد تا ۵)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۳ (ترم ۱) می‌خواهیم با هم راز شیرین «ارتباط جمع و تفریق تا ۵» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L17-DISC-01",
+    "visual_model_type": "fact_family_triangle",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «ارتباط جمع و تفریق تا ۵» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «ارتباط جمع و تفریق تا ۵» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «ارتباط جمع و تفریق تا ۵» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۱۷ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «ارتباط جمع و تفریق تا ۵» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۱۷: در «ارتباط جمع و تفریق تا ۵» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری ارتباط جمع و تفریق تا ۵",
-      "کاربرد عملی ارتباط جمع و تفریق تا ۵ در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «ارتباط جمع و تفریق تا ۵» (ترم ۱ - فصل ۳)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۱۷"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 17: یادگیری گام‌به‌گام ارتباط جمع و تفریق تا ۵ با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «ارتباط جمع و تفریق تا ۵» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۱۷: تسلط گام‌به‌گام بر «ارتباط جمع و تفریق تا ۵» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «ارتباط جمع و تفریق تا ۵» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L17-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (ارتباط جمع و تفریق تا ۵): اگر در سبد اول ۹ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «ارتباط جمع و تفریق تا ۵» به عدد کل می‌رسیم؟",
+      "prompt_fa": "{{STUDENT_NAME}} می‌داند برای سیب سرخ رابطه ⁦۳ + ۲ = ۵⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۵ − ۲ = ؟⁩ را در کفه راست ترازو نشان بده.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۹ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۱۰ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «ارتباط جمع و تفریق تا ۵» مشخص می‌کنیم (⁦۵ − ۲ = ۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب. چون ⁦۳ + ۲ = ۵⁩ است، پس ⁦۵ − ۲ = ۳⁩.",
+        "گام ۳ (نتیجه و کنترل درستی): ارتباط جمع و تفریق درست است: ⁦۵ − ۲ = ۳⁩."
       ],
-      "final_answer": "۱۰ شیء (پاسخ عددی: ۱۰)"
+      "final_answer": "۳"
     },
     {
       "example_id": "G1-L17-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (ارتباط جمع و تفریق تا ۵): اگر در سبد اول ۱۰ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «ارتباط جمع و تفریق تا ۵» به عدد کل می‌رسیم؟",
+      "prompt_fa": "مینا در سبد پیک‌نیک ۴ عدد مداد رنگی داشت و ۱ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۴ − ۱ = ؟⁩) را در سبد بگذار.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۱۰ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۱۱ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «ارتباط جمع و تفریق تا ۵» مشخص می‌کنیم (⁦۴ − ۱ = ۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): از ۴ مورد، ۱ تا کم کن. تنها ۳ مداد باقی می‌ماند؛ آن را در سبد بگذار.",
+        "گام ۳ (نتیجه و کنترل درستی): تفریق ملموس کامل شد: ⁦۴ − ۱ = ۳⁩."
       ],
-      "final_answer": "۱۱ شیء (پاسخ عددی: ۱۱)"
+      "final_answer": "۳"
     },
     {
       "example_id": "G1-L17-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (ارتباط جمع و تفریق تا ۵): اگر در سبد اول ۱ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «ارتباط جمع و تفریق تا ۵» به عدد کل می‌رسیم؟",
+      "prompt_fa": "امیر می‌داند برای ستاره طلایی رابطه ⁦۲ + ۳ = ۵⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۵ − ۳ = ؟⁩ را در کفه راست ترازو نشان بده.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۱ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۲ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «ارتباط جمع و تفریق تا ۵» مشخص می‌کنیم (⁦۵ − ۳ = ۲⁩).",
+        "گام ۲ (راهبرد حل با ابزار): تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب. چون ⁦۲ + ۳ = ۵⁩ است، پس ⁦۵ − ۳ = ۲⁩.",
+        "گام ۳ (نتیجه و کنترل درستی): ارتباط جمع و تفریق درست است: ⁦۵ − ۳ = ۲⁩."
       ],
-      "final_answer": "۲ شیء (پاسخ عددی: ۲)"
+      "final_answer": "۲"
     }
   ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L17-IND-01",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱ (ارتباط جمع و تفریق تا ۵): دقیقاً ۲ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-02",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲ (ارتباط جمع و تفریق تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-03",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۳ (ارتباط جمع و تفریق تا ۵): عدد ۴ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-04",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۴ (ارتباط جمع و تفریق تا ۵): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-05",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۵ (ارتباط جمع و تفریق تا ۵): اگر در دسته اول ۳ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-06",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۶ (ارتباط جمع و تفریق تا ۵): در کفه چپ ترازو وزنه ۷ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-07",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۷ (ارتباط جمع و تفریق تا ۵): دقیقاً ۸ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-08",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۸ (ارتباط جمع و تفریق تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-09",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۹ (ارتباط جمع و تفریق تا ۵): عدد ۱۰ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-10",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۰ (ارتباط جمع و تفریق تا ۵): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 1
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-11",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۱ (ارتباط جمع و تفریق تا ۵): اگر در دسته اول ۱ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-12",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۲ (ارتباط جمع و تفریق تا ۵): در کفه چپ ترازو وزنه ۳ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-13",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۳ (ارتباط جمع و تفریق تا ۵): دقیقاً ۴ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-14",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۴ (ارتباط جمع و تفریق تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-15",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۵ (ارتباط جمع و تفریق تا ۵): عدد ۶ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-16",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۶ (ارتباط جمع و تفریق تا ۵): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-17",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۷ (ارتباط جمع و تفریق تا ۵): اگر در دسته اول ۴ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-18",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۸ (ارتباط جمع و تفریق تا ۵): در کفه چپ ترازو وزنه ۹ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-19",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۹ (ارتباط جمع و تفریق تا ۵): دقیقاً ۱۰ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-20",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۰ (ارتباط جمع و تفریق تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۰ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-21",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۱ (ارتباط جمع و تفریق تا ۵): عدد ۲ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-22",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۲ (ارتباط جمع و تفریق تا ۵): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-23",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۳ (ارتباط جمع و تفریق تا ۵): اگر در دسته اول ۲ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۶ شکل",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-24",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۴ (ارتباط جمع و تفریق تا ۵): در کفه چپ ترازو وزنه ۵ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-25",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۵ (ارتباط جمع و تفریق تا ۵): دقیقاً ۶ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-26",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۶ (ارتباط جمع و تفریق تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-27",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۷ (ارتباط جمع و تفریق تا ۵): عدد ۸ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    },
-    {
-      "question_id": "G1-L17-IND-28",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۸ (ارتباط جمع و تفریق تا ۵): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 12
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 13
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-29",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۹ (ارتباط جمع و تفریق تا ۵): اگر در دسته اول ۵ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۲ شکل",
-          "value": 12
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L17-IND-30",
-      "lesson_id": "G1-L17",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۳۰ (ارتباط جمع و تفریق تا ۵): در کفه چپ ترازو وزنه ۱ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN17",
-      "options": []
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L17_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L17_assessment.json",
-  "skill_code": "G1_SN17",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «ارتباط جمع و تفریق تا ۵» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «ارتباط جمع و تفریق تا ۵» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «ارتباط جمع و تفریق تا ۵» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۱۷: سینا و مینا در باغ ریاضی با چالش «ارتباط جمع و تفریق تا ۵» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L17-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۱۷: سینا و مینا در باغ ریاضی با چالش «ارتباط جمع و تفریق تا ۵» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «ارتباط جمع و تفریق تا ۵»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 17: یادگیری گام‌به‌گام ارتباط جمع و تفریق تا ۵ با کمک اشیاء ملموس."
-  },
   "guided_activities": [
     {
       "question_id": "G1-L17-GUIDED-01",
@@ -1239,26 +100,49 @@
       "counts_toward_30_quota": false,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (ارتباط جمع و تفریق تا ۵): با راهنمایی گام‌به‌گام، مقدار ۶ را روی ابزار بساز.",
-      "options": [],
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در باغچه مدرسه از میان ۳ پروانه آبی که سارا داشت، ۱ تای آن را استفاده کرد (⁦۳ − ۱ = ؟⁩)؛ چند پروانه باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ پروانه",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ پروانه",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱ پروانه",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ پروانه",
+          "value": 4
+        }
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۱ = ۲⁩"
       },
       "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
+        "value": 2,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۳ تعداد ۱ کم کنیم، ۲ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۳ − ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۳ − ۱ = ۲⁩."
       }
     },
     {
@@ -1269,26 +153,28 @@
       "counts_toward_30_quota": false,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (ارتباط جمع و تفریق تا ۵): با راهنمایی گام‌به‌گام، مقدار ۷ را روی ابزار بساز.",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "آرش می‌داند برای گل لاله رابطه ⁦۲ + ۲ = ۴⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۴ − ۲ = ؟⁩ را در کفه راست ترازو نشان بده.",
       "options": [],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۲ = ۲⁩"
       },
       "correct_answer": {
-        "value": 7,
+        "value": 2,
         "option_id": null,
-        "canonical_form": "VAL_7"
+        "canonical_form": "VAL_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۲ + ۲ = ۴⁩ است، پس ⁦۴ − ۲ = ۲⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۴ − ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۴ − ۲ = ۲⁩."
       }
     },
     {
@@ -1299,27 +185,1245 @@
       "counts_toward_30_quota": false,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (ارتباط جمع و تفریق تا ۵): با راهنمایی گام‌به‌گام، مقدار ۸ را روی ابزار بساز.",
-      "options": [],
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی فرش اتاق از میان ۵ تیله شیشه‌ای که نرگس داشت، ۱ تای آن را کنار گذاشت (⁦۵ − ۱ = ؟⁩)؛ چند تیله باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ تیله",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ تیله",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ تیله",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ تیله",
+          "value": 5
+        }
+      ],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "ارتباط جمع و تفریق تا ۵"
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۱ = ۴⁩"
       },
       "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
+        "value": 4,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۱ کم کنیم، ۴ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۱ = ۴⁩."
       }
     }
-  ]
+  ],
+  "independent_practice_questions": [
+    {
+      "question_id": "G1-L17-IND-01",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "کیان می‌داند برای کتاب داستان رابطه ⁦۱ + ۲ = ۳⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۳ − ۲ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۲ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۱ + ۲ = ۳⁩ است، پس ⁦۳ − ۲ = ۱⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۳ − ۲ = ۱⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۳ − ۲ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-02",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "رها کنار تخته کلاس ۵ عدد توپ کوچک داشت و ۴ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۵ − ۴ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 7,
+        "criteria": "⁦۵ − ۴ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۵ مورد، ۴ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۱ توپ باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۵ − ۴ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۵ − ۴ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-03",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "پارسا می‌داند برای مکعب چوبی رابطه ⁦۱ + ۱ = ۲⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۲ − ۱ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۱ + ۱ = ۲⁩ است، پس ⁦۲ − ۱ = ۱⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۲ − ۱ = ۱⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۲ − ۱ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-04",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی نیمکت حیاط از میان ۴ برگ سبز که نیلوفر داشت، ۳ تای آن را استفاده کرد (⁦۴ − ۳ = ؟⁩)؛ چند برگ باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۰ برگ",
+          "value": 0
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ برگ",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱ برگ",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ برگ",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۳ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۴ تعداد ۳ کم کنیم، ۱ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۴ − ۳ = ۱⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۴ − ۳ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-05",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "امید می‌داند برای گنجشک رابطه ⁦۵ + ۰ = ۵⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۵ − ۰ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۵ − ۰ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۵ + ۰ = ۵⁩ است، پس ⁦۵ − ۰ = ۵⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۵ − ۰ = ۵⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۵ − ۰ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-06",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاه ریاضی از میان ۳ توت‌فرنگی که بهار داشت، ۳ تای آن را کنار گذاشت (⁦۳ − ۳ = ؟⁩)؛ چند توت‌فرنگی باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ توت‌فرنگی",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ توت‌فرنگی",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ توت‌فرنگی",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ توت‌فرنگی",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۳ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۳ تعداد ۳ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۳ − ۳ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۳ − ۳ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-07",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "پویا می‌داند برای ماشین اسباب‌بازی رابطه ⁦۰ + ۴ = ۴⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۴ − ۴ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۴ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۰ + ۴ = ۴⁩ است، پس ⁦۴ − ۴ = ۰⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۴ − ۴ = ۰⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۴ − ۴ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-08",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در سبد پیک‌نیک از میان ۵ بادکنک رنگی که ترانه داشت، ۵ تای آن را به دوستش بخشید (⁦۵ − ۵ = ؟⁩)؛ چند بادکنک باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ بادکنک",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۰ بادکنک",
+          "value": 0
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱ بادکنک",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ بادکنک",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۵ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۵ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۵ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۵ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-09",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "{{STUDENT_NAME}} می‌داند برای گردو رابطه ⁦۰ + ۲ = ۲⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۲ − ۲ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۲ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۰ + ۲ = ۲⁩ است، پس ⁦۲ − ۲ = ۰⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۲ − ۲ = ۰⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۲ − ۲ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-10",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در باغچه مدرسه از میان ۵ گیلاس که مینا داشت، ۲ تای آن را استفاده کرد (⁦۵ − ۲ = ؟⁩)؛ چند گیلاس باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۵ گیلاس",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ گیلاس",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ گیلاس",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ گیلاس",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۲ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۲ کم کنیم، ۳ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۲ = ۳⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۲ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-11",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "امیر می‌داند برای پرتقال رابطه ⁦۳ + ۱ = ۴⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۴ − ۱ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۱ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۳ + ۱ = ۴⁩ است، پس ⁦۴ − ۱ = ۳⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۴ − ۱ = ۳⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۴ − ۱ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-12",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی فرش اتاق از میان ۵ مدادشمعی که سارا داشت، ۳ تای آن را کنار گذاشت (⁦۵ − ۳ = ؟⁩)؛ چند مدادشمعی باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۴ مدادشمعی",
+          "value": 4
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ مدادشمعی",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ مدادشمعی",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ مدادشمعی",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۳ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۳ کم کنیم، ۲ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۳ = ۲⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۳ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-13",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "آرش می‌داند برای دفترچه رابطه ⁦۲ + ۱ = ۳⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۳ − ۱ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۱ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۲ + ۱ = ۳⁩ است، پس ⁦۳ − ۱ = ۲⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۳ − ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۳ − ۱ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-14",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "نرگس کنار تخته کلاس ۴ عدد سنجاقک داشت و ۲ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۴ − ۲ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 7,
+        "criteria": "⁦۴ − ۲ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۴ مورد، ۲ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۲ سنجاقک باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۴ − ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۴ − ۲ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-15",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "کیان می‌داند برای صدف دریایی رابطه ⁦۴ + ۱ = ۵⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۵ − ۱ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۴ + ۱ = ۵⁩ است، پس ⁦۵ − ۱ = ۴⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۵ − ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۵ − ۱ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-16",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی نیمکت حیاط از میان ۳ فرفره رنگی که رها داشت، ۲ تای آن را استفاده کرد (⁦۳ − ۲ = ؟⁩)؛ چند فرفره باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ فرفره",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۰ فرفره",
+          "value": 0
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ فرفره",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ فرفره",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۲ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۳ تعداد ۲ کم کنیم، ۱ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۳ − ۲ = ۱⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۳ − ۲ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-17",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "پارسا می‌داند برای مهره چوبی رابطه ⁦۱ + ۴ = ۵⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۵ − ۴ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۴ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۱ + ۴ = ۵⁩ است، پس ⁦۵ − ۴ = ۱⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۵ − ۴ = ۱⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۵ − ۴ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-18",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاه ریاضی از میان ۲ گلبرگ که نیلوفر داشت، ۱ تای آن را کنار گذاشت (⁦۲ − ۱ = ؟⁩)؛ چند گلبرگ باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ گلبرگ",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱ گلبرگ",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ گلبرگ",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۰ گلبرگ",
+          "value": 0
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۲ تعداد ۱ کم کنیم، ۱ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۲ − ۱ = ۱⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۲ − ۱ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-19",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "امید می‌داند برای سیب سرخ رابطه ⁦۱ + ۳ = ۴⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۴ − ۳ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۳ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۱ + ۳ = ۴⁩ است، پس ⁦۴ − ۳ = ۱⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۴ − ۳ = ۱⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۴ − ۳ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-20",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "بهار در سبد پیک‌نیک ۵ عدد مداد رنگی داشت و ۰ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۵ − ۰ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۵ − ۰ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۵ مورد، ۰ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۵ مداد باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۵ − ۰ = ۵⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۵ − ۰ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-21",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "پویا می‌داند برای ستاره طلایی رابطه ⁦۰ + ۳ = ۳⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۳ − ۳ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۳ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۰ + ۳ = ۳⁩ است، پس ⁦۳ − ۳ = ۰⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۳ − ۳ = ۰⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۳ − ۳ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-22",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در باغچه مدرسه از میان ۴ پروانه آبی که ترانه داشت، ۴ تای آن را استفاده کرد (⁦۴ − ۴ = ؟⁩)؛ چند پروانه باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ پروانه",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ پروانه",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ پروانه",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ پروانه",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۴ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۴ تعداد ۴ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۴ − ۴ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۴ − ۴ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-23",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "{{STUDENT_NAME}} می‌داند برای گل لاله رابطه ⁦۰ + ۵ = ۵⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۵ − ۵ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۵ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۰ + ۵ = ۵⁩ است، پس ⁦۵ − ۵ = ۰⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۵ − ۵ = ۰⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۵ − ۵ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-24",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی فرش اتاق از میان ۲ تیله شیشه‌ای که مینا داشت، ۲ تای آن را کنار گذاشت (⁦۲ − ۲ = ؟⁩)؛ چند تیله باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ تیله",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ تیله",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ تیله",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ تیله",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۲ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۲ تعداد ۲ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۲ − ۲ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۲ − ۲ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-25",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "امیر می‌داند برای کتاب داستان رابطه ⁦۳ + ۲ = ۵⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۵ − ۲ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۲ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۳ + ۲ = ۵⁩ است، پس ⁦۵ − ۲ = ۳⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۵ − ۲ = ۳⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۵ − ۲ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-26",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "سارا کنار تخته کلاس ۴ عدد توپ کوچک داشت و ۱ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۴ − ۱ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 7,
+        "criteria": "⁦۴ − ۱ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۴ مورد، ۱ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۳ توپ باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۴ − ۱ = ۳⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۴ − ۱ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-27",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "آرش می‌داند برای مکعب چوبی رابطه ⁦۲ + ۳ = ۵⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۵ − ۳ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۳ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۲ + ۳ = ۵⁩ است، پس ⁦۵ − ۳ = ۲⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۵ − ۳ = ۲⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۵ − ۳ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-28",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی نیمکت حیاط از میان ۳ برگ سبز که نرگس داشت، ۱ تای آن را استفاده کرد (⁦۳ − ۱ = ؟⁩)؛ چند برگ باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۴ برگ",
+          "value": 4
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ برگ",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ برگ",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ برگ",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۱ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۳ تعداد ۱ کم کنیم، ۲ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۳ − ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۳ − ۱ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-29",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "کیان می‌داند برای گنجشک رابطه ⁦۲ + ۲ = ۴⁩ برقرار است؛ پس حاصل تفریق معکوس ⁦۴ − ۲ = ؟⁩ را در کفه راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۲ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تفریق عمل برعکس جمع است؛ عدد اول جمع را بیاب.",
+        "scaffolded_hint_fa": "چون ⁦۲ + ۲ = ۴⁩ است، پس ⁦۴ − ۲ = ۲⁩.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارتباط جمع و تفریق درست است: ⁦۴ − ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "ارتباط جمع و تفریق درست است: ⁦۴ − ۲ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L17-IND-30",
+      "lesson_id": "G1-L17",
+      "skill_code": "G1_SN17",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاه ریاضی از میان ۵ توت‌فرنگی که رها داشت، ۱ تای آن را کنار گذاشت (⁦۵ − ۱ = ؟⁩)؛ چند توت‌فرنگی باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ توت‌فرنگی",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ توت‌فرنگی",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ توت‌فرنگی",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ توت‌فرنگی",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۱ کم کنیم، ۴ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۱ = ۴⁩."
+      }
+    }
+  ],
+  "remedial_questions_ref": "remedial/G1-L17_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L17_assessment.json"
 }

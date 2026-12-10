@@ -1,1930 +1,1177 @@
 {
   "lesson_id": "G1-L32",
   "section": "independent_practice",
-  "strict_quota": 30,
   "actual_count": 30,
   "questions": [
     {
       "question_id": "G1-L32-IND-01",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 1: مسئله کاربردی شماره 1 متناسب با سطح easy.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "کیان در ویترین اسباب‌بازی ۸ عدد کتاب داستان و کنارش ۶ عدد دیگر دارد (⁦۸ + ۶ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۴ = ۱۴⁩"
       },
       "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
+        "value": 14,
+        "option_id": null,
+        "canonical_form": "VAL_14"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 1 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "۸ برای رسیدن به ۱۰ به ۲ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۴ یکی (جمعاً ۱۴) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۴ = ۱۴⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۴ = ۱۴⁩."
       }
     },
     {
       "question_id": "G1-L32-IND-02",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 2: مسئله کاربردی شماره 2 متناسب با سطح easy.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ کنار تخته کلاس با رها، برای محاسبه ⁦۹ + ۳ = ؟⁩ ابتدا از ۹ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩"
       },
       "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 2 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "از ۹ با +۱ به ۱۰ می‌رسی و بعد +۲ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۲ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۹ + ۳ = ۱۲⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۹ + ۳ = ۱۲⁩."
       }
     },
     {
       "question_id": "G1-L32-IND-03",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 3: مسئله کاربردی شماره 3 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 3 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-04",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 4: مسئله کاربردی شماره 4 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 4 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-05",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 5: مسئله کاربردی شماره 5 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 5 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-06",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 6: مسئله کاربردی شماره 6 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 6 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-07",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 7: مسئله کاربردی شماره 7 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 7 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-08",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 8: مسئله کاربردی شماره 8 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 8 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-09",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 9: مسئله کاربردی شماره 9 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 9 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-10",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 10: مسئله کاربردی شماره 10 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 10 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-11",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 11: مسئله کاربردی شماره 11 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 11 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-12",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 12: مسئله کاربردی شماره 12 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 12 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-13",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 13: مسئله کاربردی شماره 13 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 13 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-14",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 14: مسئله کاربردی شماره 14 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 14 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-15",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 15: مسئله کاربردی شماره 15 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 15 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-16",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 16: مسئله کاربردی شماره 16 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 16 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-17",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 17: مسئله کاربردی شماره 17 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 17 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-18",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 18: مسئله کاربردی شماره 18 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 18 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-19",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 19: مسئله کاربردی شماره 19 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 19 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-20",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 20: مسئله کاربردی شماره 20 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 20 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-21",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 21: مسئله کاربردی شماره 21 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 21 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-22",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 22: مسئله کاربردی شماره 22 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 22 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-23",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 23: مسئله کاربردی شماره 23 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 23 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-24",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 24: مسئله کاربردی شماره 24 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 24 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-25",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 25: مسئله کاربردی شماره 25 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 25 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-26",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 26: مسئله کاربردی شماره 26 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 26 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-27",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 27: مسئله کاربردی شماره 27 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 27 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-28",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 28: مسئله کاربردی شماره 28 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 28 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-29",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 29: مسئله کاربردی شماره 29 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 29 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L32-IND-30",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 32 (جمع با روش کامل کردن بسته ده‌تایی) - تمرین مستقل شماره 30: مسئله کاربردی شماره 30 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 30 از درس «جمع با روش کامل کردن بسته ده‌تایی» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    }
-  ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L32-IND-01",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱ (جمع با روش کامل کردن بسته ده‌تایی): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
+      "prompt_fa": "پارسا در کیف مدرسه برای جمع زدن ۶ و ۷ عدد مکعب چوبی (⁦۶ + ۷ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند مکعب است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 3
+          "label_fa": "۱۵ مکعب",
+          "value": 15
         },
         {
           "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L32-IND-02",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲ (جمع با روش کامل کردن بسته ده‌تایی): اگر در دسته اول ۱ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L32-IND-03",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۳ (جمع با روش کامل کردن بسته ده‌تایی): در کفه چپ ترازو وزنه ۴ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-04",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۴ (جمع با روش کامل کردن بسته ده‌تایی): دقیقاً ۵ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-05",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۵ (جمع با روش کامل کردن بسته ده‌تایی): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-06",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۶ (جمع با روش کامل کردن بسته ده‌تایی): عدد ۷ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-07",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۷ (جمع با روش کامل کردن بسته ده‌تایی): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 11
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L32-IND-08",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۸ (جمع با روش کامل کردن بسته ده‌تایی): اگر در دسته اول ۴ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L32-IND-09",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۹ (جمع با روش کامل کردن بسته ده‌تایی): در کفه چپ ترازو وزنه ۱۰ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-10",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۰ (جمع با روش کامل کردن بسته ده‌تایی): دقیقاً ۱ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-11",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۱ (جمع با روش کامل کردن بسته ده‌تایی): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-12",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۲ (جمع با روش کامل کردن بسته ده‌تایی): عدد ۳ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-13",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۳ (جمع با روش کامل کردن بسته ده‌تایی): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L32-IND-14",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۴ (جمع با روش کامل کردن بسته ده‌تایی): اگر در دسته اول ۲ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۶ شکل",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L32-IND-15",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۵ (جمع با روش کامل کردن بسته ده‌تایی): در کفه چپ ترازو وزنه ۶ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-16",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۶ (جمع با روش کامل کردن بسته ده‌تایی): دقیقاً ۷ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-17",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۷ (جمع با روش کامل کردن بسته ده‌تایی): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-18",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۸ (جمع با روش کامل کردن بسته ده‌تایی): عدد ۹ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L32-IND-19",
-      "lesson_id": "G1-L32",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۹ (جمع با روش کامل کردن بسته ده‌تایی): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 11
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
+          "label_fa": "۱۳ مکعب",
           "value": 13
         },
         {
+          "id": "opt_3",
+          "label_fa": "۱۴ مکعب",
+          "value": 14
+        },
+        {
           "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
+          "label_fa": "۱۲ مکعب",
+          "value": 12
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۶ + ۴ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۷ تعداد ۴ بردار تا ۶ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۳ = ۱۳⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۶ + ۴ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۶ + ۴ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-04",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "نیلوفر روی نیمکت حیاط ۸ عدد برگ سبز و کنارش ۷ عدد دیگر دارد (⁦۸ + ۷ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "۸ برای رسیدن به ۱۰ به ۲ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۵ یکی (جمعاً ۱۵) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۵ = ۱۵⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۵ = ۱۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-05",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ در سینی میوه با امید، برای محاسبه ⁦۹ + ۵ = ؟⁩ ابتدا از ۹ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۴ = ۱۴⁩"
+      },
+      "correct_answer": {
+        "value": 14,
+        "option_id": null,
+        "canonical_form": "VAL_14"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۹ با +۱ به ۱۰ می‌رسی و بعد +۴ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۴ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۹ + ۵ = ۱۴⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۹ + ۵ = ۱۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-06",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "بهار در کارگاه ریاضی برای جمع زدن ۷ و ۴ عدد توت‌فرنگی (⁦۷ + ۴ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند توت‌فرنگی است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۱ توت‌فرنگی",
+          "value": 11
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۲ توت‌فرنگی",
+          "value": 12
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۰ توت‌فرنگی",
+          "value": 10
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۳ توت‌فرنگی",
+          "value": 13
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۷ + ۳ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۴ تعداد ۳ بردار تا ۷ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۱ = ۱۱⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-07",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "پویا روی میز کلاس ۶ عدد ماشین اسباب‌بازی و کنارش ۵ عدد دیگر دارد (⁦۶ + ۵ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۶ + ۴ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": null,
+        "canonical_form": "VAL_11"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "۶ برای رسیدن به ۱۰ به ۴ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۱ یکی (جمعاً ۱۱) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۶ + ۴ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۶ + ۴ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-08",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ در سبد پیک‌نیک با ترانه، برای محاسبه ⁦۹ + ۷ = ؟⁩ ابتدا از ۹ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 16,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۶ = ۱۶⁩"
+      },
+      "correct_answer": {
+        "value": 16,
+        "option_id": null,
+        "canonical_form": "VAL_16"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۹ با +۱ به ۱۰ می‌رسی و بعد +۶ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۶ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۹ + ۷ = ۱۶⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۹ + ۷ = ۱۶⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-09",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "{{STUDENT_NAME}} در قفسه کتابخانه برای جمع زدن ۸ و ۳ عدد گردو (⁦۸ + ۳ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند گردو است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۳ گردو",
+          "value": 13
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ گردو",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۲ گردو",
+          "value": 12
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ گردو",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۳ تعداد ۲ بردار تا ۸ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۱ = ۱۱⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-10",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "مینا در باغچه مدرسه ۶ عدد گیلاس و کنارش ۶ عدد دیگر دارد (⁦۶ + ۶ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۶ + ۴ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "۶ برای رسیدن به ۱۰ به ۴ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۲ یکی (جمعاً ۱۲) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۶ + ۴ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۶ + ۴ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-11",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ در جعبه کاردستی با امیر، برای محاسبه ⁦۸ + ۵ = ؟⁩ ابتدا از ۸ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": null,
+        "canonical_form": "VAL_13"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۸ با +۲ به ۱۰ می‌رسی و بعد +۳ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۳ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۸ + ۵ = ۱۳⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۸ + ۵ = ۱۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-12",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا روی فرش اتاق برای جمع زدن ۹ و ۴ عدد مدادشمعی (⁦۹ + ۴ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند مدادشمعی است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۴ مدادشمعی",
+          "value": 14
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۲ مدادشمعی",
+          "value": 12
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۵ مدادشمعی",
+          "value": 15
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۳ مدادشمعی",
+          "value": 13
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۴ تعداد ۱ بردار تا ۹ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۳ = ۱۳⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-13",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "آرش در ویترین اسباب‌بازی ۷ عدد دفترچه و کنارش ۶ عدد دیگر دارد (⁦۷ + ۶ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۷ + ۳ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": null,
+        "canonical_form": "VAL_13"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "۷ برای رسیدن به ۱۰ به ۳ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۳ یکی (جمعاً ۱۳) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-14",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ کنار تخته کلاس با نرگس، برای محاسبه ⁦۸ + ۴ = ؟⁩ ابتدا از ۸ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۸ با +۲ به ۱۰ می‌رسی و بعد +۲ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۲ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۸ + ۴ = ۱۲⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۸ + ۴ = ۱۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-15",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کیان در کیف مدرسه برای جمع زدن ۹ و ۶ عدد صدف دریایی (⁦۹ + ۶ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند صدف است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۷ صدف",
+          "value": 17
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۵ صدف",
+          "value": 15
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۶ صدف",
+          "value": 16
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۴ صدف",
           "value": 14
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۶ تعداد ۱ بردار تا ۹ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۵ = ۱۵⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۵ = ۱۵⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۵ = ۱۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-16",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "رها روی نیمکت حیاط ۷ عدد فرفره رنگی و کنارش ۵ عدد دیگر دارد (⁦۷ + ۵ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۷ + ۳ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "۷ برای رسیدن به ۱۰ به ۳ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۲ یکی (جمعاً ۱۲) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-17",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ در سینی میوه با پارسا، برای محاسبه ⁦۸ + ۶ = ؟⁩ ابتدا از ۸ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۴ = ۱۴⁩"
+      },
+      "correct_answer": {
+        "value": 14,
+        "option_id": null,
+        "canonical_form": "VAL_14"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۸ با +۲ به ۱۰ می‌رسی و بعد +۴ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۴ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۸ + ۶ = ۱۴⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۸ + ۶ = ۱۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-18",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نیلوفر در کارگاه ریاضی برای جمع زدن ۹ و ۳ عدد گلبرگ (⁦۹ + ۳ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند گلبرگ است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۳ گلبرگ",
+          "value": 13
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ گلبرگ",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ گلبرگ",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۲ گلبرگ",
+          "value": 12
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۳ تعداد ۱ بردار تا ۹ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۲ = ۱۲⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L32-IND-19",
+      "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "امید روی میز کلاس ۶ عدد سیب سرخ و کنارش ۷ عدد دیگر دارد (⁦۶ + ۷ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۶ + ۴ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": null,
+        "canonical_form": "VAL_13"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "۶ برای رسیدن به ۱۰ به ۴ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۳ یکی (جمعاً ۱۳) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۶ + ۴ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۶ + ۴ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-20",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 20,
       "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۰ (جمع با روش کامل کردن بسته ده‌تایی): اگر در دسته اول ۰ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ در سبد پیک‌نیک با بهار، برای محاسبه ⁦۸ + ۷ = ؟⁩ ابتدا از ۸ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۵ = ۱۵⁩"
       },
       "correct_answer": {
-        "value": 1,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_1"
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۰ شکل",
-          "value": 0
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
-        }
-      ]
+        "hint_on_first_error_fa": "از ۸ با +۲ به ۱۰ می‌رسی و بعد +۵ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۵ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۸ + ۷ = ۱۵⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۸ + ۷ = ۱۵⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-21",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 21,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۱ (جمع با روش کامل کردن بسته ده‌تایی): در کفه چپ ترازو وزنه ۲ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پویا در قفسه کتابخانه برای جمع زدن ۹ و ۵ عدد ستاره طلایی (⁦۹ + ۵ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند ستاره است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۶ ستاره",
+          "value": 16
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۴ ستاره",
+          "value": 14
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۵ ستاره",
+          "value": 15
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۳ ستاره",
+          "value": 13
+        }
+      ],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۴ = ۱۴⁩"
       },
       "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
+        "value": 14,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "از ۵ تعداد ۱ بردار تا ۹ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۴ = ۱۴⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۴ = ۱۴⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۴ = ۱۴⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-22",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 22,
       "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۲ (جمع با روش کامل کردن بسته ده‌تایی): دقیقاً ۳ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "ترانه در باغچه مدرسه ۷ عدد پروانه آبی و کنارش ۴ عدد دیگر دارد (⁦۷ + ۴ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۷ + ۳ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩"
       },
       "correct_answer": {
-        "value": 3,
+        "value": 11,
         "option_id": null,
-        "canonical_form": "VAL_3"
+        "canonical_form": "VAL_11"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "۷ برای رسیدن به ۱۰ به ۳ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۱ یکی (جمعاً ۱۱) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۷ + ۳ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-23",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۳ (جمع با روش کامل کردن بسته ده‌تایی): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۲ واحد به راست بپر.",
+      "prompt_fa": "در تمرینِ در جعبه کاردستی با {{STUDENT_NAME}}، برای محاسبه ⁦۶ + ۵ = ؟⁩ ابتدا از ۶ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۶ + ۴ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩"
       },
       "correct_answer": {
-        "value": 4,
+        "value": 11,
         "option_id": null,
-        "canonical_form": "VAL_4"
+        "canonical_form": "VAL_11"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "از ۶ با +۴ به ۱۰ می‌رسی و بعد +۱ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۱ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۶ + ۵ = ۱۱⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۶ + ۵ = ۱۱⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-24",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 24,
       "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۴ (جمع با روش کامل کردن بسته ده‌تایی): عدد ۵ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا روی فرش اتاق برای جمع زدن ۹ و ۷ عدد تیله شیشه‌ای (⁦۹ + ۷ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند تیله است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۷ تیله",
+          "value": 17
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۵ تیله",
+          "value": 15
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۸ تیله",
+          "value": 18
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۶ تیله",
+          "value": 16
+        }
+      ],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 16,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۶ = ۱۶⁩"
       },
       "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
+        "value": 16,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "از ۷ تعداد ۱ بردار تا ۹ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۶ = ۱۶⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۶ = ۱۶⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۶ = ۱۶⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-25",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 25,
       "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۵ (جمع با روش کامل کردن بسته ده‌تایی): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "امیر در ویترین اسباب‌بازی ۸ عدد کتاب داستان و کنارش ۳ عدد دیگر دارد (⁦۸ + ۳ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩"
       },
       "correct_answer": {
-        "value": 6,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
+        "value": 11,
+        "option_id": null,
+        "canonical_form": "VAL_11"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 10
-        }
-      ]
+        "hint_on_first_error_fa": "۸ برای رسیدن به ۱۰ به ۲ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۱ یکی (جمعاً ۱۱) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۱ = ۱۱⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-26",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 26,
       "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۶ (جمع با روش کامل کردن بسته ده‌تایی): اگر در دسته اول ۳ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرینِ کنار تخته کلاس با سارا، برای محاسبه ⁦۶ + ۶ = ؟⁩ ابتدا از ۶ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۶ + ۴ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩"
       },
       "correct_answer": {
-        "value": 7,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_7"
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
-        }
-      ]
+        "hint_on_first_error_fa": "از ۶ با +۴ به ۱۰ می‌رسی و بعد +۲ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۲ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۶ + ۶ = ۱۲⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۶ + ۶ = ۱۲⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-27",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 27,
       "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۷ (جمع با روش کامل کردن بسته ده‌تایی): در کفه چپ ترازو وزنه ۸ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "آرش در کیف مدرسه برای جمع زدن ۸ و ۵ عدد مکعب چوبی (⁦۸ + ۵ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند مکعب است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۵ مکعب",
+          "value": 15
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۳ مکعب",
+          "value": 13
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ مکعب",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۲ مکعب",
+          "value": 12
+        }
+      ],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
       },
       "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
+        "value": 13,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "از ۵ تعداد ۲ بردار تا ۸ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۳ = ۱۳⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-28",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 28,
       "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۸ (جمع با روش کامل کردن بسته ده‌تایی): دقیقاً ۹ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "نرگس روی نیمکت حیاط ۹ عدد برگ سبز و کنارش ۴ عدد دیگر دارد (⁦۹ + ۴ = ؟⁩)؛ با کامل کردن بسته ده‌تایی، حاصل کل را روی ابزار ارزش مکانی بساز.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۹ + ۱ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
       },
       "correct_answer": {
-        "value": 9,
+        "value": 13,
         "option_id": null,
-        "canonical_form": "VAL_9"
+        "canonical_form": "VAL_13"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "۹ برای رسیدن به ۱۰ به ۱ یکی نیاز دارد.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی و ۳ یکی (جمعاً ۱۳) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع با کامل کردن ۱۰ عالی بود: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩.",
+        "post_submit_feedback_fa": "جمع با کامل کردن ۱۰ عالی بود: ⁦۹ + ۱ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-29",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۹ (جمع با روش کامل کردن بسته ده‌تایی): روی محور اعداد از صفر شروع کن، ابتدا ۵ واحد و سپس ۵ واحد به راست بپر.",
+      "prompt_fa": "در تمرینِ در سینی میوه با کیان، برای محاسبه ⁦۷ + ۶ = ؟⁩ ابتدا از ۷ به ۱۰ بپر و ادامه را به راست برو تا به حاصل برسی.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۷ + ۳ = ۱۰ ، ۱۰ + ۳ = ۱۳⁩"
       },
       "correct_answer": {
-        "value": 10,
+        "value": 13,
         "option_id": null,
-        "canonical_form": "VAL_10"
+        "canonical_form": "VAL_13"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "از ۷ با +۳ به ۱۰ می‌رسی و بعد +۳ می‌روی.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۱۳ متوقف کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرش ده‌تایی روی محور: ⁦۷ + ۶ = ۱۳⁩.",
+        "post_submit_feedback_fa": "پرش ده‌تایی روی محور: ⁦۷ + ۶ = ۱۳⁩."
+      }
     },
     {
       "question_id": "G1-L32-IND-30",
       "lesson_id": "G1-L32",
+      "skill_code": "G1_SN32",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 30,
       "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۳۰ (جمع با روش کامل کردن بسته ده‌تایی): عدد ۱ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "رها در کارگاه ریاضی برای جمع زدن ۸ و ۴ عدد توت‌فرنگی (⁦۸ + ۴ = ؟⁩) ابتدا یک بسته ۱۰تایی کامل کرد؛ حاصل نهایی چند توت‌فرنگی است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۳ توت‌فرنگی",
+          "value": 13
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ توت‌فرنگی",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ توت‌فرنگی",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۲ توت‌فرنگی",
+          "value": 12
+        }
+      ],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "جمع با روش کامل کردن بسته ده‌تایی"
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۸ + ۲ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩"
       },
       "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
+        "value": 12,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "از ۴ تعداد ۲ بردار تا ۸ بشود ۱۰.",
+        "scaffolded_hint_fa": "حالا ⁦۱۰ + ۲ = ۱۲⁩ می‌شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ دقیق: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩.",
+        "post_submit_feedback_fa": "پاسخ دقیق: ⁦۸ + ۲ = ۱۰ ، ۱۰ + ۲ = ۱۲⁩."
+      }
     }
   ]
 }

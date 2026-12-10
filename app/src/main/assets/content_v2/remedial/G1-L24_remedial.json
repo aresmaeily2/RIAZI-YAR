@@ -1,258 +1,234 @@
 {
   "lesson_id": "G1-L24",
-  "section": "remedial_practice",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
   "questions": [
     {
       "question_id": "G1-L24-REM-01",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "OVERCOUNT_BY_ONE",
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۱ (شمارش اضلاع و گوشه‌های اشکال هندسی): اگر ۲ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "prompt_fa": "وقتی پارسا شکل «دایره» را با چوب‌کبریت بی‌خطر می‌سازد، این شکل چند گوشه دارد؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۲ شکل",
+          "label_fa": "۲ گوشه",
           "value": 2
         },
         {
+          "id": "opt_2",
+          "label_fa": "۳ گوشه",
+          "value": 3
+        },
+        {
           "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "۰ گوشه",
+          "value": 0
         },
         {
           "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "۱ گوشه",
+          "value": 1
         }
       ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "دایره:۰"
+      },
       "correct_answer": {
-        "value": 3,
-        "option_id": "opt_4",
-        "canonical_form": "VAL_3"
+        "value": 0,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دور تا دور شکل «دایره» را در تصویر دنبال کن.",
+        "scaffolded_hint_fa": "تعداد گوشه در دایره برابر ۰ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل دایره دقیقاً ۰ گوشه دارد.",
+        "post_submit_feedback_fa": "شکل دایره دقیقاً ۰ گوشه دارد."
       },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     },
     {
       "question_id": "G1-L24-REM-02",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "UNDERCOUNT_BY_ONE",
+      "sequence_number": 2,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۲ (شمارش اضلاع و گوشه‌های اشکال هندسی): اگر ۳ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "prompt_fa": "وقتی نیلوفر شکل «دایره» را با چوب‌کبریت بی‌خطر می‌سازد، این شکل چند ضلع صاف دارد؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "۱ ضلع صاف",
+          "value": 1
         },
         {
           "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "۲ ضلع صاف",
+          "value": 2
         },
         {
           "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "۳ ضلع صاف",
+          "value": 3
         },
         {
           "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "۰ ضلع صاف",
+          "value": 0
         }
       ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "دایره:۰"
+      },
       "correct_answer": {
-        "value": 4,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_4"
+        "value": 0,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دور تا دور شکل «دایره» را در تصویر دنبال کن.",
+        "scaffolded_hint_fa": "تعداد ضلع صاف در دایره برابر ۰ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل دایره دقیقاً ۰ ضلع صاف دارد.",
+        "post_submit_feedback_fa": "شکل دایره دقیقاً ۰ ضلع صاف دارد."
       },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     },
     {
       "question_id": "G1-L24-REM-03",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "COUNTING_START_NODE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۳ (شمارش اضلاع و گوشه‌های اشکال هندسی): اگر ۴ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
-        }
-      ],
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "امید می‌خواهد با نی رنگی یک «پنج‌ضلعی» بسازد؛ شکلی را که دارای ۵ ضلع است روی ابزار هندسه فعال کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "اضلاع:پنج‌ضلعی:5"
+      },
       "correct_answer": {
         "value": 5,
-        "option_id": "opt_2",
+        "option_id": null,
         "canonical_form": "VAL_5"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اضلاع و گوشه‌های پنج‌ضلعی را یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "گزینه مربوط به ۵ ضلع (پنج‌ضلعی) را انتخاب کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! پنج‌ضلعی دارای ۵ ضلع است.",
+        "post_submit_feedback_fa": "آفرین! پنج‌ضلعی دارای ۵ ضلع است."
       },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     },
     {
       "question_id": "G1-L24-REM-04",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "UNBUNDLED_FIVE",
+      "sequence_number": 4,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۴ (شمارش اضلاع و گوشه‌های اشکال هندسی): اگر ۵ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "prompt_fa": "وقتی بهار شکل «شش‌ضلعی» را با نی رنگی می‌سازد، این شکل چند گوشه دارد؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "۳ گوشه",
+          "value": 3
         },
         {
           "id": "opt_2",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "۶ گوشه",
+          "value": 6
         },
         {
           "id": "opt_3",
-          "label_fa": "۵ شکل",
+          "label_fa": "۵ گوشه",
           "value": 5
         },
         {
           "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "۴ گوشه",
+          "value": 4
         }
       ],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 8,
+        "criteria": "شش‌ضلعی:۶"
+      },
       "correct_answer": {
         "value": 6,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_6"
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دور تا دور شکل «شش‌ضلعی» را در تصویر دنبال کن.",
+        "scaffolded_hint_fa": "تعداد گوشه در شش‌ضلعی برابر ۶ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل شش‌ضلعی دقیقاً ۶ گوشه دارد.",
+        "post_submit_feedback_fa": "شکل شش‌ضلعی دقیقاً ۶ گوشه دارد."
       },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     },
     {
       "question_id": "G1-L24-REM-05",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "OFF_BY_ONE_BALANCE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۵ (شمارش اضلاع و گوشه‌های اشکال هندسی): اگر ۶ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ],
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "پویا می‌خواهد با نوار کاغذی یک «مثلث» بسازد؛ شکلی را که دارای ۳ ضلع است روی ابزار هندسه فعال کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "اضلاع:مثلث:3"
+      },
       "correct_answer": {
-        "value": 7,
-        "option_id": "opt_4",
-        "canonical_form": "VAL_7"
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اضلاع و گوشه‌های مثلث را یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "گزینه مربوط به ۳ ضلع (مثلث) را انتخاب کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مثلث دارای ۳ ضلع است.",
+        "post_submit_feedback_fa": "آفرین! مثلث دارای ۳ ضلع است."
       },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     }
   ]
 }

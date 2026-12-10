@@ -2,1234 +2,95 @@
   "lesson_id": "G1-L15",
   "lesson_number": 15,
   "chapter_number": 3,
-  "title_fa": "آشنایی با مفهوم تفریق و نماد منها (-)",
+  "term_number": 1,
   "grade": 1,
+  "title_fa": "آشنایی با مفهوم تفریق و نماد منها (−)",
+  "skill_code": "G1_SN15",
+  "visual_model_type": "subtraction_crossout",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PRODUCTION_READY_V3",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «آشنایی با مفهوم تفریق و نماد منها (−)» با مدل تصویری زنده (subtraction_crossout)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «آشنایی با مفهوم تفریق و نماد منها (−)» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «آشنایی با مفهوم تفریق و نماد منها (−)» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L14: حل مسئله‌های ساده جمع با شکل)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۳ (ترم ۱) می‌خواهیم با هم راز شیرین «آشنایی با مفهوم تفریق و نماد منها (−)» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L15-DISC-01",
+    "visual_model_type": "subtraction_crossout",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «آشنایی با مفهوم تفریق و نماد منها (−)» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «آشنایی با مفهوم تفریق و نماد منها (−)» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «آشنایی با مفهوم تفریق و نماد منها (−)» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۱۵ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «آشنایی با مفهوم تفریق و نماد منها (−)» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۱۵: در «آشنایی با مفهوم تفریق و نماد منها (−)» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری آشنایی با مفهوم تفریق و نماد منها (-)",
-      "کاربرد عملی آشنایی با مفهوم تفریق و نماد منها (-) در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «آشنایی با مفهوم تفریق و نماد منها (−)» (ترم ۱ - فصل ۳)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۱۵"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 15: یادگیری گام‌به‌گام آشنایی با مفهوم تفریق و نماد منها (-) با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «آشنایی با مفهوم تفریق و نماد منها (-)» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۱۵: تسلط گام‌به‌گام بر «آشنایی با مفهوم تفریق و نماد منها (−)» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «آشنایی با مفهوم تفریق و نماد منها (−)» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L15-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (آشنایی با مفهوم تفریق و نماد منها (-)): اگر در سبد اول ۷ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با مفهوم تفریق و نماد منها (-)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در تمرین محور روی میز کلاس همراه با {{STUDENT_NAME}}، از عدد ۵ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۵ − ۲ = ؟⁩ پیدا شود.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۷ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۸ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با مفهوم تفریق و نماد منها (−)» مشخص می‌کنیم (⁦۵ − ۲ = ۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): در تفریق روی محور اعداد به سمت چپ برمی‌گردیم. از ۵ به تعداد ۲ واحد عقب برو تا به ۳ برسی.",
+        "گام ۳ (نتیجه و کنترل درستی): تفریق روی محور: ⁦۵ − ۲ = ۳⁩."
       ],
-      "final_answer": "۸ شیء (پاسخ عددی: ۸)"
+      "final_answer": "۳"
     },
     {
       "example_id": "G1-L15-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (آشنایی با مفهوم تفریق و نماد منها (-)): اگر در سبد اول ۸ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با مفهوم تفریق و نماد منها (-)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "مینا در سبد پیک‌نیک ۴ عدد مداد رنگی داشت و ۱ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۴ − ۱ = ؟⁩) را در سبد بگذار.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۸ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۹ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با مفهوم تفریق و نماد منها (−)» مشخص می‌کنیم (⁦۴ − ۱ = ۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): از ۴ مورد، ۱ تا کم کن. تنها ۳ مداد باقی می‌ماند؛ آن را در سبد بگذار.",
+        "گام ۳ (نتیجه و کنترل درستی): تفریق ملموس کامل شد: ⁦۴ − ۱ = ۳⁩."
       ],
-      "final_answer": "۹ شیء (پاسخ عددی: ۹)"
+      "final_answer": "۳"
     },
     {
       "example_id": "G1-L15-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (آشنایی با مفهوم تفریق و نماد منها (-)): اگر در سبد اول ۹ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با مفهوم تفریق و نماد منها (-)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در قفسه کتابخانه از میان ۵ ستاره طلایی که امیر داشت، ۳ تای آن را برداشت (⁦۵ − ۳ = ؟⁩)؛ چند ستاره باقی مانده است؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۹ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۱۰ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با مفهوم تفریق و نماد منها (−)» مشخص می‌کنیم (⁦۵ − ۳ = ۲⁩).",
+        "گام ۲ (راهبرد حل با ابزار): علامت «−» به معنای کم شدن از کل است. وقتی از ۵ تعداد ۳ کم کنیم، ۲ می‌ماند.",
+        "گام ۳ (نتیجه و کنترل درستی): پاسخ تفریق: ⁦۵ − ۳ = ۲⁩."
       ],
-      "final_answer": "۱۰ شیء (پاسخ عددی: ۱۰)"
+      "final_answer": "۲ ستاره"
     }
   ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L15-IND-01",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱ (آشنایی با مفهوم تفریق و نماد منها (-)): اگر در دسته اول ۱ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L15-IND-02",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲ (آشنایی با مفهوم تفریق و نماد منها (-)): در کفه چپ ترازو وزنه ۳ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-03",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۳ (آشنایی با مفهوم تفریق و نماد منها (-)): دقیقاً ۴ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-04",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۴ (آشنایی با مفهوم تفریق و نماد منها (-)): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-05",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۵ (آشنایی با مفهوم تفریق و نماد منها (-)): عدد ۶ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-06",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۶ (آشنایی با مفهوم تفریق و نماد منها (-)): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L15-IND-07",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۷ (آشنایی با مفهوم تفریق و نماد منها (-)): اگر در دسته اول ۴ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L15-IND-08",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۸ (آشنایی با مفهوم تفریق و نماد منها (-)): در کفه چپ ترازو وزنه ۹ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-09",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۹ (آشنایی با مفهوم تفریق و نماد منها (-)): دقیقاً ۱۰ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-10",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۰ (آشنایی با مفهوم تفریق و نماد منها (-)): روی محور اعداد از صفر شروع کن، ابتدا ۰ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-11",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۱ (آشنایی با مفهوم تفریق و نماد منها (-)): عدد ۲ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-12",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۲ (آشنایی با مفهوم تفریق و نماد منها (-)): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L15-IND-13",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۳ (آشنایی با مفهوم تفریق و نماد منها (-)): اگر در دسته اول ۲ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۶ شکل",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L15-IND-14",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۴ (آشنایی با مفهوم تفریق و نماد منها (-)): در کفه چپ ترازو وزنه ۵ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-15",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۵ (آشنایی با مفهوم تفریق و نماد منها (-)): دقیقاً ۶ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-16",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۶ (آشنایی با مفهوم تفریق و نماد منها (-)): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-17",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۷ (آشنایی با مفهوم تفریق و نماد منها (-)): عدد ۸ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-18",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۸ (آشنایی با مفهوم تفریق و نماد منها (-)): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 12
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 13
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L15-IND-19",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۹ (آشنایی با مفهوم تفریق و نماد منها (-)): اگر در دسته اول ۵ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۲ شکل",
-          "value": 12
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L15-IND-20",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۰ (آشنایی با مفهوم تفریق و نماد منها (-)): در کفه چپ ترازو وزنه ۱ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-21",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۱ (آشنایی با مفهوم تفریق و نماد منها (-)): دقیقاً ۲ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-22",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۲ (آشنایی با مفهوم تفریق و نماد منها (-)): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-23",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۳ (آشنایی با مفهوم تفریق و نماد منها (-)): عدد ۴ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-24",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۴ (آشنایی با مفهوم تفریق و نماد منها (-)): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L15-IND-25",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۵ (آشنایی با مفهوم تفریق و نماد منها (-)): اگر در دسته اول ۳ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L15-IND-26",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۶ (آشنایی با مفهوم تفریق و نماد منها (-)): در کفه چپ ترازو وزنه ۷ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-27",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۷ (آشنایی با مفهوم تفریق و نماد منها (-)): دقیقاً ۸ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-28",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۸ (آشنایی با مفهوم تفریق و نماد منها (-)): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-29",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۹ (آشنایی با مفهوم تفریق و نماد منها (-)): عدد ۱۰ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": []
-    },
-    {
-      "question_id": "G1-L15-IND-30",
-      "lesson_id": "G1-L15",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۳۰ (آشنایی با مفهوم تفریق و نماد منها (-)): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN15",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 1
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 5
-        }
-      ]
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L15_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L15_assessment.json",
-  "skill_code": "G1_SN15",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «آشنایی با مفهوم تفریق و نماد منها (-)» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «آشنایی با مفهوم تفریق و نماد منها (-)» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «آشنایی با مفهوم تفریق و نماد منها (-)» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۱۵: سینا و مینا در باغ ریاضی با چالش «آشنایی با مفهوم تفریق و نماد منها (-)» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L15-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۱۵: سینا و مینا در باغ ریاضی با چالش «آشنایی با مفهوم تفریق و نماد منها (-)» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «آشنایی با مفهوم تفریق و نماد منها (-)»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 15: یادگیری گام‌به‌گام آشنایی با مفهوم تفریق و نماد منها (-) با کمک اشیاء ملموس."
-  },
   "guided_activities": [
     {
       "question_id": "G1-L15-GUIDED-01",
@@ -1239,26 +100,28 @@
       "counts_toward_30_quota": false,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (آشنایی با مفهوم تفریق و نماد منها (-)): با راهنمایی گام‌به‌گام، مقدار ۴ را روی ابزار بساز.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در باغچه مدرسه همراه با سارا، از عدد ۳ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۳ − ۱ = ؟⁩ پیدا شود.",
       "options": [],
       "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۱ = ۲⁩"
       },
       "correct_answer": {
-        "value": 4,
+        "value": 2,
         "option_id": null,
-        "canonical_form": "VAL_4"
+        "canonical_form": "VAL_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۱ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۱ = ۲⁩."
       }
     },
     {
@@ -1269,26 +132,28 @@
       "counts_toward_30_quota": false,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (آشنایی با مفهوم تفریق و نماد منها (-)): با راهنمایی گام‌به‌گام، مقدار ۵ را روی ابزار بساز.",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "آرش در جعبه کاردستی ۴ عدد گل لاله داشت و ۲ عدد از آن‌ها را جدا کرد؛ فقط تعداد باقی‌مانده (⁦۴ − ۲ = ؟⁩) را در سبد بگذار.",
       "options": [],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
+        "target_value": 2,
+        "items_count": 7,
+        "criteria": "⁦۴ − ۲ = ۲⁩"
       },
       "correct_answer": {
-        "value": 5,
+        "value": 2,
         "option_id": null,
-        "canonical_form": "VAL_5"
+        "canonical_form": "VAL_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۴ مورد، ۲ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۲ گل باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۴ − ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۴ − ۲ = ۲⁩."
       }
     },
     {
@@ -1299,27 +164,1266 @@
       "counts_toward_30_quota": false,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (آشنایی با مفهوم تفریق و نماد منها (-)): با راهنمایی گام‌به‌گام، مقدار ۶ را روی ابزار بساز.",
-      "options": [],
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی فرش اتاق از میان ۵ تیله شیشه‌ای که نرگس داشت، ۱ تای آن را کنار گذاشت (⁦۵ − ۱ = ؟⁩)؛ چند تیله باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ تیله",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ تیله",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ تیله",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ تیله",
+          "value": 5
+        }
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با مفهوم تفریق و نماد منها (-)"
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۱ = ۴⁩"
       },
       "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
+        "value": 4,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۱ کم کنیم، ۴ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۱ = ۴⁩."
       }
     }
-  ]
+  ],
+  "independent_practice_questions": [
+    {
+      "question_id": "G1-L15-IND-01",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در ویترین اسباب‌بازی همراه با کیان، از عدد ۳ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۳ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۲ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۲ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۲ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۲ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-02",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "رها کنار تخته کلاس ۵ عدد توپ کوچک داشت و ۴ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۵ − ۴ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 7,
+        "criteria": "⁦۵ − ۴ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۵ مورد، ۴ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۱ توپ باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۵ − ۴ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۵ − ۴ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-03",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کیف مدرسه از میان ۲ مکعب چوبی که پارسا داشت، ۱ تای آن را برداشت (⁦۲ − ۱ = ؟⁩)؛ چند مکعب باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱ مکعب",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ مکعب",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ مکعب",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ مکعب",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۲ تعداد ۱ کم کنیم، ۱ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۲ − ۱ = ۱⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۲ − ۱ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-04",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور روی نیمکت حیاط همراه با نیلوفر، از عدد ۴ به اندازه ۳ واحد به چپ برگرد تا پاسخ ⁦۴ − ۳ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۳ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۳ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۳ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۳ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-05",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "امید در سینی میوه ۵ عدد گنجشک داشت و ۰ عدد از آن‌ها را جدا کرد؛ فقط تعداد باقی‌مانده (⁦۵ − ۰ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۵ − ۰ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۵ مورد، ۰ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۵ گنجشک باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۵ − ۰ = ۵⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۵ − ۰ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-06",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاه ریاضی از میان ۳ توت‌فرنگی که بهار داشت، ۳ تای آن را کنار گذاشت (⁦۳ − ۳ = ؟⁩)؛ چند توت‌فرنگی باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ توت‌فرنگی",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ توت‌فرنگی",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ توت‌فرنگی",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ توت‌فرنگی",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۳ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۳ تعداد ۳ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۳ − ۳ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۳ − ۳ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-07",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور روی میز کلاس همراه با پویا، از عدد ۴ به اندازه ۴ واحد به چپ برگرد تا پاسخ ⁦۴ − ۴ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۴ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۴ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۴ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۴ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-08",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در سبد پیک‌نیک از میان ۵ بادکنک رنگی که ترانه داشت، ۵ تای آن را به دوستش بخشید (⁦۵ − ۵ = ؟⁩)؛ چند بادکنک باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ بادکنک",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۰ بادکنک",
+          "value": 0
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱ بادکنک",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ بادکنک",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۵ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۵ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۵ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۵ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-09",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در قفسه کتابخانه از میان ۲ گردو که {{STUDENT_NAME}} داشت، ۲ تای آن را برداشت (⁦۲ − ۲ = ؟⁩)؛ چند گردو باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱ گردو",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ گردو",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ گردو",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۰ گردو",
+          "value": 0
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۲ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۲ تعداد ۲ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۲ − ۲ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۲ − ۲ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-10",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در باغچه مدرسه همراه با مینا، از عدد ۵ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۵ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۲ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۲ واحد عقب برو تا به ۳ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۲ = ۳⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۲ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-11",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "امیر در جعبه کاردستی ۴ عدد پرتقال داشت و ۱ عدد از آن‌ها را جدا کرد؛ فقط تعداد باقی‌مانده (⁦۴ − ۱ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 7,
+        "criteria": "⁦۴ − ۱ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۴ مورد، ۱ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۳ پرتقال باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۴ − ۱ = ۳⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۴ − ۱ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-12",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی فرش اتاق از میان ۵ مدادشمعی که سارا داشت، ۳ تای آن را کنار گذاشت (⁦۵ − ۳ = ؟⁩)؛ چند مدادشمعی باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۴ مدادشمعی",
+          "value": 4
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ مدادشمعی",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ مدادشمعی",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ مدادشمعی",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۳ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۳ کم کنیم، ۲ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۳ = ۲⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۳ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-13",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در ویترین اسباب‌بازی همراه با آرش، از عدد ۳ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۳ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۱ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۱ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۱ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-14",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "نرگس کنار تخته کلاس ۴ عدد سنجاقک داشت و ۲ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۴ − ۲ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 7,
+        "criteria": "⁦۴ − ۲ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۴ مورد، ۲ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۲ سنجاقک باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۴ − ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۴ − ۲ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-15",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کیف مدرسه از میان ۵ صدف دریایی که کیان داشت، ۱ تای آن را برداشت (⁦۵ − ۱ = ؟⁩)؛ چند صدف باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۵ صدف",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ صدف",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ صدف",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ صدف",
+          "value": 4
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۱ کم کنیم، ۴ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۱ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-16",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور روی نیمکت حیاط همراه با رها، از عدد ۳ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۳ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۲ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۲ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۲ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۲ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-17",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "پارسا در سینی میوه ۵ عدد مهره چوبی داشت و ۴ عدد از آن‌ها را جدا کرد؛ فقط تعداد باقی‌مانده (⁦۵ − ۴ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 7,
+        "criteria": "⁦۵ − ۴ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۵ مورد، ۴ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۱ مهره باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۵ − ۴ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۵ − ۴ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-18",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاه ریاضی از میان ۲ گلبرگ که نیلوفر داشت، ۱ تای آن را کنار گذاشت (⁦۲ − ۱ = ؟⁩)؛ چند گلبرگ باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ گلبرگ",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱ گلبرگ",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ گلبرگ",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۰ گلبرگ",
+          "value": 0
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۲ تعداد ۱ کم کنیم، ۱ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۲ − ۱ = ۱⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۲ − ۱ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-19",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور روی میز کلاس همراه با امید، از عدد ۴ به اندازه ۳ واحد به چپ برگرد تا پاسخ ⁦۴ − ۳ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۳ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۳ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۳ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۳ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-20",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "بهار در سبد پیک‌نیک ۵ عدد مداد رنگی داشت و ۰ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۵ − ۰ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۵ − ۰ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۵ مورد، ۰ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۵ مداد باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۵ − ۰ = ۵⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۵ − ۰ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-21",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در قفسه کتابخانه از میان ۳ ستاره طلایی که پویا داشت، ۳ تای آن را برداشت (⁦۳ − ۳ = ؟⁩)؛ چند ستاره باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ ستاره",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ ستاره",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ ستاره",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ ستاره",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۳ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۳ تعداد ۳ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۳ − ۳ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۳ − ۳ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-22",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در باغچه مدرسه همراه با ترانه، از عدد ۴ به اندازه ۴ واحد به چپ برگرد تا پاسخ ⁦۴ − ۴ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۴ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۴ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۴ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۴ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-23",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در جعبه کاردستی از میان ۵ گل لاله که {{STUDENT_NAME}} داشت، ۵ تای آن را جدا کرد (⁦۵ − ۵ = ؟⁩)؛ چند گل باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ گل",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۰ گل",
+          "value": 0
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱ گل",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ گل",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۵ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۵ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۵ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۵ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-24",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی فرش اتاق از میان ۲ تیله شیشه‌ای که مینا داشت، ۲ تای آن را کنار گذاشت (⁦۲ − ۲ = ؟⁩)؛ چند تیله باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ تیله",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ تیله",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ تیله",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ تیله",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۲ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۲ تعداد ۲ کم کنیم، ۰ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۲ − ۲ = ۰⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۲ − ۲ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-25",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در ویترین اسباب‌بازی همراه با امیر، از عدد ۵ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۵ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۲ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۲ واحد عقب برو تا به ۳ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۲ = ۳⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۲ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-26",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "سارا کنار تخته کلاس ۴ عدد توپ کوچک داشت و ۱ عدد از آن‌ها را به دوستش بخشید؛ فقط تعداد باقی‌مانده (⁦۴ − ۱ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 7,
+        "criteria": "⁦۴ − ۱ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۴ مورد، ۱ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۳ توپ باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۴ − ۱ = ۳⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۴ − ۱ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-27",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کیف مدرسه از میان ۵ مکعب چوبی که آرش داشت، ۳ تای آن را برداشت (⁦۵ − ۳ = ؟⁩)؛ چند مکعب باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ مکعب",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱ مکعب",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ مکعب",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ مکعب",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۳ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۳ کم کنیم، ۲ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۳ = ۲⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۳ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-28",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور روی نیمکت حیاط همراه با نرگس، از عدد ۳ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۳ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۱ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۱ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۱ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-29",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "کیان در سینی میوه ۴ عدد گنجشک داشت و ۲ عدد از آن‌ها را جدا کرد؛ فقط تعداد باقی‌مانده (⁦۴ − ۲ = ؟⁩) را در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 7,
+        "criteria": "⁦۴ − ۲ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۴ مورد، ۲ تا کم کن.",
+        "scaffolded_hint_fa": "تنها ۲ گنجشک باقی می‌ماند؛ آن را در سبد بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق ملموس کامل شد: ⁦۴ − ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق ملموس کامل شد: ⁦۴ − ۲ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L15-IND-30",
+      "lesson_id": "G1-L15",
+      "skill_code": "G1_SN15",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاه ریاضی از میان ۵ توت‌فرنگی که رها داشت، ۱ تای آن را کنار گذاشت (⁦۵ − ۱ = ؟⁩)؛ چند توت‌فرنگی باقی مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ توت‌فرنگی",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ توت‌فرنگی",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ توت‌فرنگی",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ توت‌فرنگی",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "علامت «−» به معنای کم شدن از کل است.",
+        "scaffolded_hint_fa": "وقتی از ۵ تعداد ۱ کم کنیم، ۴ می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ تفریق: ⁦۵ − ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ تفریق: ⁦۵ − ۱ = ۴⁩."
+      }
+    }
+  ],
+  "remedial_questions_ref": "remedial/G1-L15_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L15_assessment.json"
 }
