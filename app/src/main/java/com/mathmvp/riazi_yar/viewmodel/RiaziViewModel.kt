@@ -5,12 +5,17 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import com.mathmvp.riazi_yar.adaptive.AdaptiveDecision
 import com.mathmvp.riazi_yar.adaptive.AdaptiveLearningEngine
+import com.mathmvp.riazi_yar.adaptive.NextLessonSuggestion
+import com.mathmvp.riazi_yar.adaptive.PlacementDiagnosticEngine
+import com.mathmvp.riazi_yar.adaptive.PlacementRecommendation
 import com.mathmvp.riazi_yar.content.*
 import com.mathmvp.riazi_yar.data.*
 import com.mathmvp.riazi_yar.settings.AppSettings
 import com.mathmvp.riazi_yar.settings.UserPreferencesRepository
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
+import java.util.UUID
 
 sealed interface UiState<out T> {
     data object Loading : UiState<Nothing>
@@ -18,6 +23,7 @@ sealed interface UiState<out T> {
     data class Error(val message: String) : UiState<Nothing>
 }
 
+@OptIn(ExperimentalCoroutinesApi::class)
 class RiaziViewModel(
     private val contentRepo: ContentRepository,
     private val adaptiveEngine: AdaptiveLearningEngine,
@@ -28,36 +34,133 @@ class RiaziViewModel(
     private val _manifestState = MutableStateFlow<UiState<ContentManifest>>(UiState.Loading)
     val manifestState: StateFlow<UiState<ContentManifest>> = _manifestState.asStateFlow()
 
-    val masteryList: StateFlow<List<SkillMasteryEntity>> =
-        dao.observeAllMastery().stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
-
-    val lessonProgressList: StateFlow<List<LessonProgressEntity>> =
-        dao.observeLessonProgress().stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
-
-    // Fixed (Section 7.10): Query only reviews due up to current time (System.currentTimeMillis()), not +30 days
-    val dueReviews: StateFlow<List<ReviewQueueEntity>> =
-        dao.observeDueReviews(System.currentTimeMillis())
-            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
-
-    val achievements: StateFlow<List<AchievementEntity>> =
-        dao.observeAchievements().stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+    private val _gradesStructureState = MutableStateFlow<UiState<GradesCurriculumStructure>>(UiState.Loading)
+    val gradesStructureState: StateFlow<UiState<GradesCurriculumStructure>> = _gradesStructureState.asStateFlow()
 
     val settings: StateFlow<AppSettings> =
         prefsRepo.settingsFlow.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), AppSettings())
+
+    val activeProfileId: StateFlow<String> =
+        settings.map { it.activeProfileId }.distinctUntilChanged()
+            .stateIn(viewModelScope, SharingStarted.Eagerly, DEFAULT_PROFILE_ID)
+
+    val profiles: StateFlow<List<StudentProfileEntity>> =
+        dao.observeProfiles().stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val activeProfile: StateFlow<StudentProfileEntity> =
+        combine(profiles, activeProfileId) { list, activeId ->
+            list.find { it.profileId == activeId }
+                ?: list.firstOrNull()
+                ?: StudentProfileEntity(profileId = DEFAULT_PROFILE_ID, name = DEFAULT_STUDENT_NAME)
+        }.stateIn(
+            viewModelScope,
+            SharingStarted.Eagerly,
+            StudentProfileEntity(profileId = DEFAULT_PROFILE_ID, name = DEFAULT_STUDENT_NAME)
+        )
+
+    val masteryList: StateFlow<List<SkillMasteryEntity>> =
+        activeProfileId.flatMapLatest { pid -> dao.observeAllMastery(pid) }
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val lessonProgressList: StateFlow<List<LessonProgressEntity>> =
+        activeProfileId.flatMapLatest { pid -> dao.observeLessonProgress(pid) }
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val dueReviews: StateFlow<List<ReviewQueueEntity>> =
+        activeProfileId.flatMapLatest { pid -> dao.observeDueReviews(pid, System.currentTimeMillis()) }
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val achievements: StateFlow<List<AchievementEntity>> =
+        activeProfileId.flatMapLatest { pid -> dao.observeAchievements(pid) }
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val nextLessonSuggestion: StateFlow<NextLessonSuggestion?> =
+        combine(manifestState, lessonProgressList, dueReviews, activeProfile) { mState, prog, reviews, prof ->
+            val lessons = (mState as? UiState.Success)?.data?.lessons.orEmpty()
+            PlacementDiagnosticEngine.recommendNextLesson(lessons, prog, reviews, prof.placementRecommendedLessonId)
+        }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), null)
 
     private val _lastDecision = MutableStateFlow<AdaptiveDecision?>(null)
     val lastDecision: StateFlow<AdaptiveDecision?> = _lastDecision.asStateFlow()
 
     init {
+        ensureDefaultHanaProfile()
         retryLoadManifest()
+    }
+
+    private fun ensureDefaultHanaProfile() {
+        viewModelScope.launch {
+            val all = dao.getAllProfiles()
+            if (all.isEmpty()) {
+                dao.upsertProfile(
+                    StudentProfileEntity(
+                        profileId = DEFAULT_PROFILE_ID,
+                        name = DEFAULT_STUDENT_NAME,
+                        avatarPose = "hana_happy_welcome",
+                        selectedGrade = 1,
+                        selectedTerm = 1
+                    )
+                )
+            }
+        }
     }
 
     fun retryLoadManifest() {
         _manifestState.value = UiState.Loading
+        _gradesStructureState.value = UiState.Loading
         viewModelScope.launch {
             runCatching { contentRepo.loadManifest() }
                 .onSuccess { _manifestState.value = UiState.Success(it) }
-                .onFailure { _manifestState.value = UiState.Error(it.message ?: "خطا در بارگذاری محتوای V2") }
+                .onFailure { _manifestState.value = UiState.Error(it.message ?: "خطا در بارگذاری محتوای V3") }
+            runCatching { contentRepo.loadGradesStructure() }
+                .onSuccess { _gradesStructureState.value = UiState.Success(it) }
+                .onFailure { _gradesStructureState.value = UiState.Error(it.message ?: "خطا در بارگذاری ساختار پایه‌ها") }
+        }
+    }
+
+    fun updateActiveProfileName(newName: String) {
+        val clean = newName.trim().ifBlank { DEFAULT_STUDENT_NAME }
+        viewModelScope.launch {
+            val cur = activeProfile.value
+            dao.upsertProfile(cur.copy(name = clean))
+        }
+    }
+
+    fun createAndSwitchProfile(name: String, avatarPose: String = "hana_happy_welcome") {
+        val clean = name.trim().ifBlank { DEFAULT_STUDENT_NAME }
+        viewModelScope.launch {
+            val pid = "profile_${UUID.randomUUID().toString().take(8)}"
+            dao.upsertProfile(
+                StudentProfileEntity(
+                    profileId = pid,
+                    name = clean,
+                    avatarPose = avatarPose,
+                    selectedGrade = 1,
+                    selectedTerm = 1,
+                    createdAtEpochMs = System.currentTimeMillis()
+                )
+            )
+            prefsRepo.setActiveProfileId(pid)
+        }
+    }
+
+    fun switchProfile(profileId: String) {
+        viewModelScope.launch {
+            if (dao.getProfile(profileId) != null) {
+                prefsRepo.setActiveProfileId(profileId)
+            }
+        }
+    }
+
+    fun savePlacementOutcome(recommendation: PlacementRecommendation) {
+        viewModelScope.launch {
+            val cur = activeProfile.value
+            dao.upsertProfile(
+                cur.copy(
+                    selectedTerm = recommendation.recommendedTerm,
+                    placementRecommendedLessonId = recommendation.recommendedLessonId
+                )
+            )
         }
     }
 
@@ -74,9 +177,11 @@ class RiaziViewModel(
             .getOrElse { UiState.Error(it.message ?: "خطا در بارگذاری سنجش پایانی") }
 
     suspend fun getOrInitLessonProgress(lessonId: String, totalQuestions: Int): LessonProgressEntity {
-        val existing = dao.getLessonProgress(lessonId)
+        val pid = activeProfileId.value
+        val existing = dao.getLessonProgress(pid, lessonId)
         if (existing != null) return existing
         val initial = LessonProgressEntity(
+            profileId = pid,
             lessonId = lessonId,
             totalQuestionsCount = totalQuestions
         )
@@ -111,12 +216,14 @@ class RiaziViewModel(
         isIndependentPractice: Boolean = true
     ) {
         viewModelScope.launch {
+            val pid = activeProfileId.value
             val resolvedSkillId = if (skillCode.isNotBlank()) {
                 "${skillCode}_${interactionType}"
             } else {
                 "SKILL_${lessonId}_$interactionType"
             }
             _lastDecision.value = adaptiveEngine.recordAttempt(
+                profileId = pid,
                 lessonId = lessonId,
                 skillId = resolvedSkillId,
                 questionId = questionId,
@@ -143,9 +250,6 @@ class RiaziViewModel(
         }
     }
 
-    /**
-     * Fixed (Section 7.5 & 7.6): Computes lesson completion and stars strictly from real practice & assessment outcomes.
-     */
     fun recordAssessmentAndEvaluateCompletion(
         lessonId: String,
         totalPracticeQuestions: Int,
@@ -154,12 +258,14 @@ class RiaziViewModel(
         passingThresholdPercent: Int = 80
     ) {
         viewModelScope.launch {
+            val pid = activeProfileId.value
             val existing = getOrInitLessonProgress(lessonId, totalPracticeQuestions)
             val scorePct = if (assessmentTotalCount > 0) {
                 ((assessmentCorrectCount * 100f) / assessmentTotalCount.toFloat()).toInt()
             } else 0
             val updated = AdaptiveLearningEngine.evaluateLessonCompletion(
                 existing = existing,
+                profileId = pid,
                 lessonId = lessonId,
                 totalPracticeQuestions = totalPracticeQuestions,
                 practiceAnsweredCount = existing.practiceAnsweredCount,
@@ -173,6 +279,7 @@ class RiaziViewModel(
             if (updated.completed) {
                 dao.insertAchievement(
                     AchievementEntity(
+                        profileId = pid,
                         achievementId = "lesson_done_$lessonId",
                         titleFa = "تکمیل واقعی درس $lessonId با ${updated.starsEarned} ستاره (سنجش: $scorePct٪)",
                         unlockedAtEpochMs = System.currentTimeMillis()
@@ -187,7 +294,7 @@ class RiaziViewModel(
     }
 
     fun resetAllChildProgress() {
-        viewModelScope.launch { dao.resetAllChildData() }
+        viewModelScope.launch { dao.resetProfileData(activeProfileId.value) }
     }
 }
 

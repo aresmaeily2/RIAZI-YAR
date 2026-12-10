@@ -30,6 +30,18 @@ class ContentRepository(private val context: Context) {
         return manifest
     }
 
+    suspend fun loadGradesStructure(): GradesCurriculumStructure {
+        val structure = runCatching {
+            json.decodeFromString<GradesCurriculumStructure>(readAsset("GRADES_CURRICULUM_STRUCTURE.json"))
+        }.getOrElse { e ->
+            throw ContentValidationException("ساختار ۱۸ ترمی پایه‌های اول تا ششم قابل بارگذاری نیست", e)
+        }
+        if (structure.grades.size != 6 || structure.totalTerms != 18) {
+            throw ContentValidationException("ساختار پایه‌ها باید شامل ۶ پایه و ۱۸ ترم باشد")
+        }
+        return structure
+    }
+
     suspend fun loadLesson(lessonId: String): LessonContentV2 {
         if (!lessonId.matches(Regex("^G1-L\\d{2}$"))) {
             throw ContentValidationException("شناسه درس نامعتبر است: $lessonId")
