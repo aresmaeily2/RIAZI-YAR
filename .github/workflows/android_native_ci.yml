@@ -1,8 +1,8 @@
-name: Android Native V2 CI & Release
+name: Hana Math 3.0.0 CI, Emulator & Release
 
 on:
   push:
-    branches: [ "feat/android-native-v2", "master" ]
+    branches: [ "feat/hana-math-v3.0.0", "feat/android-native-v2", "master" ]
     tags: [ "v*" ]
   pull_request:
     branches: [ "master" ]
@@ -10,7 +10,7 @@ on:
 
 jobs:
   build-test-and-lint:
-    name: JDK 17 + Android SDK 35 + Unit Tests + Lint + APK/AAB
+    name: JDK 17 + Android SDK 35 + Unit Tests + Owner Panel Security + Lint + APK/AAB
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
@@ -22,15 +22,21 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Ensure Android SDK 35 & Build Tools 35.0.0
+        run: |
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null 2>&1 || true
+          $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
       - name: Setup Gradle 8.10.2
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.10.2'
 
-      - name: Run JUnit Test Suite (All 235 JSONs & Engine)
+      - name: Run Owner Panel 8-Digit Security & HTTP API Tests
+        working-directory: owner-panel
+        run: npm test
+
+      - name: Run JUnit Test Suite (All 39 Lessons, 247 JSONs, 9 Tools, BiDi, Audio, Profiles)
         run: ./gradlew testDebugUnitTest --no-daemon --stacktrace
 
       - name: Run Android Lint Static Analysis
@@ -54,16 +60,16 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: qa-test-and-lint-reports
+          name: hana-math-v3.0.0-qa-reports
           path: |
             app/build/test-results/testDebugUnitTest/*.xml
             app/build/reports/tests/testDebugUnitTest/
             app/build/reports/lint-results-debug.*
 
-      - name: Upload APK & AAB Release Artifacts
+      - name: Upload APK & AAB Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: riazi-yar-v2.1.0-beta.1-artifacts
+          name: hana-math-v3.0.0-artifacts
           path: |
             app/build/outputs/apk/debug/*.apk
             app/build/outputs/apk/release/*.apk
@@ -71,8 +77,8 @@ jobs:
             SHA256SUMS_ARTIFACTS.txt
 
   instrumented-emulator-tests:
-    name: Connected Android Emulator UI Tests (API 34)
-    runs-on: macos-latest
+    name: Connected Android Emulator UI & Persistence Tests (API 34)
+    runs-on: ubuntu-latest
     needs: build-test-and-lint
     steps:
       - name: Checkout Repository
@@ -84,16 +90,49 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
+      - name: Enable KVM group permissions on Linux Runner
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
       - name: Setup Gradle 8.10.2
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.10.2'
 
-      - name: Run Compose Instrumentation Tests on Android Emulator
+      - name: Run Compose Instrumentation & APK Install Verification on Android API 34 Emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
           arch: x86_64
-          profile: Nexus 6
+          target: google_apis
+          profile: pixel_6
           disable-animations: true
-          script: ./gradlew connectedDebugAndroidTest --no-daemon
+          script: |
+            mkdir -p emulator_evidence
+            adb shell getprop ro.build.version.release > emulator_evidence/device_info.txt
+            adb shell getprop ro.build.version.sdk >> emulator_evidence/device_info.txt
+            adb shell getprop ro.product.model >> emulator_evidence/device_info.txt
+            adb shell dumpsys texttospeech | head -n 40 > emulator_evidence/tts_dumpsys.txt || true
+            ./gradlew assembleDebug --no-daemon
+            adb install -r app/build/outputs/apk/debug/app-debug.apk
+            adb shell am start -W -n com.mathmvp.riazi_yar.debug/com.mathmvp.riazi_yar.MainActivity
+            sleep 5
+            adb exec-out screencap -p > emulator_evidence/01_home_welcome_hana.png
+            # Force-stop and relaunch to verify persistence
+            adb shell am force-stop com.mathmvp.riazi_yar.debug
+            adb shell am start -W -n com.mathmvp.riazi_yar.debug/com.mathmvp.riazi_yar.MainActivity
+            sleep 4
+            adb exec-out screencap -p > emulator_evidence/02_relaunch_persistence.png
+            ./gradlew connectedDebugAndroidTest --no-daemon
+            adb logcat -d -t 250 > emulator_evidence/logcat_tail.txt
+
+      - name: Upload Emulator Screenshots, Logcat & Test XML
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hana-math-v3.0.0-emulator-evidence
+          path: |
+            emulator_evidence/
+            app/build/outputs/androidTest-results/connected/
