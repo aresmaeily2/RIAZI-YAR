@@ -39,6 +39,42 @@ object InteractionValidator {
         else -> ValidationOutcome(false, "EQUILIBRIUM_ERROR")
     }
 
+    fun validateGeometryBuilder(selectedValue: Int, expectedTarget: Int, isSymmetry: Boolean = false): ValidationOutcome = when {
+        selectedValue < 0 -> ValidationOutcome(false, "INVALID_INPUT")
+        selectedValue == expectedTarget -> ValidationOutcome(true, null)
+        isSymmetry -> ValidationOutcome(false, "SYMMETRY_REVERSAL")
+        else -> ValidationOutcome(false, "PATTERN_MISMATCH")
+    }
+
+    fun validateAnalogClock(selectedHour: Int, targetHour: Int): ValidationOutcome = when {
+        selectedHour !in 1..12 -> ValidationOutcome(false, "INVALID_INPUT")
+        selectedHour == targetHour -> ValidationOutcome(true, null)
+        selectedHour == 12 && targetHour != 12 -> ValidationOutcome(false, "HAND_ROLE_SWAP")
+        else -> ValidationOutcome(false, "COUNT_MISMATCH")
+    }
+
+    fun validatePlaceValueBlocks(tensRods: Int, unitCubes: Int, targetValue: Int): ValidationOutcome {
+        if (tensRods < 0 || unitCubes < 0) return ValidationOutcome(false, "INVALID_INPUT")
+        val total = tensRods * 10 + unitCubes
+        return when {
+            total == targetValue -> ValidationOutcome(true, null)
+            tensRods + unitCubes == targetValue && tensRods > 0 -> ValidationOutcome(false, "BUNDLE_COUNTED_AS_ONE")
+            kotlin.math.abs(total - targetValue) == 1 -> ValidationOutcome(false, "COUNT_MISMATCH")
+            else -> ValidationOutcome(false, "UNBUNDLED_FIVE")
+        }
+    }
+
+    fun validateFractionModel(shadedParts: Int, totalParts: Int, expectedNumerator: Int, expectedDenominator: Int): ValidationOutcome {
+        if (totalParts <= 0 || shadedParts < 0 || shadedParts > totalParts) {
+            return ValidationOutcome(false, "INVALID_INPUT")
+        }
+        return if (shadedParts * expectedDenominator == expectedNumerator * totalParts) {
+            ValidationOutcome(true, null)
+        } else {
+            ValidationOutcome(false, "COUNT_MISMATCH")
+        }
+    }
+
     fun validatePatternChoice(selected: Int, expected: Int): ValidationOutcome =
         if (selected == expected) ValidationOutcome(true, null) else ValidationOutcome(false, "PATTERN_MISMATCH")
 
