@@ -30,7 +30,8 @@ class MainNavigationUiTest {
         composeTestRule.onNodeWithTag("btn_start_learning").performClick()
         composeTestRule.onNodeWithText("انتخاب فصل").assertIsDisplayed()
         composeTestRule.onNodeWithTag("chapter_card_3").performClick()
-        composeTestRule.onNodeWithTag("lesson_card_G1-L15").performScrollTo().performClick()
+        composeTestRule.onNodeWithTag("lessons_list").performScrollToNode(hasTestTag("lesson_card_G1-L15"))
+        composeTestRule.onNodeWithTag("lesson_card_G1-L15").performClick()
 
         composeTestRule.waitUntil(timeoutMillis = 8_000) {
             composeTestRule.onAllNodesWithTag("lesson_visual_model_subtraction_crossout").fetchSemanticsNodes().isNotEmpty()
@@ -40,10 +41,12 @@ class MainNavigationUiTest {
         composeTestRule.onNodeWithTag("audio_btn_stop").assertIsDisplayed().performClick()
 
         // 4. Enter Independent Practice and interact with tool + step hint
-        composeTestRule.onNodeWithTag("btn_enter_practice").performScrollTo().performClick()
+        composeTestRule.onNodeWithTag("lesson_intro_list").performScrollToNode(hasTestTag("btn_enter_practice"))
+        composeTestRule.onNodeWithTag("btn_enter_practice").performClick()
         composeTestRule.waitUntil(timeoutMillis = 8_000) {
             composeTestRule.onAllNodesWithTag("btn_step_hint").fetchSemanticsNodes().isNotEmpty()
         }
-        composeTestRule.onNodeWithTag("btn_step_hint").performScrollTo().performClick()
+        composeTestRule.onNodeWithTag("practice_list").performScrollToNode(hasTestTag("btn_step_hint"))
+        composeTestRule.onNodeWithTag("btn_step_hint").performClick()
     }
 }
