@@ -1,17 +1,56 @@
-# گزارش ممیزی فنی عمیق سورس Android Native V2 (`SOURCE_AUDIT.md`)
+# گزارش ممیزی نهایی — Hana Math / ریاضی‌یار هانا نسخه ۳.۰.۰
 
-## یافته‌های بحرانی شناسایی‌شده در کد اولیه برنامه‌نویس و نحوه رفع قطعی آن‌ها
+- تاریخ: 2026-12-18
+- مخزن: https://github.com/aresmaeily2/RIAZI-YAR
+- شاخه کاری: `feat/hana-math-v3.0.0` — مبنا: `master` (`a020776`)
+- PR رسمی: https://github.com/aresmaeily2/RIAZI-YAR/pull/2 (باز — Merge انجام نشده)
+- آخرین اجرای موفق CI: https://github.com/aresmaeily2/RIAZI-YAR/actions/runs/50277310446 (commit `fe9737f`، هر دو Job سبز)
+- Release: **ساخته نشده** (BLOCKED_OWNER_INPUT — بدون keystore امضاشده)
 
-| کد یافته | محل وقوع در کد اولیه ZIP | شرح دقیق نقص فنی / آموزشی | اصلاح انجام‌شده در شاخه `feat/android-native-v2` | وضعیت نهایی |
-|---|---|---|---|---|
-| **AUD-7.1** | `InteractionRouter.kt` (`BalanceScaleView`) | ترازو فقط یک خط مورب ساده روی Canvas و دو دکمه `+ وزنه` / `- وزنه` بود و هیچ کفه یا شیء بصری نداشت. | پیاده‌سازی ترازوی دوکفه‌ای کامل با تکیه‌گاه مثلثی، دو کفه آویزان، نمایش بلوک‌های وزنه در هر دو کفه، پشتیبانی از لمس و Drag، محاسبه تعادل و پیام راهنمای کودک‌محور. | **TESTED & VERIFIED** |
-| **AUD-7.2** | `InteractionRouter.kt` (`VisualMultipleChoiceView`, `PatternCompleterView`) | گزینه‌ها با فرمول ساختگی `listOf(expected, expected + 1, expected - 1)` در کد ساخته می‌شدند و از JSON خوانده نمی‌شدند. | حذف کامل تولید ساختگی گزینه‌ها؛ افزودن آرایه `options` واقعی به تمام سؤال‌های چندگزینه‌ای و الگو در JSON و اعتبارسنجی با `validateOptionSelection`. | **TESTED & VERIFIED** |
-| **AUD-7.3** | `AppNavigation.kt` (`LEARNING_ACTIVITY`) | صفحه فعالیت هدایت‌شده فقط یک عنوان متنی و یک دکمه ورود به تمرین مستقل بود. | افزودن ۳ فعالیت هدایت‌شده تعاملی (`guided_activities`) به هر ۳۹ درس و اجرای کامل آن‌ها با `InteractionRouter`، بازخورد فوری و ثبت `markGuidedActivityCompleted`. | **TESTED & VERIFIED** |
-| **AUD-7.4** | `AppNavigation.kt` (`REMEDIAL`) و `remedial/*.json` | صفحه جبرانی فقط متن صورت سؤال‌ها را به‌صورت بولت‌لیست نشان می‌داد و گزینه‌های JSON حاوی برچسب `(صحیح)` و `(نادرست)` بودند! | حذف کامل برچسب‌های لو دهنده از ۳۹ فایل جبرانی و تبدیل صفحه `REMEDIAL` به جلسه تعاملی کامل با `InteractionRouter`، راهنمای گام‌به‌گام و ثبت تلاش. | **TESTED & VERIFIED** |
-| **AUD-7.5** | `AppNavigation.kt` (`ASSESSMENT`) | پس از هر پاسخ (حتی غلط) بدون محاسبه امتیاز به سؤال بعد می‌رفت و در پایان مستقیماً درس را تکمیل‌شده علامت می‌زد. | پیاده‌سازی سنجش واقعی با بازخورد معوق (`DEFERRED_UNTIL_ASSESSMENT_SUBMIT`)، محاسبه درصد امتیاز، شرط قبولی حداقل ۸۰٪ (۴ از ۵)، نمایش کارنامه تحلیلی پس از آزمون و امکان تلاش مجدد در صورت عدم قبولی. | **TESTED & VERIFIED** |
-| **AUD-7.6** | `RiaziViewModel.kt` (`markLessonCompleted`) | مقادیر `currentQuestionIndex = 30, assessmentPassed = true, completed = true, starsEarned = 3` به‌صورت Hardcode ذخیره می‌شدند. | حذف کامل تابع Hardcode و جایگزینی با `AdaptiveLearningEngine.evaluateLessonCompletion` که تکمیل درس و تعداد ستاره‌ها (۰ تا ۳) را صرفاً از عملکرد واقعی تمرین‌ها، مشاهده مثال، فعالیت هدایت‌شده و نمره سنجش محاسبه می‌کند. | **TESTED & VERIFIED** |
-| **AUD-7.7** | `AppNavigation.kt` (`INDEPENDENT_PRACTICE`) و `ContentRepository.kt` | فرض ثابت ۳۰ سؤال (`از ۳۰` و `idx < 29`) در کد وجود داشت. | خواندن پویا از `lesson.independentPracticeQuestions.size`، مدیریت خطای کنترل‌شده برای لیست خالی/خراب و ذخیره/بازیابی اندیس سؤال جاری در Room DB و `rememberSaveable`. | **TESTED & VERIFIED** |
-| **AUD-7.8** | `ParentGate.kt` | سؤال ثابت `7 × 8 = 56` بدون محدودیت تلاش، بدون Timeout و بدون قفل مجدد در Background. | پیاده‌سازی چالش تصادفی چندعملیاتی `(A × B) + C`، قفل ۶۰ ثانیه‌ای پس از ۳ تلاش ناموفق، قفل خودکار پس از ۵ دقیقه عدم فعالیت و قفل خودکار در رویداد `ON_PAUSE`/`ON_STOP` به همراه سلب مسئولیت صریح امنیتی. | **TESTED & VERIFIED** |
-| **AUD-7.9** | `RiaziDatabase.kt` و `RiaziViewModel.kt` | نبود تراکنش اتمیک برای ثبت تلاش، نبود ستون‌های پیشرفت واقعی درس و عدم مدیریت وضعیت خطا/تلاش مجدد در بارگذاری درس. | افزودن `@Transaction recordAttemptTransaction`، مهاجرت واقعی `MIGRATION_1_2` و `MIGRATION_2_3`، کارت `ErrorRetryCard` و نگاشت دقیق `skillCode`. | **TESTED & VERIFIED** |
-| **AUD-7.10** | `RiaziViewModel.kt` (`dueReviews`) و `AdaptiveLearningEngine.kt` | در `dueReviews` به زمان فعلی ۳۰ روز اضافه شده بود (`+ 86_400_000L * 30`) و الگوریتم SM-2 فاقد شمارنده تکرار (`repetitionCount`) بود. | اصلاح 쿼ری `observeDueReviews(System.currentTimeMillis())` و پیاده‌سازی دقیق الگوریتم SuperMemo SM-2 (`n=1->1d, n=2->6d, n>2->round(I*EF)`). | **TESTED & VERIFIED** |
-| **AUD-10.1** | `AndroidManifest.xml` و `app/build.gradle.kts` | وجود مجوز غیرضروری `POST_NOTIFICATIONS` و وابستگی `work-runtime-ktx`. | حذف کامل مجوز و وابستگی اضافی؛ افزودن `backup_rules.xml` و `data_extraction_rules.xml`؛ تأیید صفر مجوز سیستمی با `aapt2 dump permissions`. | **TESTED & VERIFIED** |
+## وضعیت صادقانه
+
+این نسخه یک نسخه **کامل و آماده انتشار نیست**. بخش‌های مهندسی (CI، تست، پنل مالک، مستندسازی) تثبیت شده‌اند؛ بخش‌های محتوایی/هنری/صوتی و انتشار امضاشده باقی مانده‌اند. جدول دقیق در `docs/QUALITY_GATES.md`.
+
+### انجام‌شده و تأییدشده
+| مورد | شاهد |
+|---|---|
+| حل اختلاف شاخه با `master` بدون بازنویسی تاریخچه | merge-base `a020776`، ۰ کامیت عقب |
+| تست واحد اندروید ۷/۷ | اجرای 50277310446، Job اول |
+| تست امنیت پنل مالک ۷/۷ (شامل پایداری پس از Restart) | محلی + CI |
+| Lint با ۰ خطا (۱۸ هشدار) | `lint-results-debug.txt` در Artifact `hana-math-v3.0.0-qa-reports` |
+| ساخت Debug APK، Release APK (unsigned)، AAB | Artifact `hana-math-v3.0.0-artifacts` + `SHA256SUMS_ARTIFACTS.txt` |
+| تست UI روی شبیه‌ساز Android 14 (API 34): ۱/۱ قبول | `TEST-emulator-5554 - 14-_app-.xml` |
+| اسکرین‌شات واقعی صفحه خانه با هانا و متن فارسی RTL، بدون دیالوگ ANR | `emulator_evidence/01_home_welcome_hana.png` |
+| ۰ مورد FATAL EXCEPTION در logcat | `logcat_tail.txt` |
+| ممیزی مستقل محتوا: ۲۴۷ JSON، ۳۹ درس، 1677 سؤال، ۵۳۳ جواب بازمحاسبه، ۰ خطای محاسباتی | `tools/audit_content.py` |
+| پنل مالک با ذخیره‌سازی پایدار روی دیسک | `owner-panel/server/persistentStore.mjs` |
+| حذف ماسکوت قدیمی بی‌استفاده | `fe9737f` |
+| ۱۳ سند ممیزی + تابلو وظایف + SHA256SUMS | `docs/`، `governance/`، `SHA256SUMS.txt` |
+
+### تأییدشده اما ناقص
+| مورد | کمبود |
+|---|---|
+| محتوای پایه اول | ۱۷۹ پرامپت تکراری؛ ۱۱۴۴ سؤال بدون بازبینی انسانی؛ متن قالبی؛ ۱۶ نوع مدل دیداری بدون مدل اختصاصی |
+| هویت بصری | ۱۰ تصویر هانا موجود است، ولی با توصیف پرامپت ویدیوها یکی نیست؛ تصویر اختصاصی درس‌ها نیست |
+| صوت | منطق تست شده؛ پخش واقعی صدای فارسی روی دستگاه تأیید نشده |
+| شبیه‌ساز | فقط جریان اصلی تست شد؛ صفحه‌های کوچک/تبلت و صوت واقعی تست نشد |
+| امنیت | `/api/auth/history` بدون احراز هویت |
+
+### انجام‌نشده / مسدود
+| مورد | وضعیت |
+|---|---|
+| تصاویر اختصاصی ۳۹ درس | انجام نشده |
+| ویدیوها و انیمیشن در برنامه | انجام نشده (تولید ویدیو طبق درخواست مالک در این دوره انجام نشد؛ سهمیه مدل هم تمام شده) |
+| امضای Release و GitHub Release `v3.0.0` | **BLOCKED_OWNER_INPUT** (Secretهای keystore) |
+| Merge PR به `master`، تگ `v3.0.0` | انجام نشده — منتظر تأیید صریح مالک |
+| محتوای پایه‌های ۲ تا ۶ | فقط ساختار (صادقانه اعلام‌شده) |
+| تأیید معلم رسمی | **BLOCKED** |
+
+## لینک‌های دانلود
+- **لینک Release وجود ندارد** چون Release ساخته نشده است.
+- فایل‌های ساخته‌شده فعلاً فقط در Artifact اجرای CI هستند (نیازمند ورود به GitHub):
+  `https://github.com/aresmaeily2/RIAZI-YAR/actions/runs/50277310446/artifacts` (نام‌ها: `hana-math-v3.0.0-artifacts`، `hana-math-v3.0.0-qa-reports`، `hana-math-v3.0.0-emulator-evidence`).
+- SHA-256 فایل‌ها در `SHA256SUMS.txt` و `docs/BUILD_REPORT.md`.
+
+## فهرست مستندات
+`docs/FINAL_AUDIT_REPORT.md`، `docs/VISUAL_CONTENT_AUDIT.md`، `docs/IMAGE_REPLACEMENT_REPORT.md`، `docs/HANA_CHARACTER_BIBLE.md`، `docs/ANIMATION_VIDEO_AUDIT.md`، `docs/AUDIO_VALIDATION_REPORT.md`، `docs/CONTENT_VALIDATION_REPORT.md`، `docs/ANDROID_EMULATOR_TEST_REPORT.md`، `docs/BUILD_REPORT.md`، `docs/OWNER_PANEL_SECURITY_REPORT.md`، `docs/GITHUB_RELEASE_REPORT.md`، `docs/REMAINING_ISSUES.md`، `docs/QUALITY_GATES.md`، `governance/TASK_BOARD.md`، `SHA256SUMS.txt`.
