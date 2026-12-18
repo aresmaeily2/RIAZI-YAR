@@ -1,0 +1,1021 @@
+{
+ "version": "3.0.0",
+ "lessons": 39,
+ "shot_seconds": 8,
+ "items": [
+  {
+   "lesson_id": "G1-L01",
+   "title_fa": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)",
+   "folder": "media_production/Lesson 01",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L01_s01",
+    "G1-L01_s02",
+    "G1-L01_s03",
+    "G1-L01_s04",
+    "G1-L01_s05",
+    "G1-L01_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L01.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.5
+  },
+  {
+   "lesson_id": "G1-L02",
+   "title_fa": "مفاهیم فضایی (بالا و پایین، چپ و راست)",
+   "folder": "media_production/Lesson 02",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L02_s01",
+    "G1-L02_s02",
+    "G1-L02_s03",
+    "G1-L02_s04",
+    "G1-L02_s05",
+    "G1-L02_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L02.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 7.5
+  },
+  {
+   "lesson_id": "G1-L03",
+   "title_fa": "الگویابی تصویری و رنگی ساده",
+   "folder": "media_production/Lesson 03",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L03_s01",
+    "G1-L03_s02",
+    "G1-L03_s03",
+    "G1-L03_s04",
+    "G1-L03_s05",
+    "G1-L03_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L03.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 4.5
+  },
+  {
+   "lesson_id": "G1-L04",
+   "title_fa": "مقایسه تعداد (بیشتر، کمتر، مساوی)",
+   "folder": "media_production/Lesson 04",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L04_s01",
+    "G1-L04_s02",
+    "G1-L04_s03",
+    "G1-L04_s04",
+    "G1-L04_s05",
+    "G1-L04_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L04.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.5
+  },
+  {
+   "lesson_id": "G1-L05",
+   "title_fa": "آشنایی با مفهوم نظم و ترتیب در چیدمان",
+   "folder": "media_production/Lesson 05",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L05_s01",
+    "G1-L05_s02",
+    "G1-L05_s03",
+    "G1-L05_s04",
+    "G1-L05_s05",
+    "G1-L05_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L05.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.0
+  },
+  {
+   "lesson_id": "G1-L06",
+   "title_fa": "آشنایی با عدد ۱ و ۲ و شمارش آن‌ها",
+   "folder": "media_production/Lesson 06",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L06_s01",
+    "G1-L06_s02",
+    "G1-L06_s03",
+    "G1-L06_s04",
+    "G1-L06_s05",
+    "G1-L06_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L06.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.0
+  },
+  {
+   "lesson_id": "G1-L07",
+   "title_fa": "آشنایی با عدد ۳ و ۴ و نمایش تصویری",
+   "folder": "media_production/Lesson 07",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L07_s01",
+    "G1-L07_s02",
+    "G1-L07_s03",
+    "G1-L07_s04",
+    "G1-L07_s05",
+    "G1-L07_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L07.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 4.5
+  },
+  {
+   "lesson_id": "G1-L08",
+   "title_fa": "آشنایی با عدد ۵ و دسته‌های پنج‌تایی",
+   "folder": "media_production/Lesson 08",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L08_s01",
+    "G1-L08_s02",
+    "G1-L08_s03",
+    "G1-L08_s04",
+    "G1-L08_s05",
+    "G1-L08_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L08.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.0
+  },
+  {
+   "lesson_id": "G1-L09",
+   "title_fa": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر",
+   "folder": "media_production/Lesson 09",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L09_s01",
+    "G1-L09_s02",
+    "G1-L09_s03",
+    "G1-L09_s04",
+    "G1-L09_s05",
+    "G1-L09_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L09.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.5
+  },
+  {
+   "lesson_id": "G1-L10",
+   "title_fa": "آشنایی با مفهوم صفر (۰) و کاربرد آن",
+   "folder": "media_production/Lesson 10",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L10_s01",
+    "G1-L10_s02",
+    "G1-L10_s03",
+    "G1-L10_s04",
+    "G1-L10_s05",
+    "G1-L10_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L10.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.0
+  },
+  {
+   "lesson_id": "G1-L11",
+   "title_fa": "آشنایی با مفهوم جمع و نماد به اضافه (+)",
+   "folder": "media_production/Lesson 11",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L11_s01",
+    "G1-L11_s02",
+    "G1-L11_s03",
+    "G1-L11_s04",
+    "G1-L11_s05",
+    "G1-L11_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L11.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.0
+  },
+  {
+   "lesson_id": "G1-L12",
+   "title_fa": "ترکیب اعداد تا ۵ (دوست‌های عدد ۵)",
+   "folder": "media_production/Lesson 12",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L12_s01",
+    "G1-L12_s02",
+    "G1-L12_s03",
+    "G1-L12_s04",
+    "G1-L12_s05",
+    "G1-L12_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L12.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.5
+  },
+  {
+   "lesson_id": "G1-L13",
+   "title_fa": "جمع روی محور اعداد تا ۵",
+   "folder": "media_production/Lesson 13",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L13_s01",
+    "G1-L13_s02",
+    "G1-L13_s03",
+    "G1-L13_s04",
+    "G1-L13_s05",
+    "G1-L13_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L13.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.0
+  },
+  {
+   "lesson_id": "G1-L14",
+   "title_fa": "حل مسئله‌های ساده جمع با شکل",
+   "folder": "media_production/Lesson 14",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L14_s01",
+    "G1-L14_s02",
+    "G1-L14_s03",
+    "G1-L14_s04",
+    "G1-L14_s05",
+    "G1-L14_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L14.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.5
+  },
+  {
+   "lesson_id": "G1-L15",
+   "title_fa": "آشنایی با مفهوم تفریق و نماد منها (−)",
+   "folder": "media_production/Lesson 15",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L15_s01",
+    "G1-L15_s02",
+    "G1-L15_s03",
+    "G1-L15_s04",
+    "G1-L15_s05",
+    "G1-L15_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L15.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.5
+  },
+  {
+   "lesson_id": "G1-L16",
+   "title_fa": "تفریق روی محور اعداد تا ۵",
+   "folder": "media_production/Lesson 16",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L16_s01",
+    "G1-L16_s02",
+    "G1-L16_s03",
+    "G1-L16_s04",
+    "G1-L16_s05",
+    "G1-L16_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L16.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.0
+  },
+  {
+   "lesson_id": "G1-L17",
+   "title_fa": "ارتباط جمع و تفریق تا ۵",
+   "folder": "media_production/Lesson 17",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L17_s01",
+    "G1-L17_s02",
+    "G1-L17_s03",
+    "G1-L17_s04",
+    "G1-L17_s05",
+    "G1-L17_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L17.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.0
+  },
+  {
+   "lesson_id": "G1-L18",
+   "title_fa": "آشنایی با عدد ۶ و ۷ و شمارش آن‌ها",
+   "folder": "media_production/Lesson 18",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L18_s01",
+    "G1-L18_s02",
+    "G1-L18_s03",
+    "G1-L18_s04",
+    "G1-L18_s05",
+    "G1-L18_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L18.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.5
+  },
+  {
+   "lesson_id": "G1-L19",
+   "title_fa": "آشنایی با عدد ۸ و ۹ و چوب‌خط تا ۹",
+   "folder": "media_production/Lesson 19",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L19_s01",
+    "G1-L19_s02",
+    "G1-L19_s03",
+    "G1-L19_s04",
+    "G1-L19_s05",
+    "G1-L19_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L19.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.0
+  },
+  {
+   "lesson_id": "G1-L20",
+   "title_fa": "مقایسه و ترتیب اعداد ۰ تا ۹",
+   "folder": "media_production/Lesson 20",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L20_s01",
+    "G1-L20_s02",
+    "G1-L20_s03",
+    "G1-L20_s04",
+    "G1-L20_s05",
+    "G1-L20_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L20.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.0
+  },
+  {
+   "lesson_id": "G1-L21",
+   "title_fa": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط",
+   "folder": "media_production/Lesson 21",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L21_s01",
+    "G1-L21_s02",
+    "G1-L21_s03",
+    "G1-L21_s04",
+    "G1-L21_s05",
+    "G1-L21_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L21.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.5
+  },
+  {
+   "lesson_id": "G1-L22",
+   "title_fa": "جمع و تفریق روی محور اعداد تا ۹",
+   "folder": "media_production/Lesson 22",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L22_s01",
+    "G1-L22_s02",
+    "G1-L22_s03",
+    "G1-L22_s04",
+    "G1-L22_s05",
+    "G1-L22_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L22.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.5
+  },
+  {
+   "lesson_id": "G1-L23",
+   "title_fa": "آشنایی با اشکال هندسی پایه (دایره، مربع، مثلث، مستطیل)",
+   "folder": "media_production/Lesson 23",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L23_s01",
+    "G1-L23_s02",
+    "G1-L23_s03",
+    "G1-L23_s04",
+    "G1-L23_s05",
+    "G1-L23_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L23.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.5
+  },
+  {
+   "lesson_id": "G1-L24",
+   "title_fa": "شمارش اضلاع و گوشه‌های اشکال هندسی",
+   "folder": "media_production/Lesson 24",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L24_s01",
+    "G1-L24_s02",
+    "G1-L24_s03",
+    "G1-L24_s04",
+    "G1-L24_s05",
+    "G1-L24_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L24.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.0
+  },
+  {
+   "lesson_id": "G1-L25",
+   "title_fa": "تقارن و رنگ‌آمیزی متقارن ساده",
+   "folder": "media_production/Lesson 25",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L25_s01",
+    "G1-L25_s02",
+    "G1-L25_s03",
+    "G1-L25_s04",
+    "G1-L25_s05",
+    "G1-L25_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L25.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.0
+  },
+  {
+   "lesson_id": "G1-L26",
+   "title_fa": "ساخت الگوهای هندسی ترکیبی",
+   "folder": "media_production/Lesson 26",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L26_s01",
+    "G1-L26_s02",
+    "G1-L26_s03",
+    "G1-L26_s04",
+    "G1-L26_s05",
+    "G1-L26_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L26.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.5
+  },
+  {
+   "lesson_id": "G1-L27",
+   "title_fa": "آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی",
+   "folder": "media_production/Lesson 27",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L27_s01",
+    "G1-L27_s02",
+    "G1-L27_s03",
+    "G1-L27_s04",
+    "G1-L27_s05",
+    "G1-L27_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L27.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 4.5
+  },
+  {
+   "lesson_id": "G1-L28",
+   "title_fa": "دوست‌های عدد ۱۰ (ترکیب‌های ده‌تایی)",
+   "folder": "media_production/Lesson 28",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L28_s01",
+    "G1-L28_s02",
+    "G1-L28_s03",
+    "G1-L28_s04",
+    "G1-L28_s05",
+    "G1-L28_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L28.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 7.5
+  },
+  {
+   "lesson_id": "G1-L29",
+   "title_fa": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)",
+   "folder": "media_production/Lesson 29",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L29_s01",
+    "G1-L29_s02",
+    "G1-L29_s03",
+    "G1-L29_s04",
+    "G1-L29_s05",
+    "G1-L29_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L29.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 5.0
+  },
+  {
+   "lesson_id": "G1-L30",
+   "title_fa": "آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی",
+   "folder": "media_production/Lesson 30",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L30_s01",
+    "G1-L30_s02",
+    "G1-L30_s03",
+    "G1-L30_s04",
+    "G1-L30_s05",
+    "G1-L30_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L30.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.5
+  },
+  {
+   "lesson_id": "G1-L31",
+   "title_fa": "مقایسه و ترتیب اعداد تا ۲۰",
+   "folder": "media_production/Lesson 31",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L31_s01",
+    "G1-L31_s02",
+    "G1-L31_s03",
+    "G1-L31_s04",
+    "G1-L31_s05",
+    "G1-L31_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L31.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.0
+  },
+  {
+   "lesson_id": "G1-L32",
+   "title_fa": "جمع با روش کامل کردن بسته ده‌تایی",
+   "folder": "media_production/Lesson 32",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L32_s01",
+    "G1-L32_s02",
+    "G1-L32_s03",
+    "G1-L32_s04",
+    "G1-L32_s05",
+    "G1-L32_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L32.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 7.0
+  },
+  {
+   "lesson_id": "G1-L33",
+   "title_fa": "تفریق از اعداد تا ۲۰ روی محور و شکل",
+   "folder": "media_production/Lesson 33",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L33_s01",
+    "G1-L33_s02",
+    "G1-L33_s03",
+    "G1-L33_s04",
+    "G1-L33_s05",
+    "G1-L33_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L33.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.0
+  },
+  {
+   "lesson_id": "G1-L34",
+   "title_fa": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)",
+   "folder": "media_production/Lesson 34",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L34_s01",
+    "G1-L34_s02",
+    "G1-L34_s03",
+    "G1-L34_s04",
+    "G1-L34_s05",
+    "G1-L34_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L34.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 4.0
+  },
+  {
+   "lesson_id": "G1-L35",
+   "title_fa": "حل مسئله‌های دو مرحله‌ای ساده تا ۲۰",
+   "folder": "media_production/Lesson 35",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L35_s01",
+    "G1-L35_s02",
+    "G1-L35_s03",
+    "G1-L35_s04",
+    "G1-L35_s05",
+    "G1-L35_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L35.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 7.0
+  },
+  {
+   "lesson_id": "G1-L36",
+   "title_fa": "آشنایی با ساعت و خواندن ساعت‌های تمام",
+   "folder": "media_production/Lesson 36",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L36_s01",
+    "G1-L36_s02",
+    "G1-L36_s03",
+    "G1-L36_s04",
+    "G1-L36_s05",
+    "G1-L36_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L36.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.0
+  },
+  {
+   "lesson_id": "G1-L37",
+   "title_fa": "مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)",
+   "folder": "media_production/Lesson 37",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L37_s01",
+    "G1-L37_s02",
+    "G1-L37_s03",
+    "G1-L37_s04",
+    "G1-L37_s05",
+    "G1-L37_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L37.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.5
+  },
+  {
+   "lesson_id": "G1-L38",
+   "title_fa": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد",
+   "folder": "media_production/Lesson 38",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L38_s01",
+    "G1-L38_s02",
+    "G1-L38_s03",
+    "G1-L38_s04",
+    "G1-L38_s05",
+    "G1-L38_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L38.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 6.0
+  },
+  {
+   "lesson_id": "G1-L39",
+   "title_fa": "مرور جامع و جمع‌بندی مهارت‌های ریاضی اول دبستان",
+   "folder": "media_production/Lesson 39",
+   "duration_sec": 48,
+   "shots": 6,
+   "voice_clips": [
+    "G1-L39_s01",
+    "G1-L39_s02",
+    "G1-L39_s03",
+    "G1-L39_s04",
+    "G1-L39_s05",
+    "G1-L39_s06"
+   ],
+   "video_target": "app/src/main/assets/media/video/G1-L39.mp4",
+   "status": {
+    "script": "READY",
+    "narration": "READY",
+    "video_prompt": "READY",
+    "voice_prompt": "READY",
+    "video_file": "PENDING_GEMINI_GENERATION",
+    "voice_files": "PENDING_GENERATION",
+    "in_app_integration": "PENDING_FILES"
+   },
+   "max_shot_speech_sec": 7.5
+  }
+ ]
+}

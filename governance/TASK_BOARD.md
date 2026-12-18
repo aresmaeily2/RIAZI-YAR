@@ -12,3 +12,18 @@
 | **T-08** | Agent 10 (CI/CD & Release Engineer) | بیلد واقعی `app-debug.apk`، `app-release-unsigned.apk` و `app-release.aab` و آماده‌سازی Workflow | **TESTED** | فایل‌های `app/build/outputs/` با هش SHA-256 |
 | **T-09** | Agent 11 (Independent Reviewer) | بازبینی مستقل Diff، تطبیق شواهد با کد و تأیید عبور از گیت‌های فنی | **TESTED** | `SOURCE_AUDIT.md`, `docs/QUALITY_GATES.md` |
 | **T-10** | Human Teacher Reviewer | بازبینی میدانی و تأیید کتبی معلم رسمی پایه اول | **BLOCKED** | `PEDAGOGICAL_PENDING_TEACHER_REVIEW` |
+
+
+## Session 2026-12-18 (single-operator mode per owner directive b7f683ca — no sub-agents, no in-sandbox media generation)
+
+| ID | Task | Status | Evidence |
+|---|---|---|---|
+| S18-01 | Sync branch with master (was 2 behind) without force-push | DONE (local) | merge commit `622f7d7`; CI conflict resolved by adopting master's `android-actions/setup-android` |
+| S18-02 | Root-cause emulator job failure (run 48490583330) | DONE (local, needs CI re-run) | `btn_enter_practice` off-screen in LazyColumn; fixed with `performScrollToNode`, commit `8dad67e` |
+| S18-03 | Remove unused `ic_mascot_owl.xml` | DONE (local) | no references; commit `8dad67e` |
+| S18-04 | Media production packs, 39 lessons × 6 files | DONE (local) | `media_production/`, `MEDIA_MANIFEST.json`, verify_math 60/60 |
+| S18-05 | Hana Character Bible from owner references | DRAFT — BLOCKED_OWNER_INPUT (confirm R1 as sole face reference) | `docs/HANA_CHARACTER_BIBLE.md` |
+| S18-06 | Visual audit of 10 existing poses | DONE — all 10 REGENERATE | `docs/VISUAL_CONTENT_AUDIT.md`, prompts in `media_production/Hana Poses.md` |
+| S18-07 | Video/voice files | PENDING_GEMINI_GENERATION (owner-side) | packs ready |
+| S18-08 | Push branch to GitHub | BLOCKED_OWNER_INPUT (explicit push approval) | — |
+| S18-09 | Formal teacher review | BLOCKED (unchanged) | — |

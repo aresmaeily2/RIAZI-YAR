@@ -47,3 +47,4 @@ app/build/
 local.properties
 *.keystore
 *.jks
+__pycache__/
