@@ -27,3 +27,4 @@
 | S18-07 | Video/voice files | PENDING_GEMINI_GENERATION (owner-side) | packs ready |
 | S18-08 | Push branch to GitHub | BLOCKED_OWNER_INPUT (explicit push approval) | — |
 | S18-09 | Formal teacher review | BLOCKED (unchanged) | — |
+| S18-10 | Owner panel durable storage (replace in-memory Maps) | DONE (local) — 11/11 node tests | commit `81c5107`, `docs/OWNER_PANEL_SECURITY_REPORT.md` |
