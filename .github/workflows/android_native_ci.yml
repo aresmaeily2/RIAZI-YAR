@@ -43,10 +43,13 @@ jobs:
         run: ./gradlew lintDebug --no-daemon
 
       - name: Decode Release Keystore (only when KEYSTORE_BASE64 secret is configured)
-        if: ${{ secrets.KEYSTORE_BASE64 != '' }}
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
         run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "KEYSTORE_BASE64 secret is not configured; skipping keystore decode (release will be UNSIGNED)."
+            exit 0
+          fi
           printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
           chmod 600 "$RUNNER_TEMP/release.keystore"
           echo "Release keystore decoded."
