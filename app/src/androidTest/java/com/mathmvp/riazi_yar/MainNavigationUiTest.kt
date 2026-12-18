@@ -40,10 +40,16 @@ class MainNavigationUiTest {
         composeTestRule.onNodeWithTag("audio_btn_stop").assertIsDisplayed().performClick()
 
         // 4. Enter Independent Practice and interact with tool + step hint
-        composeTestRule.onNodeWithTag("btn_enter_practice").performScrollTo().performClick()
+        // Lesson intro and practice screens use LazyColumn: scroll the list until the target item is composed.
+        composeTestRule.onNodeWithTag("lesson_intro_list").performScrollToNode(hasTestTag("btn_enter_practice"))
+        composeTestRule.onNodeWithTag("btn_enter_practice").assertIsDisplayed().performClick()
         composeTestRule.waitUntil(timeoutMillis = 8_000) {
-            composeTestRule.onAllNodesWithTag("btn_step_hint").fetchSemanticsNodes().isNotEmpty()
+            composeTestRule.onAllNodesWithTag("independent_practice_list").fetchSemanticsNodes().isNotEmpty()
         }
-        composeTestRule.onNodeWithTag("btn_step_hint").performScrollTo().performClick()
+        composeTestRule.onNodeWithTag("independent_practice_list").performScrollToNode(hasTestTag("btn_step_hint"))
+        composeTestRule.onNodeWithTag("btn_step_hint").assertIsDisplayed().performClick()
+        composeTestRule.waitUntil(timeoutMillis = 5_000) {
+            composeTestRule.onAllNodesWithText("راهنمای سطح ۱", substring = true).fetchSemanticsNodes().isNotEmpty()
+        }
     }
 }

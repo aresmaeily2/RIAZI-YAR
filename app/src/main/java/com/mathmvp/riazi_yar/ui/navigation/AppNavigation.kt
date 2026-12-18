@@ -496,7 +496,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                     val l = st.data
                     val totalQ = l.independentPracticeQuestions.size
                     val prog = progressList.find { it.lessonId == lid }
-                    LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    LazyColumn(modifier = Modifier.testTag("lesson_intro_list"), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         item {
                             HanaMascotCard(
                                 pose = HanaPose.EXPLAINING,
@@ -809,7 +809,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                         else -> HanaPose.SOLVING
                     }
 
-                    LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    LazyColumn(modifier = Modifier.testTag("independent_practice_list"), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                         item {
                             LinearProgressIndicator(
                                 progress = { (safeIdx + 1).toFloat() / totalQuestions.toFloat() },
