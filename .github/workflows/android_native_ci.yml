@@ -32,7 +32,15 @@ jobs:
         with:
           gradle-version: '8.10.2'
 
-      - name: Run Owner Panel 8-Digit Security & HTTP API Tests
+      - name: Set up Node.js 22 (owner panel uses built-in node:sqlite)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify media-pack math
+        run: python3 tools/media_pack/verify_math.py
+
+      - name: Run Owner Panel 8-Digit Security, Persistence & HTTP API Tests
         working-directory: owner-panel
         run: npm test
 

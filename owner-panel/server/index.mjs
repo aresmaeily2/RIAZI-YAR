@@ -7,7 +7,13 @@ import { OwnerAuthGateEngine } from "./authGateEngine.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const manifestPath = path.join(__dirname, "..", "release-manifest.json");
-const gate = new OwnerAuthGateEngine();
+// Durable state: survives server restart. Override location with OWNER_PANEL_DB.
+const dbFile = process.env.OWNER_PANEL_DB || path.join(__dirname, "..", "data", "owner-gate.sqlite");
+let gate;
+function defaultGate() {
+  if (!gate) gate = new OwnerAuthGateEngine({ dbFile });
+  return gate;
+}
 
 function sendJson(res, status, payload) {
   res.writeHead(status, {
@@ -35,7 +41,7 @@ function readJsonBody(req) {
   });
 }
 
-export function createOwnerPanelServer(customGate = gate) {
+export function createOwnerPanelServer(customGate = defaultGate()) {
   return http.createServer(async (req, res) => {
     const url = new URL(req.url || "/", "http://localhost");
 

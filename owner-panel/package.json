@@ -5,6 +5,9 @@
   "type": "module",
   "scripts": {
     "start": "node server/index.mjs",
-    "test": "node --test tests/ownerPanelSecurity.test.mjs"
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.5"
   }
 }
