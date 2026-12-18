@@ -4,10 +4,13 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { OwnerAuthGateEngine } from "./authGateEngine.mjs";
+import { FileStore } from "./persistentStore.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const manifestPath = path.join(__dirname, "..", "release-manifest.json");
-const gate = new OwnerAuthGateEngine();
+// Durable state so challenges, sessions, lockouts and audit history survive a server restart.
+const defaultStorePath = process.env.OWNER_PANEL_STORE || path.join(__dirname, "..", "data", "owner-panel-state.json");
+const gate = new OwnerAuthGateEngine({ store: new FileStore(defaultStorePath) });
 
 function sendJson(res, status, payload) {
   res.writeHead(status, {

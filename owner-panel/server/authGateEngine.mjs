@@ -26,15 +26,85 @@ function timingSafeHexEqual(aHex, bHex) {
   return crypto.timingSafeEqual(a, b);
 }
 
+export const MAX_SESSIONS = 500;
+export const MAX_AUDIT_ENTRIES = 2000;
+export const RETENTION_AFTER_EXPIRY_MS = 24 * 60 * 60 * 1000; // keep expired records 24h for audit, then prune
+
 export class OwnerAuthGateEngine {
-  constructor({ nowFn = () => Date.now() } = {}) {
+  constructor({ nowFn = () => Date.now(), store = null } = {}) {
     this.nowFn = nowFn;
+    this.store = store;
     this.csrfSecret = crypto.randomBytes(32);
     this.sessions = new Map(); // sessionId -> csrfTokenHex
     this.challenges = new Map(); // challengeId -> { saltHex, codeHashHex, expiresAt, consumed, failedAttempts, targetBranch, operation, requestedBy }
     this.grants = new Map(); // grantId -> { challengeId, targetBranch, operation, approver, expiresAt, used }
     this.rateState = new Map(); // actorKey -> { requestTimestamps: number[], lockedUntil: number, consecutiveLockStrikes: number }
     this.auditHistory = [];
+    if (this.store) this._hydrate();
+  }
+
+  _hydrate() {
+    const snap = this.store.load();
+    if (!snap) return;
+    if (snap.sessions && typeof snap.sessions === "object") {
+      for (const [k, v] of Object.entries(snap.sessions)) {
+        if (typeof v === "string") this.sessions.set(k, v);
+      }
+    }
+    if (snap.challenges && typeof snap.challenges === "object") {
+      for (const [k, v] of Object.entries(snap.challenges)) {
+        if (v && typeof v === "object") this.challenges.set(k, v);
+      }
+    }
+    if (snap.grants && typeof snap.grants === "object") {
+      for (const [k, v] of Object.entries(snap.grants)) {
+        if (v && typeof v === "object") this.grants.set(k, v);
+      }
+    }
+    if (snap.rateState && typeof snap.rateState === "object") {
+      for (const [k, v] of Object.entries(snap.rateState)) {
+        if (v && typeof v === "object" && Array.isArray(v.requestTimestamps)) this.rateState.set(k, v);
+      }
+    }
+    if (Array.isArray(snap.auditHistory)) {
+      this.auditHistory = snap.auditHistory.slice(0, MAX_AUDIT_ENTRIES);
+    }
+    this._prune(this.nowFn());
+  }
+
+  _prune(now) {
+    for (const [id, ch] of this.challenges) {
+      if (now > ch.expiresAt + RETENTION_AFTER_EXPIRY_MS) this.challenges.delete(id);
+    }
+    for (const [id, g] of this.grants) {
+      if (now > g.expiresAt + RETENTION_AFTER_EXPIRY_MS) this.grants.delete(id);
+    }
+    for (const [actor, st] of this.rateState) {
+      st.requestTimestamps = (st.requestTimestamps || []).filter((ts) => now - ts < RATE_WINDOW_MS);
+      if (st.requestTimestamps.length === 0 && st.lockedUntil <= now) this.rateState.delete(actor);
+    }
+    while (this.sessions.size > MAX_SESSIONS) {
+      const oldest = this.sessions.keys().next().value;
+      this.sessions.delete(oldest);
+    }
+    if (this.auditHistory.length > MAX_AUDIT_ENTRIES) {
+      this.auditHistory = this.auditHistory.slice(0, MAX_AUDIT_ENTRIES);
+    }
+  }
+
+  _persist() {
+    if (!this.store) return;
+    const now = this.nowFn();
+    this._prune(now);
+    this.store.save({
+      schemaVersion: 1,
+      savedAtMs: now,
+      sessions: Object.fromEntries(this.sessions),
+      challenges: Object.fromEntries(this.challenges),
+      grants: Object.fromEntries(this.grants),
+      rateState: Object.fromEntries(this.rateState),
+      auditHistory: this.auditHistory,
+    });
   }
 
   _recordEvent({ action, status, result, approver = "owner", targetBranch = "feat/hana-math-v3.0.0", operation = "git_push", detail = "" }) {
@@ -50,6 +120,7 @@ export class OwnerAuthGateEngine {
       detail: redactSecrets(detail),
     };
     this.auditHistory.unshift(entry);
+    this._persist();
     return entry;
   }
 
@@ -59,6 +130,7 @@ export class OwnerAuthGateEngine {
       .update(`${sessionId}:${crypto.randomBytes(16).toString("hex")}`)
       .digest("hex");
     this.sessions.set(sessionId, csrfToken);
+    this._persist();
     return { sessionId, csrfToken };
   }
 

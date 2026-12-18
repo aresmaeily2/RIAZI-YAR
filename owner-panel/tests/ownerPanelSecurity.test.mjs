@@ -1,6 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import { OwnerAuthGateEngine, CODE_TTL_MS } from "../server/authGateEngine.mjs";
+import { FileStore } from "../server/persistentStore.mjs";
 import { createOwnerPanelServer } from "../server/index.mjs";
 
 test("1. Generates strictly 8-digit code and stores ONLY salted hash (never plaintext)", () => {
@@ -174,4 +178,88 @@ test("5. Live HTTP API end-to-end test over real TCP socket", async () => {
   } finally {
     srv.close();
   }
+});
+
+test("6. Challenges, grants, lockouts and audit history survive a server restart via durable FileStore", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "hana-owner-panel-"));
+  const storePath = path.join(dir, "state.json");
+
+  const e1 = new OwnerAuthGateEngine({ store: new FileStore(storePath) });
+  const { sessionId, csrfToken } = e1.issueSession();
+  const req = e1.requestAuthorizationCode({ sessionId, csrfToken, actorKey: "restart_check" });
+
+  // Plaintext 8-digit code must never be written to the durable store
+  const onDisk = fs.readFileSync(storePath, "utf8");
+  assert.equal(onDisk.includes(req.ownerDeliveryCode8Digit), false);
+  assert.equal(onDisk.includes("ownerDeliveryCode8Digit"), false);
+
+  // Simulated restart: brand-new engine instance reads the same state file
+  const e2 = new OwnerAuthGateEngine({ store: new FileStore(storePath) });
+  assert.ok(e2.getSanitizedHistory().length >= 1);
+  assert.ok(e2.verifyCsrf(sessionId, csrfToken));
+  const ok = e2.verifyAuthorizationCode({
+    sessionId,
+    csrfToken,
+    actorKey: "restart_check",
+    challengeId: req.challengeId,
+    submittedCode: req.ownerDeliveryCode8Digit,
+  });
+  assert.equal(ok.ok, true);
+
+  // Grant issued before restart is honored once after restart, then replay is blocked
+  const e3 = new OwnerAuthGateEngine({ store: new FileStore(storePath) });
+  const push = e3.authorizeGitHubPush({
+    sessionId,
+    csrfToken,
+    grantId: ok.grantId,
+    targetBranch: "feat/hana-math-v3.0.0",
+    executeCallback: () => ({ pushed: true }),
+  });
+  assert.equal(push.ok, true);
+  const replay = e3.authorizeGitHubPush({ sessionId, csrfToken, grantId: ok.grantId, targetBranch: "feat/hana-math-v3.0.0" });
+  assert.equal(replay.ok, false);
+
+  // Lockout survives restart: brute-force on one engine, correct code blocked on a new engine
+  const b1 = new OwnerAuthGateEngine({ store: new FileStore(storePath) });
+  const bReq = b1.requestAuthorizationCode({ sessionId, csrfToken, actorKey: "restart_brute" });
+  const wrong = bReq.ownerDeliveryCode8Digit === "99999999" ? "88888888" : "99999999";
+  for (let i = 0; i < 3; i += 1) {
+    b1.verifyAuthorizationCode({ sessionId, csrfToken, actorKey: "restart_brute", challengeId: bReq.challengeId, submittedCode: wrong });
+  }
+  const b2 = new OwnerAuthGateEngine({ store: new FileStore(storePath) });
+  const lockedAfterRestart = b2.verifyAuthorizationCode({
+    sessionId,
+    csrfToken,
+    actorKey: "restart_brute",
+    challengeId: bReq.challengeId,
+    submittedCode: bReq.ownerDeliveryCode8Digit,
+  });
+  assert.equal(lockedAfterRestart.ok, false);
+  assert.equal(lockedAfterRestart.errorCode, "LOCKED_OUT");
+
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test("7. Prunes expired challenges and grants after retention window when reloaded", () => {
+  let now = 1_700_000_000_000;
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "hana-owner-panel-prune-"));
+  const storePath = path.join(dir, "state.json");
+  const e1 = new OwnerAuthGateEngine({ nowFn: () => now, store: new FileStore(storePath) });
+  const { sessionId, csrfToken } = e1.issueSession();
+  const req = e1.requestAuthorizationCode({ sessionId, csrfToken, actorKey: "prune_actor" });
+
+  now += CODE_TTL_MS + 25 * 60 * 60 * 1000; // 15m TTL + 25h retention
+  const e2 = new OwnerAuthGateEngine({ nowFn: () => now, store: new FileStore(storePath) });
+  assert.equal(e2.challenges.has(req.challengeId), false);
+  const afterPrune = e2.verifyAuthorizationCode({
+    sessionId,
+    csrfToken,
+    actorKey: "prune_actor",
+    challengeId: req.challengeId,
+    submittedCode: req.ownerDeliveryCode8Digit,
+  });
+  assert.equal(afterPrune.ok, false);
+  assert.equal(afterPrune.errorCode, "CHALLENGE_NOT_FOUND");
+
+  fs.rmSync(dir, { recursive: true, force: true });
 });
