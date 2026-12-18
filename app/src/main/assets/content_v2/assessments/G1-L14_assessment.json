@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "روی فرش اتاق کنار دستِ ترانه، ۰ مدادشمعی در ظرف اول و ۴ مدادشمعی در ظرف دوم است؛ حاصل ⁦۰ + ۴ = ؟⁩ چند مدادشمعی می‌شود؟",
+      "prompt_fa": "تمرین بعدی آماده است؛ روی فرش اتاق کنار دستِ ترانه، ۰ مدادشمعی در ظرف اول و ۴ مدادشمعی در ظرف دوم است؛ حاصل ⁦۰ + ۴ = ؟⁩ چند مدادشمعی می‌شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با {{STUDENT_NAME}} (در ویترین اسباب‌بازی)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
+      "prompt_fa": "با تمرکز پیش برو؛ در بازی محور با {{STUDENT_NAME}} (در ویترین اسباب‌بازی)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "مینا کنار تخته کلاس ابتدا ۵ سنجاقک داشت و ۰ سنجاقک دیگر به آن از مادرش گرفت؛ مجموع (⁦۵ + ۰ = ؟⁩) را در سبد شمارش بساز.",
+      "prompt_fa": "نرگس کنار تخته کلاس ابتدا ۵ سنجاقک داشت و ۰ سنجاقک دیگر به آن از مادرش گرفت؛ مجموع (⁦۵ + ۰ = ؟⁩) را در سبد شمارش بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -130,7 +130,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کیف مدرسه کنار دستِ امیر، ۰ صدف دریایی در ظرف اول و ۵ صدف دریایی در ظرف دوم است؛ حاصل ⁦۰ + ۵ = ؟⁩ چند صدف می‌شود؟",
+      "prompt_fa": "خوب گوش کن؛ در کیف مدرسه کنار دستِ امیر، ۰ صدف دریایی در ظرف اول و ۵ صدف دریایی در ظرف دوم است؛ حاصل ⁦۰ + ۵ = ؟⁩ چند صدف می‌شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -183,7 +183,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با سارا (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با رها (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,

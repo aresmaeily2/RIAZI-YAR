@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با پارسا (روی میز کلاس)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با یوسف (روی میز کلاس)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "نیلوفر در سبد پیک‌نیک ابتدا ۲ بادکنک رنگی داشت و ۳ بادکنک دیگر به آن از مادرش گرفت؛ مجموع (⁦۲ + ۳ = ؟⁩) را در سبد شمارش بساز.",
+      "prompt_fa": "هانا در سبد پیک‌نیک ابتدا ۲ بادکنک رنگی داشت و ۳ بادکنک دیگر به آن از مادرش گرفت؛ مجموع (⁦۲ + ۳ = ؟⁩) را در سبد شمارش بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -77,7 +77,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در قفسه کتابخانه کنار دستِ امید، ۳ گردو در ظرف اول و ۲ گردو در ظرف دوم است؛ حاصل ⁦۳ + ۲ = ؟⁩ چند گردو می‌شود؟",
+      "prompt_fa": "دوباره نگاه کن و جواب بده؛ در قفسه کتابخانه کنار دستِ امید، ۳ گردو در ظرف اول و ۲ گردو در ظرف دوم است؛ حاصل ⁦۳ + ۲ = ؟⁩ چند گردو می‌شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -131,7 +131,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با بهار (در باغچه مدرسه)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با سارا (در باغچه مدرسه)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -164,7 +164,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "پویا در جعبه کاردستی ابتدا ۰ پرتقال داشت و ۲ پرتقال دیگر به آن هدیه گرفت؛ مجموع (⁦۰ + ۲ = ؟⁩) را در سبد شمارش بساز.",
+      "prompt_fa": "مینا در جعبه کاردستی ابتدا ۰ پرتقال داشت و ۲ پرتقال دیگر به آن هدیه گرفت؛ مجموع (⁦۰ + ۲ = ؟⁩) را در سبد شمارش بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,

@@ -12,7 +12,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "کیان در ویترین اسباب‌بازی به ۳ کتاب داستان، ۳ تای دیگر اضافه کرد (⁦۳ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "باران در ویترین اسباب‌بازی به ۳ کتاب داستان، ۳ تای دیگر اضافه کرد (⁦۳ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -108,7 +108,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "نیلوفر روی نیمکت حیاط از ۷ برگ سبز، تعداد ۴ تا برداشت (⁦۷ − ۴ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "پرنیا روی نیمکت حیاط از ۷ برگ سبز، تعداد ۴ تا برداشت (⁦۷ − ۴ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -204,7 +204,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "پویا روی میز کلاس به ۴ ماشین اسباب‌بازی، ۱ تای دیگر اضافه کرد (⁦۴ + ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "ترمه روی میز کلاس به ۴ ماشین اسباب‌بازی، ۱ تای دیگر اضافه کرد (⁦۴ + ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -300,7 +300,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "مینا در باغچه مدرسه از ۹ گیلاس، تعداد ۱ تا برداشت (⁦۹ − ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "چکامه در باغچه مدرسه از ۹ گیلاس، تعداد ۱ تا برداشت (⁦۹ − ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -396,7 +396,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "آرش در ویترین اسباب‌بازی به ۵ دفترچه، ۳ تای دیگر اضافه کرد (⁦۵ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "آرام بخوان و پاسخ بده؛ آرش در ویترین اسباب‌بازی به ۵ دفترچه، ۳ تای دیگر اضافه کرد (⁦۵ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -492,7 +492,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "رها روی نیمکت حیاط از ۷ فرفره رنگی، تعداد ۳ تا برداشت (⁦۷ − ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "دریا روی نیمکت حیاط از ۷ فرفره رنگی، تعداد ۳ تا برداشت (⁦۷ − ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -588,7 +588,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امید روی میز کلاس به ۶ سیب سرخ، ۱ تای دیگر اضافه کرد (⁦۶ + ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "اینجا یک تمرین تازه است؛ امید روی میز کلاس به ۶ سیب سرخ، ۱ تای دیگر اضافه کرد (⁦۶ + ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -684,7 +684,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "ترانه در باغچه مدرسه از ۹ پروانه آبی، تعداد ۵ تا برداشت (⁦۹ − ۵ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "رعنا در باغچه مدرسه از ۹ پروانه آبی، تعداد ۵ تا برداشت (⁦۹ − ۵ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -780,7 +780,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امیر در ویترین اسباب‌بازی به ۲ کتاب داستان، ۳ تای دیگر اضافه کرد (⁦۲ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "ژاله در ویترین اسباب‌بازی به ۲ کتاب داستان، ۳ تای دیگر اضافه کرد (⁦۲ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -876,7 +876,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "نرگس روی نیمکت حیاط از ۷ برگ سبز، تعداد ۲ تا برداشت (⁦۷ − ۲ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "سپیده روی نیمکت حیاط از ۷ برگ سبز، تعداد ۲ تا برداشت (⁦۷ − ۲ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,

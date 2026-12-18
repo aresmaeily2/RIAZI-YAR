@@ -45,7 +45,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با {{STUDENT_NAME}} (در ویترین اسباب‌بازی)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
+      "prompt_fa": "این تمرین را با دقت حل کن؛ در بازی محور با {{STUDENT_NAME}} (در ویترین اسباب‌بازی)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -141,7 +141,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با سارا (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با هومن (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,

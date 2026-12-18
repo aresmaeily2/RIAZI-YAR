@@ -58,7 +58,7 @@
       "example_id": "G1-L13-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "در بازی محور با {{STUDENT_NAME}} (روی میز کلاس)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "کمی فکر کن و انتخاب کن؛ در بازی محور با {{STUDENT_NAME}} (روی میز کلاس)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
       "step_by_step_solution_fa": [
         "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «جمع روی محور اعداد تا ۵» مشخص می‌کنیم (⁦۱ + ۱ = ۲⁩).",
         "گام ۲ (راهبرد حل با ابزار): ابتدا روی ۱ بایست و ۱ پرش به راست انجام بده. مکان پایانی روی عدد ۲ است.",
@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با سارا (در باغچه مدرسه)، از عدد ۱ شروع کن و ۳ واحد به راست بپر تا حاصل ⁦۱ + ۳ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با دانیال (در باغچه مدرسه)، از عدد ۱ شروع کن و ۳ واحد به راست بپر تا حاصل ⁦۱ + ۳ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -199,7 +199,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با کیان (در ویترین اسباب‌بازی)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با رادین (در ویترین اسباب‌بازی)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -295,7 +295,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با نیلوفر (روی نیمکت حیاط)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با سامان (روی نیمکت حیاط)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -391,7 +391,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با پویا (روی میز کلاس)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با شایان (روی میز کلاس)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -487,7 +487,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با مینا (در باغچه مدرسه)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با صدرا (در باغچه مدرسه)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -583,7 +583,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با آرش (در ویترین اسباب‌بازی)، از عدد ۱ شروع کن و ۳ واحد به راست بپر تا حاصل ⁦۱ + ۳ = ؟⁩ مشخص شود.",
+      "prompt_fa": "پاسخ درست را پیدا کن؛ در بازی محور با آرش (در ویترین اسباب‌بازی)، از عدد ۱ شروع کن و ۳ واحد به راست بپر تا حاصل ⁦۱ + ۳ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -679,7 +679,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با رها (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با طاها (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -775,7 +775,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با امید (روی میز کلاس)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "به جزئیات خوب دقت کن؛ در بازی محور با امید (روی میز کلاس)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -871,7 +871,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با ترانه (در باغچه مدرسه)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با عرفان (در باغچه مدرسه)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -967,7 +967,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با امیر (در ویترین اسباب‌بازی)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با فرهاد (در ویترین اسباب‌بازی)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1063,7 +1063,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با نرگس (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۳ واحد به راست بپر تا حاصل ⁦۱ + ۳ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با کیان (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۳ واحد به راست بپر تا حاصل ⁦۱ + ۳ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,

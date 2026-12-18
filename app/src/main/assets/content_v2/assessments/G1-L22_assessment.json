@@ -45,7 +45,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "{{STUDENT_NAME}} در ویترین اسباب‌بازی به ۴ دفترچه، ۳ تای دیگر اضافه کرد (⁦۴ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "هانا کنارت نشسته است؛ {{STUDENT_NAME}} در ویترین اسباب‌بازی به ۴ دفترچه، ۳ تای دیگر اضافه کرد (⁦۴ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -141,7 +141,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "سارا روی نیمکت حیاط از ۷ فرفره رنگی، تعداد ۱ تا برداشت (⁦۷ − ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "prompt_fa": "عطیه روی نیمکت حیاط از ۷ فرفره رنگی، تعداد ۱ تا برداشت (⁦۷ − ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,

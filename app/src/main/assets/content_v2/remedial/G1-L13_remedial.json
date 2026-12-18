@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با پارسا (روی میز کلاس)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با ماهور (روی میز کلاس)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -110,7 +110,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با بهار (در باغچه مدرسه)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "در بازی محور با نوید (در باغچه مدرسه)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
