@@ -49,7 +49,7 @@ class ContentSyncRulesTest {
         val assets = assetsDir().absoluteFile
         val m = json.decodeFromString<RepoManifest>(File(assets, "content_manifest.json").readText())
         assertTrue(ManifestRules.validate(m).isEmpty())
-        val repoRoot = assets.parentFile.parentFile.parentFile.parentFile
+        val repoRoot = File(assets, "../../../..").canonicalFile
         val md = MessageDigest.getInstance("SHA-256")
         m.files.forEach { f ->
             val file = File(repoRoot, f.path)

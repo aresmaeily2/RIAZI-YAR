@@ -327,7 +327,7 @@ class ContentSync private constructor(private val context: Context) {
     private fun setVideo(id: String, st: String) = _status.update { it.copy(videos = it.videos + (id to st)) }
 
     private fun copyAssetVerified(asset: String, out: File, expected: String?): Boolean = runCatching {
-        val tmp = File(out.parentFile.apply { mkdirs() }, out.name + ".part")
+        val tmp = File((out.parentFile ?: root).apply { mkdirs() }, out.name + ".part")
         context.assets.open(asset).use { i -> tmp.outputStream().use { i.copyTo(it) } }
         if (expected != null && sha256(tmp) != expected) { tmp.delete(); fail("bundled $asset hash mismatch"); false } else tmp.renameTo(out)
     }.getOrElse { fail("asset $asset: ${it.message}"); false }
