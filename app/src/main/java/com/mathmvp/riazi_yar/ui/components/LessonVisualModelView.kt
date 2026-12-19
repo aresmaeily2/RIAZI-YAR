@@ -1,5 +1,7 @@
 package com.mathmvp.riazi_yar.ui.components
 
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -19,8 +21,11 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import com.mathmvp.riazi_yar.R
 import com.mathmvp.riazi_yar.core.PersianMathFormatter
@@ -48,6 +53,7 @@ fun LessonVisualModelView(
                 "subtraction_20" -> 13
                 "place_value_blocks", "place_value_table" -> if (lessonNumber >= 30) 17 else 13
                 "empty_vs_nonempty" -> 0
+                "number_line_add", "number_line_sub", "number_line_9", "skip_counting_jumps" -> 0
                 else -> 4
             }
         )
@@ -271,6 +277,77 @@ fun LessonVisualModelView(
                     Text(PersianMathFormatter.formatForUi("مجموع سکه‌ها: ${active.joinToString(" + ")} = $sum واحد"))
                     OutlinedButton(onClick = { stepVal++ }, modifier = Modifier.testTag("visual_model_interact_btn")) {
                         Text("🪙 ترکیب سکه بعدی")
+                    }
+                }
+
+                "number_line_add", "number_line_sub", "number_line_9", "skip_counting_jumps" -> {
+                    var backward by rememberSaveable(visualModelType) { mutableStateOf(visualModelType == "number_line_sub") }
+                    val maxN = when (visualModelType) { "number_line_add" -> 5; "skip_counting_jumps" -> 20; else -> 9 }
+                    val step = if (visualModelType == "skip_counting_jumps") 2 else 1
+                    val start = when (visualModelType) {
+                        "number_line_add" -> 2
+                        "number_line_sub" -> 7
+                        "skip_counting_jumps" -> 0
+                        else -> if (backward) 9 else 4
+                    }
+                    val maxHops = if (backward) start / step else (maxN - start) / step
+                    val hops = stepVal.coerceIn(0, maxHops)
+                    val dir = if (backward) -1 else 1
+                    val pos = start + dir * step * hops
+                    val animPos by animateFloatAsState(pos.toFloat(), tween(durationMillis = 450), label = "number_line_marker")
+                    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+                        Column(Modifier.fillMaxWidth().testTag("number_line_model")) {
+                            Canvas(modifier = Modifier.fillMaxWidth().height(76.dp)) {
+                                val n = maxN + 1
+                                val cell = size.width / n
+                                val y = size.height * 0.72f
+                                fun xOf(v: Float) = (v + 0.5f) * cell
+                                drawLine(Color(0xFF37474F), Offset(xOf(0f), y), Offset(xOf(maxN.toFloat()), y), strokeWidth = 5f)
+                                for (i in 0..maxN) {
+                                    drawLine(Color(0xFF37474F), Offset(xOf(i.toFloat()), y - 9f), Offset(xOf(i.toFloat()), y + 9f), strokeWidth = 3f)
+                                }
+                                for (h in 0 until hops) {
+                                    val a = xOf((start + dir * step * h).toFloat())
+                                    val b = xOf((start + dir * step * (h + 1)).toFloat())
+                                    val lift = cell * step * 0.9f
+                                    val arc = Path().apply {
+                                        moveTo(a, y)
+                                        cubicTo(a, y - lift, b, y - lift, b, y)
+                                    }
+                                    drawPath(arc, Color(0xFFE53935), style = Stroke(width = 4f))
+                                }
+                                drawCircle(Color(0xFFFFB300), radius = 9f, center = Offset(xOf(start.toFloat()), y))
+                                drawCircle(Color(0xFF43A047), radius = 13f, center = Offset(xOf(animPos), y - 20f))
+                            }
+                            Row(Modifier.fillMaxWidth()) {
+                                for (i in 0..maxN) {
+                                    Text(
+                                        i.toFa(),
+                                        modifier = Modifier.weight(1f),
+                                        textAlign = TextAlign.Center,
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = if (i == pos) Color(0xFF2E7D32) else Color(0xFF37474F)
+                                    )
+                                }
+                            }
+                        }
+                    }
+                    val caption = if (visualModelType == "skip_counting_jumps") {
+                        "شمردن دوتا دوتا: " + (0..hops).joinToString("، ") { (it * step).toFa() }
+                    } else {
+                        "${start} ${if (backward) "−" else "+"} ${hops * step} = $pos"
+                    }
+                    Text(PersianMathFormatter.formatForUi(caption))
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        OutlinedButton(onClick = { stepVal = 0 }) { Text("شروع دوباره") }
+                        Button(
+                            onClick = { stepVal = (hops + 1).coerceAtMost(maxHops) },
+                            enabled = hops < maxHops,
+                            modifier = Modifier.testTag("visual_model_interact_btn")
+                        ) { Text("پرش بعدی") }
+                        if (visualModelType == "number_line_9") {
+                            TextButton(onClick = { backward = !backward; stepVal = 0 }) { Text(if (backward) "حالا جلو برو" else "حالا عقب برو") }
+                        }
                     }
                 }
 

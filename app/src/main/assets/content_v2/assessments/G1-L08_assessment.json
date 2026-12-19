@@ -183,7 +183,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "نیلوفر می‌خواهد در ویترین اسباب‌بازی دقیقاً ۱ عدد فرفره رنگی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "بعد از زنگ تفریح، نیلوفر می‌خواهد در ویترین اسباب‌بازی دقیقاً ۱ عدد فرفره رنگی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,

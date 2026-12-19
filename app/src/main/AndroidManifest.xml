@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Zero permissions requested: 100% offline child-safe architecture -->
+    <!-- Zero permissions in main/offline: 100% offline child-safe architecture. INTERNET is added only by src/online. -->
     <application
         android:name=".RiaziYarApplication"
         android:icon="@mipmap/ic_launcher"
@@ -8,6 +8,8 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:label="ریاضی‌یار هانا"
         android:supportsRtl="true"
+        android:usesCleartextTraffic="false"
+        android:networkSecurityConfig="@xml/network_security_config"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity
             android:name=".MainActivity"

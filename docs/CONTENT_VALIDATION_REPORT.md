@@ -2,7 +2,7 @@
 
 - مسیر محتوا: `app/src/main/assets/content_v2/` — ۲۴۷ فایل JSON روی دیسک
 - ابزار مستقل: `tools/audit_content.py` (نوشته‌شده در این دوره؛ به تست JUnit تکیه نمی‌کند)
-- اجرا: `python tools/audit_content.py` — 2026-12-18
+- اجرا: `python tools/audit_content.py` — 2026-12-19 (بعد از `tools/diversify_near_duplicates.py`)
 
 ## نتیجه اجرا
 
@@ -12,9 +12,10 @@ Lessons audited: 39
 Questions audited: 1677
 Answers recomputed from prompt text: 533
 Not recomputable by type: {pattern_completer:104, visual_multiple_choice:509, drag_and_drop_count:119, balance_scale_equation:81, tally_mark_builder:86, number_line_jump:67, geometry_shape_builder:65, place_value_blocks:90, analog_clock_setter:23}
-Prompts reused verbatim across lessons/sections: 179
+Prompts reused verbatim across lessons/sections: 0
+Prompt templates differing only by numbers: 0
 Blocking errors: 0
-Warnings: 1
+Warnings: 0
 ```
 
 ## چه چیزی بررسی شد
@@ -31,8 +32,8 @@ Warnings: 1
 
 ## یافته‌های کیفی که باید صریح گفته شوند
 
-1. **۱۷۹ پرامپت عیناً در بخش‌ها یا درس‌های مختلف تکرار شده‌اند** (هشدار ابزار). این‌ها سؤال‌های مستقل با یک متن نیستند و باید در آینده متنوع شوند.
-2. ۱۱۴۴ سؤال (انواع غیر از عبارت‌های محاسباتی) با ابزار خودکار قابل محاسبه مجدد نبودند؛ برای این‌ها فقط ساختار و تطابق payload/answer بررسی شد. بازبینی آموزشی انسانی آن‌ها انجام نشده است.
+1. تکرار عینی: ۰ (۱۷۹ مورد قبلی در commit `bdc9fce` بازنویسی شد). تکرار قالبی (متن یکسان با عدد متفاوت): ۲۵۰ سؤال در 2026-12-19 با `tools/diversify_near_duplicates.py` متمایز شد؛ اکنون ۰.
+2. ۱۱۴۴ سؤال (انواع غیر از عبارت‌های محاسباتی) با ابزار خودکار قابل محاسبه مجدد نبودند؛ برای این‌ها فقط ساختار و تطابق payload/answer بررسی شد. بازبینی آموزشی انسانی آن‌ها انجام نشده است. برگه‌ی بازبینی معلم برای هر ۱۶۷۷ سؤال: `docs/review/TEACHER_REVIEW_G1.csv` (ستون auto_verified و ستون تأیید معلم).
 3. در نمونه‌برداری دستی، ترکیب‌های نامأنوس دیده می‌شود؛ مثلاً در `G1-L15` «۵ عدد گنجشک در سینی میوه» یا «تعداد ۴ عدد توپ کوچک در قفسه کتابخانه». جواب ریاضی درست است، اما متن داستان با شیء و مکان هم‌خوان نیست.
 4. هدف‌ها و داستان آغازین درس‌ها قالبی و مشابه‌اند (`آشنایی با مفهوم ... با مدل تصویری زنده`).
 5. تأیید معلم رسمی (`T-10`) همچنان `BLOCKED` است.

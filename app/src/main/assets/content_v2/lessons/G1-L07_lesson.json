@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "نیلوفر می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، نیلوفر می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -220,7 +220,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "آرش می‌خواهد روی میز کلاس دقیقاً ۳ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، آرش می‌خواهد روی میز کلاس دقیقاً ۳ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -337,7 +337,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "ترانه می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، ترانه می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -454,7 +454,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "پارسا می‌خواهد روی میز کلاس دقیقاً ۳ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، پارسا می‌خواهد روی میز کلاس دقیقاً ۳ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -571,7 +571,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سارا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، سارا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -688,7 +688,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "پویا می‌خواهد روی میز کلاس دقیقاً ۳ عدد دفترچه بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، پویا می‌خواهد روی میز کلاس دقیقاً ۳ عدد دفترچه بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -805,7 +805,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "رها می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد فرفره رنگی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، رها می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد فرفره رنگی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -922,7 +922,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "امیر می‌خواهد روی میز کلاس دقیقاً ۳ عدد سیب سرخ بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، امیر می‌خواهد روی میز کلاس دقیقاً ۳ عدد سیب سرخ بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1039,7 +1039,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بهار می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، بهار می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -1156,7 +1156,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "کیان می‌خواهد روی میز کلاس دقیقاً ۳ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، کیان می‌خواهد روی میز کلاس دقیقاً ۳ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1273,7 +1273,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "مینا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امروز صبح، مینا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,

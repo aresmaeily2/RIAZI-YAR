@@ -40,6 +40,11 @@ jobs:
       - name: Verify media-pack math
         run: python3 tools/media_pack/verify_math.py
 
+      - name: Verify content manifest (SHA-256 of every content file and film) and content audit
+        run: |
+          python3 tools/build_content_manifest.py --check
+          python3 tools/audit_content.py
+
       - name: Run Owner Panel 8-Digit Security, Persistence & HTTP API Tests
         working-directory: owner-panel
         run: npm test

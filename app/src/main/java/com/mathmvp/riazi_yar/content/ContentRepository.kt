@@ -3,7 +3,7 @@ package com.mathmvp.riazi_yar.content
 import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import com.mathmvp.riazi_yar.media.RepoMedia
+import com.mathmvp.riazi_yar.media.ContentSync
 import kotlinx.serialization.json.Json
 
 class ContentValidationException(message: String, cause: Throwable? = null) : IllegalStateException(message, cause)
@@ -13,8 +13,8 @@ class ContentRepository(private val context: Context) {
 
     private suspend fun readAsset(relPath: String): String = withContext(Dispatchers.IO) {
         // Online edition: prefer the repository copy when it is reachable and is valid JSON.
-        RepoMedia.fetchContentText(context, relPath)?.let { remote ->
-            if (runCatching { json.parseToJsonElement(remote) }.isSuccess) return@withContext remote
+        ContentSync.get(context).cachedContent(relPath)?.let { cached ->
+            if (runCatching { json.parseToJsonElement(cached) }.isSuccess) return@withContext cached
         }
         runCatching {
             context.assets.open("content_v2/$relPath").bufferedReader().use { it.readText() }

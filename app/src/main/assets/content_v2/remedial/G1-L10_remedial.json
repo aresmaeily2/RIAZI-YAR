@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۲ عدد بادکنک رنگی که ترانه در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "بعد از زنگ تفریح، تعداد ۲ عدد بادکنک رنگی که ترانه در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,

@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "امید می‌خواهد روی میز کلاس دقیقاً ۸ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "روز شنبه، امید می‌خواهد روی میز کلاس دقیقاً ۸ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۹ عدد بادکنک رنگی که ترانه در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "روز شنبه، تعداد ۹ عدد بادکنک رنگی که ترانه در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -131,7 +131,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "نرگس می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "روز شنبه، نرگس می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -164,7 +164,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۸ عدد پرتقال که پارسا در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "عصر امروز، تعداد ۸ عدد پرتقال که پارسا در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,

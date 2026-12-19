@@ -12,7 +12,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کیان تعداد ۱۹ کتاب داستان را با ۱۹ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، کیان تعداد ۱۹ کتاب داستان را با ۱۹ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -65,7 +65,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "رها تعداد ۱ توپ کوچک را با ۱۱ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، رها تعداد ۱ توپ کوچک را با ۱۱ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -118,7 +118,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پارسا تعداد ۴ مکعب چوبی را با ۱۸ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، پارسا تعداد ۴ مکعب چوبی را با ۱۸ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -171,7 +171,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "نیلوفر دو کارت عدد ۷ و ۴ (برگ) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "بعد از زنگ تفریح، نیلوفر دو کارت عدد ۷ و ۴ (برگ) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -203,7 +203,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امید تعداد ۱۰ گنجشک را با ۱۱ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، امید تعداد ۱۰ گنجشک را با ۱۱ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -256,7 +256,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "بهار تعداد ۱۳ توت‌فرنگی را با ۱۸ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، بهار تعداد ۱۳ توت‌فرنگی را با ۱۸ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -309,7 +309,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پویا تعداد ۱۶ ماشین اسباب‌بازی را با ۱۶ ماشین اسباب‌بازی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، پویا تعداد ۱۶ ماشین اسباب‌بازی را با ۱۶ ماشین اسباب‌بازی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -362,7 +362,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ترانه تعداد ۱۹ بادکنک رنگی را با ۱۱ بادکنک رنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، ترانه تعداد ۱۹ بادکنک رنگی را با ۱۱ بادکنک رنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -415,7 +415,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "{{STUDENT_NAME}} تعداد ۱ گردو را با ۱۸ گردو مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، {{STUDENT_NAME}} تعداد ۱ گردو را با ۱۸ گردو مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -521,7 +521,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امیر تعداد ۷ پرتقال را با ۱۱ پرتقال مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، امیر تعداد ۷ پرتقال را با ۱۱ پرتقال مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -574,7 +574,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سارا تعداد ۱۰ مدادشمعی را با ۱۸ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، سارا تعداد ۱۰ مدادشمعی را با ۱۸ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -627,7 +627,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "آرش تعداد ۱۳ دفترچه را با ۱۳ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، آرش تعداد ۱۳ دفترچه را با ۱۳ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -680,7 +680,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نرگس تعداد ۱۶ سنجاقک را با ۱۱ سنجاقک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، نرگس تعداد ۱۶ سنجاقک را با ۱۱ سنجاقک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -733,7 +733,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کیان تعداد ۱۹ صدف دریایی را با ۱۸ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، کیان تعداد ۱۹ صدف دریایی را با ۱۸ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -786,7 +786,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "رها دو کارت عدد ۱ و ۴ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "بعد از زنگ تفریح، رها دو کارت عدد ۱ و ۴ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -818,7 +818,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پارسا تعداد ۴ مهره چوبی را با ۱۱ مهره چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، پارسا تعداد ۴ مهره چوبی را با ۱۱ مهره چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -871,7 +871,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نیلوفر تعداد ۷ گلبرگ را با ۱۸ گلبرگ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، نیلوفر تعداد ۷ گلبرگ را با ۱۸ گلبرگ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -924,7 +924,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امید تعداد ۱۰ سیب سرخ را با ۱۰ سیب سرخ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، امید تعداد ۱۰ سیب سرخ را با ۱۰ سیب سرخ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -977,7 +977,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "بهار تعداد ۱۳ مداد رنگی را با ۱۱ مداد رنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، بهار تعداد ۱۳ مداد رنگی را با ۱۱ مداد رنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1030,7 +1030,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پویا تعداد ۱۶ ستاره طلایی را با ۱۸ ستاره طلایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، پویا تعداد ۱۶ ستاره طلایی را با ۱۸ ستاره طلایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1083,7 +1083,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "ترانه دو کارت عدد ۱۹ و ۴ (پروانه) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "بعد از زنگ تفریح، ترانه دو کارت عدد ۱۹ و ۴ (پروانه) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 19,
@@ -1115,7 +1115,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "{{STUDENT_NAME}} تعداد ۱ گل لاله را با ۱۱ گل لاله مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، {{STUDENT_NAME}} تعداد ۱ گل لاله را با ۱۱ گل لاله مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1168,7 +1168,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "مینا تعداد ۴ تیله شیشه‌ای را با ۱۸ تیله شیشه‌ای مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، مینا تعداد ۴ تیله شیشه‌ای را با ۱۸ تیله شیشه‌ای مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1221,7 +1221,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امیر تعداد ۷ کتاب داستان را با ۷ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، امیر تعداد ۷ کتاب داستان را با ۷ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1274,7 +1274,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سارا تعداد ۱۰ توپ کوچک را با ۱۱ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، سارا تعداد ۱۰ توپ کوچک را با ۱۱ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1327,7 +1327,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "آرش تعداد ۱۳ مکعب چوبی را با ۱۸ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، آرش تعداد ۱۳ مکعب چوبی را با ۱۸ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1380,7 +1380,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "نرگس دو کارت عدد ۱۶ و ۴ (برگ) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، نرگس دو کارت عدد ۱۶ و ۴ (برگ) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 16,
@@ -1412,7 +1412,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کیان تعداد ۱۹ گنجشک را با ۱۱ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، کیان تعداد ۱۹ گنجشک را با ۱۱ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1465,7 +1465,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "رها تعداد ۱ توت‌فرنگی را با ۱۸ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، رها تعداد ۱ توت‌فرنگی را با ۱۸ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",

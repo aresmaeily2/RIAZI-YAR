@@ -27,6 +27,7 @@ import com.mathmvp.riazi_yar.ui.components.LessonVideoCard
 import com.mathmvp.riazi_yar.ui.components.LessonVisualModelView
 import com.mathmvp.riazi_yar.ui.interactions.InteractionRouter
 import com.mathmvp.riazi_yar.ui.interactions.InteractionValidator
+import com.mathmvp.riazi_yar.ui.screens.ContentAdminScreen
 import com.mathmvp.riazi_yar.ui.screens.ParentGate
 import com.mathmvp.riazi_yar.viewmodel.RiaziViewModel
 import com.mathmvp.riazi_yar.viewmodel.UiState
@@ -54,6 +55,7 @@ object AppRoutes {
     const val ACHIEVEMENTS = "achievements"
     const val PARENT_DASHBOARD = "parent_dashboard"
     const val PARENT_SETTINGS = "parent_settings"
+    const val CONTENT_ADMIN = "content_admin"
     const val AUDIO_SETTINGS = "audio_settings"
     const val ACCESSIBILITY_SETTINGS = "accessibility_settings"
     const val ABOUT = "about"
@@ -1203,6 +1205,11 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                             Text("تنظیمات و مدیریت داده پروفایل فعلی")
                         }
                     }
+                    item {
+                        OutlinedButton(onClick = { nav.navigate(AppRoutes.CONTENT_ADMIN) }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("btn_content_admin")) {
+                            Text("پنل مالک: مدیریت محتوا و فیلم‌ها")
+                        }
+                    }
                     items(masteryList) { m ->
                         Card(modifier = Modifier.fillMaxWidth()) {
                             Column(Modifier.padding(12.dp)) {
@@ -1212,6 +1219,12 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                         }
                     }
                 }
+            }
+        }
+
+        composable(AppRoutes.CONTENT_ADMIN) {
+            ParentGate {
+                ContentAdminScreen(onBack = { nav.popBackStack() })
             }
         }
 

@@ -1,0 +1,2053 @@
+{
+ "schema": 1,
+ "content_version": "2026.12.19.2",
+ "min_app_version_code": 30,
+ "files": [
+  {
+   "kind": "content",
+   "local": "content_v2/CONTENT_MANIFEST.json",
+   "path": "app/src/main/assets/content_v2/CONTENT_MANIFEST.json",
+   "size": 12240,
+   "sha256": "3a893a4c8b3bfc2735a0eab1acfd3e36a7777fbd9f4631e6dc210edce48fcdac"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/GRADES_CURRICULUM_STRUCTURE.json",
+   "path": "app/src/main/assets/content_v2/GRADES_CURRICULUM_STRUCTURE.json",
+   "size": 8815,
+   "sha256": "6e12751cb277636d6a56791ec56c68381d3a9af25515c05bb037c3fa38e173b9"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L01_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L01_assessment.json",
+   "size": 7233,
+   "sha256": "cd38d29a06caf8bb558f82169097f0dc619fd8e60cf769e6d50aef55cf203f63"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L02_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L02_assessment.json",
+   "size": 10067,
+   "sha256": "57652d061d3d888aa04355ac52c06e33e33fefcc66fb4a402ab56f2157e8d1b5"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L03_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L03_assessment.json",
+   "size": 9422,
+   "sha256": "678642a6947afefeea36a8425367e1492af8c62ec8ea647da1c8778f15ca6a9e"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L04_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L04_assessment.json",
+   "size": 6689,
+   "sha256": "d15fe9cff428869826146d07ab01886248b26c253850269bc7a2e01266754a57"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L05_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L05_assessment.json",
+   "size": 9425,
+   "sha256": "dd901622efba887620e2e2da87c1be27776e9ffa6e92d0add58a260068188b81"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L06_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L06_assessment.json",
+   "size": 7447,
+   "sha256": "a5c1f52d3239b70d93af7b5a7d7b484dc232b10307aad2d7eb6365eb0cd08952"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L07_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L07_assessment.json",
+   "size": 7528,
+   "sha256": "134e61216c8bd942d7b2406280e4d7b1b28b46008809ceb25bd2fb9c06daab0d"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L08_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L08_assessment.json",
+   "size": 7960,
+   "sha256": "60687ef9bc2c910bc3232661e3bcfa984688f348bb0006a929fda4f338ef789a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L09_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L09_assessment.json",
+   "size": 8303,
+   "sha256": "cd93bc866b1201da26eae6fd2fd1306031f0886be26500ab878b42c4ffe5d83c"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L10_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L10_assessment.json",
+   "size": 8411,
+   "sha256": "efae41bc016f553d3b36025fe6de471de767f41d3c12aa4f4788055beb864366"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L11_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L11_assessment.json",
+   "size": 7853,
+   "sha256": "b5274b21bb4b9ad4667cd7037a00e8663a6c7a277d7895b5d18b6ba24d1caac7"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L12_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L12_assessment.json",
+   "size": 7891,
+   "sha256": "7e9103ef9ba6c2cd7264ec119fb059d1b65718b71d7b154e85329e1b0ff3c7b6"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L13_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L13_assessment.json",
+   "size": 7148,
+   "sha256": "ee07d3b6a527232c37cefaf49a473550fc5f810cefc2c55df4578860ce3f1317"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L14_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L14_assessment.json",
+   "size": 7997,
+   "sha256": "4e7dd757ce1f93fc5cc00e9df906d7a59ca6976f64d2df9d4ef2a3be8925bd1c"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L15_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L15_assessment.json",
+   "size": 8370,
+   "sha256": "40f198cdf7ef690f47e84db473ada0484bf5d2b225240f07501d0281a97c4bdb"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L16_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L16_assessment.json",
+   "size": 7206,
+   "sha256": "d8bc021331eef85915502b7fdea36cc20b2d276ebe39114064de3ea737a20763"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L17_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L17_assessment.json",
+   "size": 8504,
+   "sha256": "c511a98dfed56f4b3bc607f42b7cf0bd0b288b4684dc8d6ce6b9ffe008d6788f"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L18_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L18_assessment.json",
+   "size": 7594,
+   "sha256": "c41aa705c432344058ffd101923767ac9e35dc7e6b2dc3b2a89a1c8d025551db"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L19_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L19_assessment.json",
+   "size": 7610,
+   "sha256": "8a165a33a1929f6f30c0e2fc24460c57e9e174e75214319a369d44921b687bcd"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L20_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L20_assessment.json",
+   "size": 8896,
+   "sha256": "7c2ac24d4c36ed73cc59890c8a0f4152f1eb141fd070422a2ac18aaf4e6d2f78"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L21_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L21_assessment.json",
+   "size": 7810,
+   "sha256": "d42cfb3e37bde5d2160a939eaabea9b5dcbd2b53afc0bfc07cee76bfa1d64959"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L22_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L22_assessment.json",
+   "size": 7018,
+   "sha256": "7ca9ecdf6a74476535bc8d58a5f4588a93440aaed390e71f4405ee42f538733b"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L23_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L23_assessment.json",
+   "size": 8903,
+   "sha256": "34172220ca712f4c43faee78a1db264bc64cc6b9d470bd322fd1918e5f1688c7"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L24_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L24_assessment.json",
+   "size": 8175,
+   "sha256": "48236dfa05fbd9f843ac65a286569fe30ce9e975f5a51406f7bcdea29be25df8"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L25_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L25_assessment.json",
+   "size": 9675,
+   "sha256": "97524619170353656e77110acb6a6e084e9ffcfea39b599ee15497fb97bb3841"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L26_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L26_assessment.json",
+   "size": 9429,
+   "sha256": "3aae0327afb2ad918c4332d65c6641aa8779c020adb1cf949371f3c7af87a85c"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L27_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L27_assessment.json",
+   "size": 8393,
+   "sha256": "95b9d38983f50a66592bf9404638fb49019cd35cdfb4f456ff1cc58a52087619"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L28_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L28_assessment.json",
+   "size": 7922,
+   "sha256": "3fde4789c7cfcd5be0b31c6edeaf02ee273b10df6711bff3419c88e2e9c75d66"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L29_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L29_assessment.json",
+   "size": 8108,
+   "sha256": "24a47997fda99c555a2f64a32a2b1eeb668e49e894ec41c69ce156b1f60ab7ff"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L30_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L30_assessment.json",
+   "size": 8209,
+   "sha256": "e155196f8996ffeed692f668e38f6b42f20d425e7aef8fbf9d765a755d642686"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L31_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L31_assessment.json",
+   "size": 9061,
+   "sha256": "cf2a5d90b73eaf3142e73483b4f6872b024362f7524910b3bf15802771d1c49d"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L32_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L32_assessment.json",
+   "size": 8387,
+   "sha256": "145a981c727cdf3f2710fce936b99a5cd0d25571f2d3776d355c03144adeee32"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L33_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L33_assessment.json",
+   "size": 8065,
+   "sha256": "4728e4dc3ffb0ed84df62aaadc32ea2d893826bf6381fc862ee323bd1b4b2e2d"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L34_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L34_assessment.json",
+   "size": 8315,
+   "sha256": "ddb4493ef33cf5fa6972ac861d32b33fdb8883efd130268bc4e426484279ea20"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L35_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L35_assessment.json",
+   "size": 8472,
+   "sha256": "4263437c409e312674d15e28a0ddda381d43046130e896b2451a31d24b8ea552"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L36_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L36_assessment.json",
+   "size": 9082,
+   "sha256": "bdca9d0006eb4e433cca74911c738d3b1f04ec878f65fcbeb7f7f37008978400"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L37_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L37_assessment.json",
+   "size": 9095,
+   "sha256": "75ea5c4f17550d634cafbbd4f3a8f240617d28f0555fdc0e58532bc08ef2af2a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L38_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L38_assessment.json",
+   "size": 8655,
+   "sha256": "a07bb214bf949fc89a8255e22cf6a9ce5945cc014160ccea0bcb3a03822ca429"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/assessments/G1-L39_assessment.json",
+   "path": "app/src/main/assets/content_v2/assessments/G1-L39_assessment.json",
+   "size": 9417,
+   "sha256": "a14060b460d31c004a69cd1cbc1952d8496edc759890e4d8699a4cafaccf8f7d"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN01.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN01.json",
+   "size": 265,
+   "sha256": "2d47d714f50be5aa7eed622cf071b02f51614d104af0999080043a6f837c587b"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN02.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN02.json",
+   "size": 256,
+   "sha256": "c787c5591b4d683c38ea652493adf6317ffc1c6c024b13fa411034234193c514"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN03.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN03.json",
+   "size": 246,
+   "sha256": "c7e1f0bc7292f0edd6645559975ee73ae8edd0da878165e56591a9bb4fa217ce"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN04.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN04.json",
+   "size": 253,
+   "sha256": "bb01321b49923ebdffa28595175686b3dab20a585c596ee61460b692f2268eaf"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN05.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN05.json",
+   "size": 260,
+   "sha256": "487fb3f9427357051eb884a4caabf04bc52c935213068f369f64cabd7f0963f3"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN06.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN06.json",
+   "size": 252,
+   "sha256": "8771220c6c4f2ccccf1b7b2ca245b3f121b4a61ddc8ce4818c6d14fbd4500a85"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN07.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN07.json",
+   "size": 253,
+   "sha256": "26e08f6a6555150ea467f83612379ef2baa5ca22872d05c790151b8b40dddb31"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN08.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN08.json",
+   "size": 256,
+   "sha256": "2e81b2e7ecf1b98132893d501969742bac4efd0bed5c8c0f06e9cf83697b7b57"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN09.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN09.json",
+   "size": 284,
+   "sha256": "67bba36f4ba25e215114b31cf50ad58822d260e9eebb6e5cb7458ca4f0e37581"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN10.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN10.json",
+   "size": 255,
+   "sha256": "66b5495c256b4ea9e70874b5b4ad3e9a21141f3911fdbbcc36575b3f99fde353"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN11.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN11.json",
+   "size": 260,
+   "sha256": "d38c77656d1ae316fc3a53bfabd26c1d13decc5b4798b6b75ae83b86dba5cf82"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN12.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN12.json",
+   "size": 250,
+   "sha256": "58a99fc6b5f90273e42fc029ac61de7c8e65f86a6aff3a2d90ec6c310d29eb11"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN13.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN13.json",
+   "size": 233,
+   "sha256": "00d5b9cccd99e5013b8befec363b400bcd39fa864e5418c13fc4d14b31079240"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN14.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN14.json",
+   "size": 243,
+   "sha256": "30289071ba9bd7bb204fa751f6778c1cef58dab6d0d3ae7fe1b3ec409b9f3283"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN15.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN15.json",
+   "size": 263,
+   "sha256": "7433f45a8a4fbcad10e2ddeb43160f4c2018a7222b566b9684ee8b78b7a76a1c"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN16.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN16.json",
+   "size": 237,
+   "sha256": "8d7cb51a67a3456ff9642756e4b8c6690c957b986641a53fe7d01e41e678d12c"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN17.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN17.json",
+   "size": 238,
+   "sha256": "94910b13a10ddbe741567adb16f8d4e545bf646d02b834d26fdaf01fef689baa"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN18.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN18.json",
+   "size": 252,
+   "sha256": "c80ac418d6f27a0a26926f648df6a1c598b3e89c47f39c3969226ed875b5c446"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN19.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN19.json",
+   "size": 248,
+   "sha256": "0252972190d2f43d0f43f2cf9adbab4c591aaad681993d35d9d47b6042aaf36f"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN20.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN20.json",
+   "size": 240,
+   "sha256": "bb36e721631818be8ca571dd0bd3efcbe3b4fe7fa56caa2e77ddb4d067eeaaae"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN21.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN21.json",
+   "size": 267,
+   "sha256": "6eacd23e91c0c08cfceb03aad21d02fc0a56d836c9502c898dc2d748fe4eafca"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN22.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN22.json",
+   "size": 245,
+   "sha256": "d3f850888131fe98a0fe99252d98811870fdf8449d5a592dadfed4033acd0784"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN23.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN23.json",
+   "size": 290,
+   "sha256": "291d2aa50d3c2ba2f5281c3972c4259146acc6ba814b415c811fa693fa96bbe1"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN24.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN24.json",
+   "size": 263,
+   "sha256": "1dca58a7c9f9c47ce30eed9a979df4072b478d63a21729a7ea8f822e31b64669"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN25.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN25.json",
+   "size": 245,
+   "sha256": "7fb4eb81178006904e5868688127e34a9c7c66fd78e015cad35a7013b9d70bc3"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN26.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN26.json",
+   "size": 241,
+   "sha256": "34bb4822bff80f4a0f8a6edcab36ee95f0049cdfea821eff002ee38c2c42595b"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN27.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN27.json",
+   "size": 266,
+   "sha256": "1ea7365c8cb0c7e98375db3540fd4e59dc6aed62d3c537af22724b246ad97580"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN28.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN28.json",
+   "size": 259,
+   "sha256": "acc24d305622afd81d7276522b2109aafd430d3aca86390db18b1904a94cf4b8"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN29.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN29.json",
+   "size": 266,
+   "sha256": "627983547229b6dd127dfa5f663977e7374f57d1442334ec26ebc45206c8ebfb"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN30.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN30.json",
+   "size": 269,
+   "sha256": "e2c9e2e282859500ba3a0f4bcc0ecf638761be99ac8713a3be109739ee710227"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN31.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN31.json",
+   "size": 242,
+   "sha256": "8237a55eab91f009e89f72846ae6d05a864972f3456bd686b54bc7ae2566fc42"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN32.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN32.json",
+   "size": 255,
+   "sha256": "ab2696c4c09ecef8aa3c0562d71005afbfd2b7e9c2d4ab56416f35a04df21348"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN33.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN33.json",
+   "size": 253,
+   "sha256": "28cd00ab0a849a6d3d39f59f4061fed00a3158f0bbc6109da461fbd35e255f15"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN34.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN34.json",
+   "size": 281,
+   "sha256": "31088db1c4db5993f7642c1250c84a7bf87fd3557e9e9f3f27f119fadca1a290"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN35.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN35.json",
+   "size": 257,
+   "sha256": "b4d57101cbce8f7378ca2b65fd5d7538b5785c478757f177da20d2c3e480304a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN36.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN36.json",
+   "size": 263,
+   "sha256": "6ef2b400e2985f366dbd6891c38ae38c44ae289265602ebeffa99b2e97bfe7de"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN37.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN37.json",
+   "size": 294,
+   "sha256": "b4c52035cccf6a5669c715faf7095b7e85b8664e98076c4f829fa1dfe664a1af"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN38.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN38.json",
+   "size": 266,
+   "sha256": "2775f2e23bfc8d69a5fde9ee46815e28a5fc4287c7e33513bcd1f205f2a3e563"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/curriculum_maps/skill_node_G1_SN39.json",
+   "path": "app/src/main/assets/content_v2/curriculum_maps/skill_node_G1_SN39.json",
+   "size": 291,
+   "sha256": "7a1fa01b64e458a83def6ebdf26eecf8abbadb520808c40882572703cee520d5"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/interactions/interaction_analog_clock_setter.json",
+   "path": "app/src/main/assets/content_v2/interactions/interaction_analog_clock_setter.json",
+   "size": 330,
+   "sha256": "4c875780c1d98bf6bb3d24b06636404ffb4bf183b54e4e68aa446622cf61bb13"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/interactions/interaction_balance_scale_equation.json",
+   "path": "app/src/main/assets/content_v2/interactions/interaction_balance_scale_equation.json",
+   "size": 1509,
+   "sha256": "c0aae8b810864812d292b5b64f35799833b91e7fc6b2d28b6dec831158e75589"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/interactions/interaction_drag_and_drop_count.json",
+   "path": "app/src/main/assets/content_v2/interactions/interaction_drag_and_drop_count.json",
+   "size": 1879,
+   "sha256": "ec41fd317ace514a94a2c8530654922aeccc10b134d242ec643c8803dabac3a3"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/interactions/interaction_geometry_shape_builder.json",
+   "path": "app/src/main/assets/content_v2/interactions/interaction_geometry_shape_builder.json",
+   "size": 332,
+   "sha256": "ec7a88474d5fa57d8810a5ee879cccf9d06cfae075d4e3faf19a1d205b821111"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/interactions/interaction_number_line_jump.json",
+   "path": "app/src/main/assets/content_v2/interactions/interaction_number_line_jump.json",
+   "size": 1641,
+   "sha256": "559b4d0dc1a4574e0111028c3805877f5ae92e6016d82d9faf0a65a1ebdf43b6"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/interactions/interaction_pattern_completer.json",
+   "path": "app/src/main/assets/content_v2/interactions/interaction_pattern_completer.json",
+   "size": 1577,
+   "sha256": "6d33d4822990d2a7ca722d2e6bbd0386a3bc2bd85626f0e98d13f7f0f70bed7a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/interactions/interaction_place_value_blocks.json",
+   "path": "app/src/main/assets/content_v2/interactions/interaction_place_value_blocks.json",
+   "size": 365,
+   "sha256": "f38945b01d4c5f86daeff8adf720b2f9ed000fc0c1992dde64484776e8e8dd81"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/interactions/interaction_tally_mark_builder.json",
+   "path": "app/src/main/assets/content_v2/interactions/interaction_tally_mark_builder.json",
+   "size": 1459,
+   "sha256": "dcc90ee2a2794165dba2e4114f7efcc160bd5c54eda83ba77511962d598917bd"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/interactions/interaction_visual_multiple_choice.json",
+   "path": "app/src/main/assets/content_v2/interactions/interaction_visual_multiple_choice.json",
+   "size": 1354,
+   "sha256": "5a65150d043c617031ab54e9bb2b741729fcb77294ad68222d9ae2b847ef22f4"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L01_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L01_examples.json",
+   "size": 3158,
+   "sha256": "fd1ab98567683d7483371759347172b30f678220383f1e4f97a1d0d431e46b26"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L01_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L01_independent_30q.json",
+   "size": 51604,
+   "sha256": "2ae5da19ea24be69299f09decb8109036a3604c58122322e50c73a4fe584605a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L01_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L01_lesson.json",
+   "size": 64762,
+   "sha256": "3cdf33f6eb2abae4db6d30d2e342773b79efa4c1e1c14c165e7ecc44ca276f24"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L02_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L02_examples.json",
+   "size": 3420,
+   "sha256": "c548a66972a089e331d2175f6755f2cd02927b47be33202d3375a4f5f44e23c8"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L02_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L02_independent_30q.json",
+   "size": 59320,
+   "sha256": "2b0749f4a24699013351310afc38fdc50b116028a4534a67dc1615c4f8b41efb"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L02_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L02_lesson.json",
+   "size": 73031,
+   "sha256": "dd479af292ae3a3ed60abc8c778fc7248852d026809e2e627ff52998d1e6631a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L03_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L03_examples.json",
+   "size": 3115,
+   "sha256": "99edeb31b3b0a7dd9d3d461caeb6166ea19b31b92b1a80747a71f0268f454096"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L03_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L03_independent_30q.json",
+   "size": 56302,
+   "sha256": "d4946503130ef68a4eae35823ba58a594aa1bc0a64321dd5f6bdeacf036ab5d7"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L03_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L03_lesson.json",
+   "size": 69167,
+   "sha256": "22e5841783648deeaec73e1d02a6038891d9aefd450fac8d4d36110b62a661a3"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L04_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L04_examples.json",
+   "size": 3172,
+   "sha256": "d243927b46df7c1dc7b2e2245abf9dac8f61ead5125a7ee0c1b15ac5690bd78b"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L04_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L04_independent_30q.json",
+   "size": 46917,
+   "sha256": "efac48a1dba805f9ed004a269c655e979d00fadbf0f819a358728c518f6d1a0a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L04_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L04_lesson.json",
+   "size": 59121,
+   "sha256": "5b9e17d9848137913bb9f68ba4b596affdcd6ffd74f8c4cff97ab3e10a09f784"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L05_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L05_examples.json",
+   "size": 3171,
+   "sha256": "00965c10ae2c5b06cdf46c1812bc4aafdcd776d98e00d131eb12d2283b4b459c"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L05_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L05_independent_30q.json",
+   "size": 56313,
+   "sha256": "63620d50b24ec78f0b70730d764e016ea0cb8839976a03eeee6b0f7bdd5b1a09"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L05_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L05_lesson.json",
+   "size": 69436,
+   "sha256": "9d091d6ff730109f277476c6cd4f876dd853b2157811cb2838e7e12e7bff8ba7"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L06_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L06_examples.json",
+   "size": 2982,
+   "sha256": "219e6264e978324aa72df5a2d3f6a2c9142924beb1b210112d41ee0e01169f3f"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L06_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L06_independent_30q.json",
+   "size": 49500,
+   "sha256": "53d6cdca586cc5cdd4d5982bdeb3123b9aeb17deecd4e170a4cad83092b00687"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L06_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L06_lesson.json",
+   "size": 61629,
+   "sha256": "97d7ed9c81d082dda2271755a9be40035dd638bb6ea46755f2536e81ebafa69d"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L07_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L07_examples.json",
+   "size": 3014,
+   "sha256": "414813cf4968e349dad889f45e275b63d524073b039f22df3d815a5b255fa680"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L07_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L07_independent_30q.json",
+   "size": 45883,
+   "sha256": "4df26ba017dbf24aa7c69426db60f79279d48ab51569fa0b54cff77c81b396f8"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L07_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L07_lesson.json",
+   "size": 57688,
+   "sha256": "90378dd1cbc939bd7364d3241cff699e9bea20b693c10df327e93ba1d0ed1db4"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L08_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L08_examples.json",
+   "size": 3080,
+   "sha256": "c8ca50846dfa30609f5502917d0fe4a4b68a9fdc4b243269dd7a1325888c6d24"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L08_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L08_independent_30q.json",
+   "size": 46086,
+   "sha256": "99bd6f63b909b75edb98e3f68a1e9a058e2969fc58f8ef755cc083bf892081e9"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L08_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L08_lesson.json",
+   "size": 58010,
+   "sha256": "40afabd039cb478a729b65cb8fa098e8f78ca5f9fa4d18e0bf814da8e0dcb92c"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L09_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L09_examples.json",
+   "size": 3114,
+   "sha256": "3569f9cbf214c63b030ad634e14cee46b379c21a838c9b68aa06779dd9a94661"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L09_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L09_independent_30q.json",
+   "size": 51922,
+   "sha256": "b1a67e1f0b8f61f8565c757a433edb5edb90dd6ef310cbc63a6affa7d1120627"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L09_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L09_lesson.json",
+   "size": 65134,
+   "sha256": "99281b1cce6cb6fb174e4f33f3e30b2d4b37ceebc987db8e862b15c17f82f788"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L10_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L10_examples.json",
+   "size": 3056,
+   "sha256": "c37a729ca256af595d1273a2b6564d8378c686548d5ecbac64441bf018510b1a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L10_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L10_independent_30q.json",
+   "size": 48081,
+   "sha256": "f0ef95d835d5e44589e261d7b2c1e2da597bc2a8e9ea90244bab0668eb3abe00"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L10_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L10_lesson.json",
+   "size": 60088,
+   "sha256": "e9e163611b39a37ce34cf8a302ef679585347ed05eb88c6e41f55d71ea991f63"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L11_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L11_examples.json",
+   "size": 3028,
+   "sha256": "46f1785023c773e27328e47676165b6ca63bc819192bc0be61856670babbdfd2"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L11_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L11_independent_30q.json",
+   "size": 45566,
+   "sha256": "beb225bc14670cf74a283e88c5e93374c3fbcdaa968f69ae7d4858d804247a02"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L11_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L11_lesson.json",
+   "size": 57425,
+   "sha256": "8d8598ead979898a9f08082410e77f370b357f74de7ce0fefcce0ff361ae8d63"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L12_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L12_examples.json",
+   "size": 3033,
+   "sha256": "fb3eeda7fb1fc1c48307e5e4ec2d93592b77e967fee980a8b94b26a2104148be"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L12_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L12_independent_30q.json",
+   "size": 45519,
+   "sha256": "ede87daf2dd63f9b2b17664d3edfb8ae1a5521886f428ca2a867161f34216154"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L12_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L12_lesson.json",
+   "size": 57645,
+   "sha256": "38c67e547337a68703edb5f627963ffa8026fe00904f74f8f6a60ddcf29cb470"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L13_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L13_examples.json",
+   "size": 2996,
+   "sha256": "986427ac57e2dfea4ece2b540bdd18b11f0e2e450f8cca5ca2e8f08a9ac1099d"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L13_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L13_independent_30q.json",
+   "size": 41808,
+   "sha256": "0c5f7f85647bedbdd1bfd9f6b8be4bc0a8b81904126e1be9fb94eb5e9c2cb0cf"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L13_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L13_lesson.json",
+   "size": 52927,
+   "sha256": "b66a4ecc398e0f5af2b4576e8fc68dc5950728bffaf0f392166872f018ccfaab"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L14_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L14_examples.json",
+   "size": 3053,
+   "sha256": "3dafdaf32f84192054ab717aa412f2d5277cfd90ef6bfeda7e54921e4ca565d3"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L14_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L14_independent_30q.json",
+   "size": 46113,
+   "sha256": "305abbf5a3c6738c13db115d260433cc79af4e5a8aced99e1668b139ffe9fa42"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L14_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L14_lesson.json",
+   "size": 57865,
+   "sha256": "3fbaa74f8cf00f1f617a2d44b2624c6b2adf371535f13fe468fbeca6c6674af1"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L15_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L15_examples.json",
+   "size": 3096,
+   "sha256": "394b73899de14be344c6c0292c889b0360f77676bce0925d61afce84ec368731"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L15_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L15_independent_30q.json",
+   "size": 46899,
+   "sha256": "718857f9612628e4c26ecb9b5923f168058b96a7c1973a27e3e7f078b7c32219"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L15_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L15_lesson.json",
+   "size": 58871,
+   "sha256": "46de14b3ee62e96e19798820c2de663d8ba079565535f8b2902bb4d5763541a7"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L16_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L16_examples.json",
+   "size": 3076,
+   "sha256": "e9580bf47711e8fbaf97f001ae1d34fcca1202d82320563ccaa41582b47f09e6"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L16_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L16_independent_30q.json",
+   "size": 42421,
+   "sha256": "c9e10889879dbf017895c1bf2aa2f1f4ce2724c345f11200a03e4cdbfb52e7b1"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L16_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L16_lesson.json",
+   "size": 53743,
+   "sha256": "0fde8aaf91aa5d59792434ee63c31125c4f646eb2a29a659ad41eecb4605fee3"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L17_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L17_examples.json",
+   "size": 3101,
+   "sha256": "46f996e09655ebf5464f0c634ba84a50b6d7c47bf8013e60272f5ee78b1dd98c"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L17_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L17_independent_30q.json",
+   "size": 47423,
+   "sha256": "d7904a0c2774318d21459d2795f833fe19ea25b9a5d3161ea1860525149af359"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L17_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L17_lesson.json",
+   "size": 59539,
+   "sha256": "ae380bcae69eb0b268b352bb661421293ea3a61904c6d6402fa330935ab45890"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L18_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L18_examples.json",
+   "size": 3023,
+   "sha256": "c35877c65555dd172d607dc61071b0d3d9b5616f834f20d0647b158dc56f00e9"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L18_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L18_independent_30q.json",
+   "size": 46295,
+   "sha256": "5f87b161249c15cfa08830531e47b183b99922552797fd39086b4463090a757e"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L18_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L18_lesson.json",
+   "size": 58121,
+   "sha256": "bed0f0246ece9c9292b5bca5d1ebc473384f43f46b0dd2272f11930e33a21258"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L19_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L19_examples.json",
+   "size": 3030,
+   "sha256": "d7a43b2d555f1e0ccd06e5d28a6acc6504286b403a0a8077f169e269cda2fa24"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L19_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L19_independent_30q.json",
+   "size": 46361,
+   "sha256": "fda56a0ad898efee42cdc8e3290d30df7d0e4452e131e225fcd985211c5bb1e6"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L19_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L19_lesson.json",
+   "size": 58204,
+   "sha256": "a95a53a758906536f11e777d3b3799c3a8ee61630b0c87c430c0e726b34ed7bf"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L20_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L20_examples.json",
+   "size": 2982,
+   "sha256": "46121ba0f99614410e0ffe1d461db1015bcd25a7559a35a3db70a1fd44eb3bf5"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L20_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L20_independent_30q.json",
+   "size": 53079,
+   "sha256": "0ab11d7a07727938182aaaa779ff801828054915bdcafcc4e67796f19b01a5db"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L20_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L20_lesson.json",
+   "size": 65188,
+   "sha256": "8c5b013e8db0330a4d6cfa392f720fae29e76757c7a66a01a2a85989dcb390aa"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L21_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L21_examples.json",
+   "size": 3010,
+   "sha256": "7576e3086564b291e17399dc28e963441da2473b76fd94a1769c73a8a080e7f3"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L21_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L21_independent_30q.json",
+   "size": 45463,
+   "sha256": "0e85a5e1f66e29cc98f75f2b114e351ac2e013946235fb438da99149c6547f3e"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L21_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L21_lesson.json",
+   "size": 57321,
+   "sha256": "c8785450ac9d7c27d61f9126ce74e129d14f48bd0077338ca84f3974351eb37b"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L22_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L22_examples.json",
+   "size": 3017,
+   "sha256": "be74fc46b9ed47cf2de0b2246350f08a2bddb248f16b62720868507425395f98"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L22_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L22_independent_30q.json",
+   "size": 41084,
+   "sha256": "59ec932410a630d0cefd0efa2b67f32bb2077984926d1f58cd08c65ddd130b84"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L22_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L22_lesson.json",
+   "size": 52341,
+   "sha256": "788910c81a89f542ce0eb412f4a096841c299b1e3558b5e28a006e5370641235"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L23_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L23_examples.json",
+   "size": 3397,
+   "sha256": "e69f6112c20356bc476e64bb58542b40427b20824add9a841d1ca76703b6fcc7"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L23_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L23_independent_30q.json",
+   "size": 51311,
+   "sha256": "98bd9381884e322a9478e0e1322131e3c8e57aa7e219302a2560dc5b3146fa1f"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L23_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L23_lesson.json",
+   "size": 64716,
+   "sha256": "e4279f35df1a3f01edf69fe1c6ffcdf60e5e60e98a9ac53254147a91694ff7f4"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L24_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L24_examples.json",
+   "size": 3010,
+   "sha256": "81d9925815a2ab121a3087274f3d4251e5b0203d9001101a75617d9bd39cae6a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L24_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L24_independent_30q.json",
+   "size": 48420,
+   "sha256": "5daf4de2e2f4892400c8517fbeedc254db1713d5d9afae8a10819b4eb5ea2325"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L24_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L24_lesson.json",
+   "size": 60619,
+   "sha256": "93a50b3f6eab66d35ad4314bc08a9fc9bc73f9b83c9260d043dd54f2eb86e7c7"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L25_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L25_examples.json",
+   "size": 3443,
+   "sha256": "f973927a70aa26424cc561d87489e8fad18eeaf4b51bec14dcc450f2b198010b"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L25_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L25_independent_30q.json",
+   "size": 55161,
+   "sha256": "07b470bdd2f8e279b35f7aff9566440807550ac5bc22451c3bb2605f4858ea9d"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L25_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L25_lesson.json",
+   "size": 68587,
+   "sha256": "440e69320e81f9ee8b7bd6fc259cbfa2d28e8518c4da64a5866626e461c6d507"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L26_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L26_examples.json",
+   "size": 3111,
+   "sha256": "9c86cc20c890f4e7211df15cb1b3829b8570b57939168e392cf94499a1136de2"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L26_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L26_independent_30q.json",
+   "size": 56319,
+   "sha256": "f578da67317b0bffeed795dac05545c9ace86c5bb3189f93546799f789e31a23"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L26_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L26_lesson.json",
+   "size": 69127,
+   "sha256": "c3922c2ac256d7af2090dddf3fcd778c62566910b7a7d5172a513ed5ee3c5d53"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L27_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L27_examples.json",
+   "size": 3235,
+   "sha256": "c4759c1fc3407e0adbe7264b705ac8821357b99c7aa518b9b586d810fe683b30"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L27_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L27_independent_30q.json",
+   "size": 48448,
+   "sha256": "2345f24822013ee5ed127c965f82cb3390e2e1bcf2d83b9f30ec4271abf0fcd9"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L27_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L27_lesson.json",
+   "size": 60874,
+   "sha256": "0791630d941aad9c000847e19c70899fbd4ec5a8f8b5357c1344809e356da433"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L28_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L28_examples.json",
+   "size": 3067,
+   "sha256": "a8b4bb003a5b3346c59342b7c7184beca19b67607e72a523e99fba06f637f833"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L28_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L28_independent_30q.json",
+   "size": 46038,
+   "sha256": "5c094ecdd36985f67d0d8618652a85059283c876cf990b32454c34d9c28f18b4"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L28_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L28_lesson.json",
+   "size": 58000,
+   "sha256": "33e99c3611e509456e769561e81622aa281b04380e82a45c8acd02b5189aae36"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L29_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L29_examples.json",
+   "size": 3107,
+   "sha256": "7933bab8a5b26aeedcb877dadce604c5cde975375c4b037ff789001065a9ea96"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L29_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L29_independent_30q.json",
+   "size": 46856,
+   "sha256": "59edf03ed59ce5862b4df6ef96e48c9c9102aab0289d2f2db43e0fb20e717826"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L29_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L29_lesson.json",
+   "size": 58998,
+   "sha256": "f369fb316fd8213cbf5abe4da59c92aad1c6e487fb58ab1a5e8a834ea05d6d35"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L30_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L30_examples.json",
+   "size": 3119,
+   "sha256": "b0dfde7aa2f2e64005ba8b63f58bb49081bd8a7a0532bff89600c75460bc3656"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L30_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L30_independent_30q.json",
+   "size": 47457,
+   "sha256": "7c5547b048b82779e034a445af8a89907d454c942e8dfea129349b298253e439"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L30_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L30_lesson.json",
+   "size": 59724,
+   "sha256": "791a5c5efb64e4becb30c1618db10b39a5be98e1c78566eec82441e5b312be53"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L31_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L31_examples.json",
+   "size": 3058,
+   "sha256": "e4f4111afe67591f3b16f5f1ac98d86b406311d53222747d8eb288ee8956c460"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L31_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L31_independent_30q.json",
+   "size": 54683,
+   "sha256": "99d2c2e49fab1732fbfe8ade2acc6400a23cbde3343cd57ad613cd26b1d28197"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L31_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L31_lesson.json",
+   "size": 67020,
+   "sha256": "2897b242615e3b3e622b5360bceef970218521eec12c35678a737be776c787ce"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L32_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L32_examples.json",
+   "size": 3211,
+   "sha256": "9405dd9db871e02ea8c369bea97b5ce79de86924af6946a84ebfff1636ea1d49"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L32_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L32_independent_30q.json",
+   "size": 48336,
+   "sha256": "418dabb344bf576ff3458bf7c184f758239512f002a6f83ef3b83a06c3fc639c"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L32_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L32_lesson.json",
+   "size": 60575,
+   "sha256": "cebf1e851d05427b7bbb774df7844cb9dd0be217b7931490e5efe7cda1f79df9"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L33_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L33_examples.json",
+   "size": 3152,
+   "sha256": "c27bad5272561550cd64f817d8fb2b9772000c3b38e1a59e13a799ef19188920"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L33_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L33_independent_30q.json",
+   "size": 47208,
+   "sha256": "0707a48df53d4b78b3d5752e3070f2faa59a9e53596c6efa345f246a776a2c64"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L33_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L33_lesson.json",
+   "size": 59281,
+   "sha256": "e66eaf0c6cedc8491d58c07876c986d288b2ba33558d24549c06bfe2c0fa2cb8"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L34_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L34_examples.json",
+   "size": 3016,
+   "sha256": "bae326c4490898fface58fb2dd9ab44517e871bdaf8b18e405e0b433db5f3104"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L34_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L34_independent_30q.json",
+   "size": 49469,
+   "sha256": "a4ebe27c81a2e4a9efbfa3c7891f720bb7e55e4eddadece56bdc045460b27691"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L34_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L34_lesson.json",
+   "size": 61999,
+   "sha256": "af84844cf888d25bab9f04a5034bc41122159140a5617d7630d682bff9ac3359"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L35_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L35_examples.json",
+   "size": 3220,
+   "sha256": "a6e5750cbd505fe9f8c7d58cf04e0f04a165589526cbd889a779313b408eec8a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L35_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L35_independent_30q.json",
+   "size": 49131,
+   "sha256": "2122190ccb1ed6007d6b65109cc47dc11fb830ff847968942c348c90a659408b"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L35_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L35_lesson.json",
+   "size": 61562,
+   "sha256": "7022cf949055f8b055e72789ad88361608d376f2ca219744e733297822e62a69"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L36_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L36_examples.json",
+   "size": 3429,
+   "sha256": "72a67e0a0d03161be2a869548bc9caed356b82570bd9421e0c1e8b200a2220ae"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L36_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L36_independent_30q.json",
+   "size": 52482,
+   "sha256": "ca5847fa0c6df6c2c872c8486169988f3ce4463e3aef3eebc60e15bd555f8004"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L36_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L36_lesson.json",
+   "size": 65704,
+   "sha256": "a52ff2293a47fc01bc1ede31eacff723bcaf3668daa1c80bbdd963d254191256"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L37_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L37_examples.json",
+   "size": 3466,
+   "sha256": "dec979ec7c64ca2273ab1602e647722084389d6bf2b1e89cb53138a15eb69052"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L37_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L37_independent_30q.json",
+   "size": 55804,
+   "sha256": "68c18e57e08cd8994da2fb417d21b313eacc0c02353be60ec8664ee7639df374"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L37_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L37_lesson.json",
+   "size": 69620,
+   "sha256": "49adb62b88a05283059636b73ff1693737c968d0a3e49a18885fc35843d305b5"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L38_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L38_examples.json",
+   "size": 3386,
+   "sha256": "a2552d57b3118b42a5a068cab6d29ec09c56ec309957625f4f62876e154f713e"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L38_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L38_independent_30q.json",
+   "size": 50198,
+   "sha256": "37f6fd540d354eeb1a24bb488a032b02fb1af7c09a38c58c80e6f63a92921818"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L38_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L38_lesson.json",
+   "size": 62953,
+   "sha256": "f6781c28175864e57733342e8a76bcef20b7ad57d43bc3132d56eb5cdb7ae985"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L39_examples.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L39_examples.json",
+   "size": 3505,
+   "sha256": "1a416ef510977c45c908b819c34b38965f6e93edb24fecfb6b899cc4fa08ec6f"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L39_independent_30q.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L39_independent_30q.json",
+   "size": 49806,
+   "sha256": "d881f6bddfd7b10f28cc181025dbd976496f77d2d7f501d4b2b86009f252e223"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/lessons/G1-L39_lesson.json",
+   "path": "app/src/main/assets/content_v2/lessons/G1-L39_lesson.json",
+   "size": 62815,
+   "sha256": "5f6455a431723e9a3e06a7b9a258648091f29fc014e44d5fb91432b42f665a47"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L01_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L01_remedial.json",
+   "size": 7420,
+   "sha256": "9f4adeb32b7f0e0495c643504a1c0c385eda616a8e2ec92bfe7cad0095afe736"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L02_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L02_remedial.json",
+   "size": 10149,
+   "sha256": "7141d55b122360b8f2d5050c38149f7b33c10f6fceba61cfe85eb2f5dab87abf"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L03_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L03_remedial.json",
+   "size": 9743,
+   "sha256": "5e1d36df75ed98c602bf3d48c8860ec2097671f02dbb8d34c703063342bef497"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L04_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L04_remedial.json",
+   "size": 6875,
+   "sha256": "1ab4583e7911dd4f49fa757221661ba8a82d389ec803c90047268025db3d3a43"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L05_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L05_remedial.json",
+   "size": 9744,
+   "sha256": "6c26faba4dc5f94a26ee3ff229e773a7c393d497940be2eb94915d43373274ed"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L06_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L06_remedial.json",
+   "size": 8417,
+   "sha256": "2eb06d7f928f383d3c9ea10af08e9a76e3d1bb25a9103f9af8e7d2525de4bd69"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L07_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L07_remedial.json",
+   "size": 7691,
+   "sha256": "b9cdf87858c06578dd82ffd31cf6cc2b6cf8549a0af8aad1eb582b3a4bb2648a"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L08_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L08_remedial.json",
+   "size": 7759,
+   "sha256": "5b1b12fc79177858ce4b930615e4862076b15062b9ce2fcb5d17a03e58bb34d8"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L09_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L09_remedial.json",
+   "size": 8993,
+   "sha256": "f79848fd1fb29d0b16ac177fb2c264bbe42ebb020e9b0d2a967a2c76538a1484"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L10_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L10_remedial.json",
+   "size": 8189,
+   "sha256": "5c601832a516e6bb89d674d10b587c6fb5eed44836b5bf19523fc445479cb588"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L11_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L11_remedial.json",
+   "size": 7641,
+   "sha256": "9de2a56298763e18cb571ef348ec5ec410df9a5521486f1f9e53c692c7d2bf15"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L12_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L12_remedial.json",
+   "size": 7630,
+   "sha256": "72d636a07fc9d4ab441aa287bc137def0d79320a39751a261ebbdaa36b3f601f"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L13_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L13_remedial.json",
+   "size": 7254,
+   "sha256": "7da43a45d75cf58337dcf4541855e0e8aa28bcb7b5b8a50bbe2b3d07d37b856f"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L14_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L14_remedial.json",
+   "size": 7704,
+   "sha256": "69fa0436099772de0e557d27bac8b12b46983f75fbe9a5559d0d60415008f4ed"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L15_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L15_remedial.json",
+   "size": 7700,
+   "sha256": "1a3fcddce566e8ed63c313175377fc2b183b0adb04ea2463e570e404668699d1"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L16_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L16_remedial.json",
+   "size": 7371,
+   "sha256": "0c947e4457c95ea509fe5389645523632dfc806ddb78ddf7f2ac0c4e1abfaf31"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L17_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L17_remedial.json",
+   "size": 7892,
+   "sha256": "d78a223f188a6f2aaa8a9b1046d8703f36975a49dfbb26427daac45e406336e7"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L18_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L18_remedial.json",
+   "size": 7756,
+   "sha256": "cf7d9383a168f75fa05ee23212d65eb58931760a703810822fbe1ba459d2ba99"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L19_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L19_remedial.json",
+   "size": 7755,
+   "sha256": "d38e9a569ba74cbd4bb54531a8e99e1b6737a96ac9593ce99f86d4d0fe58b323"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L20_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L20_remedial.json",
+   "size": 9097,
+   "sha256": "1cd530cab1f6f9a124125706afa41d71052114a337057d8a6fefdcc6f83542f9"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L21_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L21_remedial.json",
+   "size": 7619,
+   "sha256": "73af010a4a43a78017b5def5ef0655e75d996d435b3c1b3852b8fb952f65db48"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L22_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L22_remedial.json",
+   "size": 7131,
+   "sha256": "3baaa5751583d094708c1f5b0ec2975b3c7a52fd59c154a540c0a26d57c752c2"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L23_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L23_remedial.json",
+   "size": 8622,
+   "sha256": "1712e41f1088b0ba7700e7405a6e9ce252da12de875794020bf8c2450116be15"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L24_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L24_remedial.json",
+   "size": 8413,
+   "sha256": "874c91d772be981cd04b363deabb9caf620626840fef7549fccad7f18049879f"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L25_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L25_remedial.json",
+   "size": 9221,
+   "sha256": "6d1d51ac86bdddb560b0b9814d9a17f21b3922c95331122957cd5de48054f095"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L26_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L26_remedial.json",
+   "size": 9748,
+   "sha256": "b32ef15427fa88a954a1d40c97b3305aa824eb5e25007b3135506bf7a92edead"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L27_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L27_remedial.json",
+   "size": 8036,
+   "sha256": "c0184b44c3c1b5d5dfff56e414fc64fd946ae1c53c83e543e2465d25ecffd2db"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L28_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L28_remedial.json",
+   "size": 7735,
+   "sha256": "21ab25ee527a8f302bedb5b5a678362df8c4a3aecbb62988395296a4e0235a79"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L29_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L29_remedial.json",
+   "size": 7801,
+   "sha256": "69139fcc65b538e832c704055109ed0223f27967c51ed84908e20eb2caa8196b"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L30_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L30_remedial.json",
+   "size": 7902,
+   "sha256": "746928f177126305bfae00ae58e4dc308afdc5f42b324b31e7f5fd30ae28b034"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L31_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L31_remedial.json",
+   "size": 9272,
+   "sha256": "e1ca1495534de1b4c79df765f87fc210fe42c7965fc6725d24d463c44e113cc0"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L32_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L32_remedial.json",
+   "size": 8077,
+   "sha256": "49b35d184e96d082fd7dd1362dd4bb0f3cdfd143d9f8c57e7d91beb584b18fc2"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L33_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L33_remedial.json",
+   "size": 7930,
+   "sha256": "7beb280b8da89c56fb9c2a3830bca0dd06441af66f15dd57c3675c85c496bd3d"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L34_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L34_remedial.json",
+   "size": 8066,
+   "sha256": "614d855de90430655e8a133cb63873bab2012694791439150355d8e0549c5f0f"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L35_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L35_remedial.json",
+   "size": 8199,
+   "sha256": "e93ea724ecf321e09b99d7d9934120a4740d68934c23a6dc2197173871fc8923"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L36_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L36_remedial.json",
+   "size": 8795,
+   "sha256": "357ec4456e3579f4298c0137898ddcfa2c9df2bcb9ecc1e5cd6caabe288d4de3"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L37_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L37_remedial.json",
+   "size": 9572,
+   "sha256": "459d486cacfa023bedf090b25cda789907a8799c1c53bf50fbf4f3e16d8a1a89"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L38_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L38_remedial.json",
+   "size": 8439,
+   "sha256": "3b1f6bd27e6ef885c5275c1b4de3de0a4ea26d778b5cc8d02e618f09ef5289e7"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/remedial/G1-L39_remedial.json",
+   "path": "app/src/main/assets/content_v2/remedial/G1-L39_remedial.json",
+   "size": 8929,
+   "sha256": "ac0c13593dada527f3f5ea0f99cac7b85629cadef5a0acccb91648e32ad069c6"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/schemas/enums.json",
+   "path": "app/src/main/assets/content_v2/schemas/enums.json",
+   "size": 839,
+   "sha256": "489ae664f4c292258d25be8bef729d76b66a8cdaa1bc07ab23a6b251077a6e33"
+  },
+  {
+   "kind": "content",
+   "local": "content_v2/schemas/lesson_schema.json",
+   "path": "app/src/main/assets/content_v2/schemas/lesson_schema.json",
+   "size": 2601,
+   "sha256": "c9c149eb8939d98448e27f42db5b89a84396d2b4de7978a97bf16dd38784317c"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L01",
+   "local": "video/G1-L01.mp4",
+   "path": "media/video/G1-L01.mp4",
+   "size": 1186299,
+   "sha256": "8eda62d26bc25bbb7ab9a005e996ac548bec6e59504bd88846106e53db5e84a1"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L02",
+   "local": "video/G1-L02.mp4",
+   "path": "media/video/G1-L02.mp4",
+   "size": 996014,
+   "sha256": "c241428d89bff2d4788be366aff1cb703966d5464806e0ab11ba143c7f41c961"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L03",
+   "local": "video/G1-L03.mp4",
+   "path": "media/video/G1-L03.mp4",
+   "size": 966155,
+   "sha256": "f0d7053c8c31968e59c37a6b21ee3f4a7d9d9934fdf5eb191012aa052b4eec2f"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L04",
+   "local": "video/G1-L04.mp4",
+   "path": "media/video/G1-L04.mp4",
+   "size": 1436531,
+   "sha256": "470aa6b2f7b3a4a8ced66bff726197a9bb8ae6667467a2001b1f97bc57008cec"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L05",
+   "local": "video/G1-L05.mp4",
+   "path": "media/video/G1-L05.mp4",
+   "size": 1053628,
+   "sha256": "b4c9ac0026a1b3a16d85fd04c4bd93090c247048c64d1af492bc0b7c63372697"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L06",
+   "local": "video/G1-L06.mp4",
+   "path": "media/video/G1-L06.mp4",
+   "size": 915466,
+   "sha256": "4f3471aa8937213b1bdef5ad76ba9c781f0f4d9ef4ac4a92ef3dee353ac23602"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L07",
+   "local": "video/G1-L07.mp4",
+   "path": "media/video/G1-L07.mp4",
+   "size": 946118,
+   "sha256": "d6b1793cf522fbfbc8c7ef3e844b46e93c717edbefe0a9128750dfaab334966f"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L08",
+   "local": "video/G1-L08.mp4",
+   "path": "media/video/G1-L08.mp4",
+   "size": 928247,
+   "sha256": "cb3782f85c54d6cd28f9be60f96caf1b3b68367d36edc15e40ff66426ad8c85f"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L09",
+   "local": "video/G1-L09.mp4",
+   "path": "media/video/G1-L09.mp4",
+   "size": 945024,
+   "sha256": "6f37dcb9bb2ee5f034c88eddf395ec93074b479e348ed491c00625245cc1b2d8"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L10",
+   "local": "video/G1-L10.mp4",
+   "path": "media/video/G1-L10.mp4",
+   "size": 1010728,
+   "sha256": "cf897a6bf5ee861cd24bf4fd88d05dfc295a27fcb4dbb978fe2447a7e60e9c5c"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L11",
+   "local": "video/G1-L11.mp4",
+   "path": "media/video/G1-L11.mp4",
+   "size": 1014805,
+   "sha256": "f96403fe415fad99ac0bee9c3116412652ac95fd9b2bd0c71740cfa2f415532f"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L12",
+   "local": "video/G1-L12.mp4",
+   "path": "media/video/G1-L12.mp4",
+   "size": 1026615,
+   "sha256": "d6d20597bf74ae222ca6c0ab01c8b54aa1eba3bcf7d7f10c8a1fc4b436e4df2a"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L13",
+   "local": "video/G1-L13.mp4",
+   "path": "media/video/G1-L13.mp4",
+   "size": 1310128,
+   "sha256": "940cead8eb00c146ff678c20f5cd3c32aa16b202ae1c4e8e8170cf73d8a536d2"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L14",
+   "local": "video/G1-L14.mp4",
+   "path": "media/video/G1-L14.mp4",
+   "size": 1017657,
+   "sha256": "52574fdf852345e448836333df069055dc24d116f5430a26e373c5a4af8a6ab7"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L15",
+   "local": "video/G1-L15.mp4",
+   "path": "media/video/G1-L15.mp4",
+   "size": 2175313,
+   "sha256": "0fe420b48330cdd338a01a8726aaa5929fb50725d32269f3b97412faa352fd7e"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L16",
+   "local": "video/G1-L16.mp4",
+   "path": "media/video/G1-L16.mp4",
+   "size": 989504,
+   "sha256": "320d4c31e527cd07d3e3741e33356253d8074c6e0821dcbb911b694b2bc2f18c"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L17",
+   "local": "video/G1-L17.mp4",
+   "path": "media/video/G1-L17.mp4",
+   "size": 958181,
+   "sha256": "19efdba88907b88b13915d88c81cdd92ce894d2237b64f64b93f1d705ca71e7c"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L18",
+   "local": "video/G1-L18.mp4",
+   "path": "media/video/G1-L18.mp4",
+   "size": 967924,
+   "sha256": "287a1d952c8fd66839dd5d128230e6a0367b710f335d96e874d77387435bed03"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L19",
+   "local": "video/G1-L19.mp4",
+   "path": "media/video/G1-L19.mp4",
+   "size": 1118311,
+   "sha256": "fe5d5ae27e471d0188e53f7e19e5ace22c35295de5ff678d9038469ba2b24e97"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L20",
+   "local": "video/G1-L20.mp4",
+   "path": "media/video/G1-L20.mp4",
+   "size": 931724,
+   "sha256": "b1dcebab24275bcafc3f91a8e94aa3b6ab4f85d3e58c1e7c9cd1a7d61c5d18a0"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L21",
+   "local": "video/G1-L21.mp4",
+   "path": "media/video/G1-L21.mp4",
+   "size": 1012851,
+   "sha256": "972cdf92e166ee94e61c0604ab7db7f1a5ffec1eadc8e2413dc214fa3eb21871"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L22",
+   "local": "video/G1-L22.mp4",
+   "path": "media/video/G1-L22.mp4",
+   "size": 1253853,
+   "sha256": "c3f6026c6f4f1d1d370b23fc9677cad5261c46551a70f302e575e46e70ff4761"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L23",
+   "local": "video/G1-L23.mp4",
+   "path": "media/video/G1-L23.mp4",
+   "size": 1034848,
+   "sha256": "c9f08ceb96a28ea2c410584be76bf0898c1d4f8df4742bc1b706ad9311f9f9ca"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L24",
+   "local": "video/G1-L24.mp4",
+   "path": "media/video/G1-L24.mp4",
+   "size": 971871,
+   "sha256": "fdbe8067fe05ed95bb1e89449d2c8a20c0302fe33434b7151b6e7644f98fb1f5"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L25",
+   "local": "video/G1-L25.mp4",
+   "path": "media/video/G1-L25.mp4",
+   "size": 976263,
+   "sha256": "9054ff56df0ca5f4cbb40d6d0825eb5067e7ab3e35a0ec86aad325a901facf4c"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L26",
+   "local": "video/G1-L26.mp4",
+   "path": "media/video/G1-L26.mp4",
+   "size": 914988,
+   "sha256": "244f3034279ee31027d510e8d72aabb747f3ca2bf03cf645ec129946bed15be6"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L27",
+   "local": "video/G1-L27.mp4",
+   "path": "media/video/G1-L27.mp4",
+   "size": 942940,
+   "sha256": "0d56c0f1a027b81e5a384bd44e133d96b715c5d6b061a336218718d3388407f0"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L28",
+   "local": "video/G1-L28.mp4",
+   "path": "media/video/G1-L28.mp4",
+   "size": 1087552,
+   "sha256": "ce59f2e2be6bed812805ac4326ff2c87362d49738685a30c0fcc1822a21b9bfa"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L29",
+   "local": "video/G1-L29.mp4",
+   "path": "media/video/G1-L29.mp4",
+   "size": 969535,
+   "sha256": "17629619a1add9f97610542babc4344fbb9874d2368d840a2213f3123ef80fa1"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L30",
+   "local": "video/G1-L30.mp4",
+   "path": "media/video/G1-L30.mp4",
+   "size": 1270137,
+   "sha256": "93ff9494b35de498ca5fa798387d71c766b2d32cbd9450d316bc8d1465f5522d"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L31",
+   "local": "video/G1-L31.mp4",
+   "path": "media/video/G1-L31.mp4",
+   "size": 971571,
+   "sha256": "a069f5247b460ae226440b341b742fe70e1eceee09ed8ce272f7895978550b1f"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L32",
+   "local": "video/G1-L32.mp4",
+   "path": "media/video/G1-L32.mp4",
+   "size": 998556,
+   "sha256": "fd8396b3fb4bf5a725564db2bdcc5de85a682c6e662fe31a94cffd588305a232"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L33",
+   "local": "video/G1-L33.mp4",
+   "path": "media/video/G1-L33.mp4",
+   "size": 1125548,
+   "sha256": "0d48c3f07950d1ddc481d84473a5201a25ef73f69412e577710174627346fb90"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L34",
+   "local": "video/G1-L34.mp4",
+   "path": "media/video/G1-L34.mp4",
+   "size": 957352,
+   "sha256": "c987cc654135b927637541d5a14166715500a7a4e6d950688466e4e6153dbfed"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L35",
+   "local": "video/G1-L35.mp4",
+   "path": "media/video/G1-L35.mp4",
+   "size": 1538801,
+   "sha256": "3e1aa97511d411cb5bd6094bb0847e208de518e43bed8123653e2fe0d0253c08"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L36",
+   "local": "video/G1-L36.mp4",
+   "path": "media/video/G1-L36.mp4",
+   "size": 1008040,
+   "sha256": "2dfd47828f42f94e102cde5837ed8bce69e5a1ace3b4c04554706c61b8bbd988"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L37",
+   "local": "video/G1-L37.mp4",
+   "path": "media/video/G1-L37.mp4",
+   "size": 1037126,
+   "sha256": "f0856716cb267b828f5eb7da99513ebad775e3d13a085d31e348b08f790bad2f"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L38",
+   "local": "video/G1-L38.mp4",
+   "path": "media/video/G1-L38.mp4",
+   "size": 1146088,
+   "sha256": "2565ac67c590f037e6b934cdfc06edb3d4531c2b7e146abf9f8c587064fc4a20"
+  },
+  {
+   "kind": "video",
+   "lesson": "G1-L39",
+   "local": "video/G1-L39.mp4",
+   "path": "media/video/G1-L39.mp4",
+   "size": 1163675,
+   "sha256": "fd6b9350cf9d914c17f9d9236340a03987fc31fa8abbeebfcd9ec2f20e542f8a"
+  }
+ ],
+ "totals": {
+  "content": 247,
+  "video": 39,
+  "bytes": 47406172
+ }
+}

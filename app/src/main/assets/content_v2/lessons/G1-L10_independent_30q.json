@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۲ عدد توپ کوچک که رها در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "بعد از زنگ تفریح، تعداد ۲ عدد توپ کوچک که رها در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -267,7 +267,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "پارسا می‌خواهد روی میز کلاس دقیقاً ۲ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "بعد از زنگ تفریح، پارسا می‌خواهد روی میز کلاس دقیقاً ۲ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -299,7 +299,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۳ عدد بادکنک رنگی که بهار در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "امروز صبح، تعداد ۳ عدد بادکنک رنگی که بهار در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -437,7 +437,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۱ عدد پرتقال که کیان در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "بعد از زنگ تفریح، تعداد ۱ عدد پرتقال که کیان در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -639,7 +639,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "رها می‌خواهد در ویترین اسباب‌بازی دقیقاً ۱ عدد فرفره رنگی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "بعد از زنگ تفریح، رها می‌خواهد در ویترین اسباب‌بازی دقیقاً ۱ عدد فرفره رنگی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -671,7 +671,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۲ عدد مهره چوبی که امید در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "امروز صبح، تعداد ۲ عدد مهره چوبی که امید در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -756,7 +756,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "امیر می‌خواهد روی میز کلاس دقیقاً ۴ عدد سیب سرخ بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "عصر امروز، امیر می‌خواهد روی میز کلاس دقیقاً ۴ عدد سیب سرخ بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -1064,7 +1064,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۱ عدد توپ کوچک که نیلوفر در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "بعد از زنگ تفریح، تعداد ۱ عدد توپ کوچک که نیلوفر در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -1149,7 +1149,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "مینا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۳ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "بعد از زنگ تفریح، مینا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۳ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1181,7 +1181,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۴ عدد گنجشک که آرش در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "بعد از زنگ تفریح، تعداد ۴ عدد گنجشک که آرش در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,

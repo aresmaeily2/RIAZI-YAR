@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "نرگس کنار تخته کلاس ابتدا ۵ سنجاقک داشت و ۰ سنجاقک دیگر به آن از مادرش گرفت؛ مجموع (⁦۵ + ۰ = ؟⁩) را در سبد شمارش بساز.",
+      "prompt_fa": "بعد از زنگ تفریح، نرگس کنار تخته کلاس ابتدا ۵ سنجاقک داشت و ۰ سنجاقک دیگر به آن از مادرش گرفت؛ مجموع (⁦۵ + ۰ = ؟⁩) را در سبد شمارش بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -183,7 +183,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در بازی محور با رها (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
+      "prompt_fa": "امروز صبح، در بازی محور با رها (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,

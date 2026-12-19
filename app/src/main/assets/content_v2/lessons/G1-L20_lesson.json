@@ -133,7 +133,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "آرش تعداد ۳ گل لاله را با ۲ گل لاله مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، آرش تعداد ۳ گل لاله را با ۲ گل لاله مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -186,7 +186,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نرگس تعداد ۶ تیله شیشه‌ای را با ۹ تیله شیشه‌ای مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، نرگس تعداد ۶ تیله شیشه‌ای را با ۹ تیله شیشه‌ای مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -241,7 +241,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کیان تعداد ۹ کتاب داستان را با ۹ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، کیان تعداد ۹ کتاب داستان را با ۹ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -294,7 +294,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "رها تعداد ۲ توپ کوچک را با ۳ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، رها تعداد ۲ توپ کوچک را با ۳ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -347,7 +347,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پارسا تعداد ۵ مکعب چوبی را با ۰ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، پارسا تعداد ۵ مکعب چوبی را با ۰ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -400,7 +400,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "نیلوفر دو کارت عدد ۸ و ۷ (برگ) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، نیلوفر دو کارت عدد ۸ و ۷ (برگ) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -432,7 +432,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امید تعداد ۱ گنجشک را با ۴ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، امید تعداد ۱ گنجشک را با ۴ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -485,7 +485,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "بهار تعداد ۴ توت‌فرنگی را با ۱ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، بهار تعداد ۴ توت‌فرنگی را با ۱ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -538,7 +538,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پویا تعداد ۷ ماشین اسباب‌بازی را با ۷ ماشین اسباب‌بازی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، پویا تعداد ۷ ماشین اسباب‌بازی را با ۷ ماشین اسباب‌بازی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -644,7 +644,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "{{STUDENT_NAME}} تعداد ۳ گردو را با ۲ گردو مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، {{STUDENT_NAME}} تعداد ۳ گردو را با ۲ گردو مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -697,7 +697,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "مینا دو کارت عدد ۶ و ۹ (گیلاس) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، مینا دو کارت عدد ۶ و ۹ (گیلاس) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -729,7 +729,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امیر تعداد ۹ پرتقال را با ۶ پرتقال مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، امیر تعداد ۹ پرتقال را با ۶ پرتقال مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -782,7 +782,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سارا تعداد ۲ مدادشمعی را با ۳ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، سارا تعداد ۲ مدادشمعی را با ۳ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -835,7 +835,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "آرش تعداد ۵ دفترچه را با ۵ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، آرش تعداد ۵ دفترچه را با ۵ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -888,7 +888,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نرگس تعداد ۸ سنجاقک را با ۷ سنجاقک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، نرگس تعداد ۸ سنجاقک را با ۷ سنجاقک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -941,7 +941,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کیان تعداد ۱ صدف دریایی را با ۴ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، کیان تعداد ۱ صدف دریایی را با ۴ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -994,7 +994,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "رها دو کارت عدد ۴ و ۱ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، رها دو کارت عدد ۴ و ۱ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -1026,7 +1026,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پارسا تعداد ۷ مهره چوبی را با ۸ مهره چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، پارسا تعداد ۷ مهره چوبی را با ۸ مهره چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1079,7 +1079,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نیلوفر تعداد ۰ گلبرگ را با ۵ گلبرگ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، نیلوفر تعداد ۰ گلبرگ را با ۵ گلبرگ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1132,7 +1132,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امید تعداد ۳ سیب سرخ را با ۳ سیب سرخ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، امید تعداد ۳ سیب سرخ را با ۳ سیب سرخ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1185,7 +1185,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "بهار تعداد ۶ مداد رنگی را با ۹ مداد رنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، بهار تعداد ۶ مداد رنگی را با ۹ مداد رنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1238,7 +1238,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پویا تعداد ۹ ستاره طلایی را با ۶ ستاره طلایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، پویا تعداد ۹ ستاره طلایی را با ۶ ستاره طلایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1291,7 +1291,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "ترانه دو کارت عدد ۲ و ۳ (پروانه) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، ترانه دو کارت عدد ۲ و ۳ (پروانه) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1376,7 +1376,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "مینا تعداد ۸ تیله شیشه‌ای را با ۷ تیله شیشه‌ای مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، مینا تعداد ۸ تیله شیشه‌ای را با ۷ تیله شیشه‌ای مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1429,7 +1429,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امیر تعداد ۱ کتاب داستان را با ۱ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، امیر تعداد ۱ کتاب داستان را با ۱ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1482,7 +1482,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سارا تعداد ۴ توپ کوچک را با ۱ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، سارا تعداد ۴ توپ کوچک را با ۱ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1535,7 +1535,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "آرش تعداد ۷ مکعب چوبی را با ۸ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، آرش تعداد ۷ مکعب چوبی را با ۸ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1620,7 +1620,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کیان تعداد ۳ گنجشک را با ۲ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، کیان تعداد ۳ گنجشک را با ۲ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1673,7 +1673,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "رها تعداد ۶ توت‌فرنگی را با ۹ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، رها تعداد ۶ توت‌فرنگی را با ۹ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",

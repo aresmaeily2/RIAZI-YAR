@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کاردستیِ ترانه روی فرش اتاق، ۱ بسته ده‌تایی و ۷ تکی از مدادشمعی داریم (⁦۱۰ + ۷ = ؟⁩)؛ کل تعداد چند است؟",
+      "prompt_fa": "امروز صبح، در کاردستیِ ترانه روی فرش اتاق، ۱ بسته ده‌تایی و ۷ تکی از مدادشمعی داریم (⁦۱۰ + ۷ = ؟⁩)؛ کل تعداد چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "{{STUDENT_NAME}} در ویترین اسباب‌بازی می‌خواهد تعداد ۱۸ عدد دفترچه (۱ بسته ده‌تایی و ۸ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "prompt_fa": "امروز صبح، {{STUDENT_NAME}} در ویترین اسباب‌بازی می‌خواهد تعداد ۱۸ عدد دفترچه (۱ بسته ده‌تایی و ۸ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 18,
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد سنجاقکهایِ مینا (کنار تخته کلاس)، مکان عددِ «۱ ده‌تایی و ۹ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "امروز صبح، برای نمایش تعداد سنجاقکهایِ مینا (کنار تخته کلاس)، مکان عددِ «۱ ده‌تایی و ۹ یکی» را روی محور تا ۲۰ مشخص کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 19,
@@ -130,7 +130,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کاردستیِ امیر در کیف مدرسه، ۲ بسته ده‌تایی و ۰ تکی از صدف دریایی داریم (⁦۲۰ + ۰ = ؟⁩)؛ کل تعداد چند است؟",
+      "prompt_fa": "امروز صبح، در کاردستیِ امیر در کیف مدرسه، ۲ بسته ده‌تایی و ۰ تکی از صدف دریایی داریم (⁦۲۰ + ۰ = ؟⁩)؛ کل تعداد چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -183,7 +183,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "سارا روی نیمکت حیاط می‌خواهد تعداد ۱۶ عدد فرفره رنگی (۱ بسته ده‌تایی و ۶ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "prompt_fa": "امروز صبح، سارا روی نیمکت حیاط می‌خواهد تعداد ۱۶ عدد فرفره رنگی (۱ بسته ده‌تایی و ۶ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 16,

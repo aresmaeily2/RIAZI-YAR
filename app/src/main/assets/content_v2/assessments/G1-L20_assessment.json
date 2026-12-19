@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ترانه تعداد ۴ مدادشمعی را با ۱ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، ترانه تعداد ۴ مدادشمعی را با ۱ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "{{STUDENT_NAME}} تعداد ۷ دفترچه را با ۷ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، {{STUDENT_NAME}} تعداد ۷ دفترچه را با ۷ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -172,7 +172,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امیر تعداد ۳ صدف دریایی را با ۲ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، امیر تعداد ۳ صدف دریایی را با ۲ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -225,7 +225,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "سارا دو کارت عدد ۶ و ۹ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، سارا دو کارت عدد ۶ و ۹ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,

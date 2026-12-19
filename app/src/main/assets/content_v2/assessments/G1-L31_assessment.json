@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ترانه تعداد ۱۹ مدادشمعی را با ۱۸ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، ترانه تعداد ۱۹ مدادشمعی را با ۱۸ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "{{STUDENT_NAME}} تعداد ۱ دفترچه را با ۱ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، {{STUDENT_NAME}} تعداد ۱ دفترچه را با ۱ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -119,7 +119,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "مینا تعداد ۴ سنجاقک را با ۱۱ سنجاقک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، مینا تعداد ۴ سنجاقک را با ۱۱ سنجاقک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -172,7 +172,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امیر تعداد ۷ صدف دریایی را با ۱۸ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "بعد از زنگ تفریح، امیر تعداد ۷ صدف دریایی را با ۱۸ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -225,7 +225,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "سارا دو کارت عدد ۱۰ و ۴ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "بعد از زنگ تفریح، سارا دو کارت عدد ۱۰ و ۴ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,

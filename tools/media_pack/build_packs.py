@@ -101,7 +101,7 @@ def build(lid, d):
     files["Narration.md"] = s
 
     # 3 Gemini Video Prompt
-    s = head + "## نحوه‌ی استفاده\n\nهر نما یک Prompt مستقل ۸ ثانیه‌ای است. هر بلوک را جداگانه به Gemini (Veo) بدهید و تصویر مرجع کاراکتر (`media_production/reference/hana_turnaround.png` پس از تولید) را به‌عنوان Reference Image ضمیمه کنید. صدا را «فقط محیط و موسیقی ملایم، بدون گفتار» تولید کنید؛ نریشن فارسی جداگانه ضبط و میکس می‌شود.\n\n"
+    s = head + "## نحوه‌ی استفاده\n\nهر نما یک Prompt مستقل ۸ ثانیه‌ای است. هر بلوک را جداگانه به Gemini (Veo) بدهید و تصویر مرجع کاراکتر (`media_production/reference/hana_turnaround.jpg` و `hana_expression_sheet.jpg`) را به‌عنوان Reference Image ضمیمه کنید. صدا را «فقط محیط و موسیقی ملایم، بدون گفتار» تولید کنید؛ نریشن فارسی جداگانه ضبط و میکس می‌شود.\n\n"
     for i, (vis, narr, ov, ex) in enumerate(d["shots"], 1):
         talk = "Hana speaks softly toward the camera with natural, subtle mouth movement." if i in (1, 5, 6) else "Hana is mostly silent and focused on the objects (voice-over will be added)."
         s += (f"### Prompt نمای {i} ({tc((i-1)*SHOT_SEC)}–{tc(i*SHOT_SEC)})\n\n```text\n"

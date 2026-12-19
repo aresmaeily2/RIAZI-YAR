@@ -285,6 +285,14 @@ def main():
             f"{len(cross_dupes)} prompt(s) are reused verbatim across sections/lessons"
         )
 
+    # Near-duplicates: prompts identical except for their numbers (template reuse).
+    def _norm(t):
+        return re.sub(r"[0-9\u06F0-\u06F9\u0660-\u0669]+", "#", t).strip()
+    near_counts = Counter(_norm(p[2]) for p in stats["prompts"])
+    near_dupes = {k: c for k, c in near_counts.items() if c > 1}
+    if near_dupes:
+        warnings.append(f"{len(near_dupes)} prompt template(s) differ only by numbers ({sum(near_dupes.values())} questions)")
+
     # Grade structure honesty
     with open(os.path.join(CONTENT, "GRADES_CURRICULUM_STRUCTURE.json"), encoding="utf-8") as fh:
         grades = json.load(fh)
@@ -305,6 +313,7 @@ def main():
         "blocking_errors": errors,
         "warnings": warnings,
         "cross_reused_prompts": len(cross_dupes),
+        "near_duplicate_templates": len(near_dupes),
         "per_lesson": per_lesson,
     }
 
@@ -320,6 +329,7 @@ def main():
     print(f"Answers recomputed from prompt text: {stats['recomputed']}")
     print(f"Not recomputable by type: {dict(stats['not_recomputable'])}")
     print(f"Prompts reused verbatim across lessons/sections: {len(cross_dupes)}")
+    print(f"Prompt templates differing only by numbers: {len(near_dupes)}")
     print(f"Blocking errors: {len(errors)}")
     print(f"Warnings: {len(warnings)}")
     for e in errors[:40]:

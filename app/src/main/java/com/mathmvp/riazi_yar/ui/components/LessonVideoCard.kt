@@ -11,7 +11,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
-import com.mathmvp.riazi_yar.media.RepoMedia
+import com.mathmvp.riazi_yar.media.ContentSync
 import java.io.File
 
 private sealed interface VideoState {
@@ -24,11 +24,12 @@ private sealed interface VideoState {
 @Composable
 fun LessonVideoCard(lessonId: String, modifier: Modifier = Modifier) {
     val context = LocalContext.current
+    val sync = remember { ContentSync.get(context) }
     var attempt by remember(lessonId) { mutableIntStateOf(0) }
     var state by remember(lessonId) { mutableStateOf<VideoState>(VideoState.Loading) }
     LaunchedEffect(lessonId, attempt) {
         state = VideoState.Loading
-        state = RepoMedia.resolveVideo(context, lessonId)?.let { VideoState.Ready(it) } ?: VideoState.Unavailable
+        state = sync.ensureVideo(lessonId)?.let { VideoState.Ready(it) } ?: VideoState.Unavailable
     }
     Card(modifier = modifier.fillMaxWidth().testTag("lesson_video_card")) {
         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -36,14 +37,14 @@ fun LessonVideoCard(lessonId: String, modifier: Modifier = Modifier) {
             when (val s = state) {
                 is VideoState.Loading -> Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp)
-                    Text(if (RepoMedia.isOnline) "در حال دریافت فیلم از مخزن…" else "در حال آماده‌سازی فیلم…")
+                    Text(if (sync.isOnline) "در حال دریافت فیلم از مخزن…" else "در حال آماده‌سازی فیلم…")
                 }
                 is VideoState.Unavailable -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text(
-                        if (RepoMedia.isOnline) "فیلم دریافت نشد. اینترنت را بررسی کن و دوباره امتحان کن."
+                        if (sync.isOnline) "فیلم دریافت نشد. اینترنت را بررسی کن و دوباره امتحان کن."
                         else "فیلم این درس هنوز آماده نیست."
                     )
-                    if (RepoMedia.isOnline) {
+                    if (sync.isOnline) {
                         OutlinedButton(onClick = { attempt++ }, modifier = Modifier.testTag("lesson_video_retry")) { Text("دوباره امتحان کن") }
                     }
                 }
