@@ -45,10 +45,10 @@ jobs:
         run: npm test
 
       - name: Run JUnit Test Suite (All 39 Lessons, 247 JSONs, 9 Tools, BiDi, Audio, Profiles)
-        run: ./gradlew testDebugUnitTest --no-daemon --stacktrace
+        run: ./gradlew testOfflineDebugUnitTest --no-daemon --stacktrace
 
       - name: Run Android Lint Static Analysis
-        run: ./gradlew lintDebug --no-daemon
+        run: ./gradlew lintOfflineDebug --no-daemon
 
       - name: Assemble Debug & Release APKs and Release AAB
         env:
@@ -60,9 +60,9 @@ jobs:
 
       - name: Compute SHA-256 Checksums of Artifacts
         run: |
-          sha256sum app/build/outputs/apk/debug/*.apk \
-                    app/build/outputs/apk/release/*.apk \
-                    app/build/outputs/bundle/release/*.aab | tee SHA256SUMS_ARTIFACTS.txt
+          sha256sum app/build/outputs/apk/*/debug/*.apk \
+                    app/build/outputs/apk/*/release/*.apk \
+                    app/build/outputs/bundle/*Release/*.aab | tee SHA256SUMS_ARTIFACTS.txt
 
       - name: Upload JUnit & Lint Reports
         if: always()
@@ -70,18 +70,18 @@ jobs:
         with:
           name: hana-math-v3.0.0-qa-reports
           path: |
-            app/build/test-results/testDebugUnitTest/*.xml
-            app/build/reports/tests/testDebugUnitTest/
-            app/build/reports/lint-results-debug.*
+            app/build/test-results/testOfflineDebugUnitTest/*.xml
+            app/build/reports/tests/testOfflineDebugUnitTest/
+            app/build/reports/lint-results-offlineDebug.*
 
       - name: Upload APK & AAB Artifacts
         uses: actions/upload-artifact@v4
         with:
           name: hana-math-v3.0.0-artifacts
           path: |
-            app/build/outputs/apk/debug/*.apk
-            app/build/outputs/apk/release/*.apk
-            app/build/outputs/bundle/release/*.aab
+            app/build/outputs/apk/*/debug/*.apk
+            app/build/outputs/apk/*/release/*.apk
+            app/build/outputs/bundle/*Release/*.aab
             SHA256SUMS_ARTIFACTS.txt
 
   instrumented-emulator-tests:
@@ -123,8 +123,8 @@ jobs:
             adb shell getprop ro.build.version.sdk >> emulator_evidence/device_info.txt
             adb shell getprop ro.product.model >> emulator_evidence/device_info.txt
             adb shell dumpsys texttospeech | head -n 40 > emulator_evidence/tts_dumpsys.txt || true
-            ./gradlew assembleDebug --no-daemon
-            adb install -r app/build/outputs/apk/debug/app-debug.apk
+            ./gradlew assembleOfflineDebug --no-daemon
+            adb install -r app/build/outputs/apk/offline/debug/app-offline-debug.apk
             adb shell am start -W -n com.mathmvp.riazi_yar.debug/com.mathmvp.riazi_yar.MainActivity
             sleep 5
             adb exec-out screencap -p > emulator_evidence/01_home_welcome_hana.png
@@ -133,7 +133,7 @@ jobs:
             adb shell am start -W -n com.mathmvp.riazi_yar.debug/com.mathmvp.riazi_yar.MainActivity
             sleep 4
             adb exec-out screencap -p > emulator_evidence/02_relaunch_persistence.png
-            ./gradlew connectedDebugAndroidTest --no-daemon
+            ./gradlew connectedOfflineDebugAndroidTest --no-daemon
             adb logcat -d -t 250 > emulator_evidence/logcat_tail.txt
 
       - name: Upload Emulator Screenshots, Logcat & Test XML

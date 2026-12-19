@@ -11,7 +11,7 @@
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
     "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
-    "production_readiness": "PRODUCTION_READY_V3",
+    "production_readiness": "PENDING_TEACHER_REVIEW",
     "teacher_reviewer_id": "curriculum_audit_v3",
     "last_technical_check_utc": "2026-12-10T06:00:00Z"
   },

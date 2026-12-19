@@ -248,7 +248,8 @@ def token_sprite(text, size=120, fill=(230, 100, 30), stroke=(255, 253, 246), sw
     key = ('tok', text, size, fill, sw)
     if key in _cache:
         return _cache[key]
-    f = ImageFont.truetype(FONT_TOK, size, layout_engine=ImageFont.Layout.BASIC)
+    _fp = os.path.join(HERE, 'fonts', 'DejaVuSans-Bold.ttf') if any(ch in text for ch in '→←↑↓○') and os.path.exists(os.path.join(HERE, 'fonts', 'DejaVuSans-Bold.ttf')) else FONT_TOK
+    f = ImageFont.truetype(_fp, size, layout_engine=ImageFont.Layout.BASIC)
     tmp = Image.new('RGBA', (10, 10), (0, 0, 0, 0)); td = ImageDraw.Draw(tmp)
     bb = td.textbbox((0, 0), text, font=f, stroke_width=sw)
     w = bb[2] - bb[0] + 24; h = bb[3] - bb[1] + 24

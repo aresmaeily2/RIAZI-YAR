@@ -28,3 +28,15 @@
 | S18-08 | Push branch to GitHub | BLOCKED_OWNER_INPUT (explicit push approval) | — |
 | S18-09 | Formal teacher review | BLOCKED (unchanged) | — |
 | S18-10 | Owner panel durable storage (replace in-memory Maps) | DONE (local) — 11/11 node tests | commit `81c5107`, `docs/OWNER_PANEL_SECURITY_REPORT.md` |
+
+## Session 2026-12-19
+
+| ID | Task | Status | Evidence |
+|---|---|---|---|
+| S19-01 | Review owner's 37 lesson films | DONE | `docs/VIDEO_REVIEW_2026-12-19.md` (27 pass, 10 fix, L13/L22 missing) |
+| S19-02 | Diacritized script + transliteration for rebuilt films | DONE | `media_production/PRONUNCIATION_FILMS.md` (72 sentences, 214 words; Moein spot checks) |
+| S19-03 | Rebuild 10 faulty films + produce L13, L22 (new themes, princess outfits, same face) | DONE | `media/video/` (39 files, `MEDIA_VIDEOS.sha256`), pipeline `tools/video_pipeline/` |
+| S19-04 | Offline + online editions | DONE (code) — CI pending | flavours `offline` (films bundled from `media/`) and `online` (films + content JSON fetched from repo, cached); `RepoMedia.kt`, `LessonVideoCard.kt` |
+| S19-05 | Lesson JSON readiness claim | DONE | `production_readiness` → `PENDING_TEACHER_REVIEW` (40 files), SHA256SUMS regenerated |
+| S19-06 | Regenerate 10 Hana poses to approved look | DONE | `res/drawable-nodpi/hana_*.png` |
+| S19-07 | Formal teacher review | BLOCKED (needs a human teacher) | — |

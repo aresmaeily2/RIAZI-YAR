@@ -1,0 +1,4 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Online edition only: lesson films and content are fetched from the GitHub repository. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+</manifest>

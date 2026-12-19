@@ -177,12 +177,18 @@ def item(kind, color='red', d=84):
     elif kind in ('frog', 'kangaroo', 'bunny', 'train'):
         colmap = {'frog': 'green', 'kangaroo': 'orange', 'bunny': 'pink', 'train': 'blue'}
         c0 = C(colmap[kind])
-        dr.ellipse(P(.14, .30, .86, .92), fill=c0, outline=darker(c0), width=lw)
         if kind == 'train':
-            dr.rounded_rectangle(P(.44, .06, .72, .26), radius=Q * .04, fill=darker(c0, 20), outline=darker(c0), width=lw)
-            dr.ellipse(P(.68, .02, .80, .12), fill=(230, 230, 230, 255))
-            dr.circ(Q * .28, Q * .82, Q * .11, fill=(50, 48, 56, 255)); dr.circ(Q * .70, Q * .82, Q * .11, fill=(50, 48, 56, 255))
+            red = (226, 72, 66, 255)
+            dr.rounded_rectangle(P(.08, .40, .92, .78), radius=Q * .06, fill=c0, outline=darker(c0), width=lw)   # boiler
+            dr.rounded_rectangle(P(.52, .14, .90, .60), radius=Q * .05, fill=red, outline=darker(red), width=lw)  # cabin
+            dr.rounded_rectangle(P(.60, .22, .82, .40), radius=Q * .03, fill=(235, 245, 255, 255))               # window
+            dr.rectangle(P(.16, .20, .28, .42), fill=(60, 56, 66, 255))                                          # chimney
+            dr.ellipse(P(.10, .04, .30, .18), fill=(235, 235, 240, 255))                                         # smoke
+            for wx in (.26, .50, .76):
+                dr.ellipse(P(wx - .11, .68, wx + .11, .90), fill=(50, 48, 56, 255))
+                dr.ellipse(P(wx - .04, .75, wx + .04, .83), fill=(200, 200, 210, 255))
         else:
+            dr.ellipse(P(.14, .30, .86, .92), fill=c0, outline=darker(c0), width=lw)
             dr.ellipse(P(.36, .04, .80, .48), fill=c0, outline=darker(c0), width=lw)
             dr.ellipse(P(.54, .16, .62, .24), fill=(46, 40, 52, 255))
             if kind == 'frog':

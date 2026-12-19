@@ -23,6 +23,7 @@ import com.mathmvp.riazi_yar.core.PersianUtils.toFa
 import com.mathmvp.riazi_yar.ui.components.AudioControlBar
 import com.mathmvp.riazi_yar.ui.components.HanaMascotCard
 import com.mathmvp.riazi_yar.ui.components.HanaPose
+import com.mathmvp.riazi_yar.ui.components.LessonVideoCard
 import com.mathmvp.riazi_yar.ui.components.LessonVisualModelView
 import com.mathmvp.riazi_yar.ui.interactions.InteractionRouter
 import com.mathmvp.riazi_yar.ui.interactions.InteractionValidator
@@ -505,6 +506,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                                 onSpeakClick = { audioEngine.speakLessonInstruction(l.titleFa, l.lessonSummary.visualTakeaway, studentName) }
                             )
                         }
+                        item { LessonVideoCard(lessonId = lid) }
                         item {
                             AudioControlBar(
                                 audioEngine = audioEngine,
