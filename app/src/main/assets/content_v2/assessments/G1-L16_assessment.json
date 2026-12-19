@@ -45,7 +45,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در تمرین محور در ویترین اسباب‌بازی همراه با {{STUDENT_NAME}}، از عدد ۴ به اندازه ۴ واحد به چپ برگرد تا پاسخ ⁦۴ − ۴ = ؟⁩ پیدا شود.",
+      "prompt_fa": "خوب گوش کن؛ در تمرین محور در ویترین اسباب‌بازی همراه با {{STUDENT_NAME}}، از عدد ۴ به اندازه ۴ واحد به چپ برگرد تا پاسخ ⁦۴ − ۴ = ؟⁩ پیدا شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 0,
@@ -141,7 +141,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "در تمرین محور روی نیمکت حیاط همراه با سارا، از عدد ۵ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۵ − ۲ = ؟⁩ پیدا شود.",
+      "prompt_fa": "خوب به تصویر نگاه کن؛ در تمرین محور روی نیمکت حیاط همراه با سارا، از عدد ۵ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۵ − ۲ = ؟⁩ پیدا شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,

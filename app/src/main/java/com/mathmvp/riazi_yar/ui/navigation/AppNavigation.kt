@@ -811,7 +811,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                         else -> HanaPose.SOLVING
                     }
 
-                    LazyColumn(modifier = Modifier.testTag("practice_list"), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    LazyColumn(modifier = Modifier.testTag("independent_practice_list"), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                         item {
                             LinearProgressIndicator(
                                 progress = { (safeIdx + 1).toFloat() / totalQuestions.toFloat() },

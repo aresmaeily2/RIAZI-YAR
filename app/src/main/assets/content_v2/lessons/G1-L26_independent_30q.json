@@ -12,7 +12,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "ترانه در ویترین اسباب‌بازی ردیفِ از چپ به راستِ «کوتاه، بلند، کوتاه، بلند، کوتاه، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "کیمیا در ویترین اسباب‌بازی ردیفِ از چپ به راستِ «کوتاه، بلند، کوتاه، بلند، کوتاه، ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -65,7 +65,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "مینا در کارگاه ریاضی ردیفِ از چپ به راستِ «◯ △ □ ◯ △ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "لیان در کارگاه ریاضی ردیفِ از چپ به راستِ «◯ △ □ ◯ △ ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -118,7 +118,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "سارا در جعبه کاردستی ردیفِ از چپ به راستِ «△ □ □ △ □ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "ملیکا در جعبه کاردستی ردیفِ از چپ به راستِ «△ □ □ △ □ ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -171,7 +171,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نرگس روی نیمکت حیاط ردیفِ از چپ به راستِ «🌸 🌸 🍃 🌸 🌸 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "نگار روی نیمکت حیاط ردیفِ از چپ به راستِ «🌸 🌸 🍃 🌸 🌸 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -224,7 +224,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "رها در قفسه کتابخانه ردیفِ از چپ به راستِ «🟦 🟦 🟨 🟦 🟦 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "هلیا در قفسه کتابخانه ردیفِ از چپ به راستِ «🟦 🟦 🟨 🟦 🟦 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -277,7 +277,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نیلوفر کنار تخته کلاس ردیفِ از چپ به راستِ «یک نقطه، دو نقطه، سه نقطه، چهار نقطه، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "یگانه کنار تخته کلاس ردیفِ از چپ به راستِ «یک نقطه، دو نقطه، سه نقطه، چهار نقطه، ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -330,7 +330,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "بهار روی میز کلاس ردیفِ از چپ به راستِ «🔴 🔵 🔴 🔵 🔴 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "آوا روی میز کلاس ردیفِ از چپ به راستِ «🔴 🔵 🔴 🔵 🔴 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -383,7 +383,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ترانه روی فرش اتاق ردیفِ از چپ به راستِ «🟩 🟨 🟩 🟨 🟩 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "بیتا روی فرش اتاق ردیفِ از چپ به راستِ «🟩 🟨 🟩 🟨 🟩 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -436,7 +436,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "مینا در سینی میوه ردیفِ از چپ به راستِ «🔺 🔺 🔵 🔺 🔺 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "پانیذ در سینی میوه ردیفِ از چپ به راستِ «🔺 🔺 🔵 🔺 🔺 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -489,7 +489,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سارا در باغچه مدرسه ردیفِ از چپ به راستِ «⭐ 🌙 ⭐ 🌙 ⭐ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "تینا در باغچه مدرسه ردیفِ از چپ به راستِ «⭐ 🌙 ⭐ 🌙 ⭐ ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -542,7 +542,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "نرگس در کیف مدرسه ردیفِ از چپ به راستِ «🍎 🍐 🍎 🍐 🍎 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "حنانه در کیف مدرسه ردیفِ از چپ به راستِ «🍎 🍐 🍎 🍐 🍎 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -595,7 +595,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "رها در سبد پیک‌نیک ردیفِ از چپ به راستِ «کوچک، متوسط، بزرگ، کوچک، متوسط، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "خاطره در سبد پیک‌نیک ردیفِ از چپ به راستِ «کوچک، متوسط، بزرگ، کوچک، متوسط، ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -648,7 +648,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "نیلوفر در ویترین اسباب‌بازی ردیفِ از چپ به راستِ «کوتاه، بلند، کوتاه، بلند، کوتاه، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "دنیا در ویترین اسباب‌بازی ردیفِ از چپ به راستِ «کوتاه، بلند، کوتاه، بلند، کوتاه، ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -701,7 +701,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "بهار در کارگاه ریاضی ردیفِ از چپ به راستِ «◯ △ □ ◯ △ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "رونیکا در کارگاه ریاضی ردیفِ از چپ به راستِ «◯ △ □ ◯ △ ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -754,7 +754,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "ترانه در جعبه کاردستی ردیفِ از چپ به راستِ «△ □ □ △ □ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "ستایش در جعبه کاردستی ردیفِ از چپ به راستِ «△ □ □ △ □ ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -807,7 +807,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "مینا روی نیمکت حیاط ردیفِ از چپ به راستِ «🌸 🌸 🍃 🌸 🌸 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "شایسته روی نیمکت حیاط ردیفِ از چپ به راستِ «🌸 🌸 🍃 🌸 🌸 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -860,7 +860,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "سارا در قفسه کتابخانه ردیفِ از چپ به راستِ «🟦 🟦 🟨 🟦 🟦 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "صبا در قفسه کتابخانه ردیفِ از چپ به راستِ «🟦 🟦 🟨 🟦 🟦 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -913,7 +913,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نرگس کنار تخته کلاس ردیفِ از چپ به راستِ «یک نقطه، دو نقطه، سه نقطه، چهار نقطه، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "ضحا کنار تخته کلاس ردیفِ از چپ به راستِ «یک نقطه، دو نقطه، سه نقطه، چهار نقطه، ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -966,7 +966,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "رها روی میز کلاس ردیفِ از چپ به راستِ «🔴 🔵 🔴 🔵 🔴 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "طهورا روی میز کلاس ردیفِ از چپ به راستِ «🔴 🔵 🔴 🔵 🔴 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1019,7 +1019,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نیلوفر روی فرش اتاق ردیفِ از چپ به راستِ «🟩 🟨 🟩 🟨 🟩 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "عسل روی فرش اتاق ردیفِ از چپ به راستِ «🟩 🟨 🟩 🟨 🟩 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1072,7 +1072,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "بهار در سینی میوه ردیفِ از چپ به راستِ «🔺 🔺 🔵 🔺 🔺 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "فرنیا در سینی میوه ردیفِ از چپ به راستِ «🔺 🔺 🔵 🔺 🔺 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1125,7 +1125,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ترانه در باغچه مدرسه ردیفِ از چپ به راستِ «⭐ 🌙 ⭐ 🌙 ⭐ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "کیانا در باغچه مدرسه ردیفِ از چپ به راستِ «⭐ 🌙 ⭐ 🌙 ⭐ ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1178,7 +1178,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "مینا در کیف مدرسه ردیفِ از چپ به راستِ «🍎 🍐 🍎 🍐 🍎 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "لنا در کیف مدرسه ردیفِ از چپ به راستِ «🍎 🍐 🍎 🍐 🍎 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1231,7 +1231,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سارا در سبد پیک‌نیک ردیفِ از چپ به راستِ «کوچک، متوسط، بزرگ، کوچک، متوسط، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "ماهان در سبد پیک‌نیک ردیفِ از چپ به راستِ «کوچک، متوسط، بزرگ، کوچک، متوسط، ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1284,7 +1284,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "نرگس در ویترین اسباب‌بازی ردیفِ از چپ به راستِ «کوتاه، بلند، کوتاه، بلند، کوتاه، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "نیکا در ویترین اسباب‌بازی ردیفِ از چپ به راستِ «کوتاه، بلند، کوتاه، بلند، کوتاه، ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1337,7 +1337,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "رها در کارگاه ریاضی ردیفِ از چپ به راستِ «◯ △ □ ◯ △ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "ورینا در کارگاه ریاضی ردیفِ از چپ به راستِ «◯ △ □ ◯ △ ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1390,7 +1390,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "نیلوفر در جعبه کاردستی ردیفِ از چپ به راستِ «△ □ □ △ □ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "هیراد در جعبه کاردستی ردیفِ از چپ به راستِ «△ □ □ △ □ ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1443,7 +1443,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "بهار روی نیمکت حیاط ردیفِ از چپ به راستِ «🌸 🌸 🍃 🌸 🌸 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "یاسمین روی نیمکت حیاط ردیفِ از چپ به راستِ «🌸 🌸 🍃 🌸 🌸 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1496,7 +1496,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "ترانه در قفسه کتابخانه ردیفِ از چپ به راستِ «🟦 🟦 🟨 🟦 🟦 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "آرشیدا در قفسه کتابخانه ردیفِ از چپ به راستِ «🟦 🟦 🟨 🟦 🟦 ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1549,7 +1549,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "مینا کنار تخته کلاس ردیفِ از چپ به راستِ «یک نقطه، دو نقطه، سه نقطه، چهار نقطه، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "بهرام کنار تخته کلاس ردیفِ از چپ به راستِ «یک نقطه، دو نقطه، سه نقطه، چهار نقطه، ؟» را چیده است؛ شکل بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",

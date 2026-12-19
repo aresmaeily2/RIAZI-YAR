@@ -26,7 +26,3 @@
 export ANDROID_HOME=/path/to/android-sdk
 ./gradlew testDebugUnitTest lintDebug assembleDebug assembleRelease bundleRelease
 ```
-
-## مجوز (License)
-
-این پروژه تحت مجوز [MIT](LICENSE) منتشر شده است.

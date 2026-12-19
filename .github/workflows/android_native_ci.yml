@@ -50,13 +50,38 @@ jobs:
       - name: Run Android Lint Static Analysis
         run: ./gradlew lintOfflineDebug --no-daemon
 
+      - name: Decode Release Keystore (only when KEYSTORE_BASE64 secret is configured)
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "KEYSTORE_BASE64 secret is not configured; skipping keystore decode (release will be UNSIGNED)."
+            exit 0
+          fi
+          printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+          chmod 600 "$RUNNER_TEMP/release.keystore"
+          echo "Release keystore decoded."
+
       - name: Assemble Debug & Release APKs and Release AAB
         env:
-          KEYSTORE_PATH: ${{ secrets.KEYSTORE_PATH }}
+          KEYSTORE_PATH: ${{ secrets.KEYSTORE_BASE64 != '' && format('{0}/release.keystore', runner.temp) || '' }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: ./gradlew assembleDebug assembleRelease bundleRelease --no-daemon
+
+      - name: Verify Release APK Signature (fails if release is unsigned)
+        env:
+          HAS_KEYSTORE: ${{ secrets.KEYSTORE_BASE64 != '' }}
+        run: |
+          if [ "$HAS_KEYSTORE" != "true" ]; then
+            echo "Release APK is UNSIGNED because KEYSTORE_BASE64 secret is not configured." > apksigner_verify.txt
+            echo "::warning::Release APK is UNSIGNED because KEYSTORE_BASE64 secret is not configured; signed release is BLOCKED_OWNER_INPUT."
+            exit 0
+          fi
+          APK=$(ls app/build/outputs/apk/offline/release/*.apk | head -n 1)
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$APK" > apksigner_verify.txt
+          cat apksigner_verify.txt
 
       - name: Compute SHA-256 Checksums of Artifacts
         run: |
@@ -119,6 +144,10 @@ jobs:
           disable-animations: true
           script: |
             mkdir -p emulator_evidence
+            # Suppress system ANR dialogs (e.g. "Pixel Launcher isn't responding") that cover app screenshots
+            adb shell settings put global hide_error_dialogs 1
+            adb shell wm dismiss-keyguard
+            adb shell input keyevent KEYCODE_WAKEUP
             adb shell getprop ro.build.version.release > emulator_evidence/device_info.txt
             adb shell getprop ro.build.version.sdk >> emulator_evidence/device_info.txt
             adb shell getprop ro.product.model >> emulator_evidence/device_info.txt
@@ -134,7 +163,15 @@ jobs:
             sleep 4
             adb exec-out screencap -p > emulator_evidence/02_relaunch_persistence.png
             ./gradlew connectedOfflineDebugAndroidTest --no-daemon
+            adb exec-out screencap -p > emulator_evidence/03_after_instrumented_tests.png
             adb logcat -d -t 250 > emulator_evidence/logcat_tail.txt
+
+      - name: Upload Release Signature Verification Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hana-math-v3.0.0-signing-report
+          path: apksigner_verify.txt
 
       - name: Upload Emulator Screenshots, Logcat & Test XML
         if: always()

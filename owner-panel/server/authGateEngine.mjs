@@ -1,5 +1,4 @@
 import crypto from "node:crypto";
-import { PersistentStore } from "./persistentStore.mjs";
 
 export const CODE_TTL_MS = 15 * 60 * 1000; // 15 minutes max
 export const GRANT_TTL_MS = 10 * 60 * 1000; // 10 minutes push window after approval
@@ -7,11 +6,6 @@ export const MAX_FAILED_ATTEMPTS = 3;
 export const MAX_REQUESTS_PER_WINDOW = 4;
 export const RATE_WINDOW_MS = 10 * 60 * 1000;
 export const LOCKOUT_DURATION_MS = 15 * 60 * 1000;
-export const SESSION_TTL_MS = 12 * 60 * 60 * 1000;
-
-function sha256Hex(v) {
-  return crypto.createHash("sha256").update(String(v)).digest("hex");
-}
 
 function redactSecrets(input) {
   if (!input) return "";
@@ -32,23 +26,85 @@ function timingSafeHexEqual(aHex, bHex) {
   return crypto.timingSafeEqual(a, b);
 }
 
+export const MAX_SESSIONS = 500;
+export const MAX_AUDIT_ENTRIES = 2000;
+export const RETENTION_AFTER_EXPIRY_MS = 24 * 60 * 60 * 1000; // keep expired records 24h for audit, then prune
+
 export class OwnerAuthGateEngine {
-  /**
-   * @param {{nowFn?: () => number, store?: PersistentStore, dbFile?: string}} opts
-   * Durable by default when dbFile/store is given; ":memory:" SQLite otherwise (tests).
-   */
-  constructor({ nowFn = () => Date.now(), store, dbFile } = {}) {
+  constructor({ nowFn = () => Date.now(), store = null } = {}) {
     this.nowFn = nowFn;
+    this.store = store;
     this.csrfSecret = crypto.randomBytes(32);
-    this.store = store || new PersistentStore(dbFile || ":memory:");
-    this.sessions = this.store.sessions; // sessionId -> { csrfHash, createdAt, expiresAt } (token itself never stored)
-    this.challenges = this.store.challenges; // challengeId -> { saltHex, codeHashHex, expiresAt, consumed, failedAttempts, ... }
-    this.grants = this.store.grants; // grantId -> { challengeId, targetBranch, operation, approver, expiresAt, used }
-    this.rateState = this.store.rateState; // actorKey -> { requestTimestamps, lockedUntil, consecutiveFailures }
+    this.sessions = new Map(); // sessionId -> csrfTokenHex
+    this.challenges = new Map(); // challengeId -> { saltHex, codeHashHex, expiresAt, consumed, failedAttempts, targetBranch, operation, requestedBy }
+    this.grants = new Map(); // grantId -> { challengeId, targetBranch, operation, approver, expiresAt, used }
+    this.rateState = new Map(); // actorKey -> { requestTimestamps: number[], lockedUntil: number, consecutiveLockStrikes: number }
+    this.auditHistory = [];
+    if (this.store) this._hydrate();
   }
 
-  get auditHistory() {
-    return this.store.history();
+  _hydrate() {
+    const snap = this.store.load();
+    if (!snap) return;
+    if (snap.sessions && typeof snap.sessions === "object") {
+      for (const [k, v] of Object.entries(snap.sessions)) {
+        if (typeof v === "string") this.sessions.set(k, v);
+      }
+    }
+    if (snap.challenges && typeof snap.challenges === "object") {
+      for (const [k, v] of Object.entries(snap.challenges)) {
+        if (v && typeof v === "object") this.challenges.set(k, v);
+      }
+    }
+    if (snap.grants && typeof snap.grants === "object") {
+      for (const [k, v] of Object.entries(snap.grants)) {
+        if (v && typeof v === "object") this.grants.set(k, v);
+      }
+    }
+    if (snap.rateState && typeof snap.rateState === "object") {
+      for (const [k, v] of Object.entries(snap.rateState)) {
+        if (v && typeof v === "object" && Array.isArray(v.requestTimestamps)) this.rateState.set(k, v);
+      }
+    }
+    if (Array.isArray(snap.auditHistory)) {
+      this.auditHistory = snap.auditHistory.slice(0, MAX_AUDIT_ENTRIES);
+    }
+    this._prune(this.nowFn());
+  }
+
+  _prune(now) {
+    for (const [id, ch] of this.challenges) {
+      if (now > ch.expiresAt + RETENTION_AFTER_EXPIRY_MS) this.challenges.delete(id);
+    }
+    for (const [id, g] of this.grants) {
+      if (now > g.expiresAt + RETENTION_AFTER_EXPIRY_MS) this.grants.delete(id);
+    }
+    for (const [actor, st] of this.rateState) {
+      st.requestTimestamps = (st.requestTimestamps || []).filter((ts) => now - ts < RATE_WINDOW_MS);
+      if (st.requestTimestamps.length === 0 && st.lockedUntil <= now) this.rateState.delete(actor);
+    }
+    while (this.sessions.size > MAX_SESSIONS) {
+      const oldest = this.sessions.keys().next().value;
+      this.sessions.delete(oldest);
+    }
+    if (this.auditHistory.length > MAX_AUDIT_ENTRIES) {
+      this.auditHistory = this.auditHistory.slice(0, MAX_AUDIT_ENTRIES);
+    }
+  }
+
+  _persist() {
+    if (!this.store) return;
+    const now = this.nowFn();
+    this._prune(now);
+    this.store.save({
+      schemaVersion: 1,
+      savedAtMs: now,
+      sessions: Object.fromEntries(this.sessions),
+      challenges: Object.fromEntries(this.challenges),
+      grants: Object.fromEntries(this.grants),
+      rateState: Object.fromEntries(this.rateState),
+      auditHistory: this.auditHistory,
+    });
   }
 
   _recordEvent({ action, status, result, approver = "owner", targetBranch = "feat/hana-math-v3.0.0", operation = "git_push", detail = "" }) {
@@ -63,7 +119,8 @@ export class OwnerAuthGateEngine {
       operation: redactSecrets(operation),
       detail: redactSecrets(detail),
     };
-    this.store.appendAudit(entry);
+    this.auditHistory.unshift(entry);
+    this._persist();
     return entry;
   }
 
@@ -72,21 +129,23 @@ export class OwnerAuthGateEngine {
       .createHmac("sha256", this.csrfSecret)
       .update(`${sessionId}:${crypto.randomBytes(16).toString("hex")}`)
       .digest("hex");
-    const now = this.nowFn();
-    this.store.purgeExpired(now);
-    this.sessions.set(sessionId, { csrfHash: sha256Hex(csrfToken), createdAt: now, expiresAt: now + SESSION_TTL_MS });
+    this.sessions.set(sessionId, csrfToken);
+    this._persist();
     return { sessionId, csrfToken };
   }
 
   verifyCsrf(sessionId, csrfToken) {
     if (!sessionId || !csrfToken) return false;
-    const sess = this.sessions.get(sessionId);
-    if (!sess || this.nowFn() > sess.expiresAt) return false;
-    return timingSafeHexEqual(sess.csrfHash, sha256Hex(csrfToken));
+    const expected = this.sessions.get(sessionId);
+    if (!expected || expected.length !== csrfToken.length) return false;
+    return timingSafeHexEqual(expected, csrfToken);
   }
 
   _getActorState(actorKey) {
-    return this.rateState.get(actorKey) || { requestTimestamps: [], lockedUntil: 0, consecutiveFailures: 0 };
+    if (!this.rateState.has(actorKey)) {
+      this.rateState.set(actorKey, { requestTimestamps: [], lockedUntil: 0, consecutiveFailures: 0 });
+    }
+    return this.rateState.get(actorKey);
   }
 
   requestAuthorizationCode({
@@ -111,12 +170,10 @@ export class OwnerAuthGateEngine {
     st.requestTimestamps = st.requestTimestamps.filter((ts) => now - ts < RATE_WINDOW_MS);
     if (st.requestTimestamps.length >= MAX_REQUESTS_PER_WINDOW) {
       st.lockedUntil = now + LOCKOUT_DURATION_MS;
-      this.rateState.set(actorKey, st);
       this._recordEvent({ action: "REQUEST_AUTH_CODE", status: "BLOCKED", result: "RATE_LIMIT_EXCEEDED_LOCKOUT", targetBranch, operation });
       return { ok: false, httpStatus: 429, errorCode: "RATE_LIMITED", lockedUntilMs: st.lockedUntil };
     }
     st.requestTimestamps.push(now);
-    this.rateState.set(actorKey, st);
 
     // Strictly 8 digits: 10,000,000 .. 99,999,999
     const eightDigitCode = crypto.randomInt(10_000_000, 100_000_000).toString();
@@ -210,7 +267,6 @@ export class OwnerAuthGateEngine {
 
     if (now > ch.expiresAt) {
       ch.invalidated = true;
-      this.challenges.set(challengeId, ch);
       this._recordEvent({ action: "VERIFY_AUTH_CODE", status: "REJECTED", result: "CODE_EXPIRED_TTL_15M", approver, targetBranch: ch.targetBranch, operation: ch.operation });
       return { ok: false, httpStatus: 410, errorCode: "CODE_EXPIRED" };
     }
@@ -222,8 +278,6 @@ export class OwnerAuthGateEngine {
       if (ch.failedAttempts >= MAX_FAILED_ATTEMPTS) {
         ch.invalidated = true;
         st.lockedUntil = now + LOCKOUT_DURATION_MS;
-        this.challenges.set(challengeId, ch);
-        this.rateState.set(actorKey, st);
         this._recordEvent({
           action: "VERIFY_AUTH_CODE",
           status: "LOCKED",
@@ -234,8 +288,6 @@ export class OwnerAuthGateEngine {
         });
         return { ok: false, httpStatus: 429, errorCode: "MAX_ATTEMPTS_LOCKED_OUT" };
       }
-      this.challenges.set(challengeId, ch);
-      this.rateState.set(actorKey, st);
       this._recordEvent({
         action: "VERIFY_AUTH_CODE",
         status: "FAILED",
@@ -250,8 +302,6 @@ export class OwnerAuthGateEngine {
     // Valid 8-digit code! Consume immediately (single-use)
     ch.consumed = true;
     st.consecutiveFailures = 0;
-    this.challenges.set(challengeId, ch);
-    this.rateState.set(actorKey, st);
     const grantId = crypto.randomUUID();
     this.grants.set(grantId, {
       grantId,
@@ -303,7 +353,6 @@ export class OwnerAuthGateEngine {
 
     // Consume push grant strictly once
     grant.used = true;
-    this.grants.set(grantId, grant);
     const outcome = typeof executeCallback === "function" ? executeCallback() : { pushed: true };
     this._recordEvent({
       action: "GITHUB_PUSH",
@@ -318,6 +367,6 @@ export class OwnerAuthGateEngine {
   }
 
   getSanitizedHistory() {
-    return this.store.history();
+    return this.auditHistory.map((item) => ({ ...item }));
   }
 }

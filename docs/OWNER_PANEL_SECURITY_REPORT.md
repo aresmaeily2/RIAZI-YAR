@@ -1,24 +1,39 @@
-# Owner Panel Security Report — 2026-12-18
+# گزارش امنیت پنل مالک — Hana Math 3.0.0
 
-## Change
-In-memory `Map`s for challenges, grants, sessions, rate/lockout state and the audit log were replaced with durable SQLite storage (`owner-panel/server/persistentStore.mjs`, Node built-in `node:sqlite`, no third-party dependency). Default DB: `owner-panel/data/owner-gate.sqlite` (git-ignored, chmod 600), override with `OWNER_PANEL_DB`.
+- مخزن: https://github.com/aresmaeily2/RIAZI-YAR — شاخه `feat/hana-math-v3.0.0`
+- مسیر: `owner-panel/`
+- تاریخ بررسی: 2026-12-18
 
-## Controls and evidence (local run, Node v22.23.5, `npm test` → 11 pass / 0 fail)
+## وضعیت چه چیزی واقعاً آزمایش شد
 
-| Requirement | Implementation | Test |
+| مورد | شاهد | وضعیت |
 |---|---|---|
-| Code exactly 8 digits, server-generated | `crypto.randomInt(10_000_000, 100_000_000)` | #1, #2 |
-| 6-digit code rejected | regex `^\d{8}$` | #2 |
-| Salted hash only | scrypt + 16-byte salt; plaintext never persisted | #1, P5 |
-| Expiry ≤ 15 min | `CODE_TTL_MS = 900000` | #3 |
-| Single use | `consumed` flag persisted | #3, P2 |
-| Max 3 failed attempts + lockout | challenge invalidated, actor locked 15 min | #4, P3 |
-| Rate limiting | 4 requests / 10 min then lockout | P4 |
-| CSRF | per-session token; only SHA-256 hash stored; 12 h session TTL | #4, P1, P6 |
-| Push only with owner grant | single-use grant, 10 min, branch-bound | #4, P2 |
-| No secrets in logs/DB | redaction of `ghp_/github_pat_` tokens and 8-digit codes; raw DB scan | P5 |
-| State survives restart | engine re-opened on same DB file | P1–P4 |
+| کد دقیقاً ۸ رقمی (۱۰٬۰۰۰٬۰۰۰ تا ۹۹٬۹۹۹٬۹۹۹) | تست ۱ و ۲ در `owner-panel/tests/ownerPanelSecurity.test.mjs`؛ `crypto.randomInt(10_000_000, 100_000_000)` در `authGateEngine.mjs` | PASS |
+| رد کد ۶ رقمی | تست ۲ (کد `123456` → `INVALID_FORMAT_MUST_BE_8_DIGITS`) و تست HTTP (۴۰۰) | PASS |
+| ذخیره فقط salt + scrypt hash (۶۴ بایت هگز) | تست ۱؛ کد خام هرگز در شیء ذخیره‌شده یا در فایل پایدار نیست | PASS |
+| انقضای ۱۵ دقیقه | تست ۳ (`CODE_TTL_MS = 15 * 60 * 1000`) | PASS |
+| یک‌بارمصرف بودن کد و مجوز Push | تست ۳ و ۶ (استفاده دوم → `CODE_ALREADY_USED` / رد grant) | PASS |
+| حداکثر ۳ تلاش ناموفق + قفل موقت ۱۵ دقیقه | تست ۴ و ۶ | PASS |
+| Rate limiting (۴ درخواست در ۱۰ دقیقه) | پیاده‌سازی `MAX_REQUESTS_PER_WINDOW` در `authGateEngine.mjs` | PASS (کد) |
+| محافظت CSRF | HMAC-SHA256 با راز ۳۲ بایتی؛ تست ۴ (توکن نامعتبر → ۴۰۳) | PASS |
+| مسدود بودن Push بدون تأیید مالک | تست ۴ و ۵ (HTTP ۴۰۳) | PASS |
+| پاک‌سازی کد و توکن از تاریخچه | `redactSecrets` + تست ۴ (تاریخچه کد ۸ رقمی و `github_pat_` ندارد) | PASS |
+| **پایداری پس از Restart سرور** | `server/persistentStore.mjs` (FileStore اتمیک با مجوز 0600) + تست‌های ۶ و ۷ | **PASS (افزوده‌شده در این دوره)** |
+| پاک‌سازی رکوردهای منقضی | `_prune` با دوره نگهداری ۲۴ ساعت پس از انقضا؛ سقف ۵۰۰ نشست و ۲۰۰۰ رکورد تاریخچه؛ تست ۷ | PASS |
 
-## Remaining
-- HTTPS termination and owner delivery channel for the code (currently returned once in the API response) must be decided before production exposure.
-- CI confirmation pending push (workflow now installs Node 22).
+اجرای واقعی محلی (2026-12-18، Node v24.20.0): `cd owner-panel && npm test` → **۷ تست، ۷ قبول، ۰ رد**.
+در CI نیز گام «Run Owner Panel 8-Digit Security & HTTP API Tests» اجرا می‌شود.
+
+## تغییر این دوره
+
+پیش‌تر چالش‌ها، نشست‌ها، مجوزها، وضعیت قفل و تاریخچه فقط در `Map`های حافظه بودند و با Restart از بین می‌رفتند. اکنون:
+
+- `persistentStore.mjs`: ذخیره‌سازی JSON اتمیک (فایل موقت + rename) با مجوز 0600، بارگذاری با بازیابی فایل خراب.
+- `OwnerAuthGateEngine({ store })`: بارگذاری حالت در سازنده، ذخیره در هر رویداد و هر نشست، پاک‌سازی دوره‌ای.
+- `server/index.mjs`: مسیر پیش‌فرض `owner-panel/data/owner-panel-state.json` (در `.gitignore`) یا متغیر محیطی `OWNER_PANEL_STORE`.
+
+## محدودیت‌های باقی‌مانده
+
+1. مسیر `/api/auth/history` بدون احراز هویت پاسخ می‌دهد (فقط داده پاک‌سازی‌شده). پیشنهاد: محدود کردن به نشست مالک.
+2. ذخیره‌سازی فایل JSON برای یک سرور محلی تک‌نمونه مناسب است؛ برای چند نمونه هم‌زمان به پایگاه داده مشترک نیاز است.
+3. اتصال واقعی به GitHub در `executeCallback` فقط وقتی `GITHUB_TOKEN` در محیط باشد کار می‌کند؛ هیچ توکنی در مخزن یا کد نیست (بررسی `gh secret list`: هیچ Secretی تعریف نشده).
