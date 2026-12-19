@@ -17,7 +17,45 @@ data class ManifestLessonEntry(
     @SerialName("lesson_id") val lessonId: String,
     @SerialName("lesson_number") val lessonNumber: Int,
     @SerialName("chapter_number") val chapterNumber: Int,
+    @SerialName("term_number") val termNumber: Int = when {
+        chapterNumber <= 3 -> 1
+        chapterNumber <= 6 -> 2
+        else -> 3
+    },
+    @SerialName("skill_code") val skillCode: String = "",
+    @SerialName("visual_model_type") val visualModelType: String = "counting_objects",
     @SerialName("title_fa") val titleFa: String
+)
+
+@Serializable
+data class TermOverviewEntry(
+    val term: Int,
+    @SerialName("global_term_index") val globalTermIndex: Int,
+    @SerialName("title_fa") val titleFa: String,
+    val status: String,
+    val chapters: List<Int> = emptyList(),
+    @SerialName("lessons_count") val lessonsCount: Int = 0,
+    @SerialName("lesson_range") val lessonRange: String = ""
+)
+
+@Serializable
+data class GradeOverviewEntry(
+    val grade: Int,
+    @SerialName("title_fa") val titleFa: String,
+    @SerialName("content_status") val contentStatus: String,
+    @SerialName("is_playable") val isPlayable: Boolean = false,
+    @SerialName("total_lessons") val totalLessons: Int = 0,
+    @SerialName("honest_status_note_fa") val honestStatusNoteFa: String = "",
+    val terms: List<TermOverviewEntry> = emptyList()
+)
+
+@Serializable
+data class GradesCurriculumStructure(
+    @SerialName("schema_version") val schemaVersion: String = "3.0.0",
+    @SerialName("total_grades") val totalGrades: Int = 6,
+    @SerialName("terms_per_grade") val termsPerGrade: Int = 3,
+    @SerialName("total_terms") val totalTerms: Int = 18,
+    val grades: List<GradeOverviewEntry> = emptyList()
 )
 
 @Serializable
@@ -38,6 +76,7 @@ data class LessonSummary(
 @Serializable
 data class ConceptDiscoverySection(
     @SerialName("discovery_id") val discoveryId: String = "",
+    @SerialName("visual_model_type") val visualModelType: String = "counting_objects",
     @SerialName("story_prompt_fa") val storyPromptFa: String = "",
     @SerialName("visual_explanation_fa") val visualExplanationFa: String = "",
     @SerialName("discovery_steps_fa") val discoveryStepsFa: List<String> = emptyList(),
@@ -148,8 +187,15 @@ data class LessonContentV2(
     @SerialName("lesson_id") val lessonId: String,
     @SerialName("lesson_number") val lessonNumber: Int,
     @SerialName("chapter_number") val chapterNumber: Int,
+    @SerialName("term_number") val termNumber: Int = when {
+        chapterNumber <= 3 -> 1
+        chapterNumber <= 6 -> 2
+        else -> 3
+    },
     @SerialName("title_fa") val titleFa: String,
     @SerialName("skill_code") val skillCode: String = "",
+    @SerialName("visual_model_type") val visualModelType: String = "counting_objects",
+    @SerialName("hana_pose") val hanaPose: String = "hana_explaining",
     @SerialName("learning_objectives_fa") val learningObjectivesFa: List<String> = emptyList(),
     @SerialName("prerequisites_fa") val prerequisitesFa: List<String> = emptyList(),
     @SerialName("warm_up_story_fa") val warmUpStoryFa: String = "",

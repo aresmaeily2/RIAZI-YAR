@@ -1,8 +1,10 @@
 {
-  "skill_node_id": "G1-SN-21",
-  "linked_lesson_id": "G1-L21",
-  "mastery_threshold": 0.85,
-  "remedial_trigger_threshold": 0.5,
-  "technical_validation": "TECH_VALIDATED_PASS",
-  "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW"
+  "skill_code": "G1_SN21",
+  "lesson_id": "G1-L21",
+  "grade": 1,
+  "term": 2,
+  "chapter": 4,
+  "title_fa": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط",
+  "visual_model_type": "addition_subtraction_9",
+  "prerequisite_skill": "G1_SN20"
 }

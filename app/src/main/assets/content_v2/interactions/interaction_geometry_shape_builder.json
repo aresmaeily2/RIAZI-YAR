@@ -1,0 +1,7 @@
+{
+  "interaction_type": "geometry_shape_builder",
+  "title_fa": "کاوشگر اشکال هندسی، شمارش اضلاع و جدول تقارن",
+  "description_fa": "ساخت و لمس اشکال هندسی پایه و خانه‌های قرینه نسبت به خط تقارن",
+  "touch_feedback": true,
+  "version": "3.0.0"
+}

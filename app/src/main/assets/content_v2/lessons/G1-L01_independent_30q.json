@@ -1,804 +1,977 @@
 {
   "lesson_id": "G1-L01",
   "section": "independent_practice",
-  "strict_quota": 30,
   "actual_count": 30,
   "questions": [
     {
       "question_id": "G1-L01-IND-01",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 1: اشیاء تصویر را بر اساس ویژگی «رنگ (قرمز/آبی)» دسته‌بندی و مقایسه کن (حالت 1).",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در باغچه مدرسه، سارا می‌خواهد وسایل را بر پایه «رنگ آبی» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "گل لاله قرمز و انار",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "موز زرد و ذرت",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "کاج سبز و برگ",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "پروانه آبی و بادکنک آسمانی",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "رنگ آبی"
       },
       "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 1 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "به ویژگی مشترک «رنگ آبی» توجه کن.",
+        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «پروانه آبی و بادکنک آسمانی» ویژگی «رنگ آبی» را دارد.",
+        "post_submit_feedback_fa": "جفت «پروانه آبی و بادکنک آسمانی» ویژگی «رنگ آبی» را دارد."
       }
     },
     {
       "question_id": "G1-L01-IND-02",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 2: اشیاء تصویر را بر اساس ویژگی «شکل (دایره/مربع)» دسته‌بندی و مقایسه کن (حالت 2).",
+      "prompt_fa": "در مجموعه «کتاب، دفتر، مداد، پرتقال» که سارا در باغچه مدرسه چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "پرتقال",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "کتاب",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "دفتر",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "مداد",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "کتاب، دفتر، مداد، پرتقال"
       },
       "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 2 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
+        "scaffolded_hint_fa": "پرتقال خوراکی است و وسیله مدرسه نیست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرتقال خوراکی است و وسیله مدرسه نیست.",
+        "post_submit_feedback_fa": "پرتقال خوراکی است و وسیله مدرسه نیست."
       }
     },
     {
       "question_id": "G1-L01-IND-03",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 3: اشیاء تصویر را بر اساس ویژگی «اندازه (بزرگ/کوچک)» دسته‌بندی و مقایسه کن (حالت 3).",
+      "prompt_fa": "در جعبه کاردستی، آرش می‌خواهد وسایل را بر پایه «شکل گرد» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "تابلوی سه‌گوش و هرم",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "جعبه مکعبی و آجر",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "توپ فوتبال و بشقاب گرد",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "کتاب مستطیلی و خط‌کش",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 4,
+        "target_value": 1,
         "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "criteria": "شکل گرد"
       },
       "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 3 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "به ویژگی مشترک «شکل گرد» توجه کن.",
+        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «توپ فوتبال و بشقاب گرد» ویژگی «شکل گرد» را دارد.",
+        "post_submit_feedback_fa": "جفت «توپ فوتبال و بشقاب گرد» ویژگی «شکل گرد» را دارد."
       }
     },
     {
       "question_id": "G1-L01-IND-04",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 4,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 4: اشیاء تصویر را بر اساس ویژگی «کاربرد (میوه/اسباب‌بازی)» دسته‌بندی و مقایسه کن (حالت 4).",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در مجموعه «توپ بزرگ، چرخ گرد، سکه گرد، خط‌کش صاف» که آرش در جعبه کاردستی چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "چرخ گرد",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "سکه گرد",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "خط‌کش صاف",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "توپ بزرگ",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "توپ بزرگ، چرخ گرد، سکه گرد، خط‌کش صاف"
       },
       "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 4 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
+        "scaffolded_hint_fa": "بقیه شکل گرد دارند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! بقیه شکل گرد دارند.",
+        "post_submit_feedback_fa": "بقیه شکل گرد دارند."
       }
     },
     {
       "question_id": "G1-L01-IND-05",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 5,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 5: اشیاء تصویر را بر اساس ویژگی «جنس (چوبی/پلاستیکی)» دسته‌بندی و مقایسه کن (حالت 5).",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی فرش اتاق، نرگس می‌خواهد وسایل را بر پایه «شکل چهارگوش» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "کلاه بوقی و مثلث",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "حباب صابون و تایر",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "دفتر نقاشی و قاب عکس مستطیلی",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "توپ گرد و سکه",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "شکل چهارگوش"
       },
       "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 5 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "به ویژگی مشترک «شکل چهارگوش» توجه کن.",
+        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «دفتر نقاشی و قاب عکس مستطیلی» ویژگی «شکل چهارگوش» را دارد.",
+        "post_submit_feedback_fa": "جفت «دفتر نقاشی و قاب عکس مستطیلی» ویژگی «شکل چهارگوش» را دارد."
       }
     },
     {
       "question_id": "G1-L01-IND-06",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 6,
       "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 6: اشیاء تصویر را بر اساس ویژگی «رنگ (قرمز/آبی)» دسته‌بندی و مقایسه کن (حالت 6).",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در مجموعه «سیب، موز، گلابی، مداد» که نرگس روی فرش اتاق چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "موز",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "گلابی",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مداد",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "سیب",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "سیب، موز، گلابی، مداد"
       },
       "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 6 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
+        "scaffolded_hint_fa": "مداد میوه نیست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مداد میوه نیست.",
+        "post_submit_feedback_fa": "مداد میوه نیست."
       }
     },
     {
       "question_id": "G1-L01-IND-07",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 7,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 7: اشیاء تصویر را بر اساس ویژگی «شکل (دایره/مربع)» دسته‌بندی و مقایسه کن (حالت 7).",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در ویترین اسباب‌بازی، کیان می‌خواهد وسایل را بر پایه «اندازه بزرگ‌تر» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "گنجشک در کنار عقاب",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "پاک‌کن در کنار میز",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "تیله در کنار توپ بسکتبال",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "فیل در کنار مورچه کوچک",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "اندازه بزرگ‌تر"
       },
       "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 7 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "به ویژگی مشترک «اندازه بزرگ‌تر» توجه کن.",
+        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «فیل در کنار مورچه کوچک» ویژگی «اندازه بزرگ‌تر» را دارد.",
+        "post_submit_feedback_fa": "جفت «فیل در کنار مورچه کوچک» ویژگی «اندازه بزرگ‌تر» را دارد."
       }
     },
     {
       "question_id": "G1-L01-IND-08",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 8: اشیاء تصویر را بر اساس ویژگی «اندازه (بزرگ/کوچک)» دسته‌بندی و مقایسه کن (حالت 8).",
+      "prompt_fa": "در مجموعه «دایره آبی، مربع آبی، مثلث آبی، توپ قرمز» که کیان در ویترین اسباب‌بازی چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "مثلث آبی",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "توپ قرمز",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "دایره آبی",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "مربع آبی",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "دایره آبی، مربع آبی، مثلث آبی، توپ قرمز"
       },
       "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 8 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
+        "scaffolded_hint_fa": "بقیه همگی آبی هستند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! بقیه همگی آبی هستند.",
+        "post_submit_feedback_fa": "بقیه همگی آبی هستند."
       }
     },
     {
       "question_id": "G1-L01-IND-09",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 9: اشیاء تصویر را بر اساس ویژگی «کاربرد (میوه/اسباب‌بازی)» دسته‌بندی و مقایسه کن (حالت 9).",
+      "prompt_fa": "کنار تخته کلاس، رها می‌خواهد وسایل را بر پایه «اندازه کوچک‌تر» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "اتوبوس در برابر دوچرخه",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "درخت سرو در برابر گلبرگ",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "کمد در برابر مداد",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دانه تسبیح در برابر هندوانه",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "اندازه کوچک‌تر"
       },
       "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 9 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "به ویژگی مشترک «اندازه کوچک‌تر» توجه کن.",
+        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «دانه تسبیح در برابر هندوانه» ویژگی «اندازه کوچک‌تر» را دارد.",
+        "post_submit_feedback_fa": "جفت «دانه تسبیح در برابر هندوانه» ویژگی «اندازه کوچک‌تر» را دارد."
       }
     },
     {
       "question_id": "G1-L01-IND-10",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 10,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 10: اشیاء تصویر را بر اساس ویژگی «جنس (چوبی/پلاستیکی)» دسته‌بندی و مقایسه کن (حالت 10).",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در مجموعه «گنجشک، کبوتر، پروانه، ماهی» که رها کنار تخته کلاس چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "گنجشک",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "کبوتر",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "پروانه",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ماهی",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
         "target_value": 1,
-        "items_count": 3,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "items_count": 6,
+        "criteria": "گنجشک، کبوتر، پروانه، ماهی"
       },
       "correct_answer": {
         "value": 1,
-        "canonical_form": "VAL_1"
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 10 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
+        "scaffolded_hint_fa": "ماهی در آب زندگی می‌کند و بال پرواز ندارد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ماهی در آب زندگی می‌کند و بال پرواز ندارد.",
+        "post_submit_feedback_fa": "ماهی در آب زندگی می‌کند و بال پرواز ندارد."
       }
     },
     {
       "question_id": "G1-L01-IND-11",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 11,
       "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 11: اشیاء تصویر را بر اساس ویژگی «رنگ (قرمز/آبی)» دسته‌بندی و مقایسه کن (حالت 11).",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کیف مدرسه، پارسا می‌خواهد وسایل را بر پایه «کاربرد نوشتن» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "مداد رنگی و خودکار آبی",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "سیب و پرتقال",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "کفش و جوراب",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "قاشق و بشقاب",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "کاربرد نوشتن"
       },
       "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 11 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "به ویژگی مشترک «کاربرد نوشتن» توجه کن.",
+        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «مداد رنگی و خودکار آبی» ویژگی «کاربرد نوشتن» را دارد.",
+        "post_submit_feedback_fa": "جفت «مداد رنگی و خودکار آبی» ویژگی «کاربرد نوشتن» را دارد."
       }
     },
     {
       "question_id": "G1-L01-IND-12",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 12,
       "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 12: اشیاء تصویر را بر اساس ویژگی «شکل (دایره/مربع)» دسته‌بندی و مقایسه کن (حالت 12).",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در مجموعه «کتاب، دفتر، مداد، پرتقال» که پارسا در کیف مدرسه چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "کتاب",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دفتر",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مداد",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "پرتقال",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "کتاب، دفتر، مداد، پرتقال"
       },
       "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 12 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
+        "scaffolded_hint_fa": "پرتقال خوراکی است و وسیله مدرسه نیست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرتقال خوراکی است و وسیله مدرسه نیست.",
+        "post_submit_feedback_fa": "پرتقال خوراکی است و وسیله مدرسه نیست."
       }
     },
     {
       "question_id": "G1-L01-IND-13",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 13,
       "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 13: اشیاء تصویر را بر اساس ویژگی «اندازه (بزرگ/کوچک)» دسته‌بندی و مقایسه کن (حالت 13).",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی نیمکت حیاط، نیلوفر می‌خواهد وسایل را بر پایه «میوه خوراکی» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "تراش و پاک‌کن",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ماشین و قطار",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "کلاه و شال‌گردن",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "گلابی شیرین و هلو",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 4,
+        "target_value": 1,
         "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "criteria": "میوه خوراکی"
       },
       "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 13 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "به ویژگی مشترک «میوه خوراکی» توجه کن.",
+        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «گلابی شیرین و هلو» ویژگی «میوه خوراکی» را دارد.",
+        "post_submit_feedback_fa": "جفت «گلابی شیرین و هلو» ویژگی «میوه خوراکی» را دارد."
       }
     },
     {
       "question_id": "G1-L01-IND-14",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 14: اشیاء تصویر را بر اساس ویژگی «کاربرد (میوه/اسباب‌بازی)» دسته‌بندی و مقایسه کن (حالت 14).",
+      "prompt_fa": "در مجموعه «توپ بزرگ، چرخ گرد، سکه گرد، خط‌کش صاف» که نیلوفر روی نیمکت حیاط چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "سکه گرد",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "خط‌کش صاف",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "توپ بزرگ",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "چرخ گرد",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "توپ بزرگ، چرخ گرد، سکه گرد، خط‌کش صاف"
       },
       "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 14 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
+        "scaffolded_hint_fa": "بقیه شکل گرد دارند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! بقیه شکل گرد دارند.",
+        "post_submit_feedback_fa": "بقیه شکل گرد دارند."
       }
     },
     {
       "question_id": "G1-L01-IND-15",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 15: اشیاء تصویر را بر اساس ویژگی «جنس (چوبی/پلاستیکی)» دسته‌بندی و مقایسه کن (حالت 15).",
+      "prompt_fa": "در سینی میوه، امید می‌خواهد وسایل را بر پایه «حیوان پرنده» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "کبوتر سفید و چکاوک",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ماهی قرمز و لاک‌پشت",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "گربه و خرگوش",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "اسب و گوسفند",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "حیوان پرنده"
       },
       "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 15 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "به ویژگی مشترک «حیوان پرنده» توجه کن.",
+        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «کبوتر سفید و چکاوک» ویژگی «حیوان پرنده» را دارد.",
+        "post_submit_feedback_fa": "جفت «کبوتر سفید و چکاوک» ویژگی «حیوان پرنده» را دارد."
       }
     },
     {
       "question_id": "G1-L01-IND-16",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 16,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 16: اشیاء تصویر را بر اساس ویژگی «رنگ (قرمز/آبی)» دسته‌بندی و مقایسه کن (حالت 16).",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در مجموعه «سیب، موز، گلابی، مداد» که امید در سینی میوه چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "گلابی",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "مداد",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "سیب",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "موز",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "سیب، موز، گلابی، مداد"
       },
       "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 16 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
+        "scaffolded_hint_fa": "مداد میوه نیست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مداد میوه نیست.",
+        "post_submit_feedback_fa": "مداد میوه نیست."
       }
     },
     {
       "question_id": "G1-L01-IND-17",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 17,
       "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 17: اشیاء تصویر را بر اساس ویژگی «شکل (دایره/مربع)» دسته‌بندی و مقایسه کن (حالت 17).",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کارگاه ریاضی، بهار می‌خواهد وسایل را بر پایه «وسیله حمل‌ونقل» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "دفتر و مداد",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "سیب و گیلاس",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "بالش و پتو",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دوچرخه و اتوبوس مدرسه",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "وسیله حمل‌ونقل"
       },
       "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 17 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "به ویژگی مشترک «وسیله حمل‌ونقل» توجه کن.",
+        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «دوچرخه و اتوبوس مدرسه» ویژگی «وسیله حمل‌ونقل» را دارد.",
+        "post_submit_feedback_fa": "جفت «دوچرخه و اتوبوس مدرسه» ویژگی «وسیله حمل‌ونقل» را دارد."
       }
     },
     {
       "question_id": "G1-L01-IND-18",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 18,
       "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 18: اشیاء تصویر را بر اساس ویژگی «اندازه (بزرگ/کوچک)» دسته‌بندی و مقایسه کن (حالت 18).",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در مجموعه «دایره آبی، مربع آبی، مثلث آبی، توپ قرمز» که بهار در کارگاه ریاضی چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "توپ قرمز",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دایره آبی",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مربع آبی",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "مثلث آبی",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "دایره آبی، مربع آبی، مثلث آبی، توپ قرمز"
       },
       "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 18 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
+        "scaffolded_hint_fa": "بقیه همگی آبی هستند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! بقیه همگی آبی هستند.",
+        "post_submit_feedback_fa": "بقیه همگی آبی هستند."
       }
     },
     {
       "question_id": "G1-L01-IND-19",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 19,
       "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 19: اشیاء تصویر را بر اساس ویژگی «کاربرد (میوه/اسباب‌بازی)» دسته‌بندی و مقایسه کن (حالت 19).",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 19 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-20",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 20: اشیاء تصویر را بر اساس ویژگی «جنس (چوبی/پلاستیکی)» دسته‌بندی و مقایسه کن (حالت 20).",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 20 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-21",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 21: اشیاء تصویر را بر اساس ویژگی «رنگ (قرمز/آبی)» دسته‌بندی و مقایسه کن (حالت 21).",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌رنگ» همراه با امیر، دقیقاً ۲ عدد گنجشک در سبد بگذار.",
+      "options": [],
       "interaction_payload": {
         "target_value": 2,
-        "items_count": 4,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 21 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-22",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 22: اشیاء تصویر را بر اساس ویژگی «شکل (دایره/مربع)» دسته‌بندی و مقایسه کن (حالت 22).",
-      "interaction_payload": {
-        "target_value": 3,
         "items_count": 5,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 22 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-23",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 23: اشیاء تصویر را بر اساس ویژگی «اندازه (بزرگ/کوچک)» دسته‌بندی و مقایسه کن (حالت 23).",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 23 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-24",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 24: اشیاء تصویر را بر اساس ویژگی «کاربرد (میوه/اسباب‌بازی)» دسته‌بندی و مقایسه کن (حالت 24).",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 24 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-25",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 25: اشیاء تصویر را بر اساس ویژگی «جنس (چوبی/پلاستیکی)» دسته‌بندی و مقایسه کن (حالت 25).",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 25 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-26",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 26: اشیاء تصویر را بر اساس ویژگی «رنگ (قرمز/آبی)» دسته‌بندی و مقایسه کن (حالت 26).",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 26 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-27",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 27: اشیاء تصویر را بر اساس ویژگی «شکل (دایره/مربع)» دسته‌بندی و مقایسه کن (حالت 27).",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 27 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-28",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 28: اشیاء تصویر را بر اساس ویژگی «اندازه (بزرگ/کوچک)» دسته‌بندی و مقایسه کن (حالت 28).",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 28 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-29",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 29: اشیاء تصویر را بر اساس ویژگی «کاربرد (میوه/اسباب‌بازی)» دسته‌بندی و مقایسه کن (حالت 29).",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 29 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L01-IND-30",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس ۱ - تمرین مستقل شماره 30: اشیاء تصویر را بر اساس ویژگی «جنس (چوبی/پلاستیکی)» دسته‌بندی و مقایسه کن (حالت 30).",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 30 از درس «مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    }
-  ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L01-IND-01",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): عدد ۲ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "criteria": "دسته ۲تایی هم‌رنگ"
       },
       "correct_answer": {
         "value": 2,
@@ -806,818 +979,223 @@
         "canonical_form": "VAL_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-02",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L01-IND-03",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۳ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): اگر در دسته اول ۲ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۶ شکل",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L01-IND-04",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۴ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): در کفه چپ ترازو وزنه ۵ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-05",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۵ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): دقیقاً ۶ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-06",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۶ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-07",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۷ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): عدد ۸ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-08",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۸ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 12
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 13
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L01-IND-09",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۹ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): اگر در دسته اول ۵ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۲ شکل",
-          "value": 12
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L01-IND-10",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۰ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): در کفه چپ ترازو وزنه ۱ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-11",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۱ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): دقیقاً ۲ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-12",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۲ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-13",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۳ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): عدد ۴ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-14",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۴ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L01-IND-15",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۵ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): اگر در دسته اول ۳ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L01-IND-16",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۶ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): در کفه چپ ترازو وزنه ۷ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-17",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۷ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): دقیقاً ۸ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-18",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۸ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-19",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۹ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): عدد ۱۰ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۲ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۲ گنجشک ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۲ گنجشک ساخته شد."
+      }
     },
     {
       "question_id": "G1-L01-IND-20",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 20,
       "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۰ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌اندازه» همراه با سارا، دقیقاً ۲ عدد توت‌فرنگی در سبد بگذار.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "دسته ۲تایی هم‌اندازه"
       },
       "correct_answer": {
-        "value": 1,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 1
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 5
-        }
-      ]
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۲ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۲ توت‌فرنگی ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۲ توت‌فرنگی ساخته شد."
+      }
     },
     {
       "question_id": "G1-L01-IND-21",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 21,
       "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۱ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): اگر در دسته اول ۱ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌شکل» همراه با آرش، دقیقاً ۲ عدد ماشین اسباب‌بازی در سبد بگذار.",
+      "options": [],
       "interaction_payload": {
         "target_value": 2,
-        "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "items_count": 5,
+        "criteria": "دسته ۲تایی هم‌شکل"
       },
       "correct_answer": {
         "value": 2,
-        "option_id": "opt_3",
+        "option_id": null,
         "canonical_form": "VAL_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
-        }
-      ]
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۲ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۲ ماشین ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۲ ماشین ساخته شد."
+      }
     },
     {
       "question_id": "G1-L01-IND-22",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 22,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۲ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): در کفه چپ ترازو وزنه ۳ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ مرتب» همراه با نرگس، دقیقاً ۲ عدد بادکنک رنگی در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "دسته ۲تایی مرتب"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۲ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۲ بادکنک ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۲ بادکنک ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L01-IND-23",
+      "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌رنگ» همراه با کیان، دقیقاً ۲ عدد گردو در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "دسته ۲تایی هم‌رنگ"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۲ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۲ گردو ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۲ گردو ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L01-IND-24",
+      "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌اندازه» همراه با رها، دقیقاً ۲ عدد گیلاس در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "دسته ۲تایی هم‌اندازه"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۲ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۲ گیلاس ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۲ گیلاس ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L01-IND-25",
+      "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌شکل» همراه با پارسا، دقیقاً ۲ عدد پرتقال در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "دسته ۲تایی هم‌شکل"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۲ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۲ پرتقال ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۲ پرتقال ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L01-IND-26",
+      "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌رنگ» همراه با سارا، دقیقاً ۳ عدد گیلاس در سبد بگذار.",
+      "options": [],
       "interaction_payload": {
         "target_value": 3,
         "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "criteria": "دسته ۳تایی هم‌رنگ"
       },
       "correct_answer": {
         "value": 3,
@@ -1625,306 +1203,143 @@
         "canonical_form": "VAL_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-23",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۳ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): دقیقاً ۴ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-24",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۴ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-25",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۵ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): عدد ۶ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
-    },
-    {
-      "question_id": "G1-L01-IND-26",
-      "lesson_id": "G1-L01",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۶ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 11
-        }
-      ]
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۳ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۳ گیلاس ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۳ گیلاس ساخته شد."
+      }
     },
     {
       "question_id": "G1-L01-IND-27",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 27,
       "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۷ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): اگر در دسته اول ۴ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌اندازه» همراه با آرش، دقیقاً ۳ عدد پرتقال در سبد بگذار.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "دسته ۳تایی هم‌اندازه"
       },
       "correct_answer": {
-        "value": 8,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_8"
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        }
-      ]
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۳ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۳ پرتقال ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۳ پرتقال ساخته شد."
+      }
     },
     {
       "question_id": "G1-L01-IND-28",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 28,
       "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۸ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): در کفه چپ ترازو وزنه ۹ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌شکل» همراه با نرگس، دقیقاً ۳ عدد مدادشمعی در سبد بگذار.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "دسته ۳تایی هم‌شکل"
       },
       "correct_answer": {
-        "value": 9,
+        "value": 3,
         "option_id": null,
-        "canonical_form": "VAL_9"
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۳ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۳ مدادشمعی ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۳ مدادشمعی ساخته شد."
+      }
     },
     {
       "question_id": "G1-L01-IND-29",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۹ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): دقیقاً ۱۰ سیب را به داخل سبد بکش یا لمس کن.",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ مرتب» همراه با کیان، دقیقاً ۳ عدد دفترچه در سبد بگذار.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "دسته ۳تایی مرتب"
       },
       "correct_answer": {
-        "value": 10,
+        "value": 3,
         "option_id": null,
-        "canonical_form": "VAL_10"
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۳ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۳ دفترچه ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۳ دفترچه ساخته شد."
+      }
     },
     {
       "question_id": "G1-L01-IND-30",
       "lesson_id": "G1-L01",
+      "skill_code": "G1_SN01",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 30,
       "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۳۰ (مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)): روی محور اعداد از صفر شروع کن، ابتدا ۰ واحد و سپس ۱ واحد به راست بپر.",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌رنگ» همراه با رها، دقیقاً ۳ عدد سنجاقک در سبد بگذار.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 1,
+        "target_value": 3,
         "items_count": 6,
-        "criteria": "مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه)"
+        "criteria": "دسته ۳تایی هم‌رنگ"
       },
       "correct_answer": {
-        "value": 1,
+        "value": 3,
         "option_id": null,
-        "canonical_form": "VAL_1"
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN01",
-      "options": []
+        "hint_on_first_error_fa": "فقط به تعداد خواسته‌شده از اشیاء هم‌ویژگی در سبد قرار بده.",
+        "scaffolded_hint_fa": "تعداد اشیاء داخل سبد را به ۳ برسان.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دسته هم‌ویژگی با ۳ سنجاقک ساخته شد.",
+        "post_submit_feedback_fa": "دسته هم‌ویژگی با ۳ سنجاقک ساخته شد."
+      }
     }
   ]
 }

@@ -1,176 +1,210 @@
 {
   "lesson_id": "G1-L30",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L30-ASM-01",
       "lesson_id": "G1-L30",
+      "skill_code": "G1_SN30",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی): حاصل ترکیب ۵ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی»، مقدار هدف ۷ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN30",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی"
-      },
+      "prompt_fa": "در کاردستیِ ترانه روی فرش اتاق، ۱ بسته ده‌تایی و ۷ تکی از مدادشمعی داریم (⁦۱۰ + ۷ = ؟⁩)؛ کل تعداد چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "۱۸ مدادشمعی",
+          "value": 18
         },
         {
           "id": "opt_2",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "۱۶ مدادشمعی",
+          "value": 16
         },
         {
           "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "۱۹ مدادشمعی",
+          "value": 19
         },
         {
           "id": "opt_4",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "۱۷ مدادشمعی",
+          "value": 17
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 17,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۷ = ۱۷⁩"
+      },
+      "correct_answer": {
+        "value": 17,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۷ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۷ است (⁦۱۰ + ۷ = ۱۷⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۷ است (⁦۱۰ + ۷ = ۱۷⁩)."
+      }
     },
     {
       "question_id": "G1-L30-ASM-02",
       "lesson_id": "G1-L30",
+      "skill_code": "G1_SN30",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی): به تعداد ۹ سیب داخل سبد قرار بده.",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "{{STUDENT_NAME}} در ویترین اسباب‌بازی می‌خواهد تعداد ۱۸ عدد دفترچه (۱ بسته ده‌تایی و ۸ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 18,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۸ = ۱۸⁩"
+      },
       "correct_answer": {
-        "value": 9,
+        "value": 18,
         "option_id": null,
-        "canonical_form": "VAL_9"
+        "canonical_form": "VAL_18"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی»، مقدار هدف ۹ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN30",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۸ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۸ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۸ = ۱۸⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۸ = ۱۸⁩."
+      }
     },
     {
       "question_id": "G1-L30-ASM-03",
       "lesson_id": "G1-L30",
+      "skill_code": "G1_SN30",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی): عدد ۲ را با چوب‌خط استاندارد نشان بده.",
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "برای نمایش تعداد سنجاقکهایِ مینا (کنار تخته کلاس)، مکان عددِ «۱ ده‌تایی و ۹ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 19,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۹ = ۱۹⁩"
+      },
       "correct_answer": {
-        "value": 2,
+        "value": 19,
         "option_id": null,
-        "canonical_form": "VAL_2"
+        "canonical_form": "VAL_19"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی»، مقدار هدف ۲ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN30",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۹ واحد به راست برو.",
+        "scaffolded_hint_fa": "مهره را روی ۱۹ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۹ (⁦۱۰ + ۹ = ۱۹⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۹ (⁦۱۰ + ۹ = ۱۹⁩) درست تعیین شد."
+      }
     },
     {
       "question_id": "G1-L30-ASM-04",
       "lesson_id": "G1-L30",
+      "skill_code": "G1_SN30",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی): مهره را روی محور اعداد به عدد ۴ برسان.",
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ امیر در کیف مدرسه، ۲ بسته ده‌تایی و ۰ تکی از صدف دریایی داریم (⁦۲۰ + ۰ = ؟⁩)؛ کل تعداد چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۷ صدف",
+          "value": 17
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲۰ صدف",
+          "value": 20
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۹ صدف",
+          "value": 19
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۸ صدف",
+          "value": 18
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۲۰ + ۰ = ۲۰⁩"
+      },
       "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
+        "value": 20,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی»، مقدار هدف ۴ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN30",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۲۰ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۲۰ است (⁦۲۰ + ۰ = ۲۰⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۲۰ است (⁦۲۰ + ۰ = ۲۰⁩)."
+      }
     },
     {
       "question_id": "G1-L30-ASM-05",
       "lesson_id": "G1-L30",
+      "skill_code": "G1_SN30",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی): ترازو را برای وزنه هدف ۶ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "سارا روی نیمکت حیاط می‌خواهد تعداد ۱۶ عدد فرفره رنگی (۱ بسته ده‌تایی و ۶ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 16,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۶ = ۱۶⁩"
+      },
       "correct_answer": {
-        "value": 6,
+        "value": 16,
         "option_id": null,
-        "canonical_form": "VAL_6"
+        "canonical_form": "VAL_16"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی»، مقدار هدف ۶ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN30",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با اعداد ۱۶ تا ۲۰ و جدول ارزش مکانی"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۶ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۶ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۶ = ۱۶⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۶ = ۱۶⁩."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

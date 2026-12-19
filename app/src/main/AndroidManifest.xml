@@ -2,10 +2,11 @@
     <!-- Zero permissions requested: 100% offline child-safe architecture -->
     <application
         android:name=".RiaziYarApplication"
+        android:icon="@mipmap/ic_launcher"
         android:allowBackup="false"
         android:fullBackupContent="@xml/backup_rules"
         android:dataExtractionRules="@xml/data_extraction_rules"
-        android:label="ریاضی‌یار"
+        android:label="ریاضی‌یار هانا"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity

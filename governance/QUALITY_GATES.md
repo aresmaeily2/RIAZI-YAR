@@ -2,7 +2,7 @@
 
 | کد گیت | عنوان گیت | معیار عبور | وضعیت واقعی | شاهد و مستند |
 |---|---|---|---|---|
-| **G1** | Source Integrity | صحت ZIP، هش‌ها، حفظ تاریخچه Flutter و نبود فایل مفقود | **TESTED / VERIFIED** | `docs/handoff/ZIP_INTEGRITY_REPORT.md`، تگ `archive/flutter-v1.0.3`، پوشه `legacy/flutter-v1.0.3/` |
+| **G1** | Source Integrity | صحت ZIP، هش‌ها، حفظ تاریخچه Flutter و نبود فایل مفقود | **TESTED / VERIFIED** | `ZIP_INTEGRITY_REPORT.md`، تگ `archive/flutter-v1.0.3`، پوشه `legacy/flutter-v1.0.3/` |
 | **G2** | Architecture | معماری Native لایه‌ای با Kotlin، Compose، Room v3 و DataStore | **TESTED / VERIFIED** | `docs/ARCHITECTURE.md`، بیلد موفق Gradle |
 | **G3** | Content | اعتبارسنجی ۱۰۰٪ از ۲۳۵ فایل JSON و ۱,۷۹۴ آیتم (۰ خطا، ۰ تکرار، ۰ لو رفتن پاسخ) | **TESTED / VERIFIED** | تست `contentV2_all39LessonsAndBanksPassFullAudit` (Exit Code 0) |
 | **G4** | Interaction | اجرای واقعی هر ۶ نوع Interaction با داده واقعی JSON | **TESTED / VERIFIED** | `InteractionRouter.kt`، `InteractionValidatorTest.kt` |
@@ -17,4 +17,4 @@
 | **G13** | CI/CD | فایل Workflow کامل و آماده اجرا در GitHub Actions | **IMPLEMENTED (Awaiting GitHub Push Token)** | `.github/workflows/android_native_ci.yml` |
 | **G14** | Release Artifacts | تولید واقعی `app-debug.apk`، `app-release-unsigned.apk` و `app-release.aab` با هش SHA-256 | **TESTED / VERIFIED (Signing BLOCKED on Owner Keystore)** | فایل‌های تولیدشده در `app/build/outputs/` با هش‌های ثبت‌شده |
 | **G15** | Teacher Review | تأیید کتبی انسانی متخصص آموزش پایه اول | **BLOCKED (`PEDAGOGICAL_PENDING_TEACHER_REVIEW`)** | طبق دستورالعمل، بدون تأیید انسانی معلم ادعای تأیید آموزشی نمی‌شود |
-| **G16** | Independent Audit | بازبینی مستقل Diff، تست‌ها، بیلد و رفع تمام ۱۱ یافته بحرانی | **TESTED / VERIFIED** | `docs/handoff/SOURCE_AUDIT.md` و `docs/FINAL_AUDIT_REPORT.md` |
+| **G16** | Independent Audit | بازبینی مستقل Diff، تست‌ها، بیلد و رفع تمام ۱۱ یافته بحرانی | **TESTED / VERIFIED** | `SOURCE_AUDIT.md` و `docs/FINAL_AUDIT_REPORT.md` |

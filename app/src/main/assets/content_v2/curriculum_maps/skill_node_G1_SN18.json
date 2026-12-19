@@ -1,8 +1,10 @@
 {
-  "skill_node_id": "G1-SN-18",
-  "linked_lesson_id": "G1-L18",
-  "mastery_threshold": 0.85,
-  "remedial_trigger_threshold": 0.5,
-  "technical_validation": "TECH_VALIDATED_PASS",
-  "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW"
+  "skill_code": "G1_SN18",
+  "lesson_id": "G1-L18",
+  "grade": 1,
+  "term": 2,
+  "chapter": 4,
+  "title_fa": "آشنایی با عدد ۶ و ۷ و شمارش آن‌ها",
+  "visual_model_type": "counting_objects",
+  "prerequisite_skill": "G1_SN17"
 }

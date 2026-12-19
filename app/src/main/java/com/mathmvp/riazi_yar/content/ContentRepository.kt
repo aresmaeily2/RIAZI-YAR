@@ -3,6 +3,7 @@ package com.mathmvp.riazi_yar.content
 import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import com.mathmvp.riazi_yar.media.RepoMedia
 import kotlinx.serialization.json.Json
 
 class ContentValidationException(message: String, cause: Throwable? = null) : IllegalStateException(message, cause)
@@ -11,6 +12,10 @@ class ContentRepository(private val context: Context) {
     private val json = Json { ignoreUnknownKeys = true }
 
     private suspend fun readAsset(relPath: String): String = withContext(Dispatchers.IO) {
+        // Online edition: prefer the repository copy when it is reachable and is valid JSON.
+        RepoMedia.fetchContentText(context, relPath)?.let { remote ->
+            if (runCatching { json.parseToJsonElement(remote) }.isSuccess) return@withContext remote
+        }
         runCatching {
             context.assets.open("content_v2/$relPath").bufferedReader().use { it.readText() }
         }.getOrElse { e ->
@@ -28,6 +33,18 @@ class ContentRepository(private val context: Context) {
             throw ContentValidationException("عدم تطابق تعداد درس‌ها در مانیفست (${manifest.lessons.size} در برابر ${manifest.totalLessons})")
         }
         return manifest
+    }
+
+    suspend fun loadGradesStructure(): GradesCurriculumStructure {
+        val structure = runCatching {
+            json.decodeFromString<GradesCurriculumStructure>(readAsset("GRADES_CURRICULUM_STRUCTURE.json"))
+        }.getOrElse { e ->
+            throw ContentValidationException("ساختار ۱۸ ترمی پایه‌های اول تا ششم قابل بارگذاری نیست", e)
+        }
+        if (structure.grades.size != 6 || structure.totalTerms != 18) {
+            throw ContentValidationException("ساختار پایه‌ها باید شامل ۶ پایه و ۱۸ ترم باشد")
+        }
+        return structure
     }
 
     suspend fun loadLesson(lessonId: String): LessonContentV2 {

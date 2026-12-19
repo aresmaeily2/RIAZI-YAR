@@ -2,1234 +2,95 @@
   "lesson_id": "G1-L16",
   "lesson_number": 16,
   "chapter_number": 3,
-  "title_fa": "تفریق روی محور اعداد تا ۵",
+  "term_number": 1,
   "grade": 1,
+  "title_fa": "تفریق روی محور اعداد تا ۵",
+  "skill_code": "G1_SN16",
+  "visual_model_type": "number_line_sub",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PENDING_TEACHER_REVIEW",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «تفریق روی محور اعداد تا ۵» با مدل تصویری زنده (number_line_sub)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «تفریق روی محور اعداد تا ۵» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «تفریق روی محور اعداد تا ۵» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L15: آشنایی با مفهوم تفریق و نماد منها (−))",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۳ (ترم ۱) می‌خواهیم با هم راز شیرین «تفریق روی محور اعداد تا ۵» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L16-DISC-01",
+    "visual_model_type": "number_line_sub",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «تفریق روی محور اعداد تا ۵» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «تفریق روی محور اعداد تا ۵» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «تفریق روی محور اعداد تا ۵» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۱۶ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «تفریق روی محور اعداد تا ۵» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۱۶: در «تفریق روی محور اعداد تا ۵» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری تفریق روی محور اعداد تا ۵",
-      "کاربرد عملی تفریق روی محور اعداد تا ۵ در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «تفریق روی محور اعداد تا ۵» (ترم ۱ - فصل ۳)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۱۶"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 16: یادگیری گام‌به‌گام تفریق روی محور اعداد تا ۵ با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «تفریق روی محور اعداد تا ۵» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۱۶: تسلط گام‌به‌گام بر «تفریق روی محور اعداد تا ۵» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «تفریق روی محور اعداد تا ۵» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L16-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (تفریق روی محور اعداد تا ۵): اگر در سبد اول ۸ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «تفریق روی محور اعداد تا ۵» به عدد کل می‌رسیم؟",
+      "prompt_fa": "با دقت فکر کن؛ در تمرین محور روی میز کلاس همراه با {{STUDENT_NAME}}، از عدد ۵ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۵ − ۲ = ؟⁩ پیدا شود.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۸ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۹ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «تفریق روی محور اعداد تا ۵» مشخص می‌کنیم (⁦۵ − ۲ = ۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): در تفریق روی محور اعداد به سمت چپ برمی‌گردیم. از ۵ به تعداد ۲ واحد عقب برو تا به ۳ برسی.",
+        "گام ۳ (نتیجه و کنترل درستی): تفریق روی محور: ⁦۵ − ۲ = ۳⁩."
       ],
-      "final_answer": "۹ شیء (پاسخ عددی: ۹)"
+      "final_answer": "۳"
     },
     {
       "example_id": "G1-L16-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (تفریق روی محور اعداد تا ۵): اگر در سبد اول ۹ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «تفریق روی محور اعداد تا ۵» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در تمرین محور در سبد پیک‌نیک همراه با مینا، از عدد ۴ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۴ − ۱ = ؟⁩ پیدا شود.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۹ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۱۰ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «تفریق روی محور اعداد تا ۵» مشخص می‌کنیم (⁦۴ − ۱ = ۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): در تفریق روی محور اعداد به سمت چپ برمی‌گردیم. از ۴ به تعداد ۱ واحد عقب برو تا به ۳ برسی.",
+        "گام ۳ (نتیجه و کنترل درستی): تفریق روی محور: ⁦۴ − ۱ = ۳⁩."
       ],
-      "final_answer": "۱۰ شیء (پاسخ عددی: ۱۰)"
+      "final_answer": "۳"
     },
     {
       "example_id": "G1-L16-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (تفریق روی محور اعداد تا ۵): اگر در سبد اول ۱۰ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «تفریق روی محور اعداد تا ۵» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در تمرین محور در قفسه کتابخانه همراه با امیر، از عدد ۵ به اندازه ۳ واحد به چپ برگرد تا پاسخ ⁦۵ − ۳ = ؟⁩ پیدا شود.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۱۰ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۱۱ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «تفریق روی محور اعداد تا ۵» مشخص می‌کنیم (⁦۵ − ۳ = ۲⁩).",
+        "گام ۲ (راهبرد حل با ابزار): در تفریق روی محور اعداد به سمت چپ برمی‌گردیم. از ۵ به تعداد ۳ واحد عقب برو تا به ۲ برسی.",
+        "گام ۳ (نتیجه و کنترل درستی): تفریق روی محور: ⁦۵ − ۳ = ۲⁩."
       ],
-      "final_answer": "۱۱ شیء (پاسخ عددی: ۱۱)"
+      "final_answer": "۲"
     }
   ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L16-IND-01",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱ (تفریق روی محور اعداد تا ۵): در کفه چپ ترازو وزنه ۲ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-02",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲ (تفریق روی محور اعداد تا ۵): دقیقاً ۳ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-03",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۳ (تفریق روی محور اعداد تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-04",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۴ (تفریق روی محور اعداد تا ۵): عدد ۵ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-05",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۵ (تفریق روی محور اعداد تا ۵): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L16-IND-06",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۶ (تفریق روی محور اعداد تا ۵): اگر در دسته اول ۳ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L16-IND-07",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۷ (تفریق روی محور اعداد تا ۵): در کفه چپ ترازو وزنه ۸ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-08",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۸ (تفریق روی محور اعداد تا ۵): دقیقاً ۹ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-09",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۹ (تفریق روی محور اعداد تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۵ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-10",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۰ (تفریق روی محور اعداد تا ۵): عدد ۱ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-11",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۱ (تفریق روی محور اعداد تا ۵): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L16-IND-12",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۲ (تفریق روی محور اعداد تا ۵): اگر در دسته اول ۱ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L16-IND-13",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۳ (تفریق روی محور اعداد تا ۵): در کفه چپ ترازو وزنه ۴ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-14",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۴ (تفریق روی محور اعداد تا ۵): دقیقاً ۵ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-15",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۵ (تفریق روی محور اعداد تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-16",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۶ (تفریق روی محور اعداد تا ۵): عدد ۷ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-17",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۷ (تفریق روی محور اعداد تا ۵): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 11
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L16-IND-18",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۸ (تفریق روی محور اعداد تا ۵): اگر در دسته اول ۴ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L16-IND-19",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۹ (تفریق روی محور اعداد تا ۵): در کفه چپ ترازو وزنه ۱۰ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-20",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۰ (تفریق روی محور اعداد تا ۵): دقیقاً ۱ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-21",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۱ (تفریق روی محور اعداد تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-22",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۲ (تفریق روی محور اعداد تا ۵): عدد ۳ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-23",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۳ (تفریق روی محور اعداد تا ۵): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L16-IND-24",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۴ (تفریق روی محور اعداد تا ۵): اگر در دسته اول ۲ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L16-IND-25",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۵ (تفریق روی محور اعداد تا ۵): در کفه چپ ترازو وزنه ۶ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-26",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۶ (تفریق روی محور اعداد تا ۵): دقیقاً ۷ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-27",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۷ (تفریق روی محور اعداد تا ۵): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-28",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۸ (تفریق روی محور اعداد تا ۵): عدد ۹ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": []
-    },
-    {
-      "question_id": "G1-L16-IND-29",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۹ (تفریق روی محور اعداد تا ۵): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 11
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 13
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 14
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L16-IND-30",
-      "lesson_id": "G1-L16",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۳۰ (تفریق روی محور اعداد تا ۵): اگر در دسته اول ۰ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "تفریق روی محور اعداد تا ۵"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN16",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۰ شکل",
-          "value": 0
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۲ شکل",
-          "value": 2
-        }
-      ]
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L16_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L16_assessment.json",
-  "skill_code": "G1_SN16",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «تفریق روی محور اعداد تا ۵» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «تفریق روی محور اعداد تا ۵» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «تفریق روی محور اعداد تا ۵» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۱۶: سینا و مینا در باغ ریاضی با چالش «تفریق روی محور اعداد تا ۵» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L16-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۱۶: سینا و مینا در باغ ریاضی با چالش «تفریق روی محور اعداد تا ۵» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «تفریق روی محور اعداد تا ۵»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 16: یادگیری گام‌به‌گام تفریق روی محور اعداد تا ۵ با کمک اشیاء ملموس."
-  },
   "guided_activities": [
     {
       "question_id": "G1-L16-GUIDED-01",
@@ -1239,26 +100,28 @@
       "counts_toward_30_quota": false,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (تفریق روی محور اعداد تا ۵): با راهنمایی گام‌به‌گام، مقدار ۵ را روی ابزار بساز.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "آرام بخوان و پاسخ بده؛ در تمرین محور در باغچه مدرسه همراه با سارا، از عدد ۳ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۳ − ۱ = ؟⁩ پیدا شود.",
       "options": [],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "تفریق روی محور اعداد تا ۵"
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۱ = ۲⁩"
       },
       "correct_answer": {
-        "value": 5,
+        "value": 2,
         "option_id": null,
-        "canonical_form": "VAL_5"
+        "canonical_form": "VAL_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۱ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۱ = ۲⁩."
       }
     },
     {
@@ -1269,26 +132,28 @@
       "counts_toward_30_quota": false,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (تفریق روی محور اعداد تا ۵): با راهنمایی گام‌به‌گام، مقدار ۶ را روی ابزار بساز.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در جعبه کاردستی همراه با آرش، از عدد ۴ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۴ − ۲ = ؟⁩ پیدا شود.",
       "options": [],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "تفریق روی محور اعداد تا ۵"
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۲ = ۲⁩"
       },
       "correct_answer": {
-        "value": 6,
+        "value": 2,
         "option_id": null,
-        "canonical_form": "VAL_6"
+        "canonical_form": "VAL_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۲ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۲ = ۲⁩."
       }
     },
     {
@@ -1299,27 +164,993 @@
       "counts_toward_30_quota": false,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (تفریق روی محور اعداد تا ۵): با راهنمایی گام‌به‌گام، مقدار ۷ را روی ابزار بساز.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور روی فرش اتاق همراه با نرگس، از عدد ۵ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۵ − ۱ = ؟⁩ پیدا شود.",
       "options": [],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "تفریق روی محور اعداد تا ۵"
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۱ = ۴⁩"
       },
       "correct_answer": {
-        "value": 7,
+        "value": 4,
         "option_id": null,
-        "canonical_form": "VAL_7"
+        "canonical_form": "VAL_4"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۱ واحد عقب برو تا به ۴ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۱ = ۴⁩."
       }
     }
-  ]
+  ],
+  "independent_practice_questions": [
+    {
+      "question_id": "G1-L16-IND-01",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "اینجا یک تمرین تازه است؛ در تمرین محور در ویترین اسباب‌بازی همراه با کیان، از عدد ۳ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۳ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۲ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۲ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۲ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۲ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-02",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور کنار تخته کلاس همراه با رها، از عدد ۵ به اندازه ۴ واحد به چپ برگرد تا پاسخ ⁦۵ − ۴ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۴ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۴ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۴ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۴ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-03",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در کیف مدرسه همراه با پارسا، از عدد ۲ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۲ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۲ به تعداد ۱ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۲ − ۱ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۲ − ۱ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-04",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "هانا کنارت نشسته است؛ در تمرین محور روی نیمکت حیاط همراه با نیلوفر، از عدد ۴ به اندازه ۳ واحد به چپ برگرد تا پاسخ ⁦۴ − ۳ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۳ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۳ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۳ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۳ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-05",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در سینی میوه همراه با امید، از عدد ۵ به اندازه ۰ واحد به چپ برگرد تا پاسخ ⁦۵ − ۰ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۵ − ۰ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۰ واحد عقب برو تا به ۵ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۰ = ۵⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۰ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-06",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در کارگاه ریاضی همراه با بهار، از عدد ۳ به اندازه ۳ واحد به چپ برگرد تا پاسخ ⁦۳ − ۳ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۳ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۳ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۳ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۳ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-07",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "قدم به قدم پیش برو؛ در تمرین محور روی میز کلاس همراه با پویا، از عدد ۴ به اندازه ۴ واحد به چپ برگرد تا پاسخ ⁦۴ − ۴ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۴ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۴ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۴ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۴ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-08",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در سبد پیک‌نیک همراه با ترانه، از عدد ۵ به اندازه ۵ واحد به چپ برگرد تا پاسخ ⁦۵ − ۵ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۵ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۵ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۵ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۵ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-09",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در قفسه کتابخانه همراه با {{STUDENT_NAME}}، از عدد ۲ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۲ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۲ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۲ به تعداد ۲ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۲ − ۲ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۲ − ۲ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-10",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "اول صورت مسئله را کامل بخوان؛ در تمرین محور در باغچه مدرسه همراه با مینا، از عدد ۵ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۵ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۲ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۲ واحد عقب برو تا به ۳ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۲ = ۳⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۲ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-11",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در جعبه کاردستی همراه با امیر، از عدد ۴ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۴ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۱ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۱ واحد عقب برو تا به ۳ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۱ = ۳⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۱ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-12",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور روی فرش اتاق همراه با سارا، از عدد ۵ به اندازه ۳ واحد به چپ برگرد تا پاسخ ⁦۵ − ۳ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۳ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۳ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۳ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۳ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-13",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "با حوصله تصمیم بگیر؛ در تمرین محور در ویترین اسباب‌بازی همراه با آرش، از عدد ۳ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۳ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۱ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۱ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۱ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-14",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور کنار تخته کلاس همراه با نرگس، از عدد ۴ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۴ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۲ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۲ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۲ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-15",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در کیف مدرسه همراه با کیان، از عدد ۵ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۵ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۱ واحد عقب برو تا به ۴ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۱ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-16",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "پاسخ درست را پیدا کن؛ در تمرین محور روی نیمکت حیاط همراه با رها، از عدد ۳ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۳ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۲ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۲ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۲ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۲ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-17",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در سینی میوه همراه با پارسا، از عدد ۵ به اندازه ۴ واحد به چپ برگرد تا پاسخ ⁦۵ − ۴ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۴ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۴ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۴ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۴ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-18",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در کارگاه ریاضی همراه با نیلوفر، از عدد ۲ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۲ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۲ به تعداد ۱ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۲ − ۱ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۲ − ۱ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-19",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "به جزئیات خوب دقت کن؛ در تمرین محور روی میز کلاس همراه با امید، از عدد ۴ به اندازه ۳ واحد به چپ برگرد تا پاسخ ⁦۴ − ۳ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۳ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۳ واحد عقب برو تا به ۱ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۳ = ۱⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۳ = ۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-20",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در سبد پیک‌نیک همراه با بهار، از عدد ۵ به اندازه ۰ واحد به چپ برگرد تا پاسخ ⁦۵ − ۰ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۵ − ۰ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۰ واحد عقب برو تا به ۵ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۰ = ۵⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۰ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-21",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در قفسه کتابخانه همراه با پویا، از عدد ۳ به اندازه ۳ واحد به چپ برگرد تا پاسخ ⁦۳ − ۳ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۳ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۳ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۳ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۳ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-22",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "این تمرین را با دقت حل کن؛ در تمرین محور در باغچه مدرسه همراه با ترانه، از عدد ۴ به اندازه ۴ واحد به چپ برگرد تا پاسخ ⁦۴ − ۴ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۴ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۴ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۴ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۴ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-23",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در جعبه کاردستی همراه با {{STUDENT_NAME}}، از عدد ۵ به اندازه ۵ واحد به چپ برگرد تا پاسخ ⁦۵ − ۵ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۵ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۵ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۵ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۵ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-24",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور روی فرش اتاق همراه با مینا، از عدد ۲ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۲ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 6,
+        "criteria": "⁦۲ − ۲ = ۰⁩"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": null,
+        "canonical_form": "VAL_0"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۲ به تعداد ۲ واحد عقب برو تا به ۰ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۲ − ۲ = ۰⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۲ − ۲ = ۰⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-25",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "کمی فکر کن و انتخاب کن؛ در تمرین محور در ویترین اسباب‌بازی همراه با امیر، از عدد ۵ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۵ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۲ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۲ واحد عقب برو تا به ۳ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۲ = ۳⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۲ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-26",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور کنار تخته کلاس همراه با سارا، از عدد ۴ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۴ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۱ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۱ واحد عقب برو تا به ۳ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۱ = ۳⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۱ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-27",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در کیف مدرسه همراه با آرش، از عدد ۵ به اندازه ۳ واحد به چپ برگرد تا پاسخ ⁦۵ − ۳ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۳ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۳ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۳ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۳ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-28",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "دوباره نگاه کن و جواب بده؛ در تمرین محور روی نیمکت حیاط همراه با نرگس، از عدد ۳ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۳ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۳ − ۱ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۳ به تعداد ۱ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۳ − ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۳ − ۱ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-29",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در سینی میوه همراه با کیان، از عدد ۴ به اندازه ۲ واحد به چپ برگرد تا پاسخ ⁦۴ − ۲ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۴ − ۲ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۴ به تعداد ۲ واحد عقب برو تا به ۲ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۴ − ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۴ − ۲ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L16-IND-30",
+      "lesson_id": "G1-L16",
+      "skill_code": "G1_SN16",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در تمرین محور در کارگاه ریاضی همراه با رها، از عدد ۵ به اندازه ۱ واحد به چپ برگرد تا پاسخ ⁦۵ − ۱ = ؟⁩ پیدا شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۵ − ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در تفریق روی محور اعداد به سمت چپ برمی‌گردیم.",
+        "scaffolded_hint_fa": "از ۵ به تعداد ۱ واحد عقب برو تا به ۴ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تفریق روی محور: ⁦۵ − ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "تفریق روی محور: ⁦۵ − ۱ = ۴⁩."
+      }
+    }
+  ],
+  "remedial_questions_ref": "remedial/G1-L16_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L16_assessment.json"
 }

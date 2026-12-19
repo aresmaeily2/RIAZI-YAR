@@ -1,1633 +1,1052 @@
 {
   "lesson_id": "G1-L09",
   "section": "independent_practice",
-  "strict_quota": 30,
   "actual_count": 30,
   "questions": [
     {
       "question_id": "G1-L09-IND-01",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 1: مسئله کاربردی شماره 1 متناسب با سطح easy.",
+      "prompt_fa": "کیان تعداد ۵ کتاب داستان را با ۵ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۵ = ۵⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۵ > ۵⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۵ < ۵⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۵ = ۶⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۵ = ۵⁩"
       },
       "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 1 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۵ عبارت ⁦۵ = ۵⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ = ۵⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ = ۵⁩ کاملاً درست است."
       }
     },
     {
       "question_id": "G1-L09-IND-02",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 2: مسئله کاربردی شماره 2 متناسب با سطح easy.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "رها تعداد ۳ توپ کوچک را با ۴ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۳ > ۴⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۳ = ۴⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۴ = ۴⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۳ < ۴⁩",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 3,
+        "target_value": 1,
         "items_count": 5,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "criteria": "⁦۳ < ۴⁩"
       },
       "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 2 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۴ عبارت ⁦۳ < ۴⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است."
       }
     },
     {
       "question_id": "G1-L09-IND-03",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 3: مسئله کاربردی شماره 3 متناسب با سطح easy.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پارسا تعداد ۱ مکعب چوبی را با ۱ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۱ < ۱⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۱ = ۲⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۱ = ۱⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۱ > ۱⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۱ = ۱⁩"
       },
       "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 3 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۱ عبارت ⁦۱ = ۱⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است."
       }
     },
     {
       "question_id": "G1-L09-IND-04",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 4: مسئله کاربردی شماره 4 متناسب با سطح easy.",
+      "prompt_fa": "نیلوفر دو کارت عدد ۴ و ۳ (برگ) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "بزرگ‌تر بین ۴ و ۳"
       },
       "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 4 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۴ ببر.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۴ در سمت راستِ ۳ قرار دارد و بزرگ‌تر است.",
+        "post_submit_feedback_fa": "عدد ۴ در سمت راستِ ۳ قرار دارد و بزرگ‌تر است."
       }
     },
     {
       "question_id": "G1-L09-IND-05",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 5,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 5: مسئله کاربردی شماره 5 متناسب با سطح easy.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "امید تعداد ۲ گنجشک را با ۵ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۲ < ۵⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۲ > ۵⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۲ = ۵⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۵ = ۳⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۲ < ۵⁩"
       },
       "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 5 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۲ و ۵ عبارت ⁦۲ < ۵⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است."
       }
     },
     {
       "question_id": "G1-L09-IND-06",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 6,
       "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 6: مسئله کاربردی شماره 6 متناسب با سطح easy.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "بهار تعداد ۵ توت‌فرنگی را با ۲ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۲ = ۶⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۵ > ۲⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۵ < ۲⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۵ = ۲⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۵ > ۲⁩"
       },
       "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 6 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۲ عبارت ⁦۵ > ۲⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است."
       }
     },
     {
       "question_id": "G1-L09-IND-07",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 7: مسئله کاربردی شماره 7 متناسب با سطح easy.",
+      "prompt_fa": "پویا تعداد ۳ ماشین اسباب‌بازی را با ۳ ماشین اسباب‌بازی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۳ < ۳⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۳ = ۴⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۳ = ۳⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۳ > ۳⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۳ = ۳⁩"
       },
       "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 7 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۳ عبارت ⁦۳ = ۳⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ = ۳⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ = ۳⁩ کاملاً درست است."
       }
     },
     {
       "question_id": "G1-L09-IND-08",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 8: مسئله کاربردی شماره 8 متناسب با سطح easy.",
+      "prompt_fa": "کفه چپ ترازو عدد ۱ را نشان می‌دهد؛ برای نمایش تساوی ⁦۱ = ۱⁩ همراه با ترانه، کفه راست را تنظیم کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۱ = ۱⁩"
       },
       "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 8 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دو عدد مساوی وزنه یکسان دارند.",
+        "scaffolded_hint_fa": "کفه راست را روی ۱ بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تساوی ⁦۱ = ۱⁩ برقرار شد.",
+        "post_submit_feedback_fa": "تساوی ⁦۱ = ۱⁩ برقرار شد."
       }
     },
     {
       "question_id": "G1-L09-IND-09",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 9,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 9: مسئله کاربردی شماره 9 متناسب با سطح easy.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "{{STUDENT_NAME}} تعداد ۴ گردو را با ۳ گردو مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۴ = ۳⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۳ = ۵⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۴ > ۳⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۴ < ۳⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۴ > ۳⁩"
       },
       "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 9 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۳ عبارت ⁦۴ > ۳⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است."
       }
     },
     {
       "question_id": "G1-L09-IND-10",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 10: مسئله کاربردی شماره 10 متناسب با سطح easy.",
+      "prompt_fa": "مینا دو کارت عدد ۲ و ۵ (گیلاس) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "بزرگ‌تر بین ۲ و ۵"
       },
       "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 10 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۵ ببر.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۵ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است.",
+        "post_submit_feedback_fa": "عدد ۵ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است."
       }
     },
     {
       "question_id": "G1-L09-IND-11",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 11,
       "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 11: مسئله کاربردی شماره 11 متناسب با سطح medium.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "امیر تعداد ۵ پرتقال را با ۲ پرتقال مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۵ > ۲⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۵ < ۲⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۵ = ۲⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۲ = ۶⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۵ > ۲⁩"
       },
       "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 11 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۲ عبارت ⁦۵ > ۲⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است."
       }
     },
     {
       "question_id": "G1-L09-IND-12",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 12,
       "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 12: مسئله کاربردی شماره 12 متناسب با سطح medium.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا تعداد ۳ مدادشمعی را با ۴ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۴ = ۴⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۳ < ۴⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۳ > ۴⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۳ = ۴⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 3,
+        "target_value": 1,
         "items_count": 5,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "criteria": "⁦۳ < ۴⁩"
       },
       "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 12 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۴ عبارت ⁦۳ < ۴⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است."
       }
     },
     {
       "question_id": "G1-L09-IND-13",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 13: مسئله کاربردی شماره 13 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 13 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-14",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 14: مسئله کاربردی شماره 14 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 14 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-15",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 15: مسئله کاربردی شماره 15 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 15 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-16",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 16: مسئله کاربردی شماره 16 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 16 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-17",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 17: مسئله کاربردی شماره 17 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 17 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-18",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 18: مسئله کاربردی شماره 18 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 18 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-19",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 19: مسئله کاربردی شماره 19 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 19 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-20",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 20: مسئله کاربردی شماره 20 متناسب با سطح medium.",
+      "prompt_fa": "آرش تعداد ۱ دفترچه را با ۱ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۱ = ۱⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۱ > ۱⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۱ < ۱⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۱ = ۲⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
         "target_value": 1,
-        "items_count": 3,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 20 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-21",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 21: مسئله کاربردی شماره 21 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 21 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-22",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 22: مسئله کاربردی شماره 22 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 3,
         "items_count": 5,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 22 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-23",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 23: مسئله کاربردی شماره 23 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 23 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-24",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 24: مسئله کاربردی شماره 24 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 24 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-25",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 25: مسئله کاربردی شماره 25 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 25 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-26",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 26: مسئله کاربردی شماره 26 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 26 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-27",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 27: مسئله کاربردی شماره 27 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 27 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-28",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 28: مسئله کاربردی شماره 28 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 28 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-29",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 29: مسئله کاربردی شماره 29 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 29 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L09-IND-30",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 9 (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر) - تمرین مستقل شماره 30: مسئله کاربردی شماره 30 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "criteria": "⁦۱ = ۱⁩"
       },
       "correct_answer": {
         "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 30 از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    }
-  ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L09-IND-01",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): اگر در دسته اول ۱ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L09-IND-02",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): در کفه چپ ترازو وزنه ۳ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-03",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۳ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): دقیقاً ۴ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-04",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۴ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-05",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۵ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): عدد ۶ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-06",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۶ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L09-IND-07",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۷ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): اگر در دسته اول ۴ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 8,
         "option_id": "opt_1",
-        "canonical_form": "VAL_8"
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L09-IND-08",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۸ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): در کفه چپ ترازو وزنه ۹ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-09",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۹ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): دقیقاً ۱۰ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-10",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۰ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): روی محور اعداد از صفر شروع کن، ابتدا ۰ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-11",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۱ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): عدد ۲ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-12",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۲ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L09-IND-13",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۳ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): اگر در دسته اول ۲ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
-        }
-      ]
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۱ عبارت ⁦۱ = ۱⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-14",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 14,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۴ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): در کفه چپ ترازو وزنه ۵ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نرگس تعداد ۴ سنجاقک را با ۳ سنجاقک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۳ = ۵⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۴ > ۳⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۴ < ۳⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۴ = ۳⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۴ > ۳⁩"
       },
       "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۳ عبارت ⁦۴ > ۳⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-15",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 15,
       "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۵ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): دقیقاً ۶ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کیان تعداد ۲ صدف دریایی را با ۵ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۲ = ۵⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۵ = ۳⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۲ < ۵⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۲ > ۵⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۲ < ۵⁩"
       },
       "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۲ و ۵ عبارت ⁦۲ < ۵⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-16",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۶ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۴ واحد به راست بپر.",
+      "prompt_fa": "رها دو کارت عدد ۵ و ۲ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "بزرگ‌تر بین ۵ و ۲"
       },
       "correct_answer": {
-        "value": 7,
+        "value": 5,
         "option_id": null,
-        "canonical_form": "VAL_7"
+        "canonical_form": "VAL_5"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
+        "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۵ ببر.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۵ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است.",
+        "post_submit_feedback_fa": "عدد ۵ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است."
+      }
     },
     {
       "question_id": "G1-L09-IND-17",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 17,
       "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۷ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): عدد ۸ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پارسا تعداد ۳ مهره چوبی را با ۴ مهره چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۳ < ۴⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۳ > ۴⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۳ = ۴⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۴ = ۴⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۳ < ۴⁩"
       },
       "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۴ عبارت ⁦۳ < ۴⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-18",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 18,
       "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۸ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نیلوفر تعداد ۱ گلبرگ را با ۱ گلبرگ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 10
+          "label_fa": "⁦۱ > ۱⁩",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 9
+          "label_fa": "⁦۱ < ۱⁩",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 12
+          "label_fa": "⁦۱ = ۲⁩",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 13
+          "label_fa": "⁦۱ = ۱⁩",
+          "value": 1
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۱ عبارت ⁦۱ = ۱⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-19",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۹ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): اگر در دسته اول ۵ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
+      "prompt_fa": "امید تعداد ۴ سیب سرخ را با ۴ سیب سرخ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۱۰ شکل",
-          "value": 10
+          "label_fa": "⁦۴ = ۴⁩",
+          "value": 1
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
+          "label_fa": "⁦۴ > ۴⁩",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "⁦۴ < ۴⁩",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۲ شکل",
-          "value": 12
+          "label_fa": "⁦۴ = ۵⁩",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۴ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۴ عبارت ⁦۴ = ۴⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ = ۴⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ = ۴⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-20",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 20,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۰ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): در کفه چپ ترازو وزنه ۱ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "بهار تعداد ۲ مداد رنگی را با ۵ مداد رنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۵ = ۳⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۲ < ۵⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۲ > ۵⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۲ = ۵⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
         "target_value": 1,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "items_count": 5,
+        "criteria": "⁦۲ < ۵⁩"
       },
       "correct_answer": {
         "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۲ و ۵ عبارت ⁦۲ < ۵⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-21",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 21,
       "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۱ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): دقیقاً ۲ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پویا تعداد ۵ ستاره طلایی را با ۲ ستاره طلایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۵ = ۲⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۲ = ۶⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۵ > ۲⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۵ < ۲⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۵ > ۲⁩"
       },
       "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۲ عبارت ⁦۵ > ۲⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-22",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۲ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-23",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۳ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): عدد ۴ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "prompt_fa": "ترانه دو کارت عدد ۳ و ۴ (پروانه) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
         "target_value": 4,
-        "items_count": 7,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
+        "items_count": 6,
+        "criteria": "بزرگ‌تر بین ۳ و ۴"
       },
       "correct_answer": {
         "value": 4,
@@ -1635,258 +1054,190 @@
         "canonical_form": "VAL_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
+        "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
+        "scaffolded_hint_fa": "مهره را روی عدد ۴ ببر.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۴ در سمت راستِ ۳ قرار دارد و بزرگ‌تر است.",
+        "post_submit_feedback_fa": "عدد ۴ در سمت راستِ ۳ قرار دارد و بزرگ‌تر است."
+      }
+    },
+    {
+      "question_id": "G1-L09-IND-23",
+      "lesson_id": "G1-L09",
       "skill_code": "G1_SN09",
-      "options": []
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "کفه چپ ترازو عدد ۱ را نشان می‌دهد؛ برای نمایش تساوی ⁦۱ = ۱⁩ همراه با {{STUDENT_NAME}}، کفه راست را تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو عدد مساوی وزنه یکسان دارند.",
+        "scaffolded_hint_fa": "کفه راست را روی ۱ بگذار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تساوی ⁦۱ = ۱⁩ برقرار شد.",
+        "post_submit_feedback_fa": "تساوی ⁦۱ = ۱⁩ برقرار شد."
+      }
     },
     {
       "question_id": "G1-L09-IND-24",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 24,
       "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۴ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا تعداد ۴ تیله شیشه‌ای را با ۳ تیله شیشه‌ای مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 6
+          "label_fa": "⁦۴ < ۳⁩",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 5
+          "label_fa": "⁦۴ = ۳⁩",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 8
+          "label_fa": "⁦۳ = ۵⁩",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 9
+          "label_fa": "⁦۴ > ۳⁩",
+          "value": 1
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۴ > ۳⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۳ عبارت ⁦۴ > ۳⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-25",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۵ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): اگر در دسته اول ۳ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
+      "prompt_fa": "امیر تعداد ۲ کتاب داستان را با ۲ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "⁦۲ < ۲⁩",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "⁦۲ = ۳⁩",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "⁦۲ = ۲⁩",
+          "value": 1
         },
         {
           "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "⁦۲ > ۲⁩",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۲ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۲ و ۲ عبارت ⁦۲ = ۲⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۲ = ۲⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۲ = ۲⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-IND-26",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 26,
       "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۶ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): در کفه چپ ترازو وزنه ۷ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-27",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۷ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): دقیقاً ۸ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-28",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۸ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-29",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۹ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): عدد ۱۰ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN09",
-      "options": []
-    },
-    {
-      "question_id": "G1-L09-IND-30",
-      "lesson_id": "G1-L09",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۳۰ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا تعداد ۵ توپ کوچک را با ۲ توپ کوچک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۲ = ۶⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۵ > ۲⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۵ < ۲⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۵ = ۲⁩",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
         "target_value": 1,
-        "items_count": 6,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
+        "items_count": 5,
+        "criteria": "⁦۵ > ۲⁩"
       },
       "correct_answer": {
         "value": 1,
@@ -1894,37 +1245,227 @@
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۲ عبارت ⁦۵ > ۲⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L09-IND-27",
+      "lesson_id": "G1-L09",
       "skill_code": "G1_SN09",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "آرش تعداد ۳ مکعب چوبی را با ۴ مکعب چوبی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 2
+          "label_fa": "⁦۳ = ۴⁩",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
+          "label_fa": "⁦۴ = ۴⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۳ < ۴⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۳ > ۴⁩",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۳ < ۴⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۴ عبارت ⁦۳ < ۴⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L09-IND-28",
+      "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نرگس تعداد ۱ برگ سبز را با ۱ برگ سبز مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۱ = ۲⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۱ = ۱⁩",
           "value": 1
         },
         {
           "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 4
+          "label_fa": "⁦۱ > ۱⁩",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 5
+          "label_fa": "⁦۱ < ۱⁩",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۱ = ۱⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۱ عبارت ⁦۱ = ۱⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L09-IND-29",
+      "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کیان تعداد ۴ گنجشک را با ۳ گنجشک مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۴ = ۳⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۳ = ۵⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۴ > ۳⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۴ < ۳⁩",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۴ > ۳⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۳ عبارت ⁦۴ > ۳⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L09-IND-30",
+      "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "رها تعداد ۲ توت‌فرنگی را با ۵ توت‌فرنگی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۲ > ۵⁩",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۲ = ۵⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۵ = ۳⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۲ < ۵⁩",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۲ < ۵⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "رابطه درست بین ۲ و ۵ عبارت ⁦۲ < ۵⁩ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است."
+      }
     }
   ]
 }

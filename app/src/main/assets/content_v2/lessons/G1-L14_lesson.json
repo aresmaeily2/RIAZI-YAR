@@ -2,1234 +2,95 @@
   "lesson_id": "G1-L14",
   "lesson_number": 14,
   "chapter_number": 3,
-  "title_fa": "حل مسئله‌های ساده جمع با شکل",
+  "term_number": 1,
   "grade": 1,
+  "title_fa": "حل مسئله‌های ساده جمع با شکل",
+  "skill_code": "G1_SN14",
+  "visual_model_type": "story_addition",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PENDING_TEACHER_REVIEW",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «حل مسئله‌های ساده جمع با شکل» با مدل تصویری زنده (story_addition)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «حل مسئله‌های ساده جمع با شکل» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «حل مسئله‌های ساده جمع با شکل» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L13: جمع روی محور اعداد تا ۵)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۳ (ترم ۱) می‌خواهیم با هم راز شیرین «حل مسئله‌های ساده جمع با شکل» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L14-DISC-01",
+    "visual_model_type": "story_addition",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «حل مسئله‌های ساده جمع با شکل» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «حل مسئله‌های ساده جمع با شکل» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «حل مسئله‌های ساده جمع با شکل» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۱۴ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «حل مسئله‌های ساده جمع با شکل» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۱۴: در «حل مسئله‌های ساده جمع با شکل» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری حل مسئله‌های ساده جمع با شکل",
-      "کاربرد عملی حل مسئله‌های ساده جمع با شکل در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «حل مسئله‌های ساده جمع با شکل» (ترم ۱ - فصل ۳)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۱۴"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 14: یادگیری گام‌به‌گام حل مسئله‌های ساده جمع با شکل با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «حل مسئله‌های ساده جمع با شکل» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۱۴: تسلط گام‌به‌گام بر «حل مسئله‌های ساده جمع با شکل» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «حل مسئله‌های ساده جمع با شکل» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L14-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (حل مسئله‌های ساده جمع با شکل): اگر در سبد اول ۶ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «حل مسئله‌های ساده جمع با شکل» به عدد کل می‌رسیم؟",
+      "prompt_fa": "خوب به تصویر نگاه کن؛ در بازی محور با {{STUDENT_NAME}} (روی میز کلاس)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۶ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۷ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «حل مسئله‌های ساده جمع با شکل» مشخص می‌کنیم (⁦۱ + ۱ = ۲⁩).",
+        "گام ۲ (راهبرد حل با ابزار): ابتدا روی ۱ بایست و ۱ پرش به راست انجام بده. مکان پایانی روی عدد ۲ است.",
+        "گام ۳ (نتیجه و کنترل درستی): جمع روی محور درست انجام شد: ⁦۱ + ۱ = ۲⁩."
       ],
-      "final_answer": "۷ شیء (پاسخ عددی: ۷)"
+      "final_answer": "۲"
     },
     {
       "example_id": "G1-L14-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (حل مسئله‌های ساده جمع با شکل): اگر در سبد اول ۷ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «حل مسئله‌های ساده جمع با شکل» به عدد کل می‌رسیم؟",
+      "prompt_fa": "نیلوفر در سبد پیک‌نیک ابتدا ۱ مداد رنگی داشت و ۲ مداد دیگر به آن از مادرش گرفت؛ مجموع (⁦۱ + ۲ = ؟⁩) را در سبد شمارش بساز.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۷ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۸ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «حل مسئله‌های ساده جمع با شکل» مشخص می‌کنیم (⁦۱ + ۲ = ۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): دسته ۱تایی و ۲تایی را با هم در سبد بگذار. در مجموع ۳ مداد در سبد قرار می‌گیرد.",
+        "گام ۳ (نتیجه و کنترل درستی): مجموع شکل‌ها درست است: ⁦۱ + ۲ = ۳⁩."
       ],
-      "final_answer": "۸ شیء (پاسخ عددی: ۸)"
+      "final_answer": "۳"
     },
     {
       "example_id": "G1-L14-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (حل مسئله‌های ساده جمع با شکل): اگر در سبد اول ۸ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «حل مسئله‌های ساده جمع با شکل» به عدد کل می‌رسیم؟",
+      "prompt_fa": "با دقت فکر کن؛ در قفسه کتابخانه کنار دستِ امیر، ۲ ستاره طلایی در ظرف اول و ۱ ستاره طلایی در ظرف دوم است؛ حاصل ⁦۲ + ۱ = ؟⁩ چند ستاره می‌شود؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۸ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۹ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «حل مسئله‌های ساده جمع با شکل» مشخص می‌کنیم (⁦۲ + ۱ = ۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): دو دسته را روی هم بشمار. حاصل برابر ۳ است.",
+        "گام ۳ (نتیجه و کنترل درستی): پاسخ درست: ⁦۲ + ۱ = ۳⁩."
       ],
-      "final_answer": "۹ شیء (پاسخ عددی: ۹)"
+      "final_answer": "۳ ستاره"
     }
   ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L14-IND-01",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱ (حل مسئله‌های ساده جمع با شکل): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-02",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲ (حل مسئله‌های ساده جمع با شکل): اگر در دسته اول ۱ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-03",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۳ (حل مسئله‌های ساده جمع با شکل): در کفه چپ ترازو وزنه ۴ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-04",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۴ (حل مسئله‌های ساده جمع با شکل): دقیقاً ۵ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-05",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۵ (حل مسئله‌های ساده جمع با شکل): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-06",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۶ (حل مسئله‌های ساده جمع با شکل): عدد ۷ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-07",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۷ (حل مسئله‌های ساده جمع با شکل): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 11
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-08",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۸ (حل مسئله‌های ساده جمع با شکل): اگر در دسته اول ۴ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-09",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۹ (حل مسئله‌های ساده جمع با شکل): در کفه چپ ترازو وزنه ۱۰ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-10",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۰ (حل مسئله‌های ساده جمع با شکل): دقیقاً ۱ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-11",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۱ (حل مسئله‌های ساده جمع با شکل): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-12",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۲ (حل مسئله‌های ساده جمع با شکل): عدد ۳ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-13",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۳ (حل مسئله‌های ساده جمع با شکل): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-14",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۴ (حل مسئله‌های ساده جمع با شکل): اگر در دسته اول ۲ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-15",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۵ (حل مسئله‌های ساده جمع با شکل): در کفه چپ ترازو وزنه ۶ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-16",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۶ (حل مسئله‌های ساده جمع با شکل): دقیقاً ۷ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-17",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۷ (حل مسئله‌های ساده جمع با شکل): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-18",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۸ (حل مسئله‌های ساده جمع با شکل): عدد ۹ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-19",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۹ (حل مسئله‌های ساده جمع با شکل): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 11
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 13
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 14
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-20",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۰ (حل مسئله‌های ساده جمع با شکل): اگر در دسته اول ۰ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۰ شکل",
-          "value": 0
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۲ شکل",
-          "value": 2
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-21",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۱ (حل مسئله‌های ساده جمع با شکل): در کفه چپ ترازو وزنه ۲ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-22",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۲ (حل مسئله‌های ساده جمع با شکل): دقیقاً ۳ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-23",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۳ (حل مسئله‌های ساده جمع با شکل): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-24",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۴ (حل مسئله‌های ساده جمع با شکل): عدد ۵ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-25",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۵ (حل مسئله‌های ساده جمع با شکل): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-26",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۶ (حل مسئله‌های ساده جمع با شکل): اگر در دسته اول ۳ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L14-IND-27",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۷ (حل مسئله‌های ساده جمع با شکل): در کفه چپ ترازو وزنه ۸ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-28",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۸ (حل مسئله‌های ساده جمع با شکل): دقیقاً ۹ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-29",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۹ (حل مسئله‌های ساده جمع با شکل): روی محور اعداد از صفر شروع کن، ابتدا ۵ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    },
-    {
-      "question_id": "G1-L14-IND-30",
-      "lesson_id": "G1-L14",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۳۰ (حل مسئله‌های ساده جمع با شکل): عدد ۱ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN14",
-      "options": []
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L14_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L14_assessment.json",
-  "skill_code": "G1_SN14",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «حل مسئله‌های ساده جمع با شکل» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «حل مسئله‌های ساده جمع با شکل» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «حل مسئله‌های ساده جمع با شکل» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۱۴: سینا و مینا در باغ ریاضی با چالش «حل مسئله‌های ساده جمع با شکل» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L14-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۱۴: سینا و مینا در باغ ریاضی با چالش «حل مسئله‌های ساده جمع با شکل» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «حل مسئله‌های ساده جمع با شکل»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 14: یادگیری گام‌به‌گام حل مسئله‌های ساده جمع با شکل با کمک اشیاء ملموس."
-  },
   "guided_activities": [
     {
       "question_id": "G1-L14-GUIDED-01",
@@ -1239,26 +100,28 @@
       "counts_toward_30_quota": false,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (حل مسئله‌های ساده جمع با شکل): با راهنمایی گام‌به‌گام، مقدار ۳ را روی ابزار بساز.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در بازی محور با یاسین (در باغچه مدرسه)، از عدد ۱ شروع کن و ۳ واحد به راست بپر تا حاصل ⁦۱ + ۳ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
-        "target_value": 3,
+        "target_value": 4,
         "items_count": 6,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
+        "criteria": "⁦۱ + ۳ = ۴⁩"
       },
       "correct_answer": {
-        "value": 3,
+        "value": 4,
         "option_id": null,
-        "canonical_form": "VAL_3"
+        "canonical_form": "VAL_4"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۱ بایست و ۳ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۱ + ۳ = ۴⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۱ + ۳ = ۴⁩."
       }
     },
     {
@@ -1269,13 +132,13 @@
       "counts_toward_30_quota": false,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (حل مسئله‌های ساده جمع با شکل): با راهنمایی گام‌به‌گام، مقدار ۴ را روی ابزار بساز.",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "دوباره نگاه کن و جواب بده؛ آرش در جعبه کاردستی ابتدا ۲ گل لاله داشت و ۲ گل دیگر به آن هدیه گرفت؛ مجموع (⁦۲ + ۲ = ؟⁩) را در سبد شمارش بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
         "items_count": 7,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
+        "criteria": "⁦۲ + ۲ = ۴⁩"
       },
       "correct_answer": {
         "value": 4,
@@ -1286,9 +149,11 @@
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۲تایی و ۲تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۴ گل در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۲ + ۲ = ۴⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۲ + ۲ = ۴⁩."
       }
     },
     {
@@ -1299,13 +164,68 @@
       "counts_toward_30_quota": false,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (حل مسئله‌های ساده جمع با شکل): با راهنمایی گام‌به‌گام، مقدار ۵ را روی ابزار بساز.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "تمرین بعدی آماده است؛ روی فرش اتاق کنار دستِ نرگس، ۳ تیله شیشه‌ای در ظرف اول و ۱ تیله شیشه‌ای در ظرف دوم است؛ حاصل ⁦۳ + ۱ = ؟⁩ چند تیله می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ تیله",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ تیله",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ تیله",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ تیله",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۳ + ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۳ + ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۳ + ۱ = ۴⁩."
+      }
+    }
+  ],
+  "independent_practice_questions": [
+    {
+      "question_id": "G1-L14-IND-01",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در بازی محور با آرمین (در ویترین اسباب‌بازی)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
-        "items_count": 8,
-        "criteria": "حل مسئله‌های ساده جمع با شکل"
+        "items_count": 7,
+        "criteria": "⁦۱ + ۴ = ۵⁩"
       },
       "correct_answer": {
         "value": 5,
@@ -1316,10 +236,1152 @@
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۱ بایست و ۴ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۱ + ۴ = ۵⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۱ + ۴ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-02",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "بردیا کنار تخته کلاس ابتدا ۲ توپ کوچک داشت و ۳ توپ دیگر به آن از مادرش گرفت؛ مجموع (⁦۲ + ۳ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۲ + ۳ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۲تایی و ۳تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۵ توپ در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۲ + ۳ = ۵⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۲ + ۳ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-03",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "با تمرکز پیش برو؛ در کیف مدرسه کنار دستِ پارسا، ۳ مکعب چوبی در ظرف اول و ۲ مکعب چوبی در ظرف دوم است؛ حاصل ⁦۳ + ۲ = ؟⁩ چند مکعب می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۵ مکعب",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۴ مکعب",
+          "value": 4
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ مکعب",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ مکعب",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۳ + ۲ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۳ + ۲ = ۵⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۳ + ۲ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-04",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در بازی محور با پارسا (روی نیمکت حیاط)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۴ + ۱ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۴ بایست و ۱ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۴ + ۱ = ۵⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۴ + ۱ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-05",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "خوب گوش کن؛ امید در سینی میوه ابتدا ۰ گنجشک داشت و ۲ گنجشک دیگر به آن هدیه گرفت؛ مجموع (⁦۰ + ۲ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 7,
+        "criteria": "⁦۰ + ۲ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۰تایی و ۲تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۲ گنجشک در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۰ + ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۰ + ۲ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-06",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "خوب به تصویر نگاه کن؛ در کارگاه ریاضی کنار دستِ بهار، ۰ توت‌فرنگی در ظرف اول و ۴ توت‌فرنگی در ظرف دوم است؛ حاصل ⁦۰ + ۴ = ؟⁩ چند توت‌فرنگی می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ توت‌فرنگی",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ توت‌فرنگی",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ توت‌فرنگی",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ توت‌فرنگی",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۰ + ۴ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۰ + ۴ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۰ + ۴ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-07",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در بازی محور با توران (روی میز کلاس)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۳ + ۰ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۳ بایست و ۰ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۳ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۳ + ۰ = ۳⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۳ + ۰ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-08",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "حسین در سبد پیک‌نیک ابتدا ۵ بادکنک رنگی داشت و ۰ بادکنک دیگر به آن از مادرش گرفت؛ مجموع (⁦۵ + ۰ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۵ + ۰ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۵تایی و ۰تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۵ بادکنک در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۵ + ۰ = ۵⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۵ + ۰ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-09",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "با دقت فکر کن؛ در قفسه کتابخانه کنار دستِ {{STUDENT_NAME}}، ۰ گردو در ظرف اول و ۵ گردو در ظرف دوم است؛ حاصل ⁦۰ + ۵ = ؟⁩ چند گردو می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ گردو",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ گردو",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۵ گردو",
+          "value": 5
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ گردو",
+          "value": 4
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۰ + ۵ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۰ + ۵ = ۵⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۰ + ۵ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-10",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در بازی محور با رامین (در باغچه مدرسه)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۱ + ۱ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۱ بایست و ۱ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۲ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۱ + ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۱ + ۱ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-11",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "سینا در جعبه کاردستی ابتدا ۱ پرتقال داشت و ۲ پرتقال دیگر به آن هدیه گرفت؛ مجموع (⁦۱ + ۲ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 7,
+        "criteria": "⁦۱ + ۲ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۱تایی و ۲تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۳ پرتقال در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۱ + ۲ = ۳⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۱ + ۲ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-12",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "آرام بخوان و پاسخ بده؛ روی فرش اتاق کنار دستِ سارا، ۲ مدادشمعی در ظرف اول و ۱ مدادشمعی در ظرف دوم است؛ حاصل ⁦۲ + ۱ = ؟⁩ چند مدادشمعی می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ مدادشمعی",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۴ مدادشمعی",
+          "value": 4
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ مدادشمعی",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ مدادشمعی",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۲ + ۱ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۳ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۲ + ۱ = ۳⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۲ + ۱ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-13",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "اینجا یک تمرین تازه است؛ در بازی محور با آرش (در ویترین اسباب‌بازی)، از عدد ۱ شروع کن و ۳ واحد به راست بپر تا حاصل ⁦۱ + ۳ = ؟⁩ مشخص شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۱ + ۳ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۱ بایست و ۳ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۱ + ۳ = ۴⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۱ + ۳ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-14",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "شهریار کنار تخته کلاس ابتدا ۲ سنجاقک داشت و ۲ سنجاقک دیگر به آن از مادرش گرفت؛ مجموع (⁦۲ + ۲ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "⁦۲ + ۲ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۲تایی و ۲تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۴ سنجاقک در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۲ + ۲ = ۴⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۲ + ۲ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-15",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "هانا کنارت نشسته است؛ در کیف مدرسه کنار دستِ کیان، ۳ صدف دریایی در ظرف اول و ۱ صدف دریایی در ظرف دوم است؛ حاصل ⁦۳ + ۱ = ؟⁩ چند صدف می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۵ صدف",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ صدف",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ صدف",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ صدف",
+          "value": 4
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۳ + ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۳ + ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۳ + ۱ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-16",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در بازی محور با صالح (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۴ واحد به راست بپر تا حاصل ⁦۱ + ۴ = ؟⁩ مشخص شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۱ + ۴ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۱ بایست و ۴ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۱ + ۴ = ۵⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۱ + ۴ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-17",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "طاهر در سینی میوه ابتدا ۲ مهره چوبی داشت و ۳ مهره دیگر به آن هدیه گرفت؛ مجموع (⁦۲ + ۳ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۲ + ۳ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۲تایی و ۳تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۵ مهره در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۲ + ۳ = ۵⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۲ + ۳ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-18",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "قدم به قدم پیش برو؛ در کارگاه ریاضی کنار دستِ نیلوفر، ۳ گلبرگ در ظرف اول و ۲ گلبرگ در ظرف دوم است؛ حاصل ⁦۳ + ۲ = ؟⁩ چند گلبرگ می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ گلبرگ",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۵ گلبرگ",
+          "value": 5
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ گلبرگ",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ گلبرگ",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۳ + ۲ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۳ + ۲ = ۵⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۳ + ۲ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-19",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "اول صورت مسئله را کامل بخوان؛ در بازی محور با امید (روی میز کلاس)، از عدد ۴ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۴ + ۱ = ؟⁩ مشخص شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۴ + ۱ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۴ بایست و ۱ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۴ + ۱ = ۵⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۴ + ۱ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-20",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "علی در سبد پیک‌نیک ابتدا ۰ مداد رنگی داشت و ۲ مداد دیگر به آن از مادرش گرفت؛ مجموع (⁦۰ + ۲ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 7,
+        "criteria": "⁦۰ + ۲ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۰تایی و ۲تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۲ مداد در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۰ + ۲ = ۲⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۰ + ۲ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-21",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "با حوصله تصمیم بگیر؛ در قفسه کتابخانه کنار دستِ پویا، ۰ ستاره طلایی در ظرف اول و ۴ ستاره طلایی در ظرف دوم است؛ حاصل ⁦۰ + ۴ = ؟⁩ چند ستاره می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ ستاره",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ ستاره",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ ستاره",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ ستاره",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۰ + ۴ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۰ + ۴ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۰ + ۴ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-22",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در بازی محور با فرزاد (در باغچه مدرسه)، از عدد ۳ شروع کن و ۰ واحد به راست بپر تا حاصل ⁦۳ + ۰ = ؟⁩ مشخص شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۳ + ۰ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۳ بایست و ۰ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۳ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۳ + ۰ = ۳⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۳ + ۰ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-23",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "پاسخ درست را پیدا کن؛ {{STUDENT_NAME}} در جعبه کاردستی ابتدا ۵ گل لاله داشت و ۰ گل دیگر به آن هدیه گرفت؛ مجموع (⁦۵ + ۰ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۵ + ۰ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۵تایی و ۰تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۵ گل در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۵ + ۰ = ۵⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۵ + ۰ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-24",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "به جزئیات خوب دقت کن؛ روی فرش اتاق کنار دستِ مینا، ۰ تیله شیشه‌ای در ظرف اول و ۵ تیله شیشه‌ای در ظرف دوم است؛ حاصل ⁦۰ + ۵ = ؟⁩ چند تیله می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ تیله",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۵ تیله",
+          "value": 5
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ تیله",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ تیله",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۰ + ۵ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۰ + ۵ = ۵⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۰ + ۵ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-25",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در بازی محور با کاوه (در ویترین اسباب‌بازی)، از عدد ۱ شروع کن و ۱ واحد به راست بپر تا حاصل ⁦۱ + ۱ = ؟⁩ مشخص شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 6,
+        "criteria": "⁦۱ + ۱ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۱ بایست و ۱ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۲ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۱ + ۱ = ۲⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۱ + ۱ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-26",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "مانی کنار تخته کلاس ابتدا ۱ توپ کوچک داشت و ۲ توپ دیگر به آن از مادرش گرفت؛ مجموع (⁦۱ + ۲ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 7,
+        "criteria": "⁦۱ + ۲ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۱تایی و ۲تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۳ توپ در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۱ + ۲ = ۳⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۱ + ۲ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-27",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "این تمرین را با دقت حل کن؛ در کیف مدرسه کنار دستِ آرش، ۲ مکعب چوبی در ظرف اول و ۱ مکعب چوبی در ظرف دوم است؛ حاصل ⁦۲ + ۱ = ؟⁩ چند مکعب می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ مکعب",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۵ مکعب",
+          "value": 5
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ مکعب",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ مکعب",
+          "value": 4
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۲ + ۱ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۳ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۲ + ۱ = ۳⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۲ + ۱ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-28",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "در بازی محور با نیما (روی نیمکت حیاط)، از عدد ۱ شروع کن و ۳ واحد به راست بپر تا حاصل ⁦۱ + ۳ = ؟⁩ مشخص شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۱ + ۳ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا روی ۱ بایست و ۳ پرش به راست انجام بده.",
+        "scaffolded_hint_fa": "مکان پایانی روی عدد ۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جمع روی محور درست انجام شد: ⁦۱ + ۳ = ۴⁩.",
+        "post_submit_feedback_fa": "جمع روی محور درست انجام شد: ⁦۱ + ۳ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-29",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "هاشم در سینی میوه ابتدا ۲ گنجشک داشت و ۲ گنجشک دیگر به آن هدیه گرفت؛ مجموع (⁦۲ + ۲ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "⁦۲ + ۲ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۲تایی و ۲تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۴ گنجشک در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۲ + ۲ = ۴⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۲ + ۲ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L14-IND-30",
+      "lesson_id": "G1-L14",
+      "skill_code": "G1_SN14",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کمی فکر کن و انتخاب کن؛ در کارگاه ریاضی کنار دستِ رها، ۳ توت‌فرنگی در ظرف اول و ۱ توت‌فرنگی در ظرف دوم است؛ حاصل ⁦۳ + ۱ = ؟⁩ چند توت‌فرنگی می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ توت‌فرنگی",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ توت‌فرنگی",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ توت‌فرنگی",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ توت‌فرنگی",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "⁦۳ + ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۳ + ۱ = ۴⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۳ + ۱ = ۴⁩."
       }
     }
-  ]
+  ],
+  "remedial_questions_ref": "remedial/G1-L14_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L14_assessment.json"
 }

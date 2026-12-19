@@ -2,1234 +2,95 @@
   "lesson_id": "G1-L21",
   "lesson_number": 21,
   "chapter_number": 4,
-  "title_fa": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط",
+  "term_number": 2,
   "grade": 1,
+  "title_fa": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط",
+  "skill_code": "G1_SN21",
+  "visual_model_type": "addition_subtraction_9",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PENDING_TEACHER_REVIEW",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» با مدل تصویری زنده (addition_subtraction_9)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L20: مقایسه و ترتیب اعداد ۰ تا ۹)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۴ (ترم ۲) می‌خواهیم با هم راز شیرین «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L21-DISC-01",
+    "visual_model_type": "addition_subtraction_9",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۲۱ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۲۱: در «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط",
-      "کاربرد عملی جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» (ترم ۲ - فصل ۴)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۲۱"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 21: یادگیری گام‌به‌گام جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۲۱: تسلط گام‌به‌گام بر «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L21-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): اگر در سبد اول ۳ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» به عدد کل می‌رسیم؟",
+      "prompt_fa": "{{STUDENT_NAME}} روی میز کلاس به ۲ سیب سرخ، ۱ تای دیگر اضافه کرد (⁦۲ + ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۳ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۴ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» مشخص می‌کنیم (⁦۲ + ۱ = ۳⁩).",
+        "گام ۲ (راهبرد حل با ابزار): جمع به راست و تفریق به چپ حرکت می‌کند. مهره باید روی عدد ۳ قرار بگیرد.",
+        "گام ۳ (نتیجه و کنترل درستی): نتیجه روی محور: ⁦۲ + ۱ = ۳⁩."
       ],
-      "final_answer": "۴ شیء (پاسخ عددی: ۴)"
+      "final_answer": "۳"
     },
     {
       "example_id": "G1-L21-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): اگر در سبد اول ۴ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» به عدد کل می‌رسیم؟",
+      "prompt_fa": "مینا در سبد پیک‌نیک از ۷ مداد رنگی، تعداد ۳ تا برداشت (⁦۷ − ۳ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۴ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۵ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» مشخص می‌کنیم (⁦۷ − ۳ = ۴⁩).",
+        "گام ۲ (راهبرد حل با ابزار): اول حاصل را بیاب و بسته ۵تایی را فراموش نکن. عدد ۴ را با چوب‌خط نمایش بده.",
+        "گام ۳ (نتیجه و کنترل درستی): نمایش چوب‌خط ⁦۷ − ۳ = ۴⁩ کاملاً درست است."
       ],
-      "final_answer": "۵ شیء (پاسخ عددی: ۵)"
+      "final_answer": "۴"
     },
     {
       "example_id": "G1-L21-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): اگر در سبد اول ۵ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» به عدد کل می‌رسیم؟",
+      "prompt_fa": "امیر در قفسه کتابخانه به ۴ ستاره طلایی، ۳ تای دیگر اضافه کرد (⁦۴ + ۳ = ؟⁩)؛ اکنون چند ستاره وجود دارد؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۵ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۶ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» مشخص می‌کنیم (⁦۴ + ۳ = ۷⁩).",
+        "گام ۲ (راهبرد حل با ابزار): به علامت عملیات دقت کن و با شکل‌ها بشمار. پاسخ درست ۷ است.",
+        "گام ۳ (نتیجه و کنترل درستی): محاسبه صحیح: ⁦۴ + ۳ = ۷⁩."
       ],
-      "final_answer": "۶ شیء (پاسخ عددی: ۶)"
+      "final_answer": "۷ ستاره"
     }
   ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L21-IND-01",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): اگر در دسته اول ۱ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L21-IND-02",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): در کفه چپ ترازو وزنه ۳ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-03",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۳ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): دقیقاً ۴ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-04",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۴ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-05",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۵ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): عدد ۶ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-06",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۶ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L21-IND-07",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۷ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): اگر در دسته اول ۴ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L21-IND-08",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۸ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): در کفه چپ ترازو وزنه ۹ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-09",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۹ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): دقیقاً ۱۰ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-10",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۰ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): روی محور اعداد از صفر شروع کن، ابتدا ۰ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-11",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۱ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): عدد ۲ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-12",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۲ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L21-IND-13",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۳ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): اگر در دسته اول ۲ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L21-IND-14",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۴ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): در کفه چپ ترازو وزنه ۵ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-15",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۵ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): دقیقاً ۶ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-16",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۶ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-17",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۷ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): عدد ۸ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-18",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۸ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 12
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 13
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L21-IND-19",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۹ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): اگر در دسته اول ۵ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۲ شکل",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L21-IND-20",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۰ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): در کفه چپ ترازو وزنه ۱ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-21",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۱ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): دقیقاً ۲ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-22",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۲ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-23",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۳ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): عدد ۴ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-24",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۴ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L21-IND-25",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۵ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): اگر در دسته اول ۳ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L21-IND-26",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۶ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): در کفه چپ ترازو وزنه ۷ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-27",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۷ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): دقیقاً ۸ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-28",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۸ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-29",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۹ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): عدد ۱۰ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": []
-    },
-    {
-      "question_id": "G1-L21-IND-30",
-      "lesson_id": "G1-L21",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۳۰ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN21",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 1
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 5
-        }
-      ]
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L21_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L21_assessment.json",
-  "skill_code": "G1_SN21",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۲۱: سینا و مینا در باغ ریاضی با چالش «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L21-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۲۱: سینا و مینا در باغ ریاضی با چالش «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 21: یادگیری گام‌به‌گام جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط با کمک اشیاء ملموس."
-  },
   "guided_activities": [
     {
       "question_id": "G1-L21-GUIDED-01",
@@ -1239,26 +100,28 @@
       "counts_toward_30_quota": false,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): با راهنمایی گام‌به‌گام، مقدار ۳ را روی ابزار بساز.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا در باغچه مدرسه از ۹ پروانه آبی، تعداد ۲ تا برداشت (⁦۹ − ۲ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
       "options": [],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
+        "target_value": 7,
+        "items_count": 10,
+        "criteria": "⁦۹ − ۲ = ۷⁩"
       },
       "correct_answer": {
-        "value": 3,
+        "value": 7,
         "option_id": null,
-        "canonical_form": "VAL_3"
+        "canonical_form": "VAL_7"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۷ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۹ − ۲ = ۷⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۹ − ۲ = ۷⁩."
       }
     },
     {
@@ -1270,25 +133,27 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): با راهنمایی گام‌به‌گام، مقدار ۴ را روی ابزار بساز.",
+      "prompt_fa": "آرش در جعبه کاردستی به ۶ گل لاله، ۱ تای دیگر اضافه کرد (⁦۶ + ۱ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
       "options": [],
       "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
+        "target_value": 7,
+        "items_count": 10,
+        "criteria": "⁦۶ + ۱ = ۷⁩"
       },
       "correct_answer": {
-        "value": 4,
+        "value": 7,
         "option_id": null,
-        "canonical_form": "VAL_4"
+        "canonical_form": "VAL_7"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۷ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۶ + ۱ = ۷⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۶ + ۱ = ۷⁩ کاملاً درست است."
       }
     },
     {
@@ -1299,13 +164,217 @@
       "counts_toward_30_quota": false,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط): با راهنمایی گام‌به‌گام، مقدار ۵ را روی ابزار بساز.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نرگس روی فرش اتاق از ۷ تیله شیشه‌ای، تعداد ۱ تا برداشت (⁦۷ − ۱ = ؟⁩)؛ اکنون چند تیله وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۶ تیله",
+          "value": 6
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۷ تیله",
+          "value": 7
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۵ تیله",
+          "value": 5
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۸ تیله",
+          "value": 8
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 10,
+        "criteria": "⁦۷ − ۱ = ۶⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۶ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۷ − ۱ = ۶⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۷ − ۱ = ۶⁩."
+      }
+    }
+  ],
+  "independent_practice_questions": [
+    {
+      "question_id": "G1-L21-IND-01",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "کیان در ویترین اسباب‌بازی به ۳ کتاب داستان، ۳ تای دیگر اضافه کرد (⁦۳ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 10,
+        "criteria": "⁦۳ + ۳ = ۶⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": null,
+        "canonical_form": "VAL_6"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۶ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۳ + ۳ = ۶⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۳ + ۳ = ۶⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-02",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "رها کنار تخته کلاس از ۹ توپ کوچک، تعداد ۵ تا برداشت (⁦۹ − ۵ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 10,
+        "criteria": "⁦۹ − ۵ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۴ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۹ − ۵ = ۴⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۹ − ۵ = ۴⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-03",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پارسا در کیف مدرسه به ۵ مکعب چوبی، ۱ تای دیگر اضافه کرد (⁦۵ + ۱ = ؟⁩)؛ اکنون چند مکعب وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ مکعب",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۵ مکعب",
+          "value": 5
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ مکعب",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۶ مکعب",
+          "value": 6
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 10,
+        "criteria": "⁦۵ + ۱ = ۶⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۶ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۵ + ۱ = ۶⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۵ + ۱ = ۶⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-04",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "نیلوفر روی نیمکت حیاط از ۷ برگ سبز، تعداد ۴ تا برداشت (⁦۷ − ۴ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 10,
+        "criteria": "⁦۷ − ۴ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۳ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۷ − ۴ = ۳⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۷ − ۴ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-05",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "امید در سینی میوه به ۲ گنجشک، ۳ تای دیگر اضافه کرد (⁦۲ + ۳ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
-        "items_count": 8,
-        "criteria": "جمع و تفریق اعداد تا ۹ با شکل و چوب‌خط"
+        "items_count": 10,
+        "criteria": "⁦۲ + ۳ = ۵⁩"
       },
       "correct_answer": {
         "value": 5,
@@ -1316,10 +385,1003 @@
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۵ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۲ + ۳ = ۵⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۲ + ۳ = ۵⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-06",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "بهار در کارگاه ریاضی از ۹ توت‌فرنگی، تعداد ۳ تا برداشت (⁦۹ − ۳ = ؟⁩)؛ اکنون چند توت‌فرنگی وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۶ توت‌فرنگی",
+          "value": 6
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۷ توت‌فرنگی",
+          "value": 7
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۵ توت‌فرنگی",
+          "value": 5
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۸ توت‌فرنگی",
+          "value": 8
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 10,
+        "criteria": "⁦۹ − ۳ = ۶⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۶ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۹ − ۳ = ۶⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۹ − ۳ = ۶⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-07",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "پویا روی میز کلاس به ۴ ماشین اسباب‌بازی، ۱ تای دیگر اضافه کرد (⁦۴ + ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 10,
+        "criteria": "⁦۴ + ۱ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۵ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۴ + ۱ = ۵⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۴ + ۱ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-08",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "ترانه در سبد پیک‌نیک از ۷ بادکنک رنگی، تعداد ۲ تا برداشت (⁦۷ − ۲ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 10,
+        "criteria": "⁦۷ − ۲ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۵ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۷ − ۲ = ۵⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۷ − ۲ = ۵⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-09",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "{{STUDENT_NAME}} در قفسه کتابخانه به ۶ گردو، ۳ تای دیگر اضافه کرد (⁦۶ + ۳ = ؟⁩)؛ اکنون چند گردو وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ گردو",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۶ گردو",
+          "value": 6
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۹ گردو",
+          "value": 9
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۸ گردو",
+          "value": 8
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "⁦۶ + ۳ = ۹⁩"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۹ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۶ + ۳ = ۹⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۶ + ۳ = ۹⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-10",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "مینا در باغچه مدرسه از ۹ گیلاس، تعداد ۱ تا برداشت (⁦۹ − ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "⁦۹ − ۱ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۸ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۹ − ۱ = ۸⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۹ − ۱ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-11",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "امیر در جعبه کاردستی به ۳ پرتقال، ۱ تای دیگر اضافه کرد (⁦۳ + ۱ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 10,
+        "criteria": "⁦۳ + ۱ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۴ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۳ + ۱ = ۴⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۳ + ۱ = ۴⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-12",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا روی فرش اتاق از ۷ مدادشمعی، تعداد ۵ تا برداشت (⁦۷ − ۵ = ؟⁩)؛ اکنون چند مدادشمعی وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۴ مدادشمعی",
+          "value": 4
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ مدادشمعی",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ مدادشمعی",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ مدادشمعی",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 10,
+        "criteria": "⁦۷ − ۵ = ۲⁩"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۲ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۷ − ۵ = ۲⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۷ − ۵ = ۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-13",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "آرش در ویترین اسباب‌بازی به ۵ دفترچه، ۳ تای دیگر اضافه کرد (⁦۵ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "⁦۵ + ۳ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۸ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۵ + ۳ = ۸⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۵ + ۳ = ۸⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-14",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "نرگس کنار تخته کلاس از ۹ سنجاقک، تعداد ۴ تا برداشت (⁦۹ − ۴ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 10,
+        "criteria": "⁦۹ − ۴ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۵ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۹ − ۴ = ۵⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۹ − ۴ = ۵⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-15",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کیان در کیف مدرسه به ۲ صدف دریایی، ۱ تای دیگر اضافه کرد (⁦۲ + ۱ = ؟⁩)؛ اکنون چند صدف وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ صدف",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۴ صدف",
+          "value": 4
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ صدف",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ صدف",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 10,
+        "criteria": "⁦۲ + ۱ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۳ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۲ + ۱ = ۳⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۲ + ۱ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-16",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "رها روی نیمکت حیاط از ۷ فرفره رنگی، تعداد ۳ تا برداشت (⁦۷ − ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 10,
+        "criteria": "⁦۷ − ۳ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۴ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۷ − ۳ = ۴⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۷ − ۳ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-17",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "پارسا در سینی میوه به ۴ مهره چوبی، ۳ تای دیگر اضافه کرد (⁦۴ + ۳ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 10,
+        "criteria": "⁦۴ + ۳ = ۷⁩"
+      },
+      "correct_answer": {
+        "value": 7,
+        "option_id": null,
+        "canonical_form": "VAL_7"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۷ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۴ + ۳ = ۷⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۴ + ۳ = ۷⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-18",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نیلوفر در کارگاه ریاضی از ۹ گلبرگ، تعداد ۲ تا برداشت (⁦۹ − ۲ = ؟⁩)؛ اکنون چند گلبرگ وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ گلبرگ",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۶ گلبرگ",
+          "value": 6
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۹ گلبرگ",
+          "value": 9
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۷ گلبرگ",
+          "value": 7
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 10,
+        "criteria": "⁦۹ − ۲ = ۷⁩"
+      },
+      "correct_answer": {
+        "value": 7,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۷ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۹ − ۲ = ۷⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۹ − ۲ = ۷⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-19",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "امید روی میز کلاس به ۶ سیب سرخ، ۱ تای دیگر اضافه کرد (⁦۶ + ۱ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 10,
+        "criteria": "⁦۶ + ۱ = ۷⁩"
+      },
+      "correct_answer": {
+        "value": 7,
+        "option_id": null,
+        "canonical_form": "VAL_7"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۷ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۶ + ۱ = ۷⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۶ + ۱ = ۷⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-20",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "بهار در سبد پیک‌نیک از ۷ مداد رنگی، تعداد ۱ تا برداشت (⁦۷ − ۱ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 10,
+        "criteria": "⁦۷ − ۱ = ۶⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": null,
+        "canonical_form": "VAL_6"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۶ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۷ − ۱ = ۶⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۷ − ۱ = ۶⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-21",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پویا در قفسه کتابخانه به ۳ ستاره طلایی، ۳ تای دیگر اضافه کرد (⁦۳ + ۳ = ؟⁩)؛ اکنون چند ستاره وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۶ ستاره",
+          "value": 6
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۷ ستاره",
+          "value": 7
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۵ ستاره",
+          "value": 5
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۸ ستاره",
+          "value": 8
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 10,
+        "criteria": "⁦۳ + ۳ = ۶⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۶ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۳ + ۳ = ۶⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۳ + ۳ = ۶⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-22",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "ترانه در باغچه مدرسه از ۹ پروانه آبی، تعداد ۵ تا برداشت (⁦۹ − ۵ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 10,
+        "criteria": "⁦۹ − ۵ = ۴⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۴ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۹ − ۵ = ۴⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۹ − ۵ = ۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-23",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "{{STUDENT_NAME}} در جعبه کاردستی به ۵ گل لاله، ۱ تای دیگر اضافه کرد (⁦۵ + ۱ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 10,
+        "criteria": "⁦۵ + ۱ = ۶⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": null,
+        "canonical_form": "VAL_6"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۶ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۵ + ۱ = ۶⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۵ + ۱ = ۶⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-24",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا روی فرش اتاق از ۷ تیله شیشه‌ای، تعداد ۴ تا برداشت (⁦۷ − ۴ = ؟⁩)؛ اکنون چند تیله وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۴ تیله",
+          "value": 4
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ تیله",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۵ تیله",
+          "value": 5
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ تیله",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 10,
+        "criteria": "⁦۷ − ۴ = ۳⁩"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۳ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۷ − ۴ = ۳⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۷ − ۴ = ۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-25",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "امیر در ویترین اسباب‌بازی به ۲ کتاب داستان، ۳ تای دیگر اضافه کرد (⁦۲ + ۳ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 10,
+        "criteria": "⁦۲ + ۳ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۵ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۲ + ۳ = ۵⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۲ + ۳ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-26",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "سارا کنار تخته کلاس از ۹ توپ کوچک، تعداد ۳ تا برداشت (⁦۹ − ۳ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 10,
+        "criteria": "⁦۹ − ۳ = ۶⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": null,
+        "canonical_form": "VAL_6"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۶ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۹ − ۳ = ۶⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۹ − ۳ = ۶⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-27",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "آرش در کیف مدرسه به ۴ مکعب چوبی، ۱ تای دیگر اضافه کرد (⁦۴ + ۱ = ؟⁩)؛ اکنون چند مکعب وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۵ مکعب",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۶ مکعب",
+          "value": 6
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ مکعب",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۷ مکعب",
+          "value": 7
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 10,
+        "criteria": "⁦۴ + ۱ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۴ + ۱ = ۵⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۴ + ۱ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-28",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "نرگس روی نیمکت حیاط از ۷ برگ سبز، تعداد ۲ تا برداشت (⁦۷ − ۲ = ؟⁩)؛ عدد پایانی را روی محور اعداد تا ۹ مشخص کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 10,
+        "criteria": "⁦۷ − ۲ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جمع به راست و تفریق به چپ حرکت می‌کند.",
+        "scaffolded_hint_fa": "مهره باید روی عدد ۵ قرار بگیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نتیجه روی محور: ⁦۷ − ۲ = ۵⁩.",
+        "post_submit_feedback_fa": "نتیجه روی محور: ⁦۷ − ۲ = ۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-29",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "کیان در سینی میوه به ۶ گنجشک، ۳ تای دیگر اضافه کرد (⁦۶ + ۳ = ؟⁩)؛ پاسخ نهایی را با چوب‌خط استاندارد بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 11,
+        "criteria": "⁦۶ + ۳ = ۹⁩"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اول حاصل را بیاب و بسته ۵تایی را فراموش نکن.",
+        "scaffolded_hint_fa": "عدد ۹ را با چوب‌خط نمایش بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط ⁦۶ + ۳ = ۹⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط ⁦۶ + ۳ = ۹⁩ کاملاً درست است."
+      }
+    },
+    {
+      "question_id": "G1-L21-IND-30",
+      "lesson_id": "G1-L21",
+      "skill_code": "G1_SN21",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "رها در کارگاه ریاضی از ۹ توت‌فرنگی، تعداد ۱ تا برداشت (⁦۹ − ۱ = ؟⁩)؛ اکنون چند توت‌فرنگی وجود دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ توت‌فرنگی",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۶ توت‌فرنگی",
+          "value": 6
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ توت‌فرنگی",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ توت‌فرنگی",
+          "value": 9
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 10,
+        "criteria": "⁦۹ − ۱ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به علامت عملیات دقت کن و با شکل‌ها بشمار.",
+        "scaffolded_hint_fa": "پاسخ درست ۸ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! محاسبه صحیح: ⁦۹ − ۱ = ۸⁩.",
+        "post_submit_feedback_fa": "محاسبه صحیح: ⁦۹ − ۱ = ۸⁩."
       }
     }
-  ]
+  ],
+  "remedial_questions_ref": "remedial/G1-L21_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L21_assessment.json"
 }
