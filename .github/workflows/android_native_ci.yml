@@ -84,8 +84,17 @@ jobs:
             echo "::warning::Release APK is UNSIGNED because KEYSTORE_BASE64 secret is not configured; signed release is BLOCKED_OWNER_INPUT."
             exit 0
           fi
-          APK=$(ls app/build/outputs/apk/offline/release/*.apk | head -n 1)
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$APK" > apksigner_verify.txt
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          : > apksigner_verify.txt
+          for APK in app/build/outputs/apk/offline/release/*.apk app/build/outputs/apk/online/release/*.apk; do
+            echo "== $APK" >> apksigner_verify.txt
+            "$BT/apksigner" verify --verbose --print-certs "$APK" >> apksigner_verify.txt
+            "$BT/zipalign" -c -P 16 4 "$APK" && echo "zipalign: OK" >> apksigner_verify.txt
+          done
+          for AAB in app/build/outputs/bundle/*Release/*.aab; do
+            echo "== $AAB" >> apksigner_verify.txt
+            jarsigner -verify "$AAB" >> apksigner_verify.txt
+          done
           cat apksigner_verify.txt
 
       - name: Compute SHA-256 Checksums of Artifacts
