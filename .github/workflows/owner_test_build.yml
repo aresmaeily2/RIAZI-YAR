@@ -1,0 +1,73 @@
+name: Owner test build (draft release assets)
+
+# Packages an already-tested CI build for the owner's device evaluation.
+# Release APKs are signed with a throw-away TEST key generated in this job (not the production key).
+# Assets go to an existing DRAFT release (no tag is created, nothing is published).
+on:
+  push:
+    branches: [feat/hana-math-v3.0.0]
+    paths: ['.github/owner-test/request.json']
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read request
+        id: req
+        run: |
+          echo "release_id=$(jq -r .release_id .github/owner-test/request.json)" >> "$GITHUB_OUTPUT"
+          echo "run_id=$(jq -r .source_run_id .github/owner-test/request.json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: hana-math-v3.0.0-artifacts
+          run-id: ${{ steps.req.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: art
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Sign release APKs with a test key, verify, checksum
+        run: |
+          set -euo pipefail
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          mkdir out
+          keytool -genkeypair -keystore test.jks -storepass "$RUN_PW" -keypass "$RUN_PW" -alias hanatest -keyalg RSA -keysize 2048 -validity 3650 \
+            -dname "CN=Hana Math TEST key (not production), O=RIAZI-YAR"
+          for f in offline online; do
+            "$BT/zipalign" -c -P 16 4 art/app/build/outputs/apk/$f/release/app-$f-release-unsigned.apk
+            "$BT/apksigner" sign --ks test.jks --ks-pass env:RUN_PW --ks-key-alias hanatest \
+              --out out/hana-math-3.0.0-$f-release-testsigned.apk art/app/build/outputs/apk/$f/release/app-$f-release-unsigned.apk
+            "$BT/apksigner" verify --verbose out/hana-math-3.0.0-$f-release-testsigned.apk
+            "$BT/zipalign" -c -P 16 4 out/hana-math-3.0.0-$f-release-testsigned.apk
+            cp art/app/build/outputs/apk/$f/debug/app-$f-debug.apk out/hana-math-3.0.0-$f-debug.apk
+            "$BT/apksigner" verify out/hana-math-3.0.0-$f-debug.apk
+          done
+          cp docs/owner_test/INSTALL_GUIDE_FA.md docs/owner_test/OWNER_FEEDBACK_FORM.xlsx out/
+          (cd out && sha256sum *.apk > SHA256SUMS.txt && cat SHA256SUMS.txt && ls -l)
+        env:
+          RUN_PW: ${{ github.run_id }}-${{ github.run_attempt }}-hana
+      - name: Upload to draft release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RID: ${{ steps.req.outputs.release_id }}
+        run: |
+          set -euo pipefail
+          for f in out/*; do
+            n=$(basename "$f")
+            old=$(curl -fsS -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/${{ github.repository }}/releases/$RID/assets?per_page=100" | jq -r ".[] | select(.name==\"$n\") | .id")
+            [ -n "$old" ] && curl -fsS -X DELETE -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/${{ github.repository }}/releases/assets/$old"
+            curl -fsS -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" \
+              --data-binary @"$f" "https://uploads.github.com/repos/${{ github.repository }}/releases/$RID/assets?name=$n" | jq -r '.name + " " + (.size|tostring) + " " + .state'
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hana-math-3.0.0-owner-test-apks
+          path: out/
+          retention-days: 30
