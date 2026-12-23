@@ -98,11 +98,36 @@ data class QuestionOption(
     val value: Int? = null
 )
 
+/**
+ * Per-question data for an interaction widget.
+ *
+ * Only target_value, items_count and criteria exist in every content file. The other fields are
+ * optional overrides content authors may add; when they are absent the app derives the same
+ * information from criteria and the prompt (see PayloadInterpreter).
+ */
 @Serializable
 data class InteractionPayload(
     @SerialName("target_value") val targetValue: Int = 1,
+    /** Size of the manipulative: counters in the pool, top of the number line, max weight/cubes/strokes. */
     @SerialName("items_count") val itemsCount: Int = 3,
-    val criteria: String = ""
+    val criteria: String = "",
+    /** Name of the object being counted/drawn, e.g. «برگ سبز». */
+    @SerialName("object_fa") val objectFa: String? = null,
+    /** Emoji to draw for the object, e.g. «🍃». */
+    @SerialName("object_emoji") val objectEmoji: String? = null,
+    /** Colour name of the drawn cells/objects, e.g. «نارنجی» (symmetry board, colour sorting). */
+    val color: String? = null,
+    /** Number line range. */
+    @SerialName("min_value") val minValue: Int? = null,
+    @SerialName("max_value") val maxValue: Int? = null,
+    /** Tally builder: whether ready-made bundles of five may be used. */
+    @SerialName("allow_bundles") val allowBundles: Boolean? = null,
+    /** Place value: whether ten loose cubes must be grouped into a bundle to count as correct. */
+    @SerialName("require_bundle") val requireBundle: Boolean? = null,
+    /** Symmetry board: lit left cells, index = row * 2 + distance from the axis (0 = next to it). */
+    @SerialName("left_cells") val leftCells: List<Int>? = null,
+    /** Multiple-choice picture: "none" hides it; other values are hints for the renderer. */
+    @SerialName("visual_type") val visualType: String? = null
 )
 
 @Serializable
@@ -117,6 +142,7 @@ data class FeedbackPolicy(
     val mode: String = "IMMEDIATE",
     @SerialName("show_immediate_feedback") val showImmediateFeedback: Boolean = true,
     @SerialName("max_attempts") val maxAttempts: Int = 3,
+    @SerialName("reveal_solution_after_attempt") val revealSolutionAfterAttempt: Int = 3,
     @SerialName("hint_on_first_error_fa") val hintOnFirstErrorFa: String = "",
     @SerialName("scaffolded_hint_fa") val scaffoldedHintFa: String = "",
     @SerialName("success_message_fa") val successMessageFa: String = "آفرین! پاسخ درست است.",

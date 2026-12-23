@@ -21,9 +21,31 @@ object InteractionValidator {
         else -> ValidationOutcome(false, "WRONG_DIRECTION")
     }
 
-    fun validateTallyMarks(bundlesOfFive: Int, singles: Int, target: Int): ValidationOutcome {
+    /**
+     * Drag-and-drop with a sorting criterion (same colour / size / shape): only matching objects
+     * may be in the basket, and exactly [target] of them.
+     */
+    fun validateDragSort(matchingDropped: Int, wrongDropped: Int, target: Int): ValidationOutcome = when {
+        matchingDropped < 0 || wrongDropped < 0 -> ValidationOutcome(false, "INVALID_INPUT")
+        wrongDropped > 0 -> ValidationOutcome(false, "CRITERION_MISMATCH")
+        else -> validateDragCount(matchingDropped, target)
+    }
+
+    /**
+     * @param bundlesAllowed false before five-bundles are taught: any number of single strokes is
+     * then the expected answer.
+     */
+    fun validateTallyMarks(bundlesOfFive: Int, singles: Int, target: Int, bundlesAllowed: Boolean = true): ValidationOutcome {
         if (bundlesOfFive < 0 || singles < 0) return ValidationOutcome(false, "INVALID_INPUT")
         val total = bundlesOfFive * 5 + singles
+        if (!bundlesAllowed) {
+            return when {
+                total == target -> ValidationOutcome(true, null)
+                total == target + 1 -> ValidationOutcome(false, "OVERCOUNT_BY_ONE")
+                total == target - 1 -> ValidationOutcome(false, "UNDERCOUNT_BY_ONE")
+                else -> ValidationOutcome(false, "TALLY_MISMATCH")
+            }
+        }
         return when {
             total == target && singles < 5 -> ValidationOutcome(true, null)
             total == target && singles >= 5 -> ValidationOutcome(false, "UNBUNDLED_FIVE")
@@ -46,6 +68,17 @@ object InteractionValidator {
         else -> ValidationOutcome(false, "PATTERN_MISMATCH")
     }
 
+    /**
+     * Symmetry board: the right side must mirror the left exactly. Both masks use the same
+     * indexing (row * 2 + distance from the axis), so a mirror image has the identical mask.
+     */
+    fun validateSymmetryMirror(leftMask: Int, rightMask: Int): ValidationOutcome = when {
+        leftMask < 0 || rightMask < 0 -> ValidationOutcome(false, "INVALID_INPUT")
+        leftMask == rightMask -> ValidationOutcome(true, null)
+        Integer.bitCount(leftMask) == Integer.bitCount(rightMask) -> ValidationOutcome(false, "SYMMETRY_REVERSAL")
+        else -> ValidationOutcome(false, "COUNT_MISMATCH")
+    }
+
     fun validateAnalogClock(selectedHour: Int, targetHour: Int): ValidationOutcome = when {
         selectedHour !in 1..12 -> ValidationOutcome(false, "INVALID_INPUT")
         selectedHour == targetHour -> ValidationOutcome(true, null)
@@ -53,14 +86,19 @@ object InteractionValidator {
         else -> ValidationOutcome(false, "COUNT_MISMATCH")
     }
 
-    fun validatePlaceValueBlocks(tensRods: Int, unitCubes: Int, targetValue: Int): ValidationOutcome {
+    /**
+     * @param requireBundle true when the task asks for bundles of ten: ten or more loose cubes are
+     * then not accepted even if the total is right.
+     */
+    fun validatePlaceValueBlocks(tensRods: Int, unitCubes: Int, targetValue: Int, requireBundle: Boolean = false): ValidationOutcome {
         if (tensRods < 0 || unitCubes < 0) return ValidationOutcome(false, "INVALID_INPUT")
         val total = tensRods * 10 + unitCubes
         return when {
+            total == targetValue && requireBundle && unitCubes >= 10 -> ValidationOutcome(false, "UNBUNDLED_TEN")
             total == targetValue -> ValidationOutcome(true, null)
             tensRods + unitCubes == targetValue && tensRods > 0 -> ValidationOutcome(false, "BUNDLE_COUNTED_AS_ONE")
             kotlin.math.abs(total - targetValue) == 1 -> ValidationOutcome(false, "COUNT_MISMATCH")
-            else -> ValidationOutcome(false, "UNBUNDLED_FIVE")
+            else -> ValidationOutcome(false, "PLACE_VALUE_MISMATCH")
         }
     }
 
