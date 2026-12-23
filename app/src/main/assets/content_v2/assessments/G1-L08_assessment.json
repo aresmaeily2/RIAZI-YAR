@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ کیانا در سینی میوه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ کیانا این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -51,8 +51,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "آرام بخوان و پاسخ بده؛ {{STUDENT_NAME}} می‌خواهد روی میز کلاس دقیقاً ۳ عدد دفترچه بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "به {{STUDENT_NAME}} کمک کن: ۳ تا دفترچه بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۴ عدد سنجاقک که لنا در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "لنا ۴ سنجاقک شمرده است. برای هر کدام یک چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -116,7 +116,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۴ به ۰ بسته ۵تایی و ۴ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۴ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۴ به‌درستی ساخته شد."
       }
@@ -130,12 +130,12 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ کیان در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ کیان این مهره‌ها هست: «🟢🟢🟢🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۶ مهره",
-          "value": 6
+          "label_fa": "۱ مهره",
+          "value": 1
         },
         {
           "id": "opt_2",
@@ -144,8 +144,8 @@
         },
         {
           "id": "opt_3",
-          "label_fa": "۷ مهره",
-          "value": 7
+          "label_fa": "۲ مهره",
+          "value": 2
         },
         {
           "id": "opt_4",
@@ -168,8 +168,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۵ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۵ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۵ است."
       }
@@ -183,7 +183,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بعد از زنگ تفریح، نیلوفر می‌خواهد در ویترین اسباب‌بازی دقیقاً ۱ عدد فرفره رنگی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "نیلوفر ۱ فرفره رنگی لازم دارد. آن را بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,

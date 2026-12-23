@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ترانه مدادشمعیها را با نظم پنج‌تا پنج‌تا به صورت ⁦۵ ، ۱۰ ، ۱۵ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "prompt_fa": "ترانه شمردن مدادشمعی‌ها را از ۵ شروع کرد و پنج‌تا پنج‌تا جلو رفت: ⁦۵ ، ۱۰ ، ۱۵ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
@@ -52,7 +52,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "به عدد ۱۵ مقدار ۵ اضافه کن.",
-        "scaffolded_hint_fa": "پاسخ درست ۲۰ است.",
+        "scaffolded_hint_fa": "از ۱۵، ۵ عدد جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی پنج‌تا پنج‌تا برابر ۲۰ است.",
         "post_submit_feedback_fa": "ادامه الگوی پنج‌تا پنج‌تا برابر ۲۰ است."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "{{STUDENT_NAME}} هنگام چیدن دفترچه، الگوی شمارش دوتا دوتا (⁦۰ ، ۲ ، ۴ ، ؟⁩) را روی محور دنبال می‌کند؛ عدد بعدی را روی محور نشان بده.",
+      "prompt_fa": "{{STUDENT_NAME}} دفترچه‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۰ ، ۲ ، ۴ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -84,7 +84,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
-        "scaffolded_hint_fa": "حاصل ⁦۴ + ۲ = ۶⁩ است.",
+        "scaffolded_hint_fa": "مهره را روی ۴ بگذار و ۲ خانه به راست برو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۶ رسید.",
         "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۶ رسید."
       }
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "مینا سنجاقکها را با نظم دوتا دوتا به صورت ⁦۲ ، ۴ ، ۶ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "prompt_fa": "مینا شمردن سنجاقک‌ها را از ۲ شروع کرد و دوتا دوتا جلو رفت: ⁦۲ ، ۴ ، ۶ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
@@ -137,7 +137,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "به عدد ۶ مقدار ۲ اضافه کن.",
-        "scaffolded_hint_fa": "پاسخ درست ۸ است.",
+        "scaffolded_hint_fa": "از ۶، ۲ عدد جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۸ است.",
         "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۸ است."
       }
@@ -151,7 +151,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "امیر صدف دریاییها را با نظم دوتا دوتا به صورت ⁦۴ ، ۶ ، ۸ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "prompt_fa": "امیر شمردن صدف‌ها را از ۴ شروع کرد و دوتا دوتا جلو رفت: ⁦۴ ، ۶ ، ۸ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
@@ -190,7 +190,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "به عدد ۸ مقدار ۲ اضافه کن.",
-        "scaffolded_hint_fa": "پاسخ درست ۱۰ است.",
+        "scaffolded_hint_fa": "از ۸، ۲ عدد جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۰ است.",
         "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۰ است."
       }
@@ -204,7 +204,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "سارا هنگام چیدن فرفره رنگی، الگوی شمارش دوتا دوتا (⁦۶ ، ۸ ، ۱۰ ، ؟⁩) را روی محور دنبال می‌کند؛ عدد بعدی را روی محور نشان بده.",
+      "prompt_fa": "سارا فرفره‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۶ ، ۸ ، ۱۰ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 12,
@@ -222,7 +222,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
-        "scaffolded_hint_fa": "حاصل ⁦۱۰ + ۲ = ۱۲⁩ است.",
+        "scaffolded_hint_fa": "مهره را روی ۱۰ بگذار و ۲ خانه به راست برو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۲ رسید.",
         "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۲ رسید."
       }

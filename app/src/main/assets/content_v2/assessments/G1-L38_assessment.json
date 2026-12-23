@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کیف پولِ ترانه برای خرید «برچسب ستاره‌ای»، سکه‌های «سکه ۱۰ واحدی، سکه ۵ واحدی، سکه ۵ واحدی» وجود دارد؛ او در مجموع چند واحد پول دارد؟",
+      "prompt_fa": "ترانه برای خرید برچسب ستاره‌ای، یک سکهٔ ۱۰ واحدی و دو سکهٔ ۵ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
       "options": [
         {
           "id": "opt_1",
@@ -52,7 +52,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
-        "scaffolded_hint_fa": "محاسبه سکه‌ها: ⁦۱۰ + ۵ + ۵ = ۲۰⁩.",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۲۰ واحد است (⁦۱۰ + ۵ + ۵ = ۲۰⁩).",
         "post_submit_feedback_fa": "مجموع پول برابر ۲۰ واحد است (⁦۱۰ + ۵ + ۵ = ۲۰⁩)."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "{{STUDENT_NAME}} برای خرید «کارت تبریک» سکه‌های «سکه ۱۰ واحدی، سکه ۵ واحدی» را روی میز گذاشت؛ مجموع ارزش این سکه‌ها را در کفه راست ترازو نشان بده.",
+      "prompt_fa": "{{STUDENT_NAME}} برای خرید کارت تبریک، یک سکهٔ ۱۰ واحدی و یک سکهٔ ۵ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 15,
@@ -84,7 +84,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
-        "scaffolded_hint_fa": "مجموع ارزش سکه‌ها برابر ۱۵ واحد است (⁦۱۰ + ۵ = ۱۵⁩).",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۵ واحد است (⁦۱۰ + ۵ = ۱۵⁩).",
         "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۵ واحد است (⁦۱۰ + ۵ = ۱۵⁩)."
       }
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "قیمت یک «دفترچه یادداشت» برای مینا برابر با مجموع «سکه ۱۰ واحدی، سکه ۲ واحدی، سکه ۱ واحدی» است؛ این مبلغ را با بسته‌های ۱۰ و ۱ واحدی بساز.",
+      "prompt_fa": "مینا برای خرید دفترچه یادداشت باید یک سکهٔ ۱۰ واحدی، یک سکهٔ ۲ واحدی و یک سکهٔ ۱ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 13,
@@ -116,7 +116,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
-        "scaffolded_hint_fa": "مبلغ ۱۳ واحد را روی ابزار بساز.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۳ واحد (⁦۱۰ + ۲ + ۱ = ۱۳⁩) درست پرداخت شد.",
         "post_submit_feedback_fa": "مبلغ ۱۳ واحد (⁦۱۰ + ۲ + ۱ = ۱۳⁩) درست پرداخت شد."
       }
@@ -130,7 +130,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کیف پولِ امیر برای خرید «خط‌کش کوچک»، سکه‌های «سکه ۵ واحدی، سکه ۵ واحدی، سکه ۲ واحدی» وجود دارد؛ او در مجموع چند واحد پول دارد؟",
+      "prompt_fa": "امیر برای خرید خط‌کش کوچک، دو سکهٔ ۵ واحدی و یک سکهٔ ۲ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
       "options": [
         {
           "id": "opt_1",
@@ -169,7 +169,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
-        "scaffolded_hint_fa": "محاسبه سکه‌ها: ⁦۵ + ۵ + ۲ = ۱۲⁩.",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۲ واحد است (⁦۵ + ۵ + ۲ = ۱۲⁩).",
         "post_submit_feedback_fa": "مجموع پول برابر ۱۲ واحد است (⁦۵ + ۵ + ۲ = ۱۲⁩)."
       }
@@ -183,7 +183,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سارا برای خرید «مداد گچی» سکه‌های «سکه ۱۰ واحدی، سکه ۵ واحدی، سکه ۲ واحدی» را روی میز گذاشت؛ مجموع ارزش این سکه‌ها را در کفه راست ترازو نشان بده.",
+      "prompt_fa": "سارا برای خرید گچ رنگی، یک سکهٔ ۱۰ واحدی، یک سکهٔ ۵ واحدی و یک سکهٔ ۲ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 17,
@@ -201,7 +201,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
-        "scaffolded_hint_fa": "مجموع ارزش سکه‌ها برابر ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩).",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩).",
         "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩)."
       }

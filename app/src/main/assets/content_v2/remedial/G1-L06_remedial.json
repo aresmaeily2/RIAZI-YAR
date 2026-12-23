@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "امید می‌خواهد روی میز کلاس دقیقاً ۱ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امید ۱ ماشین اسباب‌بازی لازم دارد. آن را بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ ترانه در قفسه کتابخانه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "ترانه کارتی دارد که روی آن این مهره‌ها هست: «🟢🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -82,8 +82,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       },
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ امیر در جعبه کاردستی الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "امیر کارتی دارد که روی آن این مهره‌ها هست: «🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -117,8 +117,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         }
       ],
       "interaction_payload": {
@@ -136,8 +136,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       },
@@ -152,7 +152,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "نرگس می‌خواهد در ویترین اسباب‌بازی دقیقاً ۲ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "نرگس ۲ تا گیلاس لازم دارد. آن‌ها را یکی‌یکی بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -185,7 +185,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ پارسا در کیف مدرسه الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "پارسا کارتی دارد که روی آن این مهره‌ها هست: «🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -194,8 +194,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         },
         {
           "id": "opt_3",
@@ -223,8 +223,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       },

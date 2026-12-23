@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "با حوصله تصمیم بگیر؛ امید می‌خواهد روی میز کلاس دقیقاً ۱ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "به امید کمک کن: ۱ ماشین اسباب‌بازی بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "بعد از زنگ تفریح، تعداد ۲ عدد بادکنک رنگی که ترانه در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "ترانه ۲ بادکنک رنگی در دست دارد. با چوب‌خط تعداد بادکنک‌ها را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -62,7 +62,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۲ به ۰ بسته ۵تایی و ۲ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۲ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۲ به‌درستی ساخته شد."
       },
@@ -77,7 +77,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ تیام در جعبه کاردستی الگوی «🟢🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ تیام این مهره‌ها هست: «🟢🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -115,8 +115,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۳ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۳ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۳ است."
       },
@@ -131,7 +131,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "حسام می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "حسام ۴ تا گیلاس لازم دارد. آن‌ها را یکی‌یکی بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -164,7 +164,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کیف مدرسه در ظرفِ پارسا ۱ پرتقال بود و همه آن‌ها برداشته شد؛ اکنون چند پرتقال در ظرف باقی مانده است؟",
+      "prompt_fa": "در ظرفِ پارسا ۱ پرتقال بود. آن را برداشتند. حالا چند پرتقال در ظرف مانده است؟",
       "options": [
         {
           "id": "opt_1",
@@ -203,7 +203,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟",
-        "scaffolded_hint_fa": "هیچ شیئی نمانده است، یعنی عدد ۰.",
+        "scaffolded_hint_fa": "همه را برداشتند و هیچ چیزی نماند. عددی را پیدا کن که یعنی «هیچ».",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ظرف خالی با عدد ۰ نشان داده می‌شود.",
         "post_submit_feedback_fa": "ظرف خالی با عدد ۰ نشان داده می‌شود."
       },

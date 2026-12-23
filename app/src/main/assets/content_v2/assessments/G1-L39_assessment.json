@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کلاس درس هنگام «بیدار شدن صبحگاهی» برای آرزو عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۶ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "آرزو صبح از خواب بیدار شد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۶ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -157,8 +157,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دور تا دور شکل «مستطیل» را در تصویر دنبال کن.",
-        "scaffolded_hint_fa": "تعداد گوشه در مستطیل برابر ۴ است.",
+        "hint_on_first_error_fa": "به یک کتاب یا یک در که شکل مستطیل دارد فکر کن و گوشه‌هایش را بشمار.",
+        "scaffolded_hint_fa": "با انگشت روی هر گوشه بزن و یکی‌یکی بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مستطیل دقیقاً ۴ گوشه دارد.",
         "post_submit_feedback_fa": "شکل مستطیل دقیقاً ۴ گوشه دارد."
       }
@@ -172,7 +172,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کیف پولِ پریسا برای خرید «مداد گچی»، سکه‌های «سکه ۵ واحدی، سکه ۲ واحدی، سکه ۱ واحدی» وجود دارد؛ او در مجموع چند واحد پول دارد؟",
+      "prompt_fa": "پریسا برای خرید گچ رنگی، یک سکهٔ ۵ واحدی، یک سکهٔ ۲ واحدی و یک سکهٔ ۱ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
       "options": [
         {
           "id": "opt_1",
@@ -211,7 +211,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
-        "scaffolded_hint_fa": "محاسبه سکه‌ها: ⁦۵ + ۲ + ۱ = ۸⁩.",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۸ واحد است (⁦۵ + ۲ + ۱ = ۸⁩).",
         "post_submit_feedback_fa": "مجموع پول برابر ۸ واحد است (⁦۵ + ۲ + ۱ = ۸⁩)."
       }
@@ -264,7 +264,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۱۶ و ۱۸ عبارت ⁦۱۶ < ۱۸⁩ است.",
+        "scaffolded_hint_fa": "۱۶ و ۱۸ را روی محور اعداد پیدا کن؛ عددی که سمت راست‌تر است بزرگ‌تر است. حالا دهانهٔ علامت را به طرف آن باز کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱۶ < ۱۸⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۱۶ < ۱۸⁩ کاملاً درست است."
       }

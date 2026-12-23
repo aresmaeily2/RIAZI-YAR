@@ -51,8 +51,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دور تا دور شکل «مثلث» را در تصویر دنبال کن.",
-        "scaffolded_hint_fa": "تعداد گوشه در مثلث برابر ۳ است.",
+        "hint_on_first_error_fa": "یک مثلث را در ذهنت تصور کن یا روی کاغذ بکش و گوشه‌هایش را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "هر جا دو ضلع به هم می‌رسند یک گوشه است؛ همه را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مثلث دقیقاً ۳ گوشه دارد.",
         "post_submit_feedback_fa": "شکل مثلث دقیقاً ۳ گوشه دارد."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "geometry_shape_builder",
-      "prompt_fa": "{{STUDENT_NAME}} می‌خواهد با خمیر بازی یک «مربع» بسازد؛ شکلی را که دارای ۴ ضلع برابر است روی ابزار هندسه فعال کن.",
+      "prompt_fa": "{{STUDENT_NAME}} می‌خواهد با خمیر بازی یک مربع بسازد. مربع چند ضلع دارد؟ روی ابزار هندسه انتخاب کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -84,7 +84,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "اضلاع و گوشه‌های مربع را یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "گزینه مربوط به ۴ ضلع برابر (مربع) را انتخاب کن.",
+        "scaffolded_hint_fa": "ضلع‌های مربع را یکی‌یکی بشمار؛ هر خط صاف یک ضلع است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مربع دارای ۴ ضلع برابر است.",
         "post_submit_feedback_fa": "آفرین! مربع دارای ۴ ضلع برابر است."
       }
@@ -136,8 +136,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دور تا دور شکل «مربع» را در تصویر دنبال کن.",
-        "scaffolded_hint_fa": "تعداد گوشه در مربع برابر ۴ است.",
+        "hint_on_first_error_fa": "یک مربع را در ذهنت تصور کن یا روی کاغذ بکش و گوشه‌هایش را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "هر جا دو ضلع به هم می‌رسند یک گوشه است؛ همه را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مربع دقیقاً ۴ گوشه دارد.",
         "post_submit_feedback_fa": "شکل مربع دقیقاً ۴ گوشه دارد."
       }
@@ -151,7 +151,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "geometry_shape_builder",
-      "prompt_fa": "امیر می‌خواهد با مقوای رنگی یک «مستطیل» بسازد؛ شکلی را که دارای ۴ ضلع است روی ابزار هندسه فعال کن.",
+      "prompt_fa": "امیر می‌خواهد با مقوای رنگی یک مستطیل بسازد. مستطیل چند ضلع دارد؟ روی ابزار هندسه انتخاب کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -169,7 +169,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "اضلاع و گوشه‌های مستطیل را یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "گزینه مربوط به ۴ ضلع (مستطیل) را انتخاب کن.",
+        "scaffolded_hint_fa": "ضلع‌های مستطیل را یکی‌یکی بشمار؛ هر خط صاف یک ضلع است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مستطیل دارای ۴ ضلع است.",
         "post_submit_feedback_fa": "آفرین! مستطیل دارای ۴ ضلع است."
       }
@@ -221,8 +221,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دور تا دور شکل «مستطیل» را در تصویر دنبال کن.",
-        "scaffolded_hint_fa": "تعداد گوشه در مستطیل برابر ۴ است.",
+        "hint_on_first_error_fa": "یک مستطیل را در ذهنت تصور کن یا روی کاغذ بکش و گوشه‌هایش را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "هر جا دو ضلع به هم می‌رسند یک گوشه است؛ همه را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مستطیل دقیقاً ۴ گوشه دارد.",
         "post_submit_feedback_fa": "شکل مستطیل دقیقاً ۴ گوشه دارد."
       }

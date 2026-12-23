@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "روز شنبه، تعداد ۹ عدد بادکنک رنگی که ترانه در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "ترانه در جشن کلاس ۹ بادکنک رنگی دید. با چوب‌خط عدد ۹ را بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -77,7 +77,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ امیر در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ امیر این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -86,8 +86,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         },
         {
           "id": "opt_3",
@@ -116,7 +116,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
       },
@@ -131,7 +131,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "روز شنبه، نرگس می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "روز شنبه، نرگس می‌خواهد در باغ دقیقاً ۹ گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -164,7 +164,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۸ عدد پرتقال که پارسا در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "پارسا ۸ پرتقال را در سبد میوه چید. عدد ۸ را با چوب‌خط نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,

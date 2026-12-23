@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "{{STUDENT_NAME}} ۰ دفترچه در ویترین اسباب‌بازی دارد؛ برای ساختن ترکیب عدد ۵ (⁦۰ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "{{STUDENT_NAME}} اصلاً دفترچه ندارد (۰ تا). چند دفترچه لازم دارد تا ۵ تا شود؟ ⁦۰ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -83,8 +83,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۰ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۵ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۰ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۰ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩."
       }
@@ -130,7 +130,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "امیر ۲ صدف دریایی در کیف مدرسه دارد؛ برای ساختن ترکیب عدد ۵ (⁦۲ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "امیر ۲ صدف دریایی دارد. چند صدف دریایی دیگر لازم دارد تا ۵ تا شود؟ ⁦۲ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -147,8 +147,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۲ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۳ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۲ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۲ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩."
       }

@@ -12,7 +12,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بعد از زنگ تفریح، آرش می‌خواهد روی میز کلاس دقیقاً ۲ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "آرش می‌خواهد ۲ کتاب داستان به کتابخانهٔ کلاس ببرد. کتاب‌ها را بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "امروز صبح، تعداد ۳ عدد توپ کوچک که رها در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "رها ۳ توپ کوچک در حیاط پیدا کرد. برای هر توپ یک چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -62,7 +62,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۳ به ۰ بسته ۵تایی و ۳ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۳ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۳ به‌درستی ساخته شد."
       }
@@ -76,7 +76,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ امید در جعبه کاردستی الگوی «🟢🟢🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ امید این مهره‌ها هست: «🟢🟢🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -95,8 +95,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۶ مهره",
-          "value": 6
+          "label_fa": "۱ مهره",
+          "value": 1
         }
       ],
       "interaction_payload": {
@@ -114,8 +114,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۴ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۴ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۴ است."
       }
@@ -129,7 +129,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بعد از زنگ تفریح، ترانه می‌خواهد در ویترین اسباب‌بازی دقیقاً ۵ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "۵ برگ سبز برای ترانه جدا کن. هر برگی را که در سبد می‌گذاری، بلند بشمار.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -161,7 +161,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "امروز صبح، تعداد ۱ عدد گنجشک که امیر در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "امیر ۱ گنجشک شمرده است. برایش یک چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -179,7 +179,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۱ به ۰ بسته ۵تایی و ۱ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۱ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۱ به‌درستی ساخته شد."
       }
@@ -193,7 +193,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ رونیکا در سینی میوه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ رونیکا این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -231,8 +231,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -278,7 +278,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تعداد ۴ عدد بادکنک رنگی که شایسته در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "شایسته ۴ بادکنک رنگی شمرده است. برای هر کدام یک چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -296,7 +296,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۴ به ۰ بسته ۵تایی و ۴ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۴ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۴ به‌درستی ساخته شد."
       }
@@ -310,12 +310,12 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ {{STUDENT_NAME}} در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ {{STUDENT_NAME}} این مهره‌ها هست: «🟢🟢🟢🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۷ مهره",
-          "value": 7
+          "label_fa": "۱ مهره",
+          "value": 1
         },
         {
           "id": "opt_2",
@@ -324,8 +324,8 @@
         },
         {
           "id": "opt_3",
-          "label_fa": "۶ مهره",
-          "value": 6
+          "label_fa": "۲ مهره",
+          "value": 2
         },
         {
           "id": "opt_4",
@@ -348,8 +348,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۵ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۵ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۵ است."
       }
@@ -363,7 +363,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بعد از زنگ تفریح، سارا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۱ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "سارا ۱ گیلاس لازم دارد. آن را بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -395,7 +395,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "امروز صبح، تعداد ۲ عدد پرتقال که کیان در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "کیان ۲ پرتقال از درخت چید. برای هر پرتقال یک چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -413,7 +413,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۲ به ۰ بسته ۵تایی و ۲ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۲ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۲ به‌درستی ساخته شد."
       }
@@ -427,7 +427,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ نیلوفر در سینی میوه الگوی «🟢🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ نیلوفر این مهره‌ها هست: «🟢🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -465,8 +465,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۳ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۳ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۳ است."
       }
@@ -480,7 +480,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بعد از زنگ تفریح، پویا می‌خواهد روی میز کلاس دقیقاً ۴ عدد دفترچه بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "پویا باید ۴ دفترچه به معلم بدهد. دفترچه‌ها را شمرده در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -512,7 +512,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "امروز صبح، تعداد ۵ عدد سنجاقک که مینا در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "مینا کنار رودخانه ۵ سنجاقک دید. با چوب‌خط تعدادشان را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -530,7 +530,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۵ به ۱ بسته ۵تایی و ۰ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "یادت باشد: خطِ پنجم را کج روی چهار خطِ قبلی می‌کشیم تا یک دسته‌ی پنج‌تایی شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۵ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۵ به‌درستی ساخته شد."
       }
@@ -544,7 +544,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "خوب به تصویر نگاه کن؛ در کارت تصویریِ آرش در جعبه کاردستی الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "به کارتِ آرش نگاه کن: «🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -553,8 +553,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         },
         {
           "id": "opt_3",
@@ -582,8 +582,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -629,7 +629,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "با دقت فکر کن؛ تعداد ۳ عدد مهره چوبی که امید در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "به امید کمک کن: برای ۳ مهره چوبی، برای هر کدام یک چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -647,7 +647,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۳ به ۰ بسته ۵تایی و ۳ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۳ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۳ به‌درستی ساخته شد."
       }
@@ -661,12 +661,12 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ ضحا در سینی میوه الگوی «🟢🟢🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ ضحا این مهره‌ها هست: «🟢🟢🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۶ مهره",
-          "value": 6
+          "label_fa": "۱ مهره",
+          "value": 1
         },
         {
           "id": "opt_2",
@@ -699,8 +699,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۴ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۴ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۴ است."
       }
@@ -714,7 +714,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بعد از زنگ تفریح، امیر می‌خواهد روی میز کلاس دقیقاً ۵ عدد سیب سرخ بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امیر ۵ سیب سرخ از بازار می‌خرد. سیب‌ها را بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -746,7 +746,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "امروز صبح، تعداد ۱ عدد مداد رنگی که نرگس در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "نرگس ۱ مداد رنگی شمرده است. برایش یک چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -764,7 +764,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۱ به ۰ بسته ۵تایی و ۱ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۱ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۱ به‌درستی ساخته شد."
       }
@@ -778,7 +778,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ پارسا در جعبه کاردستی الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ پارسا این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -816,8 +816,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -831,7 +831,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بعد از زنگ تفریح، بهار می‌خواهد در ویترین اسباب‌بازی دقیقاً ۳ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "به بهار کمک کن ۳ پروانهٔ آبی جمع کند و در سبد بگذارد.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -863,7 +863,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "امروز صبح، تعداد ۴ عدد گل لاله که {{STUDENT_NAME}} در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "{{STUDENT_NAME}} در باغچه ۴ گل لاله دید. با چوب‌خط تعداد گل‌ها را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -881,7 +881,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۴ به ۰ بسته ۵تایی و ۴ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۴ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۴ به‌درستی ساخته شد."
       }
@@ -895,7 +895,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ سارا در سینی میوه الگوی «🟢🟢🟢🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ سارا این مهره‌ها هست: «🟢🟢🟢🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -904,8 +904,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۷ مهره",
-          "value": 7
+          "label_fa": "۱ مهره",
+          "value": 1
         },
         {
           "id": "opt_3",
@@ -914,8 +914,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۶ مهره",
-          "value": 6
+          "label_fa": "۲ مهره",
+          "value": 2
         }
       ],
       "interaction_payload": {
@@ -933,8 +933,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۵ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۵ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۵ است."
       }
@@ -948,7 +948,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "طهورا می‌خواهد روی میز کلاس دقیقاً ۱ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "طهورا ۱ کتاب داستان لازم دارد. آن را بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -980,7 +980,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "امروز صبح، تعداد ۲ عدد توپ کوچک که نیلوفر در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "نیلوفر ۲ توپ کوچک زیر میز پیدا کرد. برای هر توپ یک چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -998,7 +998,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۲ به ۰ بسته ۵تایی و ۲ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۲ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۲ به‌درستی ساخته شد."
       }
@@ -1012,7 +1012,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ عسل در جعبه کاردستی الگوی «🟢🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ عسل این مهره‌ها هست: «🟢🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -1050,8 +1050,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۳ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۳ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۳ است."
       }
@@ -1065,7 +1065,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فرنیا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۴ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "فرنیا ۴ تا برگ سبز لازم دارد. آن‌ها را یکی‌یکی بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -1097,7 +1097,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "امروز صبح، تعداد ۵ عدد گنجشک که آرش در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "آرش روی سیم ۵ گنجشک دید. برای هر گنجشک یک خط بکش و چوب‌خط بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -1115,7 +1115,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۵ به ۱ بسته ۵تایی و ۰ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "یادت باشد: خطِ پنجم را کج روی چهار خطِ قبلی می‌کشیم تا یک دسته‌ی پنج‌تایی شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۵ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۵ به‌درستی ساخته شد."
       }
@@ -1129,7 +1129,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ رها در سینی میوه الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ رها این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -1143,8 +1143,8 @@
         },
         {
           "id": "opt_3",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         },
         {
           "id": "opt_4",
@@ -1167,8 +1167,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }

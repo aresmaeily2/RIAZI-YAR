@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "پارسا اندازه «درازای نوار کاغذی» را بدون فاصله برابر ۷ «گیره کاغذ» یافته است؛ همین تعداد واحد (۷) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "پارسا درازای نوار کاغذی را با گیره‌های کاغذ اندازه گرفت؛ بدون فاصله ۷ گیره شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -83,7 +83,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۱۱ > ۸⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار وجب بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۱۱ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۱۱ واحدی بلندتر است."
       },
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «عرض میز تحریر» متعلق به امید، از ابتدا تا انتها دقیقاً ۹ عدد «مکعب چوبی یکسان» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "امید عرض میز تحریر را با مکعب‌های چوبی یکسان، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج، شش، هفت، هشت، نه». این طول چند مکعب چوبی است؟",
       "options": [
         {
           "id": "opt_1",
@@ -137,7 +137,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۹ مکعب چوبی یکسان است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۹ مکعب چوبی یکسان.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۹ مکعب چوبی یکسان."
       },
@@ -152,7 +152,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "بهار اندازه «طول جعبه مدادها» را بدون فاصله برابر ۱۰ «پاک‌کن هم‌اندازه» یافته است؛ همین تعداد واحد (۱۰) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "بهار طول جعبه مدادها را با پاک‌کن‌های هم‌اندازه اندازه گرفت؛ بدون فاصله ۱۰ پاک‌کن شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -224,7 +224,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۵ > ۳⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار چوب‌بستنی بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۵ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۵ واحدی بلندتر است."
       },

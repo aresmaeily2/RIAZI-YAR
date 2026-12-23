@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کلاس درس هنگام «دوچرخه‌سواری در حیاط» برای مینا عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۴ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "مینا در پارک دوچرخه‌سواری می‌کند. ساعت پارک عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۴ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -154,7 +154,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ امیر برای «خواندن کتاب داستان» (در کلاس درس) رأس ساعت ۵ تمام است؛ ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
+      "prompt_fa": "امیر ساعت ۵ عصر کتاب داستان می‌خواند. ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -186,7 +186,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کلاس درس هنگام «بیدار شدن صبحگاهی» برای امیر عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۶ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "امیر صبح از خواب بیدار شد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۶ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -241,7 +241,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ سارا برای «صرف صبحانه سالم» (در آشپزخانه) رأس ساعت ۷ تمام است؛ ساعت آموزشی را روی ساعت ۷ تنظیم کن.",
+      "prompt_fa": "سارا ساعت ۷ صبح صبحانه می‌خورد. ساعت آموزشی را روی ساعت ۷ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -273,7 +273,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در آشپزخانه هنگام «آغاز کلاس درس مدرسه» برای سارا عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۸ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "کلاسِ سارا شروع شد. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۸ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -326,7 +326,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ آرش برای «زنگ تفریح اول» (در آشپزخانه) رأس ساعت ۹ تمام است؛ ساعت آموزشی را روی ساعت ۹ تنظیم کن.",
+      "prompt_fa": "زنگ تفریحِ آرش ساعت ۹ است. ساعت آموزشی را روی ساعت ۹ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -358,7 +358,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری روی دیوار سالن هنگام «زنگ شاد ریاضی» برای آرش عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۱۰ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "آرش سر کلاس ریاضی است. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۰ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -411,7 +411,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ نرگس برای «آماده شدن برای بازگشت به خانه» (روی دیوار سالن) رأس ساعت ۱۱ تمام است؛ ساعت آموزشی را روی ساعت ۱۱ تنظیم کن.",
+      "prompt_fa": "مدرسهٔ نرگس ساعت ۱۱ تعطیل می‌شود. ساعت آموزشی را روی ساعت ۱۱ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 11,
@@ -443,7 +443,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری روی دیوار سالن هنگام «وقت ناهار ظهر» برای نرگس عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۱۲ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "نرگس ناهار می‌خورد. ساعت آشپزخانه عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۲ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -496,7 +496,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ کیان برای «استراحت کوتاه بعدازظهر» (در کتابخانه) رأس ساعت ۱ تمام است؛ ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
+      "prompt_fa": "کیان ساعت ۱ بعدازظهر استراحت می‌کند. ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -528,7 +528,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کتابخانه هنگام «شروع کاردستی و نقاشی» برای کیان عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۲ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "کیان بعدازظهر نقاشی می‌کشد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۲ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -581,7 +581,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ رها برای «خوردن میوه عصرانه» (در کتابخانه) رأس ساعت ۳ تمام است؛ ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
+      "prompt_fa": "رها ساعت ۳ عصر میوه می‌خورد. ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -613,7 +613,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در اتاق مطالعه هنگام «دوچرخه‌سواری در حیاط» برای رها عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۴ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "رها در پارک دوچرخه‌سواری می‌کند. ساعت پارک عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۴ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -666,7 +666,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ پارسا برای «خواندن کتاب داستان» (در اتاق مطالعه) رأس ساعت ۵ تمام است؛ ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
+      "prompt_fa": "پارسا ساعت ۵ عصر کتاب داستان می‌خواند. ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -698,7 +698,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در اتاق مطالعه هنگام «بیدار شدن صبحگاهی» برای پارسا عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۶ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "پارسا صبح از خواب بیدار شد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۶ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -751,7 +751,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ نیلوفر برای «صرف صبحانه سالم» (در کلاس درس) رأس ساعت ۷ تمام است؛ ساعت آموزشی را روی ساعت ۷ تنظیم کن.",
+      "prompt_fa": "نیلوفر ساعت ۷ صبح صبحانه می‌خورد. ساعت آموزشی را روی ساعت ۷ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -783,7 +783,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کلاس درس هنگام «آغاز کلاس درس مدرسه» برای نیلوفر عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۸ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "کلاسِ نیلوفر شروع شد. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۸ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -836,7 +836,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ امید برای «زنگ تفریح اول» (در کلاس درس) رأس ساعت ۹ تمام است؛ ساعت آموزشی را روی ساعت ۹ تنظیم کن.",
+      "prompt_fa": "زنگ تفریحِ امید ساعت ۹ است. ساعت آموزشی را روی ساعت ۹ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -868,7 +868,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در آشپزخانه هنگام «زنگ شاد ریاضی» برای امید عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۱۰ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "امید سر کلاس ریاضی است. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۰ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -921,7 +921,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ بهار برای «آماده شدن برای بازگشت به خانه» (در آشپزخانه) رأس ساعت ۱۱ تمام است؛ ساعت آموزشی را روی ساعت ۱۱ تنظیم کن.",
+      "prompt_fa": "مدرسهٔ بهار ساعت ۱۱ تعطیل می‌شود. ساعت آموزشی را روی ساعت ۱۱ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 11,
@@ -953,7 +953,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در آشپزخانه هنگام «وقت ناهار ظهر» برای بهار عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۱۲ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "بهار ناهار می‌خورد. ساعت آشپزخانه عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۲ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1006,7 +1006,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ پویا برای «استراحت کوتاه بعدازظهر» (روی دیوار سالن) رأس ساعت ۱ تمام است؛ ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
+      "prompt_fa": "پویا ساعت ۱ بعدازظهر استراحت می‌کند. ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -1038,7 +1038,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری روی دیوار سالن هنگام «شروع کاردستی و نقاشی» برای پویا عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۲ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "پویا بعدازظهر نقاشی می‌کشد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۲ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1091,7 +1091,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ ترانه برای «خوردن میوه عصرانه» (روی دیوار سالن) رأس ساعت ۳ تمام است؛ ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
+      "prompt_fa": "ترانه ساعت ۳ عصر میوه می‌خورد. ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1123,7 +1123,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کتابخانه هنگام «دوچرخه‌سواری در حیاط» برای ترانه عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۴ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "ترانه در پارک دوچرخه‌سواری می‌کند. ساعت پارک عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۴ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1176,7 +1176,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ {{STUDENT_NAME}} برای «خواندن کتاب داستان» (در کتابخانه) رأس ساعت ۵ تمام است؛ ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
+      "prompt_fa": "{{STUDENT_NAME}} ساعت ۵ عصر کتاب داستان می‌خواند. ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -1208,7 +1208,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کتابخانه هنگام «بیدار شدن صبحگاهی» برای {{STUDENT_NAME}} عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۶ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "{{STUDENT_NAME}} صبح از خواب بیدار شد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۶ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1261,7 +1261,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ مینا برای «صرف صبحانه سالم» (در اتاق مطالعه) رأس ساعت ۷ تمام است؛ ساعت آموزشی را روی ساعت ۷ تنظیم کن.",
+      "prompt_fa": "مینا ساعت ۷ صبح صبحانه می‌خورد. ساعت آموزشی را روی ساعت ۷ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -1293,7 +1293,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در اتاق مطالعه هنگام «آغاز کلاس درس مدرسه» برای مینا عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۸ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "کلاسِ مینا شروع شد. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۸ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1346,7 +1346,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ امیر برای «زنگ تفریح اول» (در اتاق مطالعه) رأس ساعت ۹ تمام است؛ ساعت آموزشی را روی ساعت ۹ تنظیم کن.",
+      "prompt_fa": "زنگ تفریحِ امیر ساعت ۹ است. ساعت آموزشی را روی ساعت ۹ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -1378,7 +1378,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کلاس درس هنگام «زنگ شاد ریاضی» برای امیر عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۱۰ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "امیر سر کلاس ریاضی است. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۰ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1431,7 +1431,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ سارا برای «آماده شدن برای بازگشت به خانه» (در کلاس درس) رأس ساعت ۱۱ تمام است؛ ساعت آموزشی را روی ساعت ۱۱ تنظیم کن.",
+      "prompt_fa": "مدرسهٔ سارا ساعت ۱۱ تعطیل می‌شود. ساعت آموزشی را روی ساعت ۱۱ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 11,
@@ -1463,7 +1463,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کلاس درس هنگام «وقت ناهار ظهر» برای سارا عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۱۲ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "سارا ناهار می‌خورد. ساعت آشپزخانه عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۲ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",

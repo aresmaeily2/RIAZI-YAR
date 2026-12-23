@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "سارا در باغچه مدرسه می‌خواهد تعداد ۱۴ عدد پروانه آبی (۱ بسته ده‌تایی و ۴ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "prompt_fa": "سارا ۱۴ برچسب پروانه روی میزش دارد (۱ بسته ده‌تایی و ۴ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 14,
@@ -133,7 +133,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد گل لالههایِ آرش (در جعبه کاردستی)، مکان عددِ «۱ ده‌تایی و ۵ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "آرش یک بستهٔ ده‌تایی و ۵ گل لاله تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 15,
@@ -151,7 +151,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۵ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۵ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۵ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد."
       }
@@ -220,7 +220,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "کیان در ویترین اسباب‌بازی می‌خواهد تعداد ۱۲ عدد کتاب داستان (۱ بسته ده‌تایی و ۲ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "prompt_fa": "کیان ۱۲ کتاب داستان روی میزش دارد (۱ بسته ده‌تایی و ۲ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 12,
@@ -252,7 +252,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد توپ کوچکهایِ رها (کنار تخته کلاس)، مکان عددِ «۱ ده‌تایی و ۳ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "رها یک بستهٔ ده‌تایی و ۳ توپ تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 13,
@@ -270,7 +270,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۳ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۳ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۳ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد."
       }
@@ -369,7 +369,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد گنجشکهایِ امید (در سینی میوه)، مکان عددِ «۱ ده‌تایی و ۱ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "امید یک بستهٔ ده‌تایی و ۱ کارت تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 11,
@@ -387,7 +387,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۱ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۱ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۱ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد."
       }
@@ -486,7 +486,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد بادکنک رنگیهایِ ترانه (در سبد پیک‌نیک)، مکان عددِ «۱ ده‌تایی و ۴ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "ترانه یک بستهٔ ده‌تایی و ۴ بادکنک تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 14,
@@ -504,7 +504,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۴ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۴ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۴ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۴ (⁦۱۰ + ۴ = ۱۴⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۴ (⁦۱۰ + ۴ = ۱۴⁩) درست تعیین شد."
       }
@@ -603,7 +603,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد پرتقالهایِ امیر (در جعبه کاردستی)، مکان عددِ «۱ ده‌تایی و ۲ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "امیر یک بستهٔ ده‌تایی و ۲ پرتقال تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 12,
@@ -621,7 +621,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۲ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۲ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۲ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۲ (⁦۱۰ + ۲ = ۱۲⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۲ (⁦۱۰ + ۲ = ۱۲⁩) درست تعیین شد."
       }
@@ -688,7 +688,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "آرش در ویترین اسباب‌بازی می‌خواهد تعداد ۱۴ عدد دفترچه (۱ بسته ده‌تایی و ۴ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "prompt_fa": "آرش ۱۴ دفترچه روی میزش دارد (۱ بسته ده‌تایی و ۴ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 14,
@@ -720,7 +720,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد سنجاقکهایِ نرگس (کنار تخته کلاس)، مکان عددِ «۱ ده‌تایی و ۵ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "نرگس یک بستهٔ ده‌تایی و ۵ مداد تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 15,
@@ -738,7 +738,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۵ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۵ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۵ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد."
       }
@@ -837,7 +837,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد مهره چوبیهایِ پارسا (در سینی میوه)، مکان عددِ «۱ ده‌تایی و ۳ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "پارسا یک بستهٔ ده‌تایی و ۳ مهره تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 13,
@@ -855,7 +855,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۳ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۳ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۳ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد."
       }
@@ -954,7 +954,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد مداد رنگیهایِ بهار (در سبد پیک‌نیک)، مکان عددِ «۱ ده‌تایی و ۱ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "بهار یک بستهٔ ده‌تایی و ۱ مدادرنگی تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 11,
@@ -972,7 +972,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۱ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۱ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۱ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد."
       }
@@ -1039,7 +1039,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "ترانه در باغچه مدرسه می‌خواهد تعداد ۱۳ عدد پروانه آبی (۱ بسته ده‌تایی و ۳ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "prompt_fa": "ترانه ۱۳ برچسب پروانه روی میزش دارد (۱ بسته ده‌تایی و ۳ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 13,
@@ -1071,7 +1071,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد گل لالههایِ {{STUDENT_NAME}} (در جعبه کاردستی)، مکان عددِ «۱ ده‌تایی و ۴ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "{{STUDENT_NAME}} یک بستهٔ ده‌تایی و ۴ گل لاله تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 14,
@@ -1089,7 +1089,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۴ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۴ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۴ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۴ (⁦۱۰ + ۴ = ۱۴⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۴ (⁦۱۰ + ۴ = ۱۴⁩) درست تعیین شد."
       }
@@ -1156,7 +1156,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "امیر در ویترین اسباب‌بازی می‌خواهد تعداد ۱۱ عدد کتاب داستان (۱ بسته ده‌تایی و ۱ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "prompt_fa": "امیر ۱۱ کتاب داستان روی میزش دارد (۱ بسته ده‌تایی و ۱ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 11,
@@ -1188,7 +1188,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد توپ کوچکهایِ سارا (کنار تخته کلاس)، مکان عددِ «۱ ده‌تایی و ۲ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "سارا یک بستهٔ ده‌تایی و ۲ توپ تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 12,
@@ -1206,7 +1206,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۲ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۲ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۲ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۲ (⁦۱۰ + ۲ = ۱۲⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۲ (⁦۱۰ + ۲ = ۱۲⁩) درست تعیین شد."
       }
@@ -1305,7 +1305,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد گنجشکهایِ کیان (در سینی میوه)، مکان عددِ «۱ ده‌تایی و ۵ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "کیان یک بستهٔ ده‌تایی و ۵ کارت تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 15,
@@ -1323,7 +1323,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۵ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۵ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۵ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد."
       }

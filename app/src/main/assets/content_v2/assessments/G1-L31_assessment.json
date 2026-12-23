@@ -52,7 +52,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۱۹ و ۱۸ عبارت ⁦۱۹ > ۱۸⁩ است.",
+        "scaffolded_hint_fa": "۱۹ و ۱۸ را روی محور اعداد پیدا کن؛ عددی که سمت راست‌تر است بزرگ‌تر است. حالا دهانهٔ علامت را به طرف آن باز کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱۹ > ۱۸⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۱۹ > ۱۸⁩ کاملاً درست است."
       }
@@ -104,8 +104,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۱ عبارت ⁦۱ = ۱⁩ است.",
+        "hint_on_first_error_fa": "آیا ۱ و ۱ با هم فرق دارند یا یک اندازه‌اند؟",
+        "scaffolded_hint_fa": "دو گروه را یکی‌یکی با هم جفت کن؛ اگر چیزی اضافه نماند، دو گروه چه رابطه‌ای دارند؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است."
       }
@@ -158,7 +158,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۱۱ عبارت ⁦۴ < ۱۱⁩ است.",
+        "scaffolded_hint_fa": "۴ و ۱۱ را روی محور اعداد پیدا کن؛ عددی که سمت راست‌تر است بزرگ‌تر است. حالا دهانهٔ علامت را به طرف آن باز کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ < ۱۱⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ < ۱۱⁩ کاملاً درست است."
       }
@@ -211,7 +211,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۷ و ۱۸ عبارت ⁦۷ < ۱۸⁩ است.",
+        "scaffolded_hint_fa": "۷ و ۱۸ را روی محور اعداد پیدا کن؛ عددی که سمت راست‌تر است بزرگ‌تر است. حالا دهانهٔ علامت را به طرف آن باز کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۷ < ۱۸⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۷ < ۱۸⁩ کاملاً درست است."
       }
@@ -225,7 +225,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "بعد از زنگ تفریح، سارا دو کارت عدد ۱۰ و ۴ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "بعد از زنگ تفریح، سارا دو کارت عدد دارد: ۱۰ و ۴. عدد بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -243,7 +243,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۱۰ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن و مهره را روی عددی ببر که سمت راست‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۱۰ در سمت راستِ ۴ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۱۰ در سمت راستِ ۴ قرار دارد و بزرگ‌تر است."
       }

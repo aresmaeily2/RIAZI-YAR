@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ نیلوفر در مسابقهِ در سبد پیک‌نیک با کمک بادکنک رنگی، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "نیلوفر در مسابقهٔ توپ‌اندازی ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -77,7 +77,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ امید (در قفسه کتابخانه) اکنون ۳ عدد گردو قرار دارد؛ چند گردو دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ امید، ۳ گردو هست. چند گردو دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -115,8 +115,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۳ تا ۱۰ بشمار؛ ۷ مورد کم است.",
+        "hint_on_first_error_fa": "از ۳ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۳، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۷ گردو بسته ۱۰تایی کامل می‌شود (⁦۳ + ۷ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۷ گردو بسته ۱۰تایی کامل می‌شود (⁦۳ + ۷ = ۱۰⁩)."
       },
@@ -164,7 +164,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ پویا در مسابقهِ در جعبه کاردستی با کمک پرتقال، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "پویا در مسابقهٔ طناب‌بازی ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,

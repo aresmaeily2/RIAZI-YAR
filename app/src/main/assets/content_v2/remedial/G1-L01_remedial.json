@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌اندازه» همراه با پارسا، دقیقاً ۳ عدد صدف دریایی در سبد بگذار.",
+      "prompt_fa": "به پارسا کمک کن: ۳ تا صدف دریایی هم‌اندازه پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌شکل» همراه با نیلوفر، دقیقاً ۳ عدد فرفره رنگی در سبد بگذار.",
+      "prompt_fa": "به نیلوفر کمک کن: ۳ تا فرفره رنگی هم‌شکل پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -77,7 +77,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۴ تاییِ هم‌رنگ» همراه با آرش، دقیقاً ۴ عدد صدف دریایی در سبد بگذار.",
+      "prompt_fa": "به آرش کمک کن: ۴ تا صدف دریایی هم‌رنگ پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -110,7 +110,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۴ تاییِ هم‌اندازه» همراه با نرگس، دقیقاً ۴ عدد فرفره رنگی در سبد بگذار.",
+      "prompt_fa": "به نرگس کمک کن: ۴ تا فرفره رنگی هم‌اندازه پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -143,7 +143,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۴ تاییِ هم‌شکل» همراه با کیان، دقیقاً ۴ عدد مهره چوبی در سبد بگذار.",
+      "prompt_fa": "به کیان کمک کن: ۴ تا مهره چوبی هم‌شکل پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,

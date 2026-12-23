@@ -12,7 +12,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ در ویترین اسباب‌بازی که آرش نشان می‌دهد، در ردیف «🔺 مثلث — 🔵 دایره — 🟩 مربع»، کدام شکل دقیقاً «بین» مثلث و مربع قرار گرفته است؟",
+      "prompt_fa": "آرش سه شکل را پشتِ سرِ هم چیده است: مثلث، دایره، مربع. کدام شکل «بینِ» مثلث و مربع است؟",
       "options": [
         {
           "id": "opt_1",
@@ -38,7 +38,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "دایره آبی 🔵"
+        "criteria": "مثلث، دایره، مربع"
       },
       "correct_answer": {
         "value": 1,
@@ -51,7 +51,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «دایره آبی 🔵» است.",
+        "scaffolded_hint_fa": "شکلی که وسطِ دو شکلِ دیگر است را پیدا کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: دایره آبی 🔵.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: دایره آبی 🔵."
       }
@@ -65,7 +65,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ کنار تخته کلاس که رها نشان می‌دهد، ماهی قرمز «داخل» تنگ آب است و گربه «بیرون» تنگ نگاه می‌کند؛ چه موجودی درون تنگ قرار دارد؟",
+      "prompt_fa": "در تصویرِ رها، ماهی قرمز داخلِ تنگِ آب است و گربه از بیرونِ تنگ نگاه می‌کند. چه چیزی «داخلِ» تنگ است؟",
       "options": [
         {
           "id": "opt_1",
@@ -104,7 +104,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «ماهی قرمز» است.",
+        "scaffolded_hint_fa": "به آبِ داخلِ تنگ نگاه کن؛ چه چیزی در آن شنا می‌کند؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: ماهی قرمز.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: ماهی قرمز."
       }
@@ -118,7 +118,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در کیف مدرسه که امید نشان می‌دهد، مدادهای رنگی «درون» جامدادی و خط‌کش «کنارِ بیرون» جامدادی است؛ کدام وسیله بیرون جامدادی است؟",
+      "prompt_fa": "در تصویرِ امید، مدادهای رنگی داخلِ جامدادی‌اند و خط‌کش بیرونِ جامدادی است. کدام وسیله «بیرونِ» جامدادی است؟",
       "options": [
         {
           "id": "opt_1",
@@ -127,7 +127,7 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "تراش داخل کیف",
+          "label_fa": "مداد سبز",
           "value": 102
         },
         {
@@ -157,7 +157,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «خط‌کش» است.",
+        "scaffolded_hint_fa": "ببین کدام وسیله داخلِ جامدادی جا نشده است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: خط‌کش.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: خط‌کش."
       }
@@ -171,7 +171,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ روی نیمکت حیاط که ترانه نشان می‌دهد، هواپیما «بالای» ابرها پرواز می‌کند و کشتی «روی» دریا حرکت می‌کند؛ کدام وسیله پایین‌تر است؟",
+      "prompt_fa": "در تصویرِ ترانه، هواپیما بالای ابرها پرواز می‌کند و کشتی روی دریا می‌رود. کدام یکی «پایین‌تر» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -197,7 +197,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "کشتی روی دریا"
+        "criteria": "هواپیما، ابر، کشتی، دریا"
       },
       "correct_answer": {
         "value": 1,
@@ -210,7 +210,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کشتی روی دریا» است.",
+        "scaffolded_hint_fa": "آسمان بالاست و دریا پایین؛ ببین کدام چیز نزدیکِ دریاست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کشتی روی دریا.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کشتی روی دریا."
       }
@@ -224,7 +224,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در سینی میوه که امیر نشان می‌دهد، پرنده روی شاخه بالای درخت نشسته و خرگوش پای تنه درخت است؛ کدام موجود در قسمت «بالا» قرار دارد؟",
+      "prompt_fa": "در تصویرِ امیر، پرنده بالای درخت روی شاخه نشسته و خرگوش پایینِ درخت است. کدام یکی «بالا» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -263,7 +263,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «پرنده» است.",
+        "scaffolded_hint_fa": "به نوکِ درخت نگاه کن؛ چه کسی آنجا نشسته است؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: پرنده.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: پرنده."
       }
@@ -277,7 +277,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در کارگاه ریاضی که نرگس نشان می‌دهد، کفش‌ها زیر جاکفشی و کلاه روی طبقه بالای جاکفشی است؛ چه چیزی در قسمت «پایین» قرار دارد؟",
+      "prompt_fa": "در تصویرِ نرگس، کفش‌ها پایینِ جاکفشی‌اند و کلاه بالای آن است. چه چیزی «پایین» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -316,7 +316,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کفش‌ها» است.",
+        "scaffolded_hint_fa": "با دستت پایین را نشان بده و ببین در تصویر چه چیزی آنجاست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کفش‌ها.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کفش‌ها."
       }
@@ -330,7 +330,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ روی میز کلاس که پارسا نشان می‌دهد، چراغ به سقف آویزان است و فرش روی کف اتاق پهن شده است؛ کدام مورد در «بالاترین» بخش اتاق است؟",
+      "prompt_fa": "در اتاقِ پارسا، چراغ از سقف آویزان است و فرش روی زمین پهن است. کدام یکی از همه «بالاتر» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -356,7 +356,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "چراغ سقفی"
+        "criteria": "اتاق: چراغ و فرش"
       },
       "correct_answer": {
         "value": 1,
@@ -369,7 +369,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «چراغ سقفی» است.",
+        "scaffolded_hint_fa": "سرت را بالا بگیر و ببین نزدیکِ سقف چه چیزی است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: چراغ سقفی.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: چراغ سقفی."
       }
@@ -383,7 +383,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در سبد پیک‌نیک که بهار نشان می‌دهد، در ردیف «🍎 در چپ — ⭐ در وسط — 📘 در راست»، کدام شکل در سمت «راست» ستاره دیده می‌شود؟",
+      "prompt_fa": "در تصویرِ بهار، ستاره وسط است؛ سیب سمتِ چپِ ستاره و کتاب سمتِ راستِ ستاره است. کدام یکی «سمتِ راستِ» ستاره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -422,7 +422,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کتاب آبی 📘» است.",
+        "scaffolded_hint_fa": "دست راستت را بالا ببر و ببین کدام چیز در آن طرفِ ستاره است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کتاب آبی 📘.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کتاب آبی 📘."
       }
@@ -436,7 +436,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در قفسه کتابخانه که {{STUDENT_NAME}} نشان می‌دهد، در چیدمان «🟢 توپ در چپ — 🧸 عروسک در وسط — 🚗 ماشین در راست»، کدام وسیله در سمت «چپ» عروسک است؟",
+      "prompt_fa": "در تصویرِ {{STUDENT_NAME}}، عروسک وسط است؛ توپ سمتِ چپِ عروسک و ماشین سمتِ راستِ عروسک است. کدام یکی «سمتِ چپِ» عروسک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -475,7 +475,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «توپ سبز 🟢» است.",
+        "scaffolded_hint_fa": "دست چپت را بالا ببر و ببین کدام چیز در آن طرفِ عروسک است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: توپ سبز 🟢.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: توپ سبز 🟢."
       }
@@ -489,7 +489,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ در باغچه مدرسه که سارا نشان می‌دهد، در قفسه «🥛 لیوان در چپ — 🍽️ بشقاب در وسط — 🥄 قاشق در راست»، قاشق در کدام سمت بشقاب قرار گرفته است؟",
+      "prompt_fa": "روی سفره‌ی سارا، بشقاب وسط است؛ لیوان سمتِ چپِ بشقاب و قاشق سمتِ راستِ بشقاب است. قاشق کدام طرفِ بشقاب است؟",
       "options": [
         {
           "id": "opt_1",
@@ -515,7 +515,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "سمت راست بشقاب"
+        "criteria": "لیوان، بشقاب، قاشق"
       },
       "correct_answer": {
         "value": 1,
@@ -528,7 +528,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «سمت راست بشقاب» است.",
+        "scaffolded_hint_fa": "اول دست راست و دست چپت را پیدا کن، بعد ببین قاشق کنارِ کدام دست است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: سمت راست بشقاب.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: سمت راست بشقاب."
       }
@@ -542,7 +542,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در جعبه کاردستی که کیان نشان می‌دهد، در ردیف «🔺 مثلث — 🔵 دایره — 🟩 مربع»، کدام شکل دقیقاً «بین» مثلث و مربع قرار گرفته است؟",
+      "prompt_fa": "کیان سه شکل را پشتِ سرِ هم چیده است: مثلث، دایره، مربع. کدام شکل «بینِ» مثلث و مربع است؟",
       "options": [
         {
           "id": "opt_1",
@@ -581,7 +581,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «دایره آبی 🔵» است.",
+        "scaffolded_hint_fa": "شکلی که وسطِ دو شکلِ دیگر است را پیدا کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: دایره آبی 🔵.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: دایره آبی 🔵."
       }
@@ -595,7 +595,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ روی فرش اتاق که نیلوفر نشان می‌دهد، ماهی قرمز «داخل» تنگ آب است و گربه «بیرون» تنگ نگاه می‌کند؛ چه موجودی درون تنگ قرار دارد؟",
+      "prompt_fa": "در تصویرِ نیلوفر، ماهی قرمز داخلِ تنگِ آب است و گربه از بیرونِ تنگ نگاه می‌کند. چه چیزی «داخلِ» تنگ است؟",
       "options": [
         {
           "id": "opt_1",
@@ -634,7 +634,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «ماهی قرمز» است.",
+        "scaffolded_hint_fa": "به آبِ داخلِ تنگ نگاه کن؛ چه چیزی در آن شنا می‌کند؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: ماهی قرمز.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: ماهی قرمز."
       }
@@ -648,7 +648,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ در ویترین اسباب‌بازی که پویا نشان می‌دهد، مدادهای رنگی «درون» جامدادی و خط‌کش «کنارِ بیرون» جامدادی است؛ کدام وسیله بیرون جامدادی است؟",
+      "prompt_fa": "در تصویرِ پویا، مدادهای رنگی داخلِ جامدادی‌اند و خط‌کش بیرونِ جامدادی است. کدام وسیله «بیرونِ» جامدادی است؟",
       "options": [
         {
           "id": "opt_1",
@@ -667,14 +667,14 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "تراش داخل کیف",
+          "label_fa": "مداد سبز",
           "value": 104
         }
       ],
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "خط‌کش"
+        "criteria": "جامدادی: مدادها و خط‌کش"
       },
       "correct_answer": {
         "value": 1,
@@ -687,7 +687,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «خط‌کش» است.",
+        "scaffolded_hint_fa": "ببین کدام وسیله داخلِ جامدادی جا نشده است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: خط‌کش.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: خط‌کش."
       }
@@ -701,7 +701,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ کنار تخته کلاس که مینا نشان می‌دهد، هواپیما «بالای» ابرها پرواز می‌کند و کشتی «روی» دریا حرکت می‌کند؛ کدام وسیله پایین‌تر است؟",
+      "prompt_fa": "در تصویرِ مینا، هواپیما بالای ابرها پرواز می‌کند و کشتی روی دریا می‌رود. کدام یکی «پایین‌تر» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -740,7 +740,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کشتی روی دریا» است.",
+        "scaffolded_hint_fa": "آسمان بالاست و دریا پایین؛ ببین کدام چیز نزدیکِ دریاست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کشتی روی دریا.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کشتی روی دریا."
       }
@@ -754,7 +754,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در کیف مدرسه که آرش نشان می‌دهد، پرنده روی شاخه بالای درخت نشسته و خرگوش پای تنه درخت است؛ کدام موجود در قسمت «بالا» قرار دارد؟",
+      "prompt_fa": "در تصویرِ آرش، پرنده بالای درخت روی شاخه نشسته و خرگوش پایینِ درخت است. کدام یکی «بالا» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -793,7 +793,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «پرنده» است.",
+        "scaffolded_hint_fa": "به نوکِ درخت نگاه کن؛ چه کسی آنجا نشسته است؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: پرنده.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: پرنده."
       }
@@ -807,7 +807,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ روی نیمکت حیاط که رها نشان می‌دهد، کفش‌ها زیر جاکفشی و کلاه روی طبقه بالای جاکفشی است؛ چه چیزی در قسمت «پایین» قرار دارد؟",
+      "prompt_fa": "در تصویرِ رها، کفش‌ها پایینِ جاکفشی‌اند و کلاه بالای آن است. چه چیزی «پایین» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -833,7 +833,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "کفش‌ها"
+        "criteria": "جاکفشی: کلاه و کفش‌ها"
       },
       "correct_answer": {
         "value": 1,
@@ -846,7 +846,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کفش‌ها» است.",
+        "scaffolded_hint_fa": "با دستت پایین را نشان بده و ببین در تصویر چه چیزی آنجاست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کفش‌ها.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کفش‌ها."
       }
@@ -860,7 +860,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در سینی میوه که امید نشان می‌دهد، چراغ به سقف آویزان است و فرش روی کف اتاق پهن شده است؛ کدام مورد در «بالاترین» بخش اتاق است؟",
+      "prompt_fa": "در اتاقِ امید، چراغ از سقف آویزان است و فرش روی زمین پهن است. کدام یکی از همه «بالاتر» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -899,7 +899,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «چراغ سقفی» است.",
+        "scaffolded_hint_fa": "سرت را بالا بگیر و ببین نزدیکِ سقف چه چیزی است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: چراغ سقفی.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: چراغ سقفی."
       }
@@ -913,7 +913,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در کارگاه ریاضی که ترانه نشان می‌دهد، در ردیف «🍎 در چپ — ⭐ در وسط — 📘 در راست»، کدام شکل در سمت «راست» ستاره دیده می‌شود؟",
+      "prompt_fa": "در تصویرِ ترانه، ستاره وسط است؛ سیب سمتِ چپِ ستاره و کتاب سمتِ راستِ ستاره است. کدام یکی «سمتِ راستِ» ستاره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -952,7 +952,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کتاب آبی 📘» است.",
+        "scaffolded_hint_fa": "دست راستت را بالا ببر و ببین کدام چیز در آن طرفِ ستاره است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کتاب آبی 📘.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کتاب آبی 📘."
       }
@@ -966,7 +966,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ روی میز کلاس که امیر نشان می‌دهد، در چیدمان «🟢 توپ در چپ — 🧸 عروسک در وسط — 🚗 ماشین در راست»، کدام وسیله در سمت «چپ» عروسک است؟",
+      "prompt_fa": "در تصویرِ امیر، عروسک وسط است؛ توپ سمتِ چپِ عروسک و ماشین سمتِ راستِ عروسک است. کدام یکی «سمتِ چپِ» عروسک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -992,7 +992,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "توپ سبز 🟢"
+        "criteria": "توپ، عروسک، ماشین"
       },
       "correct_answer": {
         "value": 1,
@@ -1005,7 +1005,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «توپ سبز 🟢» است.",
+        "scaffolded_hint_fa": "دست چپت را بالا ببر و ببین کدام چیز در آن طرفِ عروسک است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: توپ سبز 🟢.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: توپ سبز 🟢."
       }
@@ -1019,7 +1019,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در سبد پیک‌نیک که نرگس نشان می‌دهد، در قفسه «🥛 لیوان در چپ — 🍽️ بشقاب در وسط — 🥄 قاشق در راست»، قاشق در کدام سمت بشقاب قرار گرفته است؟",
+      "prompt_fa": "روی سفره‌ی نرگس، بشقاب وسط است؛ لیوان سمتِ چپِ بشقاب و قاشق سمتِ راستِ بشقاب است. قاشق کدام طرفِ بشقاب است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1058,7 +1058,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «سمت راست بشقاب» است.",
+        "scaffolded_hint_fa": "اول دست راست و دست چپت را پیدا کن، بعد ببین قاشق کنارِ کدام دست است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: سمت راست بشقاب.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: سمت راست بشقاب."
       }
@@ -1072,7 +1072,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در قفسه کتابخانه که پارسا نشان می‌دهد، در ردیف «🔺 مثلث — 🔵 دایره — 🟩 مربع»، کدام شکل دقیقاً «بین» مثلث و مربع قرار گرفته است؟",
+      "prompt_fa": "پارسا سه شکل را پشتِ سرِ هم چیده است: مثلث، دایره، مربع. کدام شکل «بینِ» مثلث و مربع است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1111,7 +1111,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «دایره آبی 🔵» است.",
+        "scaffolded_hint_fa": "شکلی که وسطِ دو شکلِ دیگر است را پیدا کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: دایره آبی 🔵.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: دایره آبی 🔵."
       }
@@ -1125,7 +1125,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ در باغچه مدرسه که بهار نشان می‌دهد، ماهی قرمز «داخل» تنگ آب است و گربه «بیرون» تنگ نگاه می‌کند؛ چه موجودی درون تنگ قرار دارد؟",
+      "prompt_fa": "در تصویرِ بهار، ماهی قرمز داخلِ تنگِ آب است و گربه از بیرونِ تنگ نگاه می‌کند. چه چیزی «داخلِ» تنگ است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1151,7 +1151,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "ماهی قرمز"
+        "criteria": "تنگ آب: ماهی و گربه"
       },
       "correct_answer": {
         "value": 1,
@@ -1164,7 +1164,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «ماهی قرمز» است.",
+        "scaffolded_hint_fa": "به آبِ داخلِ تنگ نگاه کن؛ چه چیزی در آن شنا می‌کند؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: ماهی قرمز.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: ماهی قرمز."
       }
@@ -1178,7 +1178,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در جعبه کاردستی که {{STUDENT_NAME}} نشان می‌دهد، مدادهای رنگی «درون» جامدادی و خط‌کش «کنارِ بیرون» جامدادی است؛ کدام وسیله بیرون جامدادی است؟",
+      "prompt_fa": "در تصویرِ {{STUDENT_NAME}}، مدادهای رنگی داخلِ جامدادی‌اند و خط‌کش بیرونِ جامدادی است. کدام وسیله «بیرونِ» جامدادی است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1187,7 +1187,7 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "تراش داخل کیف",
+          "label_fa": "مداد سبز",
           "value": 102
         },
         {
@@ -1217,7 +1217,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «خط‌کش» است.",
+        "scaffolded_hint_fa": "ببین کدام وسیله داخلِ جامدادی جا نشده است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: خط‌کش.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: خط‌کش."
       }
@@ -1231,7 +1231,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ روی فرش اتاق که سارا نشان می‌دهد، هواپیما «بالای» ابرها پرواز می‌کند و کشتی «روی» دریا حرکت می‌کند؛ کدام وسیله پایین‌تر است؟",
+      "prompt_fa": "در تصویرِ سارا، هواپیما بالای ابرها پرواز می‌کند و کشتی روی دریا می‌رود. کدام یکی «پایین‌تر» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1270,7 +1270,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کشتی روی دریا» است.",
+        "scaffolded_hint_fa": "آسمان بالاست و دریا پایین؛ ببین کدام چیز نزدیکِ دریاست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کشتی روی دریا.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کشتی روی دریا."
       }
@@ -1284,7 +1284,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ در ویترین اسباب‌بازی که کیان نشان می‌دهد، پرنده روی شاخه بالای درخت نشسته و خرگوش پای تنه درخت است؛ کدام موجود در قسمت «بالا» قرار دارد؟",
+      "prompt_fa": "در تصویرِ کیان، پرنده بالای درخت روی شاخه نشسته و خرگوش پایینِ درخت است. کدام یکی «بالا» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1310,7 +1310,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "پرنده"
+        "criteria": "درخت: پرنده و خرگوش"
       },
       "correct_answer": {
         "value": 1,
@@ -1323,7 +1323,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «پرنده» است.",
+        "scaffolded_hint_fa": "به نوکِ درخت نگاه کن؛ چه کسی آنجا نشسته است؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: پرنده.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: پرنده."
       }
@@ -1337,7 +1337,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ کنار تخته کلاس که نیلوفر نشان می‌دهد، کفش‌ها زیر جاکفشی و کلاه روی طبقه بالای جاکفشی است؛ چه چیزی در قسمت «پایین» قرار دارد؟",
+      "prompt_fa": "در تصویرِ نیلوفر، کفش‌ها پایینِ جاکفشی‌اند و کلاه بالای آن است. چه چیزی «پایین» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1376,7 +1376,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کفش‌ها» است.",
+        "scaffolded_hint_fa": "با دستت پایین را نشان بده و ببین در تصویر چه چیزی آنجاست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کفش‌ها.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کفش‌ها."
       }
@@ -1390,7 +1390,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در کیف مدرسه که پویا نشان می‌دهد، چراغ به سقف آویزان است و فرش روی کف اتاق پهن شده است؛ کدام مورد در «بالاترین» بخش اتاق است؟",
+      "prompt_fa": "در اتاقِ پویا، چراغ از سقف آویزان است و فرش روی زمین پهن است. کدام یکی از همه «بالاتر» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1429,7 +1429,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «چراغ سقفی» است.",
+        "scaffolded_hint_fa": "سرت را بالا بگیر و ببین نزدیکِ سقف چه چیزی است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: چراغ سقفی.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: چراغ سقفی."
       }
@@ -1443,7 +1443,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ روی نیمکت حیاط که مینا نشان می‌دهد، در ردیف «🍎 در چپ — ⭐ در وسط — 📘 در راست»، کدام شکل در سمت «راست» ستاره دیده می‌شود؟",
+      "prompt_fa": "در تصویرِ مینا، ستاره وسط است؛ سیب سمتِ چپِ ستاره و کتاب سمتِ راستِ ستاره است. کدام یکی «سمتِ راستِ» ستاره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1469,7 +1469,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "کتاب آبی 📘"
+        "criteria": "سیب، ستاره، کتاب"
       },
       "correct_answer": {
         "value": 1,
@@ -1482,7 +1482,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کتاب آبی 📘» است.",
+        "scaffolded_hint_fa": "دست راستت را بالا ببر و ببین کدام چیز در آن طرفِ ستاره است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کتاب آبی 📘.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کتاب آبی 📘."
       }
@@ -1496,7 +1496,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در سینی میوه که آرش نشان می‌دهد، در چیدمان «🟢 توپ در چپ — 🧸 عروسک در وسط — 🚗 ماشین در راست»، کدام وسیله در سمت «چپ» عروسک است؟",
+      "prompt_fa": "در تصویرِ آرش، عروسک وسط است؛ توپ سمتِ چپِ عروسک و ماشین سمتِ راستِ عروسک است. کدام یکی «سمتِ چپِ» عروسک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1535,7 +1535,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «توپ سبز 🟢» است.",
+        "scaffolded_hint_fa": "دست چپت را بالا ببر و ببین کدام چیز در آن طرفِ عروسک است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: توپ سبز 🟢.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: توپ سبز 🟢."
       }
@@ -1549,7 +1549,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در کارگاه ریاضی که رها نشان می‌دهد، در قفسه «🥛 لیوان در چپ — 🍽️ بشقاب در وسط — 🥄 قاشق در راست»، قاشق در کدام سمت بشقاب قرار گرفته است؟",
+      "prompt_fa": "روی سفره‌ی رها، بشقاب وسط است؛ لیوان سمتِ چپِ بشقاب و قاشق سمتِ راستِ بشقاب است. قاشق کدام طرفِ بشقاب است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1588,7 +1588,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «سمت راست بشقاب» است.",
+        "scaffolded_hint_fa": "اول دست راست و دست چپت را پیدا کن، بعد ببین قاشق کنارِ کدام دست است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: سمت راست بشقاب.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: سمت راست بشقاب."
       }

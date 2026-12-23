@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد بادکنک رنگیهایِ نیلوفر (در سبد پیک‌نیک)، مکان عددِ «۱ ده‌تایی و ۳ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "نیلوفر یک بستهٔ ده‌تایی و ۳ بادکنک تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 13,
@@ -62,7 +62,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۳ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۳ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۳ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد."
       },
@@ -164,7 +164,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "برای نمایش تعداد پرتقالهایِ پویا (در جعبه کاردستی)، مکان عددِ «۱ ده‌تایی و ۱ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "پویا یک بستهٔ ده‌تایی و ۱ پرتقال تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 11,
@@ -182,7 +182,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۱ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۱ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۱ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد."
       },

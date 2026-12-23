@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ ترانه (روی فرش اتاق) اکنون ۶ عدد مدادشمعی قرار دارد؛ چند مدادشمعی دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ ترانه، ۶ مدادشمعی هست. چند مدادشمعی دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -51,8 +51,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۶ تا ۱۰ بشمار؛ ۴ مورد کم است.",
+        "hint_on_first_error_fa": "از ۶ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۶، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۴ مدادشمعی بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۴ مدادشمعی بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩)."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "{{STUDENT_NAME}} در ویترین اسباب‌بازی ۱۰ عدد دفترچه تکی جمع کرده است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
+      "prompt_fa": "{{STUDENT_NAME}} ۱۰ دفترچه روی میزش گذاشته است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ مینا در مسابقهِ کنار تخته کلاس با کمک سنجاقک، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "مینا در مسابقهٔ سرود ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -130,7 +130,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ امیر (در کیف مدرسه) اکنون ۹ عدد صدف دریایی قرار دارد؛ چند صدف دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ امیر، ۹ صدف دریایی هست. چند صدف دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -168,8 +168,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۹ تا ۱۰ بشمار؛ ۱ مورد کم است.",
+        "hint_on_first_error_fa": "از ۹ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۹، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۱ صدف بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۱ صدف بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩)."
       }

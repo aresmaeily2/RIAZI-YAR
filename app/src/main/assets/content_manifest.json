@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "content_version": "2026.12.19.2",
+ "content_version": "2026.12.23.1",
  "min_app_version_code": 30,
  "files": [
   {
@@ -21,71 +21,71 @@
    "kind": "content",
    "local": "content_v2/assessments/G1-L01_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L01_assessment.json",
-   "size": 7233,
-   "sha256": "cd38d29a06caf8bb558f82169097f0dc619fd8e60cf769e6d50aef55cf203f63"
+   "size": 6958,
+   "sha256": "8ca222c7bd67d1b316b1ef19b5400ffece7bb58406839a98fbee3ee963e419df"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L02_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L02_assessment.json",
-   "size": 10067,
-   "sha256": "57652d061d3d888aa04355ac52c06e33e33fefcc66fb4a402ab56f2157e8d1b5"
+   "size": 9737,
+   "sha256": "4381891d65e43f6be4c62611161842c296bcd4bfca6c064902caedc3025a8f49"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L03_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L03_assessment.json",
-   "size": 9422,
-   "sha256": "678642a6947afefeea36a8425367e1492af8c62ec8ea647da1c8778f15ca6a9e"
+   "size": 9340,
+   "sha256": "83662ff16c3900ada6a68da4b267976680bb772fa5e2c8c7337af58f2d9ba7cd"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L04_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L04_assessment.json",
-   "size": 6689,
-   "sha256": "d15fe9cff428869826146d07ab01886248b26c253850269bc7a2e01266754a57"
+   "size": 6634,
+   "sha256": "4d736c0d774c1731177388327d8d6282f3fc2858b9edaf2050de65545d63f42a"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L05_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L05_assessment.json",
-   "size": 9425,
-   "sha256": "dd901622efba887620e2e2da87c1be27776e9ffa6e92d0add58a260068188b81"
+   "size": 9342,
+   "sha256": "10feae8991f9d10ce98fd7ab675ee00f2ab6f517b72c67c1cad5d3d0cde9d88a"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L06_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L06_assessment.json",
-   "size": 7447,
-   "sha256": "a5c1f52d3239b70d93af7b5a7d7b484dc232b10307aad2d7eb6365eb0cd08952"
+   "size": 7182,
+   "sha256": "874db74411752a71ef3cdc46f6a7004b8ff3a0bb87d2173da725aac685be8331"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L07_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L07_assessment.json",
-   "size": 7528,
-   "sha256": "134e61216c8bd942d7b2406280e4d7b1b28b46008809ceb25bd2fb9c06daab0d"
+   "size": 7192,
+   "sha256": "045feffe2d23bf38a85e5be859a97fa1943b2ea555b70a67bb08e5e528fbcd13"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L08_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L08_assessment.json",
-   "size": 7960,
-   "sha256": "60687ef9bc2c910bc3232661e3bcfa984688f348bb0006a929fda4f338ef789a"
+   "size": 7563,
+   "sha256": "61dd193d698a5b4fe84256f7cfdafcc0ebea428c5b09f3ce7b102f3c19a17e7e"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L09_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L09_assessment.json",
-   "size": 8303,
-   "sha256": "cd93bc866b1201da26eae6fd2fd1306031f0886be26500ab878b42c4ffe5d83c"
+   "size": 8883,
+   "sha256": "6de45d8f594b2a48dbdc3d6845256f58fc4961dffc35c9a9b7517ff10d2ad57f"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L10_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L10_assessment.json",
-   "size": 8411,
-   "sha256": "efae41bc016f553d3b36025fe6de471de767f41d3c12aa4f4788055beb864366"
+   "size": 8166,
+   "sha256": "a3d973da92a2c6229ec1f822525c9c17762ff693f598bbcf6141bfa7dd4cf4cb"
   },
   {
    "kind": "content",
@@ -98,22 +98,22 @@
    "kind": "content",
    "local": "content_v2/assessments/G1-L12_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L12_assessment.json",
-   "size": 7891,
-   "sha256": "7e9103ef9ba6c2cd7264ec119fb059d1b65718b71d7b154e85329e1b0ff3c7b6"
+   "size": 8059,
+   "sha256": "7600fcf88bf39ecfd30199171d55cf9addb6486aefe2227a60ac67ec6a726462"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L13_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L13_assessment.json",
-   "size": 7148,
-   "sha256": "ee07d3b6a527232c37cefaf49a473550fc5f810cefc2c55df4578860ce3f1317"
+   "size": 7147,
+   "sha256": "7182c72cac4863f800f2039913e7be0a723ac1c8aac7b4b74e0d9851ebac564c"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L14_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L14_assessment.json",
-   "size": 7997,
-   "sha256": "4e7dd757ce1f93fc5cc00e9df906d7a59ca6976f64d2df9d4ef2a3be8925bd1c"
+   "size": 7996,
+   "sha256": "2b641e016fe0e2379dddb0916cd14bb3c702c1b7fcf28cd2019b3f180faf25a5"
   },
   {
    "kind": "content",
@@ -126,36 +126,36 @@
    "kind": "content",
    "local": "content_v2/assessments/G1-L16_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L16_assessment.json",
-   "size": 7206,
-   "sha256": "d8bc021331eef85915502b7fdea36cc20b2d276ebe39114064de3ea737a20763"
+   "size": 7205,
+   "sha256": "5e18fc522f93845a30002dfa655a2e2bf8ab8d31558e06f5bed30144f9790531"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L17_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L17_assessment.json",
-   "size": 8504,
-   "sha256": "c511a98dfed56f4b3bc607f42b7cf0bd0b288b4684dc8d6ce6b9ffe008d6788f"
+   "size": 8503,
+   "sha256": "5ee0b3f8c4ed682d348453b817a62d5ea7e0093d120f6c0d06a8c6f898979c62"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L18_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L18_assessment.json",
-   "size": 7594,
-   "sha256": "c41aa705c432344058ffd101923767ac9e35dc7e6b2dc3b2a89a1c8d025551db"
+   "size": 7494,
+   "sha256": "ee5f68ac5f6a4eeec645540223ddec083aa223affdde2155cc5910ab8975e0c8"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L19_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L19_assessment.json",
-   "size": 7610,
-   "sha256": "8a165a33a1929f6f30c0e2fc24460c57e9e174e75214319a369d44921b687bcd"
+   "size": 7525,
+   "sha256": "ed4a7d94e4f17932accc80eec1354d5c151b88cef48d247c3d6328895a6b9a4c"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L20_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L20_assessment.json",
-   "size": 8896,
-   "sha256": "7c2ac24d4c36ed73cc59890c8a0f4152f1eb141fd070422a2ac18aaf4e6d2f78"
+   "size": 9373,
+   "sha256": "5ad3f7d5eb16acb828b5716f1fb8a240cf6ab54b72f44401e169dd710fa160fa"
   },
   {
    "kind": "content",
@@ -168,71 +168,71 @@
    "kind": "content",
    "local": "content_v2/assessments/G1-L22_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L22_assessment.json",
-   "size": 7018,
-   "sha256": "7ca9ecdf6a74476535bc8d58a5f4588a93440aaed390e71f4405ee42f538733b"
+   "size": 7017,
+   "sha256": "b579e883e9e9e13b7cbdf4b715e33d68fdd28e53f62e9a7d31917fa2db11d550"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L23_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L23_assessment.json",
-   "size": 8903,
-   "sha256": "34172220ca712f4c43faee78a1db264bc64cc6b9d470bd322fd1918e5f1688c7"
+   "size": 8931,
+   "sha256": "da794a7f9cb8b4342634ffdb38d1c4e2d9c5df98a9099a6aad08da7152cf0403"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L24_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L24_assessment.json",
-   "size": 8175,
-   "sha256": "48236dfa05fbd9f843ac65a286569fe30ce9e975f5a51406f7bcdea29be25df8"
+   "size": 8452,
+   "sha256": "86f6293063fd65c4c991238f0566d37377e74d65f902f6a38e043bad3703afc8"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L25_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L25_assessment.json",
-   "size": 9675,
-   "sha256": "97524619170353656e77110acb6a6e084e9ffcfea39b599ee15497fb97bb3841"
+   "size": 9516,
+   "sha256": "cb599db549a7d4d0cb6c0aa2e12fb44d22e818f1afa27edd193b30bb32ede60d"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L26_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L26_assessment.json",
-   "size": 9429,
-   "sha256": "3aae0327afb2ad918c4332d65c6641aa8779c020adb1cf949371f3c7af87a85c"
+   "size": 9492,
+   "sha256": "da25e2f6186f4608e5344e1125fcedc1235007a66d75c83869ba39dead904826"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L27_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L27_assessment.json",
-   "size": 8393,
-   "sha256": "95b9d38983f50a66592bf9404638fb49019cd35cdfb4f456ff1cc58a52087619"
+   "size": 8357,
+   "sha256": "ba197b551535ca35f3a927072f4dc6e60341e499c9dee59c3d5509e3b278f2d5"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L28_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L28_assessment.json",
-   "size": 7922,
-   "sha256": "3fde4789c7cfcd5be0b31c6edeaf02ee273b10df6711bff3419c88e2e9c75d66"
+   "size": 7896,
+   "sha256": "9f3353aca755fdde95cf043a74c06a4fd38f4dcbcc79cb1ac6cc051a6df3c0c1"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L29_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L29_assessment.json",
-   "size": 8108,
-   "sha256": "24a47997fda99c555a2f64a32a2b1eeb668e49e894ec41c69ce156b1f60ab7ff"
+   "size": 8083,
+   "sha256": "e4c17ae081c08fc4a931714e4c5fb74883149f54ecdebfd2c9b3bfe25ccb7446"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L30_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L30_assessment.json",
-   "size": 8209,
-   "sha256": "e155196f8996ffeed692f668e38f6b42f20d425e7aef8fbf9d765a755d642686"
+   "size": 8183,
+   "sha256": "5f5517a08b802852d00c027a1340e57dc49c6139741aea2fc58ff9b4565a857c"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L31_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L31_assessment.json",
-   "size": 9061,
-   "sha256": "cf2a5d90b73eaf3142e73483b4f6872b024362f7524910b3bf15802771d1c49d"
+   "size": 9557,
+   "sha256": "e0dee277e872e288b50ce1fc4b5ea6baba033eb8da074d98dcb9646f1e569476"
   },
   {
    "kind": "content",
@@ -252,8 +252,8 @@
    "kind": "content",
    "local": "content_v2/assessments/G1-L34_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L34_assessment.json",
-   "size": 8315,
-   "sha256": "ddb4493ef33cf5fa6972ac861d32b33fdb8883efd130268bc4e426484279ea20"
+   "size": 8351,
+   "sha256": "73c19452fe01733aefb910c3cd03d7dfa00f3152a6b7ffead1ea4520a314ec5a"
   },
   {
    "kind": "content",
@@ -266,29 +266,29 @@
    "kind": "content",
    "local": "content_v2/assessments/G1-L36_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L36_assessment.json",
-   "size": 9082,
-   "sha256": "bdca9d0006eb4e433cca74911c738d3b1f04ec878f65fcbeb7f7f37008978400"
+   "size": 8767,
+   "sha256": "80b8b793f42cfd567eef13563d4353b101768125c6f8321cf9cbb94a68b76db5"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L37_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L37_assessment.json",
-   "size": 9095,
-   "sha256": "75ea5c4f17550d634cafbbd4f3a8f240617d28f0555fdc0e58532bc08ef2af2a"
+   "size": 9191,
+   "sha256": "85a7e4f640567ae48260b054af0ab6c989af796e1eec935e75e50bed52c73e54"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L38_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L38_assessment.json",
-   "size": 8655,
-   "sha256": "a07bb214bf949fc89a8255e22cf6a9ce5945cc014160ccea0bcb3a03822ca429"
+   "size": 8811,
+   "sha256": "aba474162ffac5559fa66ba5856d07a62edb059bb114dd07f00eac56a6be40cf"
   },
   {
    "kind": "content",
    "local": "content_v2/assessments/G1-L39_assessment.json",
    "path": "app/src/main/assets/content_v2/assessments/G1-L39_assessment.json",
-   "size": 9417,
-   "sha256": "a14060b460d31c004a69cd1cbc1952d8496edc759890e4d8699a4cafaccf8f7d"
+   "size": 9583,
+   "sha256": "972f17613f30b4e5f1deaec043036dd34b145e1db1640ff1310f18608ae7a2e5"
   },
   {
    "kind": "content",
@@ -637,15 +637,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L01_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L01_independent_30q.json",
-   "size": 51604,
-   "sha256": "2ae5da19ea24be69299f09decb8109036a3604c58122322e50c73a4fe584605a"
+   "size": 50156,
+   "sha256": "ec886a6585d47d61a4c130dd9320fb06227ac2fb93c4b5464f6a3a3b6cadfd0c"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L01_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L01_lesson.json",
-   "size": 64762,
-   "sha256": "3cdf33f6eb2abae4db6d30d2e342773b79efa4c1e1c14c165e7ecc44ca276f24"
+   "size": 63193,
+   "sha256": "967045bb899fe891fd25488c640b8a994345bc789756f5b028e891af4194cffd"
   },
   {
    "kind": "content",
@@ -658,15 +658,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L02_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L02_independent_30q.json",
-   "size": 59320,
-   "sha256": "2b0749f4a24699013351310afc38fdc50b116028a4534a67dc1615c4f8b41efb"
+   "size": 57076,
+   "sha256": "2d0eee78d3891e11bd7c32f221257adefef1e92be599eaec7013131da42746a9"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L02_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L02_lesson.json",
-   "size": 73031,
-   "sha256": "dd479af292ae3a3ed60abc8c778fc7248852d026809e2e627ff52998d1e6631a"
+   "size": 70642,
+   "sha256": "0873792d559ad54802577bc7a0005e7a7b36caa61ad8aa191280bef447a51af6"
   },
   {
    "kind": "content",
@@ -679,15 +679,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L03_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L03_independent_30q.json",
-   "size": 56302,
-   "sha256": "d4946503130ef68a4eae35823ba58a594aa1bc0a64321dd5f6bdeacf036ab5d7"
+   "size": 55535,
+   "sha256": "a59d8f18f59e08cbb2c59d1b6e43aa2c7e5ec3237df7ceac3325ec3d21963d6b"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L03_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L03_lesson.json",
-   "size": 69167,
-   "sha256": "22e5841783648deeaec73e1d02a6038891d9aefd450fac8d4d36110b62a661a3"
+   "size": 68325,
+   "sha256": "2dce1f21a386e90de85ea36e661fb363fa594f1f1c2af94d8533f25b179b13ce"
   },
   {
    "kind": "content",
@@ -700,36 +700,36 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L04_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L04_independent_30q.json",
-   "size": 46917,
-   "sha256": "efac48a1dba805f9ed004a269c655e979d00fadbf0f819a358728c518f6d1a0a"
+   "size": 47055,
+   "sha256": "27cbee4c37a9c9f6fa20153b0c12ebd1385de157e8e583491da9d9d103e12011"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L04_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L04_lesson.json",
-   "size": 59121,
-   "sha256": "5b9e17d9848137913bb9f68ba4b596affdcd6ffd74f8c4cff97ab3e10a09f784"
+   "size": 59195,
+   "sha256": "c3d137e783dc81da6d57c6ac7a56449c54c267dd4b8ecbe5c332029c73717d4b"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L05_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L05_examples.json",
-   "size": 3171,
-   "sha256": "00965c10ae2c5b06cdf46c1812bc4aafdcd776d98e00d131eb12d2283b4b459c"
+   "size": 3170,
+   "sha256": "0ccd5829a8980f6b2fa1ba097a622d511e5362d860584be5872aff86c519e0b6"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L05_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L05_independent_30q.json",
-   "size": 56313,
-   "sha256": "63620d50b24ec78f0b70730d764e016ea0cb8839976a03eeee6b0f7bdd5b1a09"
+   "size": 55545,
+   "sha256": "4b2a443e072615f716518af75f4a14ecb1224ea0e55d45f4b35601dfcdd84c05"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L05_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L05_lesson.json",
-   "size": 69436,
-   "sha256": "9d091d6ff730109f277476c6cd4f876dd853b2157811cb2838e7e12e7bff8ba7"
+   "size": 68593,
+   "sha256": "11c8ab9ebb88f1a3d787682d7c4e7da0af881cd755ac497ffbb0aa6f99e29b3c"
   },
   {
    "kind": "content",
@@ -742,15 +742,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L06_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L06_independent_30q.json",
-   "size": 49500,
-   "sha256": "53d6cdca586cc5cdd4d5982bdeb3123b9aeb17deecd4e170a4cad83092b00687"
+   "size": 47758,
+   "sha256": "9941ca9f0b926b02a1eade34c8567f9b4078cea7d870f88229aef05275be17a6"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L06_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L06_lesson.json",
-   "size": 61629,
-   "sha256": "97d7ed9c81d082dda2271755a9be40035dd638bb6ea46755f2536e81ebafa69d"
+   "size": 59696,
+   "sha256": "459c27268073815532a3452597475bdc91fe04b7daefef787158c9d3cb0aa365"
   },
   {
    "kind": "content",
@@ -763,36 +763,36 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L07_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L07_independent_30q.json",
-   "size": 45883,
-   "sha256": "4df26ba017dbf24aa7c69426db60f79279d48ab51569fa0b54cff77c81b396f8"
+   "size": 43856,
+   "sha256": "e820854934981a5b6733a869468f8dcb481d56ea71da5aac5e7d40314ac6d99d"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L07_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L07_lesson.json",
-   "size": 57688,
-   "sha256": "90378dd1cbc939bd7364d3241cff699e9bea20b693c10df327e93ba1d0ed1db4"
+   "size": 55469,
+   "sha256": "711c8d1b84842dff36de137b094f523ea5b7bb2b56420170b84777265742faa2"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L08_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L08_examples.json",
-   "size": 3080,
-   "sha256": "c8ca50846dfa30609f5502917d0fe4a4b68a9fdc4b243269dd7a1325888c6d24"
+   "size": 3079,
+   "sha256": "c7df96d7a7365ca24204bc9fb0b670696d5cb45f0dbee67c504b22b07a98f7e5"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L08_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L08_independent_30q.json",
-   "size": 46086,
-   "sha256": "99bd6f63b909b75edb98e3f68a1e9a058e2969fc58f8ef755cc083bf892081e9"
+   "size": 44428,
+   "sha256": "fa24262084711adb2dcd616886a26c10e4e7df45710b25d5fbbd31d155f5f7f0"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L08_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L08_lesson.json",
-   "size": 58010,
-   "sha256": "40afabd039cb478a729b65cb8fa098e8f78ca5f9fa4d18e0bf814da8e0dcb92c"
+   "size": 56234,
+   "sha256": "b388b2a05a3791390ff05ed2091923a818c72507a9403bd4f1d80fb230308f9f"
   },
   {
    "kind": "content",
@@ -805,15 +805,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L09_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L09_independent_30q.json",
-   "size": 51922,
-   "sha256": "b1a67e1f0b8f61f8565c757a433edb5edb90dd6ef310cbc63a6affa7d1120627"
+   "size": 55936,
+   "sha256": "f96fc65cbf1bfcad7e9d4277d6d80b752569274ced7359a31637be52a40d10f8"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L09_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L09_lesson.json",
-   "size": 65134,
-   "sha256": "99281b1cce6cb6fb174e4f33f3e30b2d4b37ceebc987db8e862b15c17f82f788"
+   "size": 69601,
+   "sha256": "f04aa5488b035649866dd0385896327df33042e5a4db24f20d4cf110784ca950"
   },
   {
    "kind": "content",
@@ -826,15 +826,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L10_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L10_independent_30q.json",
-   "size": 48081,
-   "sha256": "f0ef95d835d5e44589e261d7b2c1e2da597bc2a8e9ea90244bab0668eb3abe00"
+   "size": 46674,
+   "sha256": "b3fb74b7c5481628dcbda2cb056e1e336d197cc6a2a281ec8eb1d7f46825c894"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L10_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L10_lesson.json",
-   "size": 60088,
-   "sha256": "e9e163611b39a37ce34cf8a302ef679585347ed05eb88c6e41f55d71ea991f63"
+   "size": 58568,
+   "sha256": "328b41dc6b62e11f2749a2900cc646dbcfd14ceccf1ea552fa3c3d7aacfadc6d"
   },
   {
    "kind": "content",
@@ -868,57 +868,57 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L12_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L12_independent_30q.json",
-   "size": 45519,
-   "sha256": "ede87daf2dd63f9b2b17664d3edfb8ae1a5521886f428ca2a867161f34216154"
+   "size": 46817,
+   "sha256": "92fa5d6e1dfa49aab0758c5e61a6ccd6bc1cb65a399110677fdeaa00b1cbad3d"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L12_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L12_lesson.json",
-   "size": 57645,
-   "sha256": "38c67e547337a68703edb5f627963ffa8026fe00904f74f8f6a60ddcf29cb470"
+   "size": 59022,
+   "sha256": "33a48ac84862b580b6cc3376e1480156379cbf60a591f33de7ef5bcb76e0957a"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L13_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L13_examples.json",
-   "size": 2996,
-   "sha256": "986427ac57e2dfea4ece2b540bdd18b11f0e2e450f8cca5ca2e8f08a9ac1099d"
+   "size": 2995,
+   "sha256": "f2873d442734262eadb793baa3d33e698bc2e44208012736b87e123ea6aa4881"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L13_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L13_independent_30q.json",
-   "size": 41808,
-   "sha256": "0c5f7f85647bedbdd1bfd9f6b8be4bc0a8b81904126e1be9fb94eb5e9c2cb0cf"
+   "size": 41807,
+   "sha256": "25114bccf82f3bdc23a0258aeb7433a38f8d862fe150496c9f685d5bafb31214"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L13_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L13_lesson.json",
-   "size": 52927,
-   "sha256": "b66a4ecc398e0f5af2b4576e8fc68dc5950728bffaf0f392166872f018ccfaab"
+   "size": 52926,
+   "sha256": "86c2fe826e65c052536dcef1fe2e39294cb32c73bed2ffff8fa1790af9fa3bfd"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L14_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L14_examples.json",
-   "size": 3053,
-   "sha256": "3dafdaf32f84192054ab717aa412f2d5277cfd90ef6bfeda7e54921e4ca565d3"
+   "size": 3052,
+   "sha256": "b625d1e2dfa2f18fae55566774a9999fb76cb73de2f7a5c84cf9da0df21726e1"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L14_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L14_independent_30q.json",
-   "size": 46113,
-   "sha256": "305abbf5a3c6738c13db115d260433cc79af4e5a8aced99e1668b139ffe9fa42"
+   "size": 46112,
+   "sha256": "83388780701b8393f477260f7000afa57c3cdaa941460ab214dbb2b347435157"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L14_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L14_lesson.json",
-   "size": 57865,
-   "sha256": "3fbaa74f8cf00f1f617a2d44b2624c6b2adf371535f13fe468fbeca6c6674af1"
+   "size": 57864,
+   "sha256": "8d8ebdf639fb16f8b4c40ade4e611c57274637d5560b70624b57df3c91973863"
   },
   {
    "kind": "content",
@@ -945,43 +945,43 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L16_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L16_examples.json",
-   "size": 3076,
-   "sha256": "e9580bf47711e8fbaf97f001ae1d34fcca1202d82320563ccaa41582b47f09e6"
+   "size": 3075,
+   "sha256": "da2ed5a1922fce927efcbdbb67d0743d82e952c276da586032744421a4b398a6"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L16_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L16_independent_30q.json",
-   "size": 42421,
-   "sha256": "c9e10889879dbf017895c1bf2aa2f1f4ce2724c345f11200a03e4cdbfb52e7b1"
+   "size": 42420,
+   "sha256": "7a3e75ee0d03979223f7d80595abb1e7d041e8a664fff9603063bdb329e28880"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L16_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L16_lesson.json",
-   "size": 53743,
-   "sha256": "0fde8aaf91aa5d59792434ee63c31125c4f646eb2a29a659ad41eecb4605fee3"
+   "size": 53742,
+   "sha256": "0d821f65d324495515973aa136eafbabdc86aba66ae49fc84bf4f8c1be458372"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L17_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L17_examples.json",
-   "size": 3101,
-   "sha256": "46f996e09655ebf5464f0c634ba84a50b6d7c47bf8013e60272f5ee78b1dd98c"
+   "size": 3100,
+   "sha256": "470c253ab0eee554c6ec90349732e7c8634f7cf634413538d197ccc0f40a07c9"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L17_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L17_independent_30q.json",
-   "size": 47423,
-   "sha256": "d7904a0c2774318d21459d2795f833fe19ea25b9a5d3161ea1860525149af359"
+   "size": 47422,
+   "sha256": "eb59d5b592f578055267949c84c24aed7e0da1e3eb32cf0a4c1040cf5eae2263"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L17_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L17_lesson.json",
-   "size": 59539,
-   "sha256": "ae380bcae69eb0b268b352bb661421293ea3a61904c6d6402fa330935ab45890"
+   "size": 59538,
+   "sha256": "732cf9fbbf0654de47de419df1602cfab0015eb6e22ae3e13cde1bc4f2fc78b9"
   },
   {
    "kind": "content",
@@ -994,15 +994,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L18_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L18_independent_30q.json",
-   "size": 46295,
-   "sha256": "5f87b161249c15cfa08830531e47b183b99922552797fd39086b4463090a757e"
+   "size": 45894,
+   "sha256": "fb539a5245d66c3cf52c2b6ddd9bb61c0174202e5e8e6e6f93a419de2d94317a"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L18_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L18_lesson.json",
-   "size": 58121,
-   "sha256": "bed0f0246ece9c9292b5bca5d1ebc473384f43f46b0dd2272f11930e33a21258"
+   "size": 57681,
+   "sha256": "14a066d60cf66357474d3862299f34e2275ce96dccca77bc678a5234d3a4f096"
   },
   {
    "kind": "content",
@@ -1015,15 +1015,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L19_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L19_independent_30q.json",
-   "size": 46361,
-   "sha256": "fda56a0ad898efee42cdc8e3290d30df7d0e4452e131e225fcd985211c5bb1e6"
+   "size": 46084,
+   "sha256": "43da78a3ae9c1b6f4a7af456ee41f6a46b4d9309c7b211895b0a778ad6519e9f"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L19_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L19_lesson.json",
-   "size": 58204,
-   "sha256": "a95a53a758906536f11e777d3b3799c3a8ee61630b0c87c430c0e726b34ed7bf"
+   "size": 57911,
+   "sha256": "dad7eda5f5b2558ffe1e8cf114d5692f823991e728905a80d53fb3b95cbc4a1d"
   },
   {
    "kind": "content",
@@ -1036,15 +1036,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L20_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L20_independent_30q.json",
-   "size": 53079,
-   "sha256": "0ab11d7a07727938182aaaa779ff801828054915bdcafcc4e67796f19b01a5db"
+   "size": 55998,
+   "sha256": "770252a9994558ca1f54748bd8e8f9f01af61397a74e0bb11c07e8c2b91f578c"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L20_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L20_lesson.json",
-   "size": 65188,
-   "sha256": "8c5b013e8db0330a4d6cfa392f720fae29e76757c7a66a01a2a85989dcb390aa"
+   "size": 68381,
+   "sha256": "e055e61aeaa3d05177d53399952ccfa2644f091794f7373d79462f82d6756035"
   },
   {
    "kind": "content",
@@ -1071,22 +1071,22 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L22_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L22_examples.json",
-   "size": 3017,
-   "sha256": "be74fc46b9ed47cf2de0b2246350f08a2bddb248f16b62720868507425395f98"
+   "size": 3016,
+   "sha256": "af65db41f6f85c742ffe3d55d00afcdb5c8bed1634afbf385871fa958f2c1790"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L22_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L22_independent_30q.json",
-   "size": 41084,
-   "sha256": "59ec932410a630d0cefd0efa2b67f32bb2077984926d1f58cd08c65ddd130b84"
+   "size": 41083,
+   "sha256": "2d18d57b9ed9ea977fa577a74c0fd6deca3dd610b550a76afb2cc634e5c123e1"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L22_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L22_lesson.json",
-   "size": 52341,
-   "sha256": "788910c81a89f542ce0eb412f4a096841c299b1e3558b5e28a006e5370641235"
+   "size": 52340,
+   "sha256": "0574b8d8e4e97bb01a55630bd72390a65e3fd6b22ef0b9a1f44a03ef1d26de6e"
   },
   {
    "kind": "content",
@@ -1099,15 +1099,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L23_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L23_independent_30q.json",
-   "size": 51311,
-   "sha256": "98bd9381884e322a9478e0e1322131e3c8e57aa7e219302a2560dc5b3146fa1f"
+   "size": 51785,
+   "sha256": "5526f9a4786bc101444b8105db6c7bc96d6884c6699c994f29960790eb20afcd"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L23_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L23_lesson.json",
-   "size": 64716,
-   "sha256": "e4279f35df1a3f01edf69fe1c6ffcdf60e5e60e98a9ac53254147a91694ff7f4"
+   "size": 65181,
+   "sha256": "c373b2b765f9ce56bf0b8b5a4db5604c63d29993969a7fd3121f3c39dc7ae81d"
   },
   {
    "kind": "content",
@@ -1120,15 +1120,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L24_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L24_independent_30q.json",
-   "size": 48420,
-   "sha256": "5daf4de2e2f4892400c8517fbeedc254db1713d5d9afae8a10819b4eb5ea2325"
+   "size": 49891,
+   "sha256": "749c235437b5d02dc51c5171260cdf7d3c4e12f948b7146eee44d560e3a600ef"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L24_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L24_lesson.json",
-   "size": 60619,
-   "sha256": "93a50b3f6eab66d35ad4314bc08a9fc9bc73f9b83c9260d043dd54f2eb86e7c7"
+   "size": 62286,
+   "sha256": "140099308ef79ddfc21446670e6477bb11f22a23fccaa8b2fee679576568d839"
   },
   {
    "kind": "content",
@@ -1141,36 +1141,36 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L25_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L25_independent_30q.json",
-   "size": 55161,
-   "sha256": "07b470bdd2f8e279b35f7aff9566440807550ac5bc22451c3bb2605f4858ea9d"
+   "size": 54655,
+   "sha256": "0bde9b6ab0d836c62c9a8cea73ed7ed49d399e125ab4c98e010e75fa04316337"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L25_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L25_lesson.json",
-   "size": 68587,
-   "sha256": "440e69320e81f9ee8b7bd6fc259cbfa2d28e8518c4da64a5866626e461c6d507"
+   "size": 67954,
+   "sha256": "ff9ad12558073da3f0f377436dc561fb67d45dba4f9139f3d0062f4e5ab7aa45"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L26_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L26_examples.json",
-   "size": 3111,
-   "sha256": "9c86cc20c890f4e7211df15cb1b3829b8570b57939168e392cf94499a1136de2"
+   "size": 3110,
+   "sha256": "320d8385e79c40e2af686eed4fb256aeca3bfca7a387c94795075431a2489bf7"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L26_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L26_independent_30q.json",
-   "size": 56319,
-   "sha256": "f578da67317b0bffeed795dac05545c9ace86c5bb3189f93546799f789e31a23"
+   "size": 56572,
+   "sha256": "5e6173219e46dce1d6721669eef24b69d77590ddd07aeb72d9aeafe6f9bdf381"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L26_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L26_lesson.json",
-   "size": 69127,
-   "sha256": "c3922c2ac256d7af2090dddf3fcd778c62566910b7a7d5172a513ed5ee3c5d53"
+   "size": 69403,
+   "sha256": "0289f0eac449c45f929a655b02e5eaf3b33d891b4914c79286d3e7f7e869a0fc"
   },
   {
    "kind": "content",
@@ -1183,15 +1183,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L27_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L27_independent_30q.json",
-   "size": 48448,
-   "sha256": "2345f24822013ee5ed127c965f82cb3390e2e1bcf2d83b9f30ec4271abf0fcd9"
+   "size": 48109,
+   "sha256": "ccba2a21587c68a2edfb432ce542eb30adc4d1f23c16f5bd9b9d4c9afc500b68"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L27_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L27_lesson.json",
-   "size": 60874,
-   "sha256": "0791630d941aad9c000847e19c70899fbd4ec5a8f8b5357c1344809e356da433"
+   "size": 60497,
+   "sha256": "f6a483d6cc4c514626cdcbcb78a5dd539e55cb00fc0dab9c4f5046ee729aa457"
   },
   {
    "kind": "content",
@@ -1204,15 +1204,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L28_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L28_independent_30q.json",
-   "size": 46038,
-   "sha256": "5c094ecdd36985f67d0d8618652a85059283c876cf990b32454c34d9c28f18b4"
+   "size": 45959,
+   "sha256": "077842df651b77c0307776fd7906fbdf40264062adc4a29aba7c7e4ec7375ee2"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L28_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L28_lesson.json",
-   "size": 58000,
-   "sha256": "33e99c3611e509456e769561e81622aa281b04380e82a45c8acd02b5189aae36"
+   "size": 57915,
+   "sha256": "318377e55d927e9a746b7cbda8b2c486491b82481df30352861a32c968b9b305"
   },
   {
    "kind": "content",
@@ -1225,15 +1225,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L29_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L29_independent_30q.json",
-   "size": 46856,
-   "sha256": "59edf03ed59ce5862b4df6ef96e48c9c9102aab0289d2f2db43e0fb20e717826"
+   "size": 46906,
+   "sha256": "11afe756ae4750fac42d8132a00ba0ae1565580a9a42662f15b110dae1d4a3aa"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L29_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L29_lesson.json",
-   "size": 58998,
-   "sha256": "f369fb316fd8213cbf5abe4da59c92aad1c6e487fb58ab1a5e8a834ea05d6d35"
+   "size": 59042,
+   "sha256": "ac803e7b6ae70341d729c5c5819142e04bf97ff01b8147c5ffcaaf1190c5175d"
   },
   {
    "kind": "content",
@@ -1246,36 +1246,36 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L30_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L30_independent_30q.json",
-   "size": 47457,
-   "sha256": "7c5547b048b82779e034a445af8a89907d454c942e8dfea129349b298253e439"
+   "size": 47642,
+   "sha256": "8050a7c63d3cf3bcb107fbfb87a7dfe01f4c80f10964f6bd2196bb182aadbe7f"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L30_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L30_lesson.json",
-   "size": 59724,
-   "sha256": "791a5c5efb64e4becb30c1618db10b39a5be98e1c78566eec82441e5b312be53"
+   "size": 59956,
+   "sha256": "4c2639de9349a90166d6565b8daf04abf7b5d6497a48ec18fac292a03e8da91d"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L31_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L31_examples.json",
-   "size": 3058,
-   "sha256": "e4f4111afe67591f3b16f5f1ac98d86b406311d53222747d8eb288ee8956c460"
+   "size": 3057,
+   "sha256": "214e5d16a38ccc05b02650d2444937004d968280db71b4de59bb750fdb196918"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L31_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L31_independent_30q.json",
-   "size": 54683,
-   "sha256": "99d2c2e49fab1732fbfe8ade2acc6400a23cbde3343cd57ad613cd26b1d28197"
+   "size": 57766,
+   "sha256": "5ff9b84ce233bc5fbaac69d5fb7a82f1d6cd75e08e97a36f212bd24150d00e7a"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L31_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L31_lesson.json",
-   "size": 67020,
-   "sha256": "2897b242615e3b3e622b5360bceef970218521eec12c35678a737be776c787ce"
+   "size": 70425,
+   "sha256": "d52cafdb1f488585135118574f060e421f72fa67fd20b359d500d090b858eb5b"
   },
   {
    "kind": "content",
@@ -1330,15 +1330,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L34_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L34_independent_30q.json",
-   "size": 49469,
-   "sha256": "a4ebe27c81a2e4a9efbfa3c7891f720bb7e55e4eddadece56bdc045460b27691"
+   "size": 49761,
+   "sha256": "5874188484afba3d2a80669506e83a523557765463e879f356d503614a355281"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L34_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L34_lesson.json",
-   "size": 61999,
-   "sha256": "af84844cf888d25bab9f04a5034bc41122159140a5617d7630d682bff9ac3359"
+   "size": 62323,
+   "sha256": "b9d465d2b074ec93ed04ae7e2d8a4ae5706ed34a8f7aa6fcbddcd615e6e5ec00"
   },
   {
    "kind": "content",
@@ -1372,15 +1372,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L36_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L36_independent_30q.json",
-   "size": 52482,
-   "sha256": "ca5847fa0c6df6c2c872c8486169988f3ce4463e3aef3eebc60e15bd555f8004"
+   "size": 50480,
+   "sha256": "964ac276992a70c3f9748ccc85185cc27472de62f80c4cdc2b89949705dc5ac0"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L36_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L36_lesson.json",
-   "size": 65704,
-   "sha256": "a52ff2293a47fc01bc1ede31eacff723bcaf3668daa1c80bbdd963d254191256"
+   "size": 63556,
+   "sha256": "4396ac26ba0695f9e2776c3282386175316f6fd22b550924b5be93da77ef86b6"
   },
   {
    "kind": "content",
@@ -1393,15 +1393,15 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L37_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L37_independent_30q.json",
-   "size": 55804,
-   "sha256": "68c18e57e08cd8994da2fb417d21b313eacc0c02353be60ec8664ee7639df374"
+   "size": 56596,
+   "sha256": "b062bb47abf5d8cbd2ec0bf9b8054d046cc0962f30b0d0b8fcdd1b1564273c71"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L37_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L37_lesson.json",
-   "size": 69620,
-   "sha256": "49adb62b88a05283059636b73ff1693737c968d0a3e49a18885fc35843d305b5"
+   "size": 70536,
+   "sha256": "1c2ff6c67c357e0e9c405c345aa829dacfbcc9288a589d307d3f37ae5769d443"
   },
   {
    "kind": "content",
@@ -1414,106 +1414,106 @@
    "kind": "content",
    "local": "content_v2/lessons/G1-L38_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L38_independent_30q.json",
-   "size": 50198,
-   "sha256": "37f6fd540d354eeb1a24bb488a032b02fb1af7c09a38c58c80e6f63a92921818"
+   "size": 51362,
+   "sha256": "16d0ac8d26110582b8b1928d26d50c02a3cef9d90bf24e5ab8de03ebf2489738"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L38_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L38_lesson.json",
-   "size": 62953,
-   "sha256": "f6781c28175864e57733342e8a76bcef20b7ad57d43bc3132d56eb5cdb7ae985"
+   "size": 64255,
+   "sha256": "dcb1a5609070cd37effa0cba183ef16c8b7a800b1978190204d436c4f09046ef"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L39_examples.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L39_examples.json",
-   "size": 3505,
-   "sha256": "1a416ef510977c45c908b819c34b38965f6e93edb24fecfb6b899cc4fa08ec6f"
+   "size": 3504,
+   "sha256": "a748116513aa904e0f8bb35217539769235aa7b3f0b5ad6db30ffb33dd6e5578"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L39_independent_30q.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L39_independent_30q.json",
-   "size": 49806,
-   "sha256": "d881f6bddfd7b10f28cc181025dbd976496f77d2d7f501d4b2b86009f252e223"
+   "size": 49888,
+   "sha256": "8b7f17da6d43141126af4029c914c71b02e2ed3369c2286f76789c7e027f8c47"
   },
   {
    "kind": "content",
    "local": "content_v2/lessons/G1-L39_lesson.json",
    "path": "app/src/main/assets/content_v2/lessons/G1-L39_lesson.json",
-   "size": 62815,
-   "sha256": "5f6455a431723e9a3e06a7b9a258648091f29fc014e44d5fb91432b42f665a47"
+   "size": 62909,
+   "sha256": "42a09a493de1c939f4451e408500c6013b29acec03a626f035d61ab7711fa3c4"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L01_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L01_remedial.json",
-   "size": 7420,
-   "sha256": "9f4adeb32b7f0e0495c643504a1c0c385eda616a8e2ec92bfe7cad0095afe736"
+   "size": 7140,
+   "sha256": "0473ac0c2de33f67f9dcebdb3a694a0999a03a7f8d47dcfd66f77de1412c5629"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L02_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L02_remedial.json",
-   "size": 10149,
-   "sha256": "7141d55b122360b8f2d5050c38149f7b33c10f6fceba61cfe85eb2f5dab87abf"
+   "size": 9722,
+   "sha256": "10fa79d9af64345c40425e52f6fa876a28ce307fe35bf65573db3125d7c8a925"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L03_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L03_remedial.json",
-   "size": 9743,
-   "sha256": "5e1d36df75ed98c602bf3d48c8860ec2097671f02dbb8d34c703063342bef497"
+   "size": 9570,
+   "sha256": "fc6f1eca53fa1fc5d7f8d5f8b999151d0498c2cd399341e2e1cc2b636955bc7a"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L04_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L04_remedial.json",
-   "size": 6875,
-   "sha256": "1ab4583e7911dd4f49fa757221661ba8a82d389ec803c90047268025db3d3a43"
+   "size": 6822,
+   "sha256": "30ab091c7d83a12c024cf19f5f66ac2ae4c8fd7d61f839d0d87fd64621475b46"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L05_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L05_remedial.json",
-   "size": 9744,
-   "sha256": "6c26faba4dc5f94a26ee3ff229e773a7c393d497940be2eb94915d43373274ed"
+   "size": 9570,
+   "sha256": "d2144ca2ecd91823e6e8d545d4ad5a74f4fdf229496d47615f2b084f51c58d9f"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L06_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L06_remedial.json",
-   "size": 8417,
-   "sha256": "2eb06d7f928f383d3c9ea10af08e9a76e3d1bb25a9103f9af8e7d2525de4bd69"
+   "size": 8154,
+   "sha256": "ab1362012533cd99385537a50f353eb2c8515e65bd800ab9e94433b2c1cd8236"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L07_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L07_remedial.json",
-   "size": 7691,
-   "sha256": "b9cdf87858c06578dd82ffd31cf6cc2b6cf8549a0af8aad1eb582b3a4bb2648a"
+   "size": 7370,
+   "sha256": "be0012f5b681ec74f45bb651d4adfb0250fab49648c428f9ebf6ac837de3d35a"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L08_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L08_remedial.json",
-   "size": 7759,
-   "sha256": "5b1b12fc79177858ce4b930615e4862076b15062b9ce2fcb5d17a03e58bb34d8"
+   "size": 7460,
+   "sha256": "130cebb3dc3c8a8a4defd9f0df048d134e6e2153e5f6238f00e9420bd65053a1"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L09_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L09_remedial.json",
-   "size": 8993,
-   "sha256": "f79848fd1fb29d0b16ac177fb2c264bbe42ebb020e9b0d2a967a2c76538a1484"
+   "size": 9664,
+   "sha256": "6ba312844ab09ebbf2ba995e9ea8e458e640ab923aaa29f8bd6b85bb1eb75132"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L10_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L10_remedial.json",
-   "size": 8189,
-   "sha256": "5c601832a516e6bb89d674d10b587c6fb5eed44836b5bf19523fc445479cb588"
+   "size": 7916,
+   "sha256": "e534cc97c6d1124417bc33eb73c5b8b439277fd4071e86d2dd9f7918a719b16b"
   },
   {
    "kind": "content",
@@ -1526,22 +1526,22 @@
    "kind": "content",
    "local": "content_v2/remedial/G1-L12_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L12_remedial.json",
-   "size": 7630,
-   "sha256": "72d636a07fc9d4ab441aa287bc137def0d79320a39751a261ebbdaa36b3f601f"
+   "size": 7894,
+   "sha256": "e564a87d580c885b65b99437a1099d8a068d5dbdf20bf1552e75ee00398ff941"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L13_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L13_remedial.json",
-   "size": 7254,
-   "sha256": "7da43a45d75cf58337dcf4541855e0e8aa28bcb7b5b8a50bbe2b3d07d37b856f"
+   "size": 7253,
+   "sha256": "5676183f04a497e6f38ac62f097503cb0e2a842e43960b712018828a98d57fae"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L14_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L14_remedial.json",
-   "size": 7704,
-   "sha256": "69fa0436099772de0e557d27bac8b12b46983f75fbe9a5559d0d60415008f4ed"
+   "size": 7703,
+   "sha256": "12749f1315f548a4438bf85229982afc32c036c18ec843877d7507ce71fc5189"
   },
   {
    "kind": "content",
@@ -1554,36 +1554,36 @@
    "kind": "content",
    "local": "content_v2/remedial/G1-L16_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L16_remedial.json",
-   "size": 7371,
-   "sha256": "0c947e4457c95ea509fe5389645523632dfc806ddb78ddf7f2ac0c4e1abfaf31"
+   "size": 7370,
+   "sha256": "2d347d95d356ade30f718aadc1873a80335e630d03251b8f7285795bccaee9e8"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L17_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L17_remedial.json",
-   "size": 7892,
-   "sha256": "d78a223f188a6f2aaa8a9b1046d8703f36975a49dfbb26427daac45e406336e7"
+   "size": 7891,
+   "sha256": "6dac6d79e06ed032d971c38159648734785533cd5f0e8830ab18adc3e734a08a"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L18_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L18_remedial.json",
-   "size": 7756,
-   "sha256": "cf7d9383a168f75fa05ee23212d65eb58931760a703810822fbe1ba459d2ba99"
+   "size": 7611,
+   "sha256": "830d9b8362868f0b6e15cfa24b1b6cbf71d574d3442c0534462026413d45c1ed"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L19_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L19_remedial.json",
-   "size": 7755,
-   "sha256": "d38e9a569ba74cbd4bb54531a8e99e1b6737a96ac9593ce99f86d4d0fe58b323"
+   "size": 7609,
+   "sha256": "740c775eca6e815032effe2f656fef1754c1aea1a645f838298e99a6c607c480"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L20_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L20_remedial.json",
-   "size": 9097,
-   "sha256": "1cd530cab1f6f9a124125706afa41d71052114a337057d8a6fefdcc6f83542f9"
+   "size": 9572,
+   "sha256": "2b6c2eebd1fd959517797c94af2f875d85763c8ec56cf9406477a947c2d843e9"
   },
   {
    "kind": "content",
@@ -1596,71 +1596,71 @@
    "kind": "content",
    "local": "content_v2/remedial/G1-L22_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L22_remedial.json",
-   "size": 7131,
-   "sha256": "3baaa5751583d094708c1f5b0ec2975b3c7a52fd59c154a540c0a26d57c752c2"
+   "size": 7130,
+   "sha256": "a188ee90016efba7a4af8fea9b3f019107a46e2b8bb506bde9b402966fcb2119"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L23_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L23_remedial.json",
-   "size": 8622,
-   "sha256": "1712e41f1088b0ba7700e7405a6e9ce252da12de875794020bf8c2450116be15"
+   "size": 8668,
+   "sha256": "50ac564b8647c5e7929259367efca52dc31cf3a1581893a1bb443124ca0b72d7"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L24_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L24_remedial.json",
-   "size": 8413,
-   "sha256": "874c91d772be981cd04b363deabb9caf620626840fef7549fccad7f18049879f"
+   "size": 8613,
+   "sha256": "021ca82ff8743ae98f1ac8e0773c934634cbdb943a8d1b6be7421acc49a3af3a"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L25_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L25_remedial.json",
-   "size": 9221,
-   "sha256": "6d1d51ac86bdddb560b0b9814d9a17f21b3922c95331122957cd5de48054f095"
+   "size": 9157,
+   "sha256": "677b1f3708a756bb77103cb913916692a10a869620577778dd509c3f05ca5661"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L26_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L26_remedial.json",
-   "size": 9748,
-   "sha256": "b32ef15427fa88a954a1d40c97b3305aa824eb5e25007b3135506bf7a92edead"
+   "size": 9786,
+   "sha256": "0f6774859afd59d5b5d1d8db4d4a803993b1d5f68ec358e857fdf5e72b46d46c"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L27_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L27_remedial.json",
-   "size": 8036,
-   "sha256": "c0184b44c3c1b5d5dfff56e414fc64fd946ae1c53c83e543e2465d25ecffd2db"
+   "size": 7975,
+   "sha256": "c18e2ec3e071e536f1eac678885ff537b235242beec7e88d1eee935590e186bf"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L28_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L28_remedial.json",
-   "size": 7735,
-   "sha256": "21ab25ee527a8f302bedb5b5a678362df8c4a3aecbb62988395296a4e0235a79"
+   "size": 7717,
+   "sha256": "109fcab6dac1bc0dfadbc0d72404f791a3d0299401358efc9504ab345edea593"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L29_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L29_remedial.json",
-   "size": 7801,
-   "sha256": "69139fcc65b538e832c704055109ed0223f27967c51ed84908e20eb2caa8196b"
+   "size": 7841,
+   "sha256": "f4c411e3eea6eaab3878e31ec0294b48ed29f509e7f5165cf04d6ff818840665"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L30_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L30_remedial.json",
-   "size": 7902,
-   "sha256": "746928f177126305bfae00ae58e4dc308afdc5f42b324b31e7f5fd30ae28b034"
+   "size": 7961,
+   "sha256": "2dd327bdea240d728a9efd9de0a5157cbe275cc1d4b1fe1f9d3db141b493d05c"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L31_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L31_remedial.json",
-   "size": 9272,
-   "sha256": "e1ca1495534de1b4c79df765f87fc210fe42c7965fc6725d24d463c44e113cc0"
+   "size": 9766,
+   "sha256": "675e5fcba16555e7e507a1531d5546487edf92772408ab86970d4e76b755f0f2"
   },
   {
    "kind": "content",
@@ -1680,8 +1680,8 @@
    "kind": "content",
    "local": "content_v2/remedial/G1-L34_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L34_remedial.json",
-   "size": 8066,
-   "sha256": "614d855de90430655e8a133cb63873bab2012694791439150355d8e0549c5f0f"
+   "size": 8160,
+   "sha256": "46260998f29a04516329d470619185a33be29521595455912280c167afa27994"
   },
   {
    "kind": "content",
@@ -1694,29 +1694,29 @@
    "kind": "content",
    "local": "content_v2/remedial/G1-L36_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L36_remedial.json",
-   "size": 8795,
-   "sha256": "357ec4456e3579f4298c0137898ddcfa2c9df2bcb9ecc1e5cd6caabe288d4de3"
+   "size": 8460,
+   "sha256": "02d9cd38347a86d2b794d4d9732bf6b5b9543f9818dfe6f4bf9df7254aa308dd"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L37_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L37_remedial.json",
-   "size": 9572,
-   "sha256": "459d486cacfa023bedf090b25cda789907a8799c1c53bf50fbf4f3e16d8a1a89"
+   "size": 9701,
+   "sha256": "85992a14820aee7c63e07cf0051d109111cc1b40a006bacb1e1e0c0c11db5939"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L38_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L38_remedial.json",
-   "size": 8439,
-   "sha256": "3b1f6bd27e6ef885c5275c1b4de3de0a4ea26d778b5cc8d02e618f09ef5289e7"
+   "size": 8650,
+   "sha256": "2486be5309e13dc190ac82c4c707e75a468ba293715e04198db0c7447d8e7609"
   },
   {
    "kind": "content",
    "local": "content_v2/remedial/G1-L39_remedial.json",
    "path": "app/src/main/assets/content_v2/remedial/G1-L39_remedial.json",
-   "size": 8929,
-   "sha256": "ac0c13593dada527f3f5ea0f99cac7b85629cadef5a0acccb91648e32ad069c6"
+   "size": 9033,
+   "sha256": "96e7b352fb121c3ff8515aa0f8e784671e809144743111f640f058b9c846339f"
   },
   {
    "kind": "content",
@@ -1737,317 +1737,317 @@
    "lesson": "G1-L01",
    "local": "video/G1-L01.mp4",
    "path": "media/video/G1-L01.mp4",
-   "size": 1186299,
-   "sha256": "8eda62d26bc25bbb7ab9a005e996ac548bec6e59504bd88846106e53db5e84a1"
+   "size": 849227,
+   "sha256": "19fbc39c12f13e279f9716bc2216ed023ea31298798841b1bdbd655c239dfcc2"
   },
   {
    "kind": "video",
    "lesson": "G1-L02",
    "local": "video/G1-L02.mp4",
    "path": "media/video/G1-L02.mp4",
-   "size": 996014,
-   "sha256": "c241428d89bff2d4788be366aff1cb703966d5464806e0ab11ba143c7f41c961"
+   "size": 705744,
+   "sha256": "1af9f1bba03c59d509934b7d96d582db609cb5170672c45f3c718658f3e4fc3c"
   },
   {
    "kind": "video",
    "lesson": "G1-L03",
    "local": "video/G1-L03.mp4",
    "path": "media/video/G1-L03.mp4",
-   "size": 966155,
-   "sha256": "f0d7053c8c31968e59c37a6b21ee3f4a7d9d9934fdf5eb191012aa052b4eec2f"
+   "size": 696291,
+   "sha256": "92cf3f3ba5658bbce8d9150b7169e92577b806027413a5f706b2560b16b4e787"
   },
   {
    "kind": "video",
    "lesson": "G1-L04",
    "local": "video/G1-L04.mp4",
    "path": "media/video/G1-L04.mp4",
-   "size": 1436531,
-   "sha256": "470aa6b2f7b3a4a8ced66bff726197a9bb8ae6667467a2001b1f97bc57008cec"
+   "size": 1042655,
+   "sha256": "88e86055c93224195276517ae1f5a248ad7520a56f8782c70e2e86a2748105b8"
   },
   {
    "kind": "video",
    "lesson": "G1-L05",
    "local": "video/G1-L05.mp4",
    "path": "media/video/G1-L05.mp4",
-   "size": 1053628,
-   "sha256": "b4c9ac0026a1b3a16d85fd04c4bd93090c247048c64d1af492bc0b7c63372697"
+   "size": 755489,
+   "sha256": "033e85a23b8eb99e652fbc34fb8773e60e2c3fd0bb6011c521e5ff474f29e2d9"
   },
   {
    "kind": "video",
    "lesson": "G1-L06",
    "local": "video/G1-L06.mp4",
    "path": "media/video/G1-L06.mp4",
-   "size": 915466,
-   "sha256": "4f3471aa8937213b1bdef5ad76ba9c781f0f4d9ef4ac4a92ef3dee353ac23602"
+   "size": 657271,
+   "sha256": "3227c36b9198f1080442c0d694c1db433a3887d37c555fe34a66d305227b9fb9"
   },
   {
    "kind": "video",
    "lesson": "G1-L07",
    "local": "video/G1-L07.mp4",
    "path": "media/video/G1-L07.mp4",
-   "size": 946118,
-   "sha256": "d6b1793cf522fbfbc8c7ef3e844b46e93c717edbefe0a9128750dfaab334966f"
+   "size": 680257,
+   "sha256": "312477617ef80252714d7759394d3ed76770270ba4047224b9b19987f2ad1634"
   },
   {
    "kind": "video",
    "lesson": "G1-L08",
    "local": "video/G1-L08.mp4",
    "path": "media/video/G1-L08.mp4",
-   "size": 928247,
-   "sha256": "cb3782f85c54d6cd28f9be60f96caf1b3b68367d36edc15e40ff66426ad8c85f"
+   "size": 665192,
+   "sha256": "973924336817f9bed9ca0d769ca647df556354b7eef42befc999ae6b74428ba0"
   },
   {
    "kind": "video",
    "lesson": "G1-L09",
    "local": "video/G1-L09.mp4",
    "path": "media/video/G1-L09.mp4",
-   "size": 945024,
-   "sha256": "6f37dcb9bb2ee5f034c88eddf395ec93074b479e348ed491c00625245cc1b2d8"
+   "size": 682275,
+   "sha256": "80e1b89e57f4b05531a891d1837760c89427b269d40a562fb04e8527abf1ccee"
   },
   {
    "kind": "video",
    "lesson": "G1-L10",
    "local": "video/G1-L10.mp4",
    "path": "media/video/G1-L10.mp4",
-   "size": 1010728,
-   "sha256": "cf897a6bf5ee861cd24bf4fd88d05dfc295a27fcb4dbb978fe2447a7e60e9c5c"
+   "size": 707487,
+   "sha256": "3fca533bc712946d241ff624be29178bda834768bee4d3a364278d871c50946d"
   },
   {
    "kind": "video",
    "lesson": "G1-L11",
    "local": "video/G1-L11.mp4",
    "path": "media/video/G1-L11.mp4",
-   "size": 1014805,
-   "sha256": "f96403fe415fad99ac0bee9c3116412652ac95fd9b2bd0c71740cfa2f415532f"
+   "size": 737950,
+   "sha256": "5d0d1c7e06d55ec1b0afdc41cae0e5a26c7b1fd297f67d14cfeca225bdb27121"
   },
   {
    "kind": "video",
    "lesson": "G1-L12",
    "local": "video/G1-L12.mp4",
    "path": "media/video/G1-L12.mp4",
-   "size": 1026615,
-   "sha256": "d6d20597bf74ae222ca6c0ab01c8b54aa1eba3bcf7d7f10c8a1fc4b436e4df2a"
+   "size": 706742,
+   "sha256": "005aa8e7d9f7f6b88630f6be40a00f04fe7d17bf1f3249836ba4db99d3ce1304"
   },
   {
    "kind": "video",
    "lesson": "G1-L13",
    "local": "video/G1-L13.mp4",
    "path": "media/video/G1-L13.mp4",
-   "size": 1310128,
-   "sha256": "940cead8eb00c146ff678c20f5cd3c32aa16b202ae1c4e8e8170cf73d8a536d2"
+   "size": 966708,
+   "sha256": "091bcbbcfdaabe53bff08c847a9818c3a30556dbad9b7dfb521880b377c3a1d7"
   },
   {
    "kind": "video",
    "lesson": "G1-L14",
    "local": "video/G1-L14.mp4",
    "path": "media/video/G1-L14.mp4",
-   "size": 1017657,
-   "sha256": "52574fdf852345e448836333df069055dc24d116f5430a26e373c5a4af8a6ab7"
+   "size": 734948,
+   "sha256": "47dacc575a847af8775aefac5ba2d38c223791ec108524c9d179e0aebf9fe324"
   },
   {
    "kind": "video",
    "lesson": "G1-L15",
    "local": "video/G1-L15.mp4",
    "path": "media/video/G1-L15.mp4",
-   "size": 2175313,
-   "sha256": "0fe420b48330cdd338a01a8726aaa5929fb50725d32269f3b97412faa352fd7e"
+   "size": 1577908,
+   "sha256": "5697003597da0b2a760a6ee82f1d371fe2a441e5a8183d1632cc746b775557d1"
   },
   {
    "kind": "video",
    "lesson": "G1-L16",
    "local": "video/G1-L16.mp4",
    "path": "media/video/G1-L16.mp4",
-   "size": 989504,
-   "sha256": "320d4c31e527cd07d3e3741e33356253d8074c6e0821dcbb911b694b2bc2f18c"
+   "size": 715421,
+   "sha256": "ee1015badc44dde398f8a008ec0da242cd5a00ec3ef2408e681ad2612c5f7661"
   },
   {
    "kind": "video",
    "lesson": "G1-L17",
    "local": "video/G1-L17.mp4",
    "path": "media/video/G1-L17.mp4",
-   "size": 958181,
-   "sha256": "19efdba88907b88b13915d88c81cdd92ce894d2237b64f64b93f1d705ca71e7c"
+   "size": 639362,
+   "sha256": "750f8ac15b5b74efab195afaf48455bb0059d403a2a5c0b85ae1f47e69295f97"
   },
   {
    "kind": "video",
    "lesson": "G1-L18",
    "local": "video/G1-L18.mp4",
    "path": "media/video/G1-L18.mp4",
-   "size": 967924,
-   "sha256": "287a1d952c8fd66839dd5d128230e6a0367b710f335d96e874d77387435bed03"
+   "size": 701581,
+   "sha256": "836b852f6315ac8f868857798638dcbe2d5c993ed32514dcaf86ea869a9c2b0f"
   },
   {
    "kind": "video",
    "lesson": "G1-L19",
    "local": "video/G1-L19.mp4",
    "path": "media/video/G1-L19.mp4",
-   "size": 1118311,
-   "sha256": "fe5d5ae27e471d0188e53f7e19e5ace22c35295de5ff678d9038469ba2b24e97"
+   "size": 816887,
+   "sha256": "21cad13bc0d4e39c27b3c2c5f936e5f2b5a274caafce821d3026935c37af1854"
   },
   {
    "kind": "video",
    "lesson": "G1-L20",
    "local": "video/G1-L20.mp4",
    "path": "media/video/G1-L20.mp4",
-   "size": 931724,
-   "sha256": "b1dcebab24275bcafc3f91a8e94aa3b6ab4f85d3e58c1e7c9cd1a7d61c5d18a0"
+   "size": 674836,
+   "sha256": "508123698d11bdb0c30925f7d9714c6194061b54d38fff4755683f3e5ccb32bf"
   },
   {
    "kind": "video",
    "lesson": "G1-L21",
    "local": "video/G1-L21.mp4",
    "path": "media/video/G1-L21.mp4",
-   "size": 1012851,
-   "sha256": "972cdf92e166ee94e61c0604ab7db7f1a5ffec1eadc8e2413dc214fa3eb21871"
+   "size": 731936,
+   "sha256": "73cd703c1dbfef32245980022b7c674551feaaa1fa7b7687f4996b42b29a5323"
   },
   {
    "kind": "video",
    "lesson": "G1-L22",
    "local": "video/G1-L22.mp4",
    "path": "media/video/G1-L22.mp4",
-   "size": 1253853,
-   "sha256": "c3f6026c6f4f1d1d370b23fc9677cad5261c46551a70f302e575e46e70ff4761"
+   "size": 920625,
+   "sha256": "b5a0c389236d6ecfbfb59337e29b060aaad542b52f8a524f63c7eb1e2966debb"
   },
   {
    "kind": "video",
    "lesson": "G1-L23",
    "local": "video/G1-L23.mp4",
    "path": "media/video/G1-L23.mp4",
-   "size": 1034848,
-   "sha256": "c9f08ceb96a28ea2c410584be76bf0898c1d4f8df4742bc1b706ad9311f9f9ca"
+   "size": 744495,
+   "sha256": "72981e617a9520c7d276c21b2f904c8dbb452da9885e0d6a8f3596682569f22d"
   },
   {
    "kind": "video",
    "lesson": "G1-L24",
    "local": "video/G1-L24.mp4",
    "path": "media/video/G1-L24.mp4",
-   "size": 971871,
-   "sha256": "fdbe8067fe05ed95bb1e89449d2c8a20c0302fe33434b7151b6e7644f98fb1f5"
+   "size": 707266,
+   "sha256": "bde5a129ce10f047609a4e1296dbf9e3344fa5b0411e62afbcf828e465dec31c"
   },
   {
    "kind": "video",
    "lesson": "G1-L25",
    "local": "video/G1-L25.mp4",
    "path": "media/video/G1-L25.mp4",
-   "size": 976263,
-   "sha256": "9054ff56df0ca5f4cbb40d6d0825eb5067e7ab3e35a0ec86aad325a901facf4c"
+   "size": 712270,
+   "sha256": "4dee4490d128a8a45789f5f1be986517a7af299a1489ce6cddc98104ff15ac32"
   },
   {
    "kind": "video",
    "lesson": "G1-L26",
    "local": "video/G1-L26.mp4",
    "path": "media/video/G1-L26.mp4",
-   "size": 914988,
-   "sha256": "244f3034279ee31027d510e8d72aabb747f3ca2bf03cf645ec129946bed15be6"
+   "size": 660166,
+   "sha256": "28a3c4c568f957046cf68c0c8f62be3e1e6cf83a26e5e6952bc53ac3faddc556"
   },
   {
    "kind": "video",
    "lesson": "G1-L27",
    "local": "video/G1-L27.mp4",
    "path": "media/video/G1-L27.mp4",
-   "size": 942940,
-   "sha256": "0d56c0f1a027b81e5a384bd44e133d96b715c5d6b061a336218718d3388407f0"
+   "size": 677135,
+   "sha256": "ede71fa56dcd17658aab275993defc79590a743c95914440734b8a0780325395"
   },
   {
    "kind": "video",
    "lesson": "G1-L28",
    "local": "video/G1-L28.mp4",
    "path": "media/video/G1-L28.mp4",
-   "size": 1087552,
-   "sha256": "ce59f2e2be6bed812805ac4326ff2c87362d49738685a30c0fcc1822a21b9bfa"
+   "size": 789870,
+   "sha256": "8dd091bc6d599f82dd54cce3e36e51cf1a2de90bf937f447eec38651a60592c3"
   },
   {
    "kind": "video",
    "lesson": "G1-L29",
    "local": "video/G1-L29.mp4",
    "path": "media/video/G1-L29.mp4",
-   "size": 969535,
-   "sha256": "17629619a1add9f97610542babc4344fbb9874d2368d840a2213f3123ef80fa1"
+   "size": 708132,
+   "sha256": "8e923fb896865a8036a2dc4dc6ec278fb404a4eab2f2636a472dd2a063fabcb3"
   },
   {
    "kind": "video",
    "lesson": "G1-L30",
    "local": "video/G1-L30.mp4",
    "path": "media/video/G1-L30.mp4",
-   "size": 1270137,
-   "sha256": "93ff9494b35de498ca5fa798387d71c766b2d32cbd9450d316bc8d1465f5522d"
+   "size": 984859,
+   "sha256": "af335700ae6fe27f5b7d1926ad13ffaca0d247757c1503eaf875f2c7744f04a1"
   },
   {
    "kind": "video",
    "lesson": "G1-L31",
    "local": "video/G1-L31.mp4",
    "path": "media/video/G1-L31.mp4",
-   "size": 971571,
-   "sha256": "a069f5247b460ae226440b341b742fe70e1eceee09ed8ce272f7895978550b1f"
+   "size": 701528,
+   "sha256": "1b24acf21ad3f8dab5650122d9c3d3e4827a84a644cf5ac6a2b30c59f1c6e10c"
   },
   {
    "kind": "video",
    "lesson": "G1-L32",
    "local": "video/G1-L32.mp4",
    "path": "media/video/G1-L32.mp4",
-   "size": 998556,
-   "sha256": "fd8396b3fb4bf5a725564db2bdcc5de85a682c6e662fe31a94cffd588305a232"
+   "size": 729041,
+   "sha256": "99e3207d2556c9313eca62d23137e5e28ba9393141079097a297c313dd9a54a9"
   },
   {
    "kind": "video",
    "lesson": "G1-L33",
    "local": "video/G1-L33.mp4",
    "path": "media/video/G1-L33.mp4",
-   "size": 1125548,
-   "sha256": "0d48c3f07950d1ddc481d84473a5201a25ef73f69412e577710174627346fb90"
+   "size": 798737,
+   "sha256": "a7751313b430f51d80cd1606572fd761385d341d9208433fb5b0a79700c9691e"
   },
   {
    "kind": "video",
    "lesson": "G1-L34",
    "local": "video/G1-L34.mp4",
    "path": "media/video/G1-L34.mp4",
-   "size": 957352,
-   "sha256": "c987cc654135b927637541d5a14166715500a7a4e6d950688466e4e6153dbfed"
+   "size": 696888,
+   "sha256": "44e926cc7b285e961160cd29bb94b42b8b643ebf53de49a977cd9a70a9c9dfed"
   },
   {
    "kind": "video",
    "lesson": "G1-L35",
    "local": "video/G1-L35.mp4",
    "path": "media/video/G1-L35.mp4",
-   "size": 1538801,
-   "sha256": "3e1aa97511d411cb5bd6094bb0847e208de518e43bed8123653e2fe0d0253c08"
+   "size": 1153755,
+   "sha256": "269ff93f6332a95ccb02e2fd0539fe8c1daf63e79619ecddd87d4f3a1d04fc1f"
   },
   {
    "kind": "video",
    "lesson": "G1-L36",
    "local": "video/G1-L36.mp4",
    "path": "media/video/G1-L36.mp4",
-   "size": 1008040,
-   "sha256": "2dfd47828f42f94e102cde5837ed8bce69e5a1ace3b4c04554706c61b8bbd988"
+   "size": 725149,
+   "sha256": "64c7bbc61b5c6c9f0d686c511077daac7f5960a00898143f87c87058119830b5"
   },
   {
    "kind": "video",
    "lesson": "G1-L37",
    "local": "video/G1-L37.mp4",
    "path": "media/video/G1-L37.mp4",
-   "size": 1037126,
-   "sha256": "f0856716cb267b828f5eb7da99513ebad775e3d13a085d31e348b08f790bad2f"
+   "size": 736089,
+   "sha256": "02d686b4af32a86f3de0c5ee9bb7e1111d7ca37f082f0b5035d8b603b6809aec"
   },
   {
    "kind": "video",
    "lesson": "G1-L38",
    "local": "video/G1-L38.mp4",
    "path": "media/video/G1-L38.mp4",
-   "size": 1146088,
-   "sha256": "2565ac67c590f037e6b934cdfc06edb3d4531c2b7e146abf9f8c587064fc4a20"
+   "size": 810033,
+   "sha256": "160a22fae7e8b2a908ff33284ff7586d6d1b44f507ca850f9414b8c8546f62cc"
   },
   {
    "kind": "video",
    "lesson": "G1-L39",
    "local": "video/G1-L39.mp4",
    "path": "media/video/G1-L39.mp4",
-   "size": 1163675,
-   "sha256": "fd6b9350cf9d914c17f9d9236340a03987fc31fa8abbeebfcd9ec2f20e542f8a"
+   "size": 842736,
+   "sha256": "d80041b3bc7d7f1f46d4b836396d50b12d738b4faae0a119a010af02b74b07c2"
   }
  ],
  "totals": {
   "content": 247,
   "video": 39,
-  "bytes": 47406172
+  "bytes": 35675931
  }
 }

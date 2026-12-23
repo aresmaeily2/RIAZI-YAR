@@ -20,7 +20,7 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "⁦۵ = ۶⁩",
+          "label_fa": "⁦۵ = ۴⁩",
           "value": 102
         },
         {
@@ -50,7 +50,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۵ عبارت ⁦۵ = ۵⁩ است.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ = ۵⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ = ۵⁩ کاملاً درست است."
       },
@@ -69,7 +69,7 @@
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "⁦۴ = ۴⁩",
+          "label_fa": "⁦۴ < ۳⁩",
           "value": 101
         },
         {
@@ -104,7 +104,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۴ عبارت ⁦۳ < ۴⁩ است.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ < ۴⁩ کاملاً درست است."
       },
@@ -158,7 +158,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۱ عبارت ⁦۱ = ۱⁩ است.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است."
       },
@@ -173,7 +173,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "بهار دو کارت عدد ۴ و ۳ (گیلاس) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "بهار دو کارت دارد: ۴ و ۳. عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -191,7 +191,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۴ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ عددی که جلوتر (سمت راست‌تر) است بزرگ‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۴ در سمت راستِ ۳ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۴ در سمت راستِ ۳ قرار دارد و بزرگ‌تر است."
       },
@@ -245,7 +245,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۲ و ۵ عبارت ⁦۲ < ۵⁩ است.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۲ < ۵⁩ کاملاً درست است."
       },

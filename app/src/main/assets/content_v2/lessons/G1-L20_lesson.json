@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "سارا دو کارت عدد ۰ و ۵ (پروانه) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "سارا دو کارت عدد دارد: ۰ و ۵. عدد بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -119,7 +119,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۵ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ مهره را روی عددی ببر که سمت راست‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۵ در سمت راستِ ۰ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۵ در سمت راستِ ۰ قرار دارد و بزرگ‌تر است."
       }
@@ -172,7 +172,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۲ عبارت ⁦۳ > ۲⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ > ۲⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ > ۲⁩ کاملاً درست است."
       }
@@ -225,7 +225,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۶ و ۹ عبارت ⁦۶ < ۹⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۶ < ۹⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۶ < ۹⁩ کاملاً درست است."
       }
@@ -241,7 +241,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امروز صبح، کیان تعداد ۹ کتاب داستان را با ۹ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، کیان ۹ کتاب داستان دارد و دوستش هم ۹ کتاب داستان دارد؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -260,7 +260,7 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "⁦۹ = ۱۰⁩",
+          "label_fa": "⁦۹ = ۸⁩",
           "value": 104
         }
       ],
@@ -279,8 +279,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۹ و ۹ عبارت ⁦۹ = ۹⁩ است.",
+        "hint_on_first_error_fa": "اول ببین دو عدد با هم برابرند یا یکی بزرگ‌تر است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۹ = ۹⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۹ = ۹⁩ کاملاً درست است."
       }
@@ -298,7 +298,7 @@
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "⁦۳ = ۳⁩",
+          "label_fa": "⁦۳ < ۲⁩",
           "value": 101
         },
         {
@@ -333,7 +333,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۲ و ۳ عبارت ⁦۲ < ۳⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۲ < ۳⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۲ < ۳⁩ کاملاً درست است."
       }
@@ -386,7 +386,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۰ عبارت ⁦۵ > ۰⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ > ۰⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ > ۰⁩ کاملاً درست است."
       }
@@ -400,7 +400,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امروز صبح، نیلوفر دو کارت عدد ۸ و ۷ (برگ) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، نیلوفر دو کارت عدد دارد: ۸ و ۷. عدد بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -418,7 +418,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۸ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ مهره را روی عددی ببر که سمت راست‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۸ در سمت راستِ ۷ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۸ در سمت راستِ ۷ قرار دارد و بزرگ‌تر است."
       }
@@ -471,7 +471,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۴ عبارت ⁦۱ < ۴⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ < ۴⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ < ۴⁩ کاملاً درست است."
       }
@@ -524,7 +524,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۱ عبارت ⁦۴ > ۱⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ > ۱⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ > ۱⁩ کاملاً درست است."
       }
@@ -538,7 +538,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امروز صبح، پویا تعداد ۷ ماشین اسباب‌بازی را با ۷ ماشین اسباب‌بازی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، پویا ۷ ماشین اسباب‌بازی دارد و دوستش هم ۷ ماشین اسباب‌بازی دارد؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -576,8 +576,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۷ و ۷ عبارت ⁦۷ = ۷⁩ است.",
+        "hint_on_first_error_fa": "اول ببین دو عدد با هم برابرند یا یکی بزرگ‌تر است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۷ = ۷⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۷ = ۷⁩ کاملاً درست است."
       }
@@ -630,7 +630,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۰ و ۵ عبارت ⁦۰ < ۵⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۰ < ۵⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۰ < ۵⁩ کاملاً درست است."
       }
@@ -683,7 +683,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۲ عبارت ⁦۳ > ۲⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ > ۲⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ > ۲⁩ کاملاً درست است."
       }
@@ -697,7 +697,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امروز صبح، مینا دو کارت عدد ۶ و ۹ (گیلاس) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، مینا دو کارت عدد دارد: ۶ و ۹. عدد بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -715,7 +715,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۹ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ مهره را روی عددی ببر که سمت راست‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۹ در سمت راستِ ۶ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۹ در سمت راستِ ۶ قرار دارد و بزرگ‌تر است."
       }
@@ -748,7 +748,7 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "⁦۶ = ۱۰⁩",
+          "label_fa": "⁦۶ = ۸⁩",
           "value": 104
         }
       ],
@@ -768,7 +768,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۹ و ۶ عبارت ⁦۹ > ۶⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۹ > ۶⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۹ > ۶⁩ کاملاً درست است."
       }
@@ -796,7 +796,7 @@
         },
         {
           "id": "opt_3",
-          "label_fa": "⁦۳ = ۳⁩",
+          "label_fa": "⁦۳ < ۲⁩",
           "value": 103
         },
         {
@@ -821,7 +821,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۲ و ۳ عبارت ⁦۲ < ۳⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۲ < ۳⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۲ < ۳⁩ کاملاً درست است."
       }
@@ -835,7 +835,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امروز صبح، آرش تعداد ۵ دفترچه را با ۵ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، آرش ۵ دفترچه دارد و دوستش هم ۵ دفترچه دارد؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -873,8 +873,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۵ عبارت ⁦۵ = ۵⁩ است.",
+        "hint_on_first_error_fa": "اول ببین دو عدد با هم برابرند یا یکی بزرگ‌تر است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ = ۵⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ = ۵⁩ کاملاً درست است."
       }
@@ -927,7 +927,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۸ و ۷ عبارت ⁦۸ > ۷⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۸ > ۷⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۸ > ۷⁩ کاملاً درست است."
       }
@@ -980,7 +980,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۴ عبارت ⁦۱ < ۴⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ < ۴⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ < ۴⁩ کاملاً درست است."
       }
@@ -994,7 +994,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امروز صبح، رها دو کارت عدد ۴ و ۱ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، رها دو کارت عدد دارد: ۴ و ۱. عدد بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -1012,7 +1012,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۴ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ مهره را روی عددی ببر که سمت راست‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۴ در سمت راستِ ۱ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۴ در سمت راستِ ۱ قرار دارد و بزرگ‌تر است."
       }
@@ -1045,7 +1045,7 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "⁦۸ = ۸⁩",
+          "label_fa": "⁦۸ < ۷⁩",
           "value": 104
         }
       ],
@@ -1065,7 +1065,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۷ و ۸ عبارت ⁦۷ < ۸⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۷ < ۸⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۷ < ۸⁩ کاملاً درست است."
       }
@@ -1118,7 +1118,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۰ و ۵ عبارت ⁦۰ < ۵⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۰ < ۵⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۰ < ۵⁩ کاملاً درست است."
       }
@@ -1132,7 +1132,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امروز صبح، امید تعداد ۳ سیب سرخ را با ۳ سیب سرخ مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، امید ۳ سیب سرخ دارد و دوستش هم ۳ سیب سرخ دارد؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1170,8 +1170,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۳ عبارت ⁦۳ = ۳⁩ است.",
+        "hint_on_first_error_fa": "اول ببین دو عدد با هم برابرند یا یکی بزرگ‌تر است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ = ۳⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ = ۳⁩ کاملاً درست است."
       }
@@ -1224,7 +1224,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۶ و ۹ عبارت ⁦۶ < ۹⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۶ < ۹⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۶ < ۹⁩ کاملاً درست است."
       }
@@ -1247,7 +1247,7 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "⁦۶ = ۱۰⁩",
+          "label_fa": "⁦۶ = ۸⁩",
           "value": 102
         },
         {
@@ -1277,7 +1277,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۹ و ۶ عبارت ⁦۹ > ۶⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۹ > ۶⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۹ > ۶⁩ کاملاً درست است."
       }
@@ -1291,7 +1291,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امروز صبح، ترانه دو کارت عدد ۲ و ۳ (پروانه) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، ترانه دو کارت عدد دارد: ۲ و ۳. عدد بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1309,7 +1309,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۳ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ مهره را روی عددی ببر که سمت راست‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۳ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۳ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است."
       }
@@ -1362,7 +1362,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۰ عبارت ⁦۵ > ۰⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ > ۰⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ > ۰⁩ کاملاً درست است."
       }
@@ -1415,7 +1415,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۸ و ۷ عبارت ⁦۸ > ۷⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۸ > ۷⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۸ > ۷⁩ کاملاً درست است."
       }
@@ -1429,7 +1429,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امروز صبح، امیر تعداد ۱ کتاب داستان را با ۱ کتاب داستان مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، امیر ۱ کتاب داستان دارد و دوستش هم ۱ کتاب داستان دارد؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1467,8 +1467,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۱ عبارت ⁦۱ = ۱⁩ است.",
+        "hint_on_first_error_fa": "اول ببین دو عدد با هم برابرند یا یکی بزرگ‌تر است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ = ۱⁩ کاملاً درست است."
       }
@@ -1521,7 +1521,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۱ عبارت ⁦۴ > ۱⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ > ۱⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ > ۱⁩ کاملاً درست است."
       }
@@ -1544,7 +1544,7 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "⁦۸ = ۸⁩",
+          "label_fa": "⁦۸ < ۷⁩",
           "value": 102
         },
         {
@@ -1574,7 +1574,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۷ و ۸ عبارت ⁦۷ < ۸⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۷ < ۸⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۷ < ۸⁩ کاملاً درست است."
       }
@@ -1588,7 +1588,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "نرگس دو کارت عدد ۰ و ۵ (برگ) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "نرگس دو کارت عدد دارد: ۰ و ۵. عدد بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -1606,7 +1606,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۵ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ مهره را روی عددی ببر که سمت راست‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۵ در سمت راستِ ۰ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۵ در سمت راستِ ۰ قرار دارد و بزرگ‌تر است."
       }
@@ -1659,7 +1659,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۲ عبارت ⁦۳ > ۲⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ > ۲⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ > ۲⁩ کاملاً درست است."
       }
@@ -1712,7 +1712,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۶ و ۹ عبارت ⁦۶ < ۹⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۶ < ۹⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۶ < ۹⁩ کاملاً درست است."
       }

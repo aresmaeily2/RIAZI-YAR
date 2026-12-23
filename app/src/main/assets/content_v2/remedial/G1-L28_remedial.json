@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "پارسا روی میز کلاس برای ساختن عدد ۱۰ با ماشین اسباب‌بازی، مقدار ۱ را دارد (⁦۱ + □ = ۱۰⁩)؛ عددِ دوستِ ۱ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "پارسا ۱ ماشین اسباب‌بازی دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۱ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -29,7 +29,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۱ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۹ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۱ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩."
       },
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ نیلوفر (در سبد پیک‌نیک)، ۲ خانه با بادکنک رنگی پر شده است؛ تعداد خانه‌های خالی (⁦۲ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ نیلوفر، ۲ خانه با تیله پر شده است. تعداد خانه‌های خالی (⁦۲ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -62,7 +62,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۸ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۲ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۲ + ۸ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۲ + ۸ = ۱۰⁩."
       },
@@ -77,7 +77,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امید در قفسه کتابخانه می‌پرسد اگر ۳ عدد گردو داشته باشیم، با چند گردو دیگر به ۱۰ می‌رسیم؟ (⁦۳ + □ = ۱۰⁩)",
+      "prompt_fa": "امید ۳ گردو دارد. چند گردو دیگر لازم است تا ۱۰ تا شود؟ (⁦۳ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -116,7 +116,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۷ است (⁦۳ + ۷ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۳ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۳ + ۷ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۳ + ۷ = ۱۰⁩."
       },
@@ -131,7 +131,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "بهار در باغچه مدرسه برای ساختن عدد ۱۰ با گیلاس، مقدار ۴ را دارد (⁦۴ + □ = ۱۰⁩)؛ عددِ دوستِ ۴ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "بهار ۴ گیلاس دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۴ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -149,7 +149,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۴ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۶ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۴ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩."
       },
@@ -164,7 +164,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ پویا (در جعبه کاردستی)، ۵ خانه با پرتقال پر شده است؛ تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ پویا، ۵ خانه با پرتقال پر شده است. تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -182,7 +182,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۵ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۵ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩."
       },

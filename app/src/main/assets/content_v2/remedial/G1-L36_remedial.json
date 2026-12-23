@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ آرش برای «استراحت کوتاه بعدازظهر» (در آشپزخانه) رأس ساعت ۱ تمام است؛ ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
+      "prompt_fa": "آرش ساعت ۱ بعدازظهر استراحت می‌کند. ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در آشپزخانه هنگام «شروع کاردستی و نقاشی» برای آرش عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۲ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "آرش بعدازظهر نقاشی می‌کشد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۲ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ نرگس برای «خوردن میوه عصرانه» (در آشپزخانه) رأس ساعت ۳ تمام است؛ ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
+      "prompt_fa": "نرگس ساعت ۳ عصر میوه می‌خورد. ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -131,7 +131,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری روی دیوار سالن هنگام «دوچرخه‌سواری در حیاط» برای نرگس عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۴ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "نرگس در پارک دوچرخه‌سواری می‌کند. ساعت پارک عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۴ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -185,7 +185,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ کیان برای «خواندن کتاب داستان» (روی دیوار سالن) رأس ساعت ۵ تمام است؛ ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
+      "prompt_fa": "کیان ساعت ۵ عصر کتاب داستان می‌خواند. ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,

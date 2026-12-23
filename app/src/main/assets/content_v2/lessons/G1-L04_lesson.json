@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "نرگس یک دسته ۱تایی از توپ کوچک دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۴ توپ داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
+      "prompt_fa": "نرگس ۱ توپ کوچک دارد. در سبد دوم ۴ توپ بگذار تا از دسته‌ی نرگس بیشتر شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -133,7 +133,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "کیان یک دسته ۱تایی از مکعب چوبی دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۵ مکعب داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
+      "prompt_fa": "کیان ۱ مکعب چوبی دارد. در سبد دوم ۵ مکعب بگذار تا از دسته‌ی کیان بیشتر شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -165,7 +165,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سارا در ردیف بالا ۲ توپ کوچک و در ردیف پایین ۱ بادکنک رنگی چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "سارا در ردیف بالا ۲ توپ کوچک و در ردیف پایین ۱ بادکنک رنگی چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -204,7 +204,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۲تایی به اندازه ۱ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۲ از ۱ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۲ از ۱ بیشتر است."
       }
@@ -220,7 +220,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در کفه چپ ترازوی آرش به تعداد ۲ مکعب چوبی قرار دارد؛ در کفه راست به همان تعداد بگذار تا دو دسته «مساوی» شوند.",
+      "prompt_fa": "در کفه چپ ترازوی آرش ۲ مکعب چوبی هست. در کفه راست هم همان‌قدر بگذار تا دو طرف «مساوی» شوند.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -252,7 +252,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "نرگس یک دسته ۲تایی از برگ سبز دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۳ برگ داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
+      "prompt_fa": "نرگس ۲ برگ سبز دارد. در سبد دوم ۳ برگ بگذار تا از دسته‌ی نرگس بیشتر شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -284,7 +284,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "کیان یک دسته ۲تایی از گنجشک دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۴ گنجشک داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
+      "prompt_fa": "کیان ۲ گنجشک دارد. در سبد دوم ۴ گنجشک بگذار تا از دسته‌ی کیان بیشتر شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -316,7 +316,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "رها یک دسته ۲تایی از توت‌فرنگی دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۵ توت‌فرنگی داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
+      "prompt_fa": "رها ۲ توت‌فرنگی دارد. در سبد دوم ۵ توت‌فرنگی بگذار تا از دسته‌ی رها بیشتر شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -348,7 +348,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "آرش در ردیف بالا ۳ گنجشک و در ردیف پایین ۱ دفترچه چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "آرش در ردیف بالا ۳ گنجشک و در ردیف پایین ۱ دفترچه چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -387,7 +387,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۳تایی به اندازه ۲ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۳ از ۱ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۳ از ۱ بیشتر است."
       }
@@ -401,7 +401,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نرگس در ردیف بالا ۳ توت‌فرنگی و در ردیف پایین ۲ سنجاقک چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "نرگس در ردیف بالا ۳ توت‌فرنگی و در ردیف پایین ۲ سنجاقک چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -440,7 +440,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۳تایی به اندازه ۱ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۳ از ۲ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۳ از ۲ بیشتر است."
       }
@@ -454,7 +454,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در کفه چپ ترازوی کیان به تعداد ۳ ماشین اسباب‌بازی قرار دارد؛ در کفه راست به همان تعداد بگذار تا دو دسته «مساوی» شوند.",
+      "prompt_fa": "در کفه چپ ترازوی کیان ۳ ماشین اسباب‌بازی هست. در کفه راست هم همان‌قدر بگذار تا دو طرف «مساوی» شوند.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -486,7 +486,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "رها یک دسته ۳تایی از بادکنک رنگی دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۴ بادکنک داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
+      "prompt_fa": "رها ۳ بادکنک رنگی دارد. در سبد دوم ۴ بادکنک بگذار تا از دسته‌ی رها بیشتر شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -518,7 +518,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "پارسا یک دسته ۳تایی از گردو دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۵ گردو داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
+      "prompt_fa": "پارسا ۳ گردو دارد. در سبد دوم ۵ گردو بگذار تا از دسته‌ی پارسا بیشتر شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -550,7 +550,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نرگس در ردیف بالا ۴ بادکنک رنگی و در ردیف پایین ۱ گلبرگ چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "نرگس در ردیف بالا ۴ بادکنک رنگی و در ردیف پایین ۱ گلبرگ چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -589,7 +589,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۴تایی به اندازه ۳ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۴ از ۱ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۴ از ۱ بیشتر است."
       }
@@ -603,7 +603,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کیان در ردیف بالا ۴ گردو و در ردیف پایین ۲ سیب سرخ چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "کیان در ردیف بالا ۴ گردو و در ردیف پایین ۲ سیب سرخ چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -642,7 +642,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۴تایی به اندازه ۲ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۴ از ۲ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۴ از ۲ بیشتر است."
       }
@@ -656,7 +656,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "رها در ردیف بالا ۴ گیلاس و در ردیف پایین ۳ مداد رنگی چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "رها در ردیف بالا ۴ گیلاس و در ردیف پایین ۳ مداد رنگی چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -695,7 +695,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۴تایی به اندازه ۱ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۴ از ۳ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۴ از ۳ بیشتر است."
       }
@@ -709,7 +709,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در کفه چپ ترازوی پارسا به تعداد ۴ پرتقال قرار دارد؛ در کفه راست به همان تعداد بگذار تا دو دسته «مساوی» شوند.",
+      "prompt_fa": "در کفه چپ ترازوی پارسا ۴ پرتقال هست. در کفه راست هم همان‌قدر بگذار تا دو طرف «مساوی» شوند.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -741,7 +741,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "نیلوفر یک دسته ۴تایی از مدادشمعی دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۵ مدادشمعی داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
+      "prompt_fa": "نیلوفر ۴ مدادشمعی دارد. در سبد دوم ۵ مدادشمعی بگذار تا از دسته‌ی نیلوفر بیشتر شود.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -773,7 +773,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کیان در ردیف بالا ۵ پرتقال و در ردیف پایین ۱ گل لاله چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "کیان در ردیف بالا ۵ پرتقال و در ردیف پایین ۱ گل لاله چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -812,7 +812,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۵تایی به اندازه ۴ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۵ از ۱ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۵ از ۱ بیشتر است."
       }
@@ -826,7 +826,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "رها در ردیف بالا ۵ مدادشمعی و در ردیف پایین ۲ تیله شیشه‌ای چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "رها در ردیف بالا ۵ مدادشمعی و در ردیف پایین ۲ تیله شیشه‌ای چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -865,7 +865,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۵تایی به اندازه ۳ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۵ از ۲ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۵ از ۲ بیشتر است."
       }
@@ -879,7 +879,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پارسا در ردیف بالا ۵ دفترچه و در ردیف پایین ۳ کتاب داستان چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "پارسا در ردیف بالا ۵ دفترچه و در ردیف پایین ۳ کتاب داستان چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -918,7 +918,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۵تایی به اندازه ۲ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۵ از ۳ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۵ از ۳ بیشتر است."
       }
@@ -932,7 +932,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نیلوفر در ردیف بالا ۵ سنجاقک و در ردیف پایین ۴ توپ کوچک چیده است؛ با تناظر یک‌به‌یک کدام دسته بیشتر است؟",
+      "prompt_fa": "نیلوفر در ردیف بالا ۵ سنجاقک و در ردیف پایین ۴ توپ کوچک چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -971,7 +971,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
-        "scaffolded_hint_fa": "ردیف ۵تایی به اندازه ۱ عضو بیشتر دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۵ از ۴ بیشتر است.",
         "post_submit_feedback_fa": "درست است! ۵ از ۴ بیشتر است."
       }
@@ -985,7 +985,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در کفه چپ ترازوی امید به تعداد ۵ صدف دریایی قرار دارد؛ در کفه راست به همان تعداد بگذار تا دو دسته «مساوی» شوند.",
+      "prompt_fa": "در کفه چپ ترازوی امید ۵ صدف دریایی هست. در کفه راست هم همان‌قدر بگذار تا دو طرف «مساوی» شوند.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -1017,7 +1017,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در سبد پیک‌نیک ترازوی آموزشی کفه چپ را با ۲ مداد رنگی نشان می‌دهد؛ کفه راست را برای تعادل با مینا تنظیم کن.",
+      "prompt_fa": "به مینا کمک کن: در کفه چپ ترازو ۲ مداد رنگی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1049,7 +1049,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در قفسه کتابخانه ترازوی آموزشی کفه چپ را با ۳ ستاره طلایی نشان می‌دهد؛ کفه راست را برای تعادل با امیر تنظیم کن.",
+      "prompt_fa": "به امیر کمک کن: در کفه چپ ترازو ۳ ستاره طلایی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1081,7 +1081,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در باغچه مدرسه ترازوی آموزشی کفه چپ را با ۴ پروانه آبی نشان می‌دهد؛ کفه راست را برای تعادل با سارا تنظیم کن.",
+      "prompt_fa": "به سارا کمک کن: در کفه چپ ترازو ۴ پروانه آبی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -1113,7 +1113,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در جعبه کاردستی ترازوی آموزشی کفه چپ را با ۵ گل لاله نشان می‌دهد؛ کفه راست را برای تعادل با آرش تنظیم کن.",
+      "prompt_fa": "به آرش کمک کن: در کفه چپ ترازو ۵ گل لاله هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -1145,7 +1145,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "روی فرش اتاق ترازوی آموزشی کفه چپ را با ۱ تیله شیشه‌ای نشان می‌دهد؛ کفه راست را برای تعادل با نرگس تنظیم کن.",
+      "prompt_fa": "به نرگس کمک کن: در کفه چپ ترازو ۱ تیله شیشه‌ای هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -1177,7 +1177,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در ویترین اسباب‌بازی ترازوی آموزشی کفه چپ را با ۲ کتاب داستان نشان می‌دهد؛ کفه راست را برای تعادل با کیان تنظیم کن.",
+      "prompt_fa": "به کیان کمک کن: در کفه چپ ترازو ۲ کتاب داستان هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1209,7 +1209,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "کنار تخته کلاس ترازوی آموزشی کفه چپ را با ۳ توپ کوچک نشان می‌دهد؛ کفه راست را برای تعادل با رها تنظیم کن.",
+      "prompt_fa": "به رها کمک کن: در کفه چپ ترازو ۳ توپ کوچک هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1241,7 +1241,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در کیف مدرسه ترازوی آموزشی کفه چپ را با ۴ مکعب چوبی نشان می‌دهد؛ کفه راست را برای تعادل با پارسا تنظیم کن.",
+      "prompt_fa": "به پارسا کمک کن: در کفه چپ ترازو ۴ مکعب چوبی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -1273,7 +1273,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "روی نیمکت حیاط ترازوی آموزشی کفه چپ را با ۵ برگ سبز نشان می‌دهد؛ کفه راست را برای تعادل با نیلوفر تنظیم کن.",
+      "prompt_fa": "به نیلوفر کمک کن: در کفه چپ ترازو ۵ برگ سبز هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -1305,7 +1305,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در سینی میوه ترازوی آموزشی کفه چپ را با ۱ گنجشک نشان می‌دهد؛ کفه راست را برای تعادل با امید تنظیم کن.",
+      "prompt_fa": "به امید کمک کن: در کفه چپ ترازو ۱ گنجشک هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -1337,7 +1337,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در کارگاه ریاضی ترازوی آموزشی کفه چپ را با ۲ توت‌فرنگی نشان می‌دهد؛ کفه راست را برای تعادل با بهار تنظیم کن.",
+      "prompt_fa": "به بهار کمک کن: در کفه چپ ترازو ۲ توت‌فرنگی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,

@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سارا در باغچه مدرسه برای ساختن عدد ۱۰ با پروانه آبی، مقدار ۴ را دارد (⁦۴ + □ = ۱۰⁩)؛ عددِ دوستِ ۴ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "سارا ۴ پروانه آبی دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۴ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -119,7 +119,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۴ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۶ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۴ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩."
       }
@@ -133,7 +133,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ آرش (در جعبه کاردستی)، ۵ خانه با گل لاله پر شده است؛ تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ آرش، ۵ خانه با دکمه پر شده است. تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -151,7 +151,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۵ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۵ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩."
       }
@@ -165,7 +165,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نرگس روی فرش اتاق می‌پرسد اگر ۶ عدد تیله شیشه‌ای داشته باشیم، با چند تیله دیگر به ۱۰ می‌رسیم؟ (⁦۶ + □ = ۱۰⁩)",
+      "prompt_fa": "نرگس ۶ تیله شیشه‌ای دارد. چند تیله دیگر لازم است تا ۱۰ تا شود؟ (⁦۶ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -204,7 +204,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۴ است (⁦۶ + ۴ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۶ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۶ + ۴ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۶ + ۴ = ۱۰⁩."
       }
@@ -220,7 +220,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "کیان در ویترین اسباب‌بازی برای ساختن عدد ۱۰ با کتاب داستان، مقدار ۷ را دارد (⁦۷ + □ = ۱۰⁩)؛ عددِ دوستِ ۷ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "کیان ۷ کتاب داستان دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۷ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -238,7 +238,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۷ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۳ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۷ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩."
       }
@@ -252,7 +252,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ رها (کنار تخته کلاس)، ۸ خانه با توپ کوچک پر شده است؛ تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ رها، ۸ خانه با توپ کوچک پر شده است. تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -270,7 +270,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۲ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۸ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩."
       }
@@ -284,7 +284,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پارسا در کیف مدرسه می‌پرسد اگر ۹ عدد مکعب چوبی داشته باشیم، با چند مکعب دیگر به ۱۰ می‌رسیم؟ (⁦۹ + □ = ۱۰⁩)",
+      "prompt_fa": "پارسا ۹ مکعب چوبی دارد. چند مکعب دیگر لازم است تا ۱۰ تا شود؟ (⁦۹ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -323,7 +323,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۱ است (⁦۹ + ۱ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۹ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۹ + ۱ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۹ + ۱ = ۱۰⁩."
       }
@@ -337,7 +337,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "نیلوفر روی نیمکت حیاط برای ساختن عدد ۱۰ با برگ سبز، مقدار ۱ را دارد (⁦۱ + □ = ۱۰⁩)؛ عددِ دوستِ ۱ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "نیلوفر ۱ برگ سبز دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۱ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -355,7 +355,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۱ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۹ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۱ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩."
       }
@@ -369,7 +369,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ امید (در سینی میوه)، ۲ خانه با گنجشک پر شده است؛ تعداد خانه‌های خالی (⁦۲ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ امید، ۲ خانه با دکمه پر شده است. تعداد خانه‌های خالی (⁦۲ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -387,7 +387,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۸ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۲ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۲ + ۸ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۲ + ۸ = ۱۰⁩."
       }
@@ -401,7 +401,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "بهار در کارگاه ریاضی می‌پرسد اگر ۳ عدد توت‌فرنگی داشته باشیم، با چند توت‌فرنگی دیگر به ۱۰ می‌رسیم؟ (⁦۳ + □ = ۱۰⁩)",
+      "prompt_fa": "بهار ۳ توت‌فرنگی دارد. چند توت‌فرنگی دیگر لازم است تا ۱۰ تا شود؟ (⁦۳ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -440,7 +440,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۷ است (⁦۳ + ۷ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۳ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۳ + ۷ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۳ + ۷ = ۱۰⁩."
       }
@@ -454,7 +454,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "پویا روی میز کلاس برای ساختن عدد ۱۰ با ماشین اسباب‌بازی، مقدار ۴ را دارد (⁦۴ + □ = ۱۰⁩)؛ عددِ دوستِ ۴ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "پویا ۴ ماشین اسباب‌بازی دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۴ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -472,7 +472,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۴ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۶ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۴ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩."
       }
@@ -486,7 +486,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ ترانه (در سبد پیک‌نیک)، ۵ خانه با بادکنک رنگی پر شده است؛ تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ ترانه، ۵ خانه با تیله پر شده است. تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -504,7 +504,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۵ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۵ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩."
       }
@@ -518,7 +518,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "{{STUDENT_NAME}} در قفسه کتابخانه می‌پرسد اگر ۶ عدد گردو داشته باشیم، با چند گردو دیگر به ۱۰ می‌رسیم؟ (⁦۶ + □ = ۱۰⁩)",
+      "prompt_fa": "{{STUDENT_NAME}} ۶ گردو دارد. چند گردو دیگر لازم است تا ۱۰ تا شود؟ (⁦۶ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -557,7 +557,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۴ است (⁦۶ + ۴ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۶ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۶ + ۴ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۶ + ۴ = ۱۰⁩."
       }
@@ -571,7 +571,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "مینا در باغچه مدرسه برای ساختن عدد ۱۰ با گیلاس، مقدار ۷ را دارد (⁦۷ + □ = ۱۰⁩)؛ عددِ دوستِ ۷ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "مینا ۷ گیلاس دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۷ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -589,7 +589,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۷ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۳ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۷ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩."
       }
@@ -603,7 +603,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ امیر (در جعبه کاردستی)، ۸ خانه با پرتقال پر شده است؛ تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ امیر، ۸ خانه با پرتقال پر شده است. تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -621,7 +621,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۲ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۸ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩."
       }
@@ -635,7 +635,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سارا روی فرش اتاق می‌پرسد اگر ۹ عدد مدادشمعی داشته باشیم، با چند مدادشمعی دیگر به ۱۰ می‌رسیم؟ (⁦۹ + □ = ۱۰⁩)",
+      "prompt_fa": "سارا ۹ مدادشمعی دارد. چند مدادشمعی دیگر لازم است تا ۱۰ تا شود؟ (⁦۹ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -674,7 +674,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۱ است (⁦۹ + ۱ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۹ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۹ + ۱ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۹ + ۱ = ۱۰⁩."
       }
@@ -688,7 +688,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "آرش در ویترین اسباب‌بازی برای ساختن عدد ۱۰ با دفترچه، مقدار ۱ را دارد (⁦۱ + □ = ۱۰⁩)؛ عددِ دوستِ ۱ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "آرش ۱ دفترچه دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۱ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -706,7 +706,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۱ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۹ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۱ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩."
       }
@@ -720,7 +720,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ نرگس (کنار تخته کلاس)، ۲ خانه با سنجاقک پر شده است؛ تعداد خانه‌های خالی (⁦۲ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ نرگس، ۲ خانه با مهره پر شده است. تعداد خانه‌های خالی (⁦۲ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -738,7 +738,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۸ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۲ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۲ + ۸ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۲ + ۸ = ۱۰⁩."
       }
@@ -752,7 +752,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کیان در کیف مدرسه می‌پرسد اگر ۳ عدد صدف دریایی داشته باشیم، با چند صدف دیگر به ۱۰ می‌رسیم؟ (⁦۳ + □ = ۱۰⁩)",
+      "prompt_fa": "کیان ۳ صدف دریایی دارد. چند صدف دیگر لازم است تا ۱۰ تا شود؟ (⁦۳ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -791,7 +791,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۷ است (⁦۳ + ۷ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۳ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۳ + ۷ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۳ + ۷ = ۱۰⁩."
       }
@@ -805,7 +805,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "رها روی نیمکت حیاط برای ساختن عدد ۱۰ با فرفره رنگی، مقدار ۴ را دارد (⁦۴ + □ = ۱۰⁩)؛ عددِ دوستِ ۴ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "رها ۴ فرفره رنگی دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۴ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -823,7 +823,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۴ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۶ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۴ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩."
       }
@@ -837,7 +837,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ پارسا (در سینی میوه)، ۵ خانه با مهره چوبی پر شده است؛ تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ پارسا، ۵ خانه با مهره چوبی پر شده است. تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -855,7 +855,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۵ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۵ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩."
       }
@@ -869,7 +869,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نیلوفر در کارگاه ریاضی می‌پرسد اگر ۶ عدد گلبرگ داشته باشیم، با چند گلبرگ دیگر به ۱۰ می‌رسیم؟ (⁦۶ + □ = ۱۰⁩)",
+      "prompt_fa": "نیلوفر ۶ گلبرگ دارد. چند گلبرگ دیگر لازم است تا ۱۰ تا شود؟ (⁦۶ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -908,7 +908,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۴ است (⁦۶ + ۴ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۶ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۶ + ۴ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۶ + ۴ = ۱۰⁩."
       }
@@ -922,7 +922,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "امید روی میز کلاس برای ساختن عدد ۱۰ با سیب سرخ، مقدار ۷ را دارد (⁦۷ + □ = ۱۰⁩)؛ عددِ دوستِ ۷ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "امید ۷ سیب سرخ دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۷ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -940,7 +940,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۷ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۳ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۷ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩."
       }
@@ -954,7 +954,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ بهار (در سبد پیک‌نیک)، ۸ خانه با مداد رنگی پر شده است؛ تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ بهار، ۸ خانه با پاک‌کن پر شده است. تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -972,7 +972,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۲ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۸ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩."
       }
@@ -986,7 +986,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پویا در قفسه کتابخانه می‌پرسد اگر ۹ عدد ستاره طلایی داشته باشیم، با چند ستاره دیگر به ۱۰ می‌رسیم؟ (⁦۹ + □ = ۱۰⁩)",
+      "prompt_fa": "پویا ۹ ستاره طلایی دارد. چند ستاره دیگر لازم است تا ۱۰ تا شود؟ (⁦۹ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -1025,7 +1025,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۱ است (⁦۹ + ۱ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۹ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۹ + ۱ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۹ + ۱ = ۱۰⁩."
       }
@@ -1039,7 +1039,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "ترانه در باغچه مدرسه برای ساختن عدد ۱۰ با پروانه آبی، مقدار ۱ را دارد (⁦۱ + □ = ۱۰⁩)؛ عددِ دوستِ ۱ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "ترانه ۱ پروانه آبی دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۱ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -1057,7 +1057,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۱ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۹ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۱ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩."
       }
@@ -1071,7 +1071,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ {{STUDENT_NAME}} (در جعبه کاردستی)، ۲ خانه با گل لاله پر شده است؛ تعداد خانه‌های خالی (⁦۲ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ {{STUDENT_NAME}}، ۲ خانه با دکمه پر شده است. تعداد خانه‌های خالی (⁦۲ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -1089,7 +1089,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۸ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۲ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۲ + ۸ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۲ + ۸ = ۱۰⁩."
       }
@@ -1103,7 +1103,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "مینا روی فرش اتاق می‌پرسد اگر ۳ عدد تیله شیشه‌ای داشته باشیم، با چند تیله دیگر به ۱۰ می‌رسیم؟ (⁦۳ + □ = ۱۰⁩)",
+      "prompt_fa": "مینا ۳ تیله شیشه‌ای دارد. چند تیله دیگر لازم است تا ۱۰ تا شود؟ (⁦۳ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -1142,7 +1142,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۷ است (⁦۳ + ۷ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۳ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۳ + ۷ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۳ + ۷ = ۱۰⁩."
       }
@@ -1156,7 +1156,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "امیر در ویترین اسباب‌بازی برای ساختن عدد ۱۰ با کتاب داستان، مقدار ۴ را دارد (⁦۴ + □ = ۱۰⁩)؛ عددِ دوستِ ۴ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "امیر ۴ کتاب داستان دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۴ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -1174,7 +1174,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۴ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۶ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۴ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۴ + ۶ = ۱۰⁩."
       }
@@ -1188,7 +1188,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ سارا (کنار تخته کلاس)، ۵ خانه با توپ کوچک پر شده است؛ تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ سارا، ۵ خانه با توپ کوچک پر شده است. تعداد خانه‌های خالی (⁦۵ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -1206,7 +1206,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۵ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۵ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۵ + ۵ = ۱۰⁩."
       }
@@ -1220,7 +1220,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "آرش در کیف مدرسه می‌پرسد اگر ۶ عدد مکعب چوبی داشته باشیم، با چند مکعب دیگر به ۱۰ می‌رسیم؟ (⁦۶ + □ = ۱۰⁩)",
+      "prompt_fa": "آرش ۶ مکعب چوبی دارد. چند مکعب دیگر لازم است تا ۱۰ تا شود؟ (⁦۶ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -1259,7 +1259,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۴ است (⁦۶ + ۴ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۶ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۶ + ۴ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۶ + ۴ = ۱۰⁩."
       }
@@ -1273,7 +1273,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "نرگس روی نیمکت حیاط برای ساختن عدد ۱۰ با برگ سبز، مقدار ۷ را دارد (⁦۷ + □ = ۱۰⁩)؛ عددِ دوستِ ۷ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "نرگس ۷ برگ سبز دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۷ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1291,7 +1291,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۷ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۳ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۷ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩."
       }
@@ -1305,7 +1305,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ کیان (در سینی میوه)، ۸ خانه با گنجشک پر شده است؛ تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ کیان، ۸ خانه با دکمه پر شده است. تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1323,7 +1323,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۲ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۸ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩."
       }
@@ -1337,7 +1337,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "رها در کارگاه ریاضی می‌پرسد اگر ۹ عدد توت‌فرنگی داشته باشیم، با چند توت‌فرنگی دیگر به ۱۰ می‌رسیم؟ (⁦۹ + □ = ۱۰⁩)",
+      "prompt_fa": "رها ۹ توت‌فرنگی دارد. چند توت‌فرنگی دیگر لازم است تا ۱۰ تا شود؟ (⁦۹ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -1376,7 +1376,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۱ است (⁦۹ + ۱ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۹ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۹ + ۱ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۹ + ۱ = ۱۰⁩."
       }

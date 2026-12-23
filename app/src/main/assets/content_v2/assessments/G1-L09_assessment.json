@@ -27,7 +27,7 @@
         },
         {
           "id": "opt_3",
-          "label_fa": "⁦۲ = ۶⁩",
+          "label_fa": "⁦۲ > ۵⁩",
           "value": 103
         },
         {
@@ -52,7 +52,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۲ عبارت ⁦۵ > ۲⁩ است.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است."
       }
@@ -105,7 +105,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۳ و ۳ عبارت ⁦۳ = ۳⁩ است.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ = ۳⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ = ۳⁩ کاملاً درست است."
       }
@@ -119,7 +119,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "کفه چپ ترازو عدد ۱ را نشان می‌دهد؛ برای نمایش تساوی ⁦۱ = ۱⁩ همراه با مینا، کفه راست را تنظیم کن.",
+      "prompt_fa": "در کفه چپ ترازوی مینا عدد ۱ است. در کفه راست چه عددی بگذاری تا ترازو صاف بماند؟",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -137,7 +137,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دو عدد مساوی وزنه یکسان دارند.",
-        "scaffolded_hint_fa": "کفه راست را روی ۱ بگذار.",
+        "scaffolded_hint_fa": "دو کفه وقتی صاف می‌مانند که دو طرف یک عدد داشته باشند. به کفه‌ی چپ نگاه کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تساوی ⁦۱ = ۱⁩ برقرار شد.",
         "post_submit_feedback_fa": "تساوی ⁦۱ = ۱⁩ برقرار شد."
       }
@@ -190,7 +190,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۳ عبارت ⁦۴ > ۳⁩ است.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است."
       }
@@ -204,7 +204,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "سارا دو کارت عدد ۲ و ۵ (فرفره) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "سارا دو کارت دارد: ۲ و ۵. عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -222,7 +222,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۵ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ عددی که جلوتر (سمت راست‌تر) است بزرگ‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۵ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۵ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است."
       }

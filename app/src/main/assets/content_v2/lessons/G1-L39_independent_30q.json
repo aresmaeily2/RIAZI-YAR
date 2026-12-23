@@ -12,7 +12,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "geometry_shape_builder",
-      "prompt_fa": "این تمرین را با دقت حل کن؛ در جدول شطرنجیِ {{STUDENT_NAME}} (روی میز کلاس)، سمت چپ خط تقارن ۱ خانه آبی رنگ شده است؛ قرینه آن (۱ خانه در راست) را روشن کن.",
+      "prompt_fa": "در جدول شطرنجیِ {{STUDENT_NAME}}، سمت چپ خط تقارن ۱ خانه آبی رنگ شده است. خانهٔ قرینه‌اش را در سمت راست روشن کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "کمی فکر کن و انتخاب کن؛ {{STUDENT_NAME}} هنگام چیدن سیب سرخ، الگوی شمارش دوتا دوتا (⁦۰ ، ۲ ، ۴ ، ؟⁩) را روی محور دنبال می‌کند؛ عدد بعدی را روی محور نشان بده.",
+      "prompt_fa": "{{STUDENT_NAME}} سیب‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۰ ، ۲ ، ۴ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -62,7 +62,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
-        "scaffolded_hint_fa": "حاصل ⁦۴ + ۲ = ۶⁩ است.",
+        "scaffolded_hint_fa": "مهره را روی ۴ بگذار و ۲ خانه به راست برو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۶ رسید.",
         "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۶ رسید."
       }
@@ -140,7 +140,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین بعدی آماده است؛ ساعت دیواری در اتاق مطالعه هنگام «شروع کاردستی و نقاشی» برای {{STUDENT_NAME}} عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۲ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "{{STUDENT_NAME}} بعدازظهر نقاشی می‌کشد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۲ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -193,7 +193,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "وقتی هومن شکل «مثلث» را با چوب‌کبریت بی‌خطر می‌سازد، این شکل چند گوشه دارد؟",
+      "prompt_fa": "وقتی هومن با چوب بستنی یک «مثلث» می‌سازد، این شکل چند گوشه دارد؟",
       "options": [
         {
           "id": "opt_1",
@@ -231,8 +231,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دور تا دور شکل «مثلث» را در تصویر دنبال کن.",
-        "scaffolded_hint_fa": "تعداد گوشه در مثلث برابر ۳ است.",
+        "hint_on_first_error_fa": "یک مثلث را در ذهنت بکش و گوشه‌هایش را بشمار.",
+        "scaffolded_hint_fa": "با انگشت روی هر گوشه بزن و یکی‌یکی بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مثلث دقیقاً ۳ گوشه دارد.",
         "post_submit_feedback_fa": "شکل مثلث دقیقاً ۳ گوشه دارد."
       }
@@ -246,7 +246,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "قیمت یک «برچسب ستاره‌ای» برای یاسین برابر با مجموع «سکه ۱۰ واحدی، سکه ۲ واحدی، سکه ۱ واحدی» است؛ این مبلغ را با بسته‌های ۱۰ و ۱ واحدی بساز.",
+      "prompt_fa": "یاسین برای خرید برچسب ستاره‌ای باید یک سکهٔ ۱۰ واحدی، یک سکهٔ ۲ واحدی و یک سکهٔ ۱ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 13,
@@ -264,7 +264,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
-        "scaffolded_hint_fa": "مبلغ ۱۳ واحد را روی ابزار بساز.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۳ واحد (⁦۱۰ + ۲ + ۱ = ۱۳⁩) درست پرداخت شد.",
         "post_submit_feedback_fa": "مبلغ ۱۳ واحد (⁦۱۰ + ۲ + ۱ = ۱۳⁩) درست پرداخت شد."
       }
@@ -317,7 +317,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۴ و ۱۱ عبارت ⁦۴ < ۱۱⁩ است.",
+        "scaffolded_hint_fa": "۴ و ۱۱ را روی محور اعداد پیدا کن؛ عددی که سمت راست‌تر است بزرگ‌تر است. حالا دهانهٔ علامت را به طرف آن باز کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ < ۱۱⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ < ۱۱⁩ کاملاً درست است."
       }
@@ -331,7 +331,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "بردیا در سبد پیک‌نیک به دنبال شکلی می‌گردد که با تا کردن از خط وسط دو نیمه‌اش کاملاً روی هم بیفتد؛ کدام گزینه متقارن است؟",
+      "prompt_fa": "بردیا در پارک به دنبال چیزی می‌گردد که اگر از خط وسط تا شود، دو نیمه‌اش کاملاً روی هم بیفتد؛ کدام گزینه متقارن است؟",
       "options": [
         {
           "id": "opt_1",
@@ -370,7 +370,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تصور کن شکل را از وسط تا می‌کنی؛ آیا دو نیمه هم‌اندازه‌اند؟",
-        "scaffolded_hint_fa": "گزینه «پروانه رنگارنگ با دو بال هم‌شکل» دارای خط تقارن است.",
+        "scaffolded_hint_fa": "هر گزینه را در ذهنت از وسط تا کن؛ کدام دو نیمهٔ کاملاً یکسان دارد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! «پروانه رنگارنگ با دو بال هم‌شکل» کاملاً متقارن است.",
         "post_submit_feedback_fa": "درست است! «پروانه رنگارنگ با دو بال هم‌شکل» کاملاً متقارن است."
       }
@@ -384,7 +384,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پارسا مداد رنگیها را با نظم دوتا دوتا به صورت ⁦۲ ، ۴ ، ۶ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "prompt_fa": "پارسا شمردن مدادرنگی‌ها را از ۲ شروع کرد و دوتا دوتا جلو رفت: ⁦۲ ، ۴ ، ۶ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
@@ -423,7 +423,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "به عدد ۶ مقدار ۲ اضافه کن.",
-        "scaffolded_hint_fa": "پاسخ درست ۸ است.",
+        "scaffolded_hint_fa": "از ۶، ۲ عدد جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۸ است.",
         "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۸ است."
       }
@@ -543,7 +543,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ رامین برای «خوردن میوه عصرانه» (در اتاق مطالعه) رأس ساعت ۳ تمام است؛ ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
+      "prompt_fa": "رامین ساعت ۳ عصر میوه می‌خورد. ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -575,7 +575,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "geometry_shape_builder",
-      "prompt_fa": "سینا می‌خواهد با نی رنگی یک «مربع» بسازد؛ شکلی را که دارای ۴ ضلع برابر است روی ابزار هندسه فعال کن.",
+      "prompt_fa": "سینا می‌خواهد با نی رنگی یک «مربع» بسازد. مربع چند ضلع دارد؟ روی ابزار هندسه، تعداد ضلع‌ها را انتخاب کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -593,7 +593,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "اضلاع و گوشه‌های مربع را یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "گزینه مربوط به ۴ ضلع برابر (مربع) را انتخاب کن.",
+        "scaffolded_hint_fa": "ضلع‌ها همان خط‌های صاف دور شکل هستند؛ آن‌ها را یکی‌یکی بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مربع دارای ۴ ضلع برابر است.",
         "post_submit_feedback_fa": "آفرین! مربع دارای ۴ ضلع برابر است."
       }
@@ -607,7 +607,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کیف پولِ شهریار برای خرید «کارت تبریک»، سکه‌های «سکه ۵ واحدی، سکه ۵ واحدی، سکه ۲ واحدی» وجود دارد؛ او در مجموع چند واحد پول دارد؟",
+      "prompt_fa": "شهریار برای خرید کارت تبریک، دو سکهٔ ۵ واحدی و یک سکهٔ ۲ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
       "options": [
         {
           "id": "opt_1",
@@ -646,7 +646,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
-        "scaffolded_hint_fa": "محاسبه سکه‌ها: ⁦۵ + ۵ + ۲ = ۱۲⁩.",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۲ واحد است (⁦۵ + ۵ + ۲ = ۱۲⁩).",
         "post_submit_feedback_fa": "مجموع پول برابر ۱۲ واحد است (⁦۵ + ۵ + ۲ = ۱۲⁩)."
       }
@@ -699,7 +699,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۷ و ۱۸ عبارت ⁦۷ < ۱۸⁩ است.",
+        "scaffolded_hint_fa": "۷ و ۱۸ را روی محور اعداد پیدا کن؛ عددی که سمت راست‌تر است بزرگ‌تر است. حالا دهانهٔ علامت را به طرف آن باز کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۷ < ۱۸⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۷ < ۱۸⁩ کاملاً درست است."
       }
@@ -713,7 +713,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "geometry_shape_builder",
-      "prompt_fa": "در جدول شطرنجیِ طاهر (در قفسه کتابخانه)، سمت چپ خط تقارن ۳ خانه قرمز رنگ شده است؛ قرینه آن (۳ خانه در راست) را روشن کن.",
+      "prompt_fa": "در جدول شطرنجیِ طاهر، سمت چپ خط تقارن ۳ خانه آبی رنگ شده است. خانه‌های قرینه را در سمت راست روشن کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -732,8 +732,8 @@
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فاصله هر خانه رنگی در راست باید با قرینه‌اش در چپ برابر باشد.",
         "scaffolded_hint_fa": "در سمت راست خط تقارن دقیقاً ۳ خانه متناظر روشن کن.",
-        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی قرمز با ۳ خانه قرینه کاملاً متقارن شد.",
-        "post_submit_feedback_fa": "الگوی قرمز با ۳ خانه قرینه کاملاً متقارن شد."
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی آبی با ۳ خانه قرینه کاملاً متقارن شد.",
+        "post_submit_feedback_fa": "الگوی آبی با ۳ خانه قرینه کاملاً متقارن شد."
       }
     },
     {
@@ -745,7 +745,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "علی ستاره طلاییها را با نظم دوتا دوتا به صورت ⁦۴ ، ۶ ، ۸ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "prompt_fa": "علی شمردن ستاره‌ها را از ۴ شروع کرد و دوتا دوتا جلو رفت: ⁦۴ ، ۶ ، ۸ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
@@ -784,7 +784,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "به عدد ۸ مقدار ۲ اضافه کن.",
-        "scaffolded_hint_fa": "پاسخ درست ۱۰ است.",
+        "scaffolded_hint_fa": "از ۸، ۲ عدد جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۰ است.",
         "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۰ است."
       }
@@ -862,7 +862,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ساعت دیواری در کلاس درس هنگام «دوچرخه‌سواری در حیاط» برای مانی عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۴ نشان می‌دهد؛ ساعت چند است؟",
+      "prompt_fa": "مانی در پارک دوچرخه‌سواری می‌کند. ساعت پارک عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۴ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
@@ -953,8 +953,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دور تا دور شکل «مربع» را در تصویر دنبال کن.",
-        "scaffolded_hint_fa": "تعداد گوشه در مربع برابر ۴ است.",
+        "hint_on_first_error_fa": "به یک کاشی مربعی فکر کن و گوشه‌هایش را بشمار.",
+        "scaffolded_hint_fa": "با انگشت روی هر گوشه بزن و یکی‌یکی بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مربع دقیقاً ۴ گوشه دارد.",
         "post_submit_feedback_fa": "شکل مربع دقیقاً ۴ گوشه دارد."
       }
@@ -968,7 +968,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "هاشم برای خرید «دفترچه یادداشت» سکه‌های «سکه ۱۰ واحدی، سکه ۵ واحدی، سکه ۲ واحدی» را روی میز گذاشت؛ مجموع ارزش این سکه‌ها را در کفه راست ترازو نشان بده.",
+      "prompt_fa": "هاشم برای خرید دفترچه یادداشت، یک سکهٔ ۱۰ واحدی، یک سکهٔ ۵ واحدی و یک سکهٔ ۲ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 17,
@@ -986,7 +986,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
-        "scaffolded_hint_fa": "مجموع ارزش سکه‌ها برابر ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩).",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩).",
         "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩)."
       }
@@ -1000,7 +1000,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "یوسف دو کارت عدد ۱۰ و ۴ (پروانه) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "یوسف دو کارت عدد دارد: ۱۰ و ۴. عدد بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -1018,7 +1018,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۱۰ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن و مهره را روی عددی ببر که سمت راست‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۱۰ در سمت راستِ ۴ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۱۰ در سمت راستِ ۴ قرار دارد و بزرگ‌تر است."
       }
@@ -1032,7 +1032,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "هانا در باغچه مدرسه به دنبال شکلی می‌گردد که با تا کردن از خط وسط دو نیمه‌اش کاملاً روی هم بیفتد؛ کدام گزینه متقارن است؟",
+      "prompt_fa": "هانا در کلاس کاردستی به دنبال شکلی می‌گردد که اگر از خط وسط تا شود، دو نیمه‌اش کاملاً روی هم بیفتد؛ کدام گزینه متقارن است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1051,7 +1051,7 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "کاشی مربعی تاشده از خط وسط",
+          "label_fa": "کاشی مربعی",
           "value": 1
         }
       ],
@@ -1071,9 +1071,9 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تصور کن شکل را از وسط تا می‌کنی؛ آیا دو نیمه هم‌اندازه‌اند؟",
-        "scaffolded_hint_fa": "گزینه «کاشی مربعی تاشده از خط وسط» دارای خط تقارن است.",
-        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! «کاشی مربعی تاشده از خط وسط» کاملاً متقارن است.",
-        "post_submit_feedback_fa": "درست است! «کاشی مربعی تاشده از خط وسط» کاملاً متقارن است."
+        "scaffolded_hint_fa": "هر گزینه را در ذهنت از وسط تا کن؛ کدام دو نیمهٔ کاملاً یکسان دارد؟",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! «کاشی مربعی» کاملاً متقارن است.",
+        "post_submit_feedback_fa": "درست است! «کاشی مربعی» کاملاً متقارن است."
       }
     },
     {
@@ -1085,7 +1085,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "مینا هنگام چیدن پروانه آبی، الگوی شمارش دوتا دوتا (⁦۶ ، ۸ ، ۱۰ ، ؟⁩) را روی محور دنبال می‌کند؛ عدد بعدی را روی محور نشان بده.",
+      "prompt_fa": "مینا برچسب‌های پروانه را دوتا دوتا می‌چیند و می‌شمارد: ⁦۶ ، ۸ ، ۱۰ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 12,
@@ -1103,7 +1103,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
-        "scaffolded_hint_fa": "حاصل ⁦۱۰ + ۲ = ۱۲⁩ است.",
+        "scaffolded_hint_fa": "مهره را روی ۱۰ بگذار و ۲ خانه به راست برو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۲ رسید.",
         "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۲ رسید."
       }
@@ -1181,7 +1181,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "analog_clock_setter",
-      "prompt_fa": "برنامه روزانهِ نرگس برای «خواندن کتاب داستان» (در کلاس درس) رأس ساعت ۵ تمام است؛ ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
+      "prompt_fa": "نرگس ساعت ۵ عصر کتاب داستان می‌خواند. ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -1213,7 +1213,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "geometry_shape_builder",
-      "prompt_fa": "خوب به تصویر نگاه کن؛ آرش می‌خواهد با نوار کاغذی یک «مستطیل» بسازد؛ شکلی را که دارای ۴ ضلع است روی ابزار هندسه فعال کن.",
+      "prompt_fa": "آرش می‌خواهد با نوار کاغذی یک «مستطیل» بسازد. مستطیل چند ضلع دارد؟ روی ابزار هندسه، تعداد ضلع‌ها را انتخاب کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -1231,7 +1231,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "اضلاع و گوشه‌های مستطیل را یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "گزینه مربوط به ۴ ضلع (مستطیل) را انتخاب کن.",
+        "scaffolded_hint_fa": "ضلع‌ها همان خط‌های صاف دور شکل هستند؛ آن‌ها را یکی‌یکی بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مستطیل دارای ۴ ضلع است.",
         "post_submit_feedback_fa": "آفرین! مستطیل دارای ۴ ضلع است."
       }

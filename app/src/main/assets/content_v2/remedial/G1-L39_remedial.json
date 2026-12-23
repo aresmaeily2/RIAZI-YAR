@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "با دقت فکر کن؛ قیمت یک «خط‌کش کوچک» برای آرش برابر با مجموع «سکه ۱۰ واحدی، سکه ۱۰ واحدی» است؛ این مبلغ را با بسته‌های ۱۰ و ۱ واحدی بساز.",
+      "prompt_fa": "آرش می‌خواهد یک خط‌کش کوچک بخرد که قیمتش دو سکهٔ ۱۰ واحدی است. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 20,
@@ -29,7 +29,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
-        "scaffolded_hint_fa": "مبلغ ۲۰ واحد را روی ابزار بساز.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۲۰ واحد (⁦۱۰ + ۱۰ = ۲۰⁩) درست پرداخت شد.",
         "post_submit_feedback_fa": "مبلغ ۲۰ واحد (⁦۱۰ + ۱۰ = ۲۰⁩) درست پرداخت شد."
       },
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "آرام بخوان و پاسخ بده؛ آرش تعداد ۱۳ گل لاله را با ۱۱ گل لاله مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "در یک گلدان ۱۳ گل لاله و در گلدان دیگر ۱۱ گل لاله است. آرش کدام رابطه را باید انتخاب کند؟",
       "options": [
         {
           "id": "opt_1",
@@ -83,7 +83,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۱۳ و ۱۱ عبارت ⁦۱۳ > ۱۱⁩ است.",
+        "scaffolded_hint_fa": "۱۳ و ۱۱ را روی محور اعداد پیدا کن؛ عددی که سمت راست‌تر است بزرگ‌تر است. حالا دهانهٔ علامت را به طرف آن باز کن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱۳ > ۱۱⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۱۳ > ۱۱⁩ کاملاً درست است."
       },
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "geometry_shape_builder",
-      "prompt_fa": "اینجا یک تمرین تازه است؛ در جدول شطرنجیِ آرش (در جعبه کاردستی)، سمت چپ خط تقارن ۱ خانه سبز رنگ شده است؛ قرینه آن (۱ خانه در راست) را روشن کن.",
+      "prompt_fa": "در جدول شطرنجیِ آرش، سمت چپ خط تقارن ۱ خانه آبی رنگ شده است. خانهٔ قرینه‌اش را در سمت راست روشن کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -117,8 +117,8 @@
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فاصله هر خانه رنگی در راست باید با قرینه‌اش در چپ برابر باشد.",
         "scaffolded_hint_fa": "در سمت راست خط تقارن دقیقاً ۱ خانه متناظر روشن کن.",
-        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی سبز با ۱ خانه قرینه کاملاً متقارن شد.",
-        "post_submit_feedback_fa": "الگوی سبز با ۱ خانه قرینه کاملاً متقارن شد."
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی آبی با ۱ خانه قرینه کاملاً متقارن شد.",
+        "post_submit_feedback_fa": "الگوی آبی با ۱ خانه قرینه کاملاً متقارن شد."
       },
       "target_misconception_code": "PATTERN_MISMATCH"
     },
@@ -131,7 +131,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "هانا کنارت نشسته است؛ آرش گل لالهها را با نظم دوتا دوتا به صورت ⁦۸ ، ۱۰ ، ۱۲ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "prompt_fa": "آرش این بار شمردن گل‌های لاله را از ۸ شروع کرد و دوتا دوتا جلو رفت: ⁦۸ ، ۱۰ ، ۱۲ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
@@ -170,7 +170,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "به عدد ۱۲ مقدار ۲ اضافه کن.",
-        "scaffolded_hint_fa": "پاسخ درست ۱۴ است.",
+        "scaffolded_hint_fa": "از ۱۲، ۲ عدد جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۴ است.",
         "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۴ است."
       },

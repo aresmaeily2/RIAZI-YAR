@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ بهار در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ بهار این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -22,8 +22,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۱ مهره",
-          "value": 11
+          "label_fa": "۷ مهره",
+          "value": 7
         },
         {
           "id": "opt_3",
@@ -32,8 +32,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -52,7 +52,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
       }
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۹ عدد سنجاقک که سارا در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "سارا ۹ سنجاقک روی گل‌های باغچه دید. عدد ۹ را با چوب‌خط بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -162,7 +162,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "بعد از زنگ تفریح، تعداد ۸ عدد مهره چوبی که پویا در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "پویا برای گردنبندش ۸ مهرهٔ چوبی از جعبهٔ کاردستی برداشت. چوب‌خطِ عدد ۸ را بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,

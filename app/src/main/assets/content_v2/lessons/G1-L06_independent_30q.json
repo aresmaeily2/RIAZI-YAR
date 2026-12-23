@@ -12,7 +12,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "آرش می‌خواهد روی میز کلاس دقیقاً ۱ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "آرش ۱ کتاب داستان لازم دارد. آن را بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ رها در قفسه کتابخانه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ رها این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -82,8 +82,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -97,7 +97,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ امید در جعبه کاردستی الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ امید این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -106,8 +106,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         },
         {
           "id": "opt_3",
@@ -135,8 +135,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -150,7 +150,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "ترانه می‌خواهد در ویترین اسباب‌بازی دقیقاً ۲ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "ترانه ۲ تا برگ سبز لازم دارد. آن‌ها را یکی‌یکی بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -182,7 +182,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ امیر در کیف مدرسه الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ امیر این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -201,8 +201,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         }
       ],
       "interaction_payload": {
@@ -220,8 +220,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -235,7 +235,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ نرگس در سینی میوه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ نرگس این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -273,8 +273,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -288,7 +288,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "پارسا می‌خواهد روی میز کلاس دقیقاً ۱ عدد ماشین اسباب‌بازی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "پارسا ۱ ماشین اسباب‌بازی لازم دارد. آن را بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -320,7 +320,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ بهار در قفسه کتابخانه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "بهار کارتی دارد که روی آن این مهره‌ها هست: «🟢🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -358,8 +358,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -373,7 +373,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ {{STUDENT_NAME}} در جعبه کاردستی الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ {{STUDENT_NAME}} این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -392,8 +392,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         }
       ],
       "interaction_payload": {
@@ -411,8 +411,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -426,7 +426,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سارا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۲ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "سارا ۲ تا گیلاس لازم دارد. آن‌ها را یکی‌یکی بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -458,7 +458,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ کیان در کیف مدرسه الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ کیان این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -467,8 +467,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         },
         {
           "id": "opt_3",
@@ -496,8 +496,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -511,7 +511,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ نیلوفر در سینی میوه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ نیلوفر این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -549,8 +549,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -564,7 +564,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "پویا می‌خواهد روی میز کلاس دقیقاً ۱ عدد دفترچه بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "پویا ۱ دفترچه لازم دارد. آن را بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -596,7 +596,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ مینا در قفسه کتابخانه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "مینا کارتی دارد که روی آن این مهره‌ها هست: «🟢🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -634,8 +634,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -649,7 +649,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ آرش در جعبه کاردستی الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ آرش این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -658,8 +658,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         },
         {
           "id": "opt_3",
@@ -687,8 +687,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -734,7 +734,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ امید در کیف مدرسه الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "امید کارتی دارد که روی آن این مهره‌ها هست: «🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -753,8 +753,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         }
       ],
       "interaction_payload": {
@@ -772,8 +772,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -787,7 +787,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ ترانه در سینی میوه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ ترانه این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -825,8 +825,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -840,7 +840,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "امیر می‌خواهد روی میز کلاس دقیقاً ۱ عدد سیب سرخ بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "امیر ۱ سیب سرخ لازم دارد. آن را بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -872,7 +872,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ نرگس در قفسه کتابخانه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "نرگس کارتی دارد که روی آن این مهره‌ها هست: «🟢🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -910,8 +910,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -925,7 +925,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ پارسا در جعبه کاردستی الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ پارسا این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -944,8 +944,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         }
       ],
       "interaction_payload": {
@@ -963,8 +963,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -978,7 +978,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بهار می‌خواهد در ویترین اسباب‌بازی دقیقاً ۲ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "بهار ۲ تا پروانه آبی لازم دارد. آن‌ها را یکی‌یکی بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1010,7 +1010,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ {{STUDENT_NAME}} در کیف مدرسه الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "{{STUDENT_NAME}} کارتی دارد که روی آن این مهره‌ها هست: «🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1019,8 +1019,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         },
         {
           "id": "opt_3",
@@ -1048,8 +1048,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -1063,7 +1063,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ سارا در سینی میوه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ سارا این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -1101,8 +1101,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -1116,7 +1116,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "کیان می‌خواهد روی میز کلاس دقیقاً ۱ عدد کتاب داستان بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "کیان ۱ کتاب داستان لازم دارد. آن را بردار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -1148,7 +1148,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ نیلوفر در قفسه کتابخانه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "نیلوفر کارتی دارد که روی آن این مهره‌ها هست: «🟢🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1186,8 +1186,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }
@@ -1201,7 +1201,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ پویا در جعبه کاردستی الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "پویا کارتی دارد که روی آن این مهره‌ها هست: «🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1210,8 +1210,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         },
         {
           "id": "opt_3",
@@ -1239,8 +1239,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -1254,7 +1254,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "مینا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۲ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "مینا ۲ تا برگ سبز لازم دارد. آن‌ها را یکی‌یکی بشمار و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1286,7 +1286,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ آرش در کیف مدرسه الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "آرش کارتی دارد که روی آن این مهره‌ها هست: «🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1305,8 +1305,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۰ مهره",
-          "value": 0
+          "label_fa": "۴ مهره",
+          "value": 4
         }
       ],
       "interaction_payload": {
@@ -1324,8 +1324,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -1339,7 +1339,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ رها در سینی میوه الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "رها کارتی دارد که روی آن این مهره‌ها هست: «🟢🟢». چند مهره روی کارت است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1377,8 +1377,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۲ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
       }

@@ -100,7 +100,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در مجموعه «دایره آبی، مربع آبی، مثلث آبی، توپ قرمز» که مینا در سبد پیک‌نیک چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "prompt_fa": "مینا این شکل‌ها را کنار هم گذاشته است: دایره آبی، مربع آبی، مثلث آبی، توپ قرمز. کدام یکی با بقیه جور نیست؟",
       "options": [
         {
           "id": "opt_1",
@@ -153,7 +153,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در قفسه کتابخانه، امیر می‌خواهد وسایل را بر پایه «رنگ سبز» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "امیر می‌خواهد چیزهای سبز را کنار هم بگذارد. کدام دو تا هر دو سبز هستند؟",
       "options": [
         {
           "id": "opt_1",
@@ -206,7 +206,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در مجموعه «گنجشک، کبوتر، پروانه، ماهی» که امیر در قفسه کتابخانه چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "prompt_fa": "امیر این‌ها را می‌بیند: گنجشک، کبوتر، پروانه، ماهی. کدام یکی نمی‌تواند پرواز کند؟",
       "options": [
         {
           "id": "opt_1",
@@ -245,7 +245,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
-        "scaffolded_hint_fa": "ماهی در آب زندگی می‌کند و بال پرواز ندارد.",
+        "scaffolded_hint_fa": "ببین کدام‌ها بال دارند و در آسمان پرواز می‌کنند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ماهی در آب زندگی می‌کند و بال پرواز ندارد.",
         "post_submit_feedback_fa": "ماهی در آب زندگی می‌کند و بال پرواز ندارد."
       }
@@ -261,7 +261,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در باغچه مدرسه، سارا می‌خواهد وسایل را بر پایه «رنگ آبی» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "سارا می‌خواهد چیزهای آبی را کنار هم بگذارد. کدام دو تا هر دو آبی هستند؟",
       "options": [
         {
           "id": "opt_1",
@@ -314,7 +314,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در مجموعه «کتاب، دفتر، مداد، پرتقال» که سارا در باغچه مدرسه چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "prompt_fa": "سارا این‌ها را کنار هم گذاشته است: کتاب، دفتر، مداد، پرتقال. کدام یکی با بقیه جور نیست؟",
       "options": [
         {
           "id": "opt_1",
@@ -353,7 +353,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
-        "scaffolded_hint_fa": "پرتقال خوراکی است و وسیله مدرسه نیست.",
+        "scaffolded_hint_fa": "ببین کدام‌ها وسیله‌ی مدرسه هستند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرتقال خوراکی است و وسیله مدرسه نیست.",
         "post_submit_feedback_fa": "پرتقال خوراکی است و وسیله مدرسه نیست."
       }
@@ -367,7 +367,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه کاردستی، آرش می‌خواهد وسایل را بر پایه «شکل گرد» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "آرش می‌خواهد چیزهای گرد را کنار هم بگذارد. کدام دو تا هر دو گرد هستند؟",
       "options": [
         {
           "id": "opt_1",
@@ -473,7 +473,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "روی فرش اتاق، نرگس می‌خواهد وسایل را بر پایه «شکل چهارگوش» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "نرگس می‌خواهد چیزهای چهارگوش را کنار هم بگذارد. کدام دو تا هر دو چهارگوش هستند؟",
       "options": [
         {
           "id": "opt_1",
@@ -526,7 +526,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در مجموعه «سیب، موز، گلابی، مداد» که نرگس روی فرش اتاق چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "prompt_fa": "نرگس این‌ها را کنار هم گذاشته است: سیب، موز، گلابی، مداد. کدام یکی با بقیه جور نیست؟",
       "options": [
         {
           "id": "opt_1",
@@ -565,7 +565,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
-        "scaffolded_hint_fa": "مداد میوه نیست.",
+        "scaffolded_hint_fa": "ببین کدام‌ها میوه هستند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مداد میوه نیست.",
         "post_submit_feedback_fa": "مداد میوه نیست."
       }
@@ -579,7 +579,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در ویترین اسباب‌بازی، کیان می‌خواهد وسایل را بر پایه «اندازه بزرگ‌تر» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "کیان اندازه‌ها را مقایسه می‌کند. در کدام جفت، چیزِ اول از چیزِ دوم بزرگ‌تر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -617,8 +617,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "به ویژگی مشترک «اندازه بزرگ‌تر» توجه کن.",
-        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "hint_on_first_error_fa": "دو چیزِ هر جفت را با هم مقایسه کن.",
+        "scaffolded_hint_fa": "در هر جفت ببین آیا چیزِ اول از چیزِ دوم بزرگ‌تر است یا نه.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «فیل در کنار مورچه کوچک» ویژگی «اندازه بزرگ‌تر» را دارد.",
         "post_submit_feedback_fa": "جفت «فیل در کنار مورچه کوچک» ویژگی «اندازه بزرگ‌تر» را دارد."
       }
@@ -685,7 +685,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار تخته کلاس، رها می‌خواهد وسایل را بر پایه «اندازه کوچک‌تر» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "رها اندازه‌ها را مقایسه می‌کند. در کدام جفت، چیزِ اول از چیزِ دوم کوچک‌تر است؟",
       "options": [
         {
           "id": "opt_1",
@@ -723,8 +723,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "به ویژگی مشترک «اندازه کوچک‌تر» توجه کن.",
-        "scaffolded_hint_fa": "هر دو شیء باید این ویژگی را داشته باشند.",
+        "hint_on_first_error_fa": "دو چیزِ هر جفت را با هم مقایسه کن.",
+        "scaffolded_hint_fa": "در هر جفت ببین آیا چیزِ اول از چیزِ دوم کوچک‌تر است یا نه.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! جفت «دانه تسبیح در برابر هندوانه» ویژگی «اندازه کوچک‌تر» را دارد.",
         "post_submit_feedback_fa": "جفت «دانه تسبیح در برابر هندوانه» ویژگی «اندازه کوچک‌تر» را دارد."
       }
@@ -738,7 +738,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در مجموعه «گنجشک، کبوتر، پروانه، ماهی» که رها کنار تخته کلاس چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "prompt_fa": "رها این‌ها را می‌بیند: گنجشک، کبوتر، پروانه، ماهی. کدام یکی نمی‌تواند پرواز کند؟",
       "options": [
         {
           "id": "opt_1",
@@ -777,7 +777,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
-        "scaffolded_hint_fa": "ماهی در آب زندگی می‌کند و بال پرواز ندارد.",
+        "scaffolded_hint_fa": "ببین کدام‌ها بال دارند و در آسمان پرواز می‌کنند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ماهی در آب زندگی می‌کند و بال پرواز ندارد.",
         "post_submit_feedback_fa": "ماهی در آب زندگی می‌کند و بال پرواز ندارد."
       }
@@ -791,7 +791,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کیف مدرسه، پارسا می‌خواهد وسایل را بر پایه «کاربرد نوشتن» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "پارسا وسیله‌های نوشتن را جدا می‌کند. با کدام دو تا می‌شود نوشت؟",
       "options": [
         {
           "id": "opt_1",
@@ -844,7 +844,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در مجموعه «کتاب، دفتر، مداد، پرتقال» که پارسا در کیف مدرسه چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "prompt_fa": "پارسا این‌ها را کنار هم گذاشته است: کتاب، دفتر، مداد، پرتقال. کدام یکی با بقیه جور نیست؟",
       "options": [
         {
           "id": "opt_1",
@@ -883,7 +883,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
-        "scaffolded_hint_fa": "پرتقال خوراکی است و وسیله مدرسه نیست.",
+        "scaffolded_hint_fa": "ببین کدام‌ها وسیله‌ی مدرسه هستند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پرتقال خوراکی است و وسیله مدرسه نیست.",
         "post_submit_feedback_fa": "پرتقال خوراکی است و وسیله مدرسه نیست."
       }
@@ -897,7 +897,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "روی نیمکت حیاط، نیلوفر می‌خواهد وسایل را بر پایه «میوه خوراکی» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "نیلوفر میوه‌ها را جدا می‌کند. کدام دو تا میوه هستند؟",
       "options": [
         {
           "id": "opt_1",
@@ -1003,7 +1003,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در سینی میوه، امید می‌خواهد وسایل را بر پایه «حیوان پرنده» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "امید پرنده‌ها را جدا می‌کند. کدام دو تا پرنده هستند؟",
       "options": [
         {
           "id": "opt_1",
@@ -1056,7 +1056,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در مجموعه «سیب، موز، گلابی، مداد» که امید در سینی میوه چیده است، کدام مورد با بقیه هم‌گروه نیست؟",
+      "prompt_fa": "امید این‌ها را کنار هم گذاشته است: سیب، موز، گلابی، مداد. کدام یکی با بقیه جور نیست؟",
       "options": [
         {
           "id": "opt_1",
@@ -1095,7 +1095,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "ویژگی مشترک سه شکل دیگر را کشف کن.",
-        "scaffolded_hint_fa": "مداد میوه نیست.",
+        "scaffolded_hint_fa": "ببین کدام‌ها میوه هستند.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مداد میوه نیست.",
         "post_submit_feedback_fa": "مداد میوه نیست."
       }
@@ -1109,7 +1109,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارگاه ریاضی، بهار می‌خواهد وسایل را بر پایه «وسیله حمل‌ونقل» دسته‌بندی کند؛ کدام جفت در این دسته جای می‌گیرد؟",
+      "prompt_fa": "بهار وسیله‌های سواری را جدا می‌کند. سوار کدام دو تا می‌شویم؟",
       "options": [
         {
           "id": "opt_1",
@@ -1215,7 +1215,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌رنگ» همراه با امیر، دقیقاً ۲ عدد گنجشک در سبد بگذار.",
+      "prompt_fa": "به امیر کمک کن: ۲ تا گنجشک هم‌رنگ پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1247,7 +1247,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌اندازه» همراه با سارا، دقیقاً ۲ عدد توت‌فرنگی در سبد بگذار.",
+      "prompt_fa": "به سارا کمک کن: ۲ تا توت‌فرنگی هم‌اندازه پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1279,7 +1279,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌شکل» همراه با آرش، دقیقاً ۲ عدد ماشین اسباب‌بازی در سبد بگذار.",
+      "prompt_fa": "به آرش کمک کن: ۲ تا ماشین اسباب‌بازی هم‌شکل پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1311,7 +1311,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ مرتب» همراه با نرگس، دقیقاً ۲ عدد بادکنک رنگی در سبد بگذار.",
+      "prompt_fa": "به نرگس کمک کن: ۲ تا بادکنک رنگی را یکی‌یکی و مرتب در سبد بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1343,7 +1343,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌رنگ» همراه با کیان، دقیقاً ۲ عدد گردو در سبد بگذار.",
+      "prompt_fa": "به کیان کمک کن: ۲ تا گردو هم‌رنگ پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1375,7 +1375,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌اندازه» همراه با رها، دقیقاً ۲ عدد گیلاس در سبد بگذار.",
+      "prompt_fa": "به رها کمک کن: ۲ تا گیلاس هم‌اندازه پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1407,7 +1407,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۲ تاییِ هم‌شکل» همراه با پارسا، دقیقاً ۲ عدد پرتقال در سبد بگذار.",
+      "prompt_fa": "به پارسا کمک کن: ۲ تا پرتقال هم‌شکل پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -1439,7 +1439,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌رنگ» همراه با سارا، دقیقاً ۳ عدد گیلاس در سبد بگذار.",
+      "prompt_fa": "به سارا کمک کن: ۳ تا گیلاس هم‌رنگ پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1471,7 +1471,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌اندازه» همراه با آرش، دقیقاً ۳ عدد پرتقال در سبد بگذار.",
+      "prompt_fa": "به آرش کمک کن: ۳ تا پرتقال هم‌اندازه پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1503,7 +1503,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌شکل» همراه با نرگس، دقیقاً ۳ عدد مدادشمعی در سبد بگذار.",
+      "prompt_fa": "به نرگس کمک کن: ۳ تا مدادشمعی هم‌شکل پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1535,7 +1535,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ مرتب» همراه با کیان، دقیقاً ۳ عدد دفترچه در سبد بگذار.",
+      "prompt_fa": "به کیان کمک کن: ۳ تا دفترچه را یکی‌یکی و مرتب در سبد بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1567,7 +1567,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۳ تاییِ هم‌رنگ» همراه با رها، دقیقاً ۳ عدد سنجاقک در سبد بگذار.",
+      "prompt_fa": "به رها کمک کن: ۳ تا سنجاقک هم‌رنگ پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,

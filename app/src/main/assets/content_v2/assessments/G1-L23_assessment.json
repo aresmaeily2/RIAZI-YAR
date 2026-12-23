@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در مشاهده وسایل در باغچه مدرسه توسط ترانه، شکلِ «تابلوی احتیاط جاده» که دقیقاً ۳ ضلع صاف و ۳ گوشه دارد چه نام دارد؟",
+      "prompt_fa": "ترانه کنار خیابان تابلوی احتیاط را می‌بیند که ۳ ضلع صاف و ۳ گوشه دارد. این شکل چه نام دارد؟",
       "options": [
         {
           "id": "opt_1",
@@ -52,7 +52,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد گوشه‌ها و گرد یا صاف بودن ضلع‌ها را بررسی کن.",
-        "scaffolded_hint_fa": "نام این شکل هندسی «مثلث» است.",
+        "scaffolded_hint_fa": "در گزینه‌ها دنبال شکلی بگرد که سه گوشه دارد.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! تابلوی احتیاط جاده به شکل «مثلث» است.",
         "post_submit_feedback_fa": "درست است! تابلوی احتیاط جاده به شکل «مثلث» است."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "geometry_shape_builder",
-      "prompt_fa": "{{STUDENT_NAME}} در ویترین اسباب‌بازی به «کاشی چهارگوش برابر» نگاه می‌کند که ۴ ضلع کاملاً مساوی و ۴ گوشه دارد؛ شکل هندسی «مربع» را روی تخته هندسه انتخاب کن.",
+      "prompt_fa": "{{STUDENT_NAME}} روی دیوار آشپزخانه یک کاشی می‌بیند که ۴ ضلع هم‌اندازه و ۴ گوشه دارد. شکلش را روی تخته هندسه انتخاب کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -83,8 +83,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "ویژگی «مربع»: ۴ ضلع کاملاً مساوی و ۴ گوشه دارد.",
-        "scaffolded_hint_fa": "روی دکمه شکل «مربع» کلیک کن.",
+        "hint_on_first_error_fa": "ضلع‌ها را با هم مقایسه کن: همه هم‌اندازه‌اند؟ گوشه‌ها را هم بشمار.",
+        "scaffolded_hint_fa": "بین شکل‌هایی که ۴ گوشه دارند، آن را انتخاب کن که هر ۴ ضلعش هم‌اندازه است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل «مربع» مشابه کاشی چهارگوش برابر به‌درستی انتخاب شد.",
         "post_submit_feedback_fa": "شکل «مربع» مشابه کاشی چهارگوش برابر به‌درستی انتخاب شد."
       }
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در مشاهده وسایل روی نیمکت حیاط توسط مینا، شکلِ «جلد کتاب داستان» که ۴ گوشه دارد و ضلع‌های روبه‌روی آن هم‌اندازه‌اند چه نام دارد؟",
+      "prompt_fa": "مینا در کتابخانه جلد یک کتاب داستان را می‌بیند که ۴ گوشه دارد و ضلع‌های روبه‌رویش هم‌اندازه‌اند. این شکل چه نام دارد؟",
       "options": [
         {
           "id": "opt_1",
@@ -137,7 +137,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد گوشه‌ها و گرد یا صاف بودن ضلع‌ها را بررسی کن.",
-        "scaffolded_hint_fa": "نام این شکل هندسی «مستطیل» است.",
+        "scaffolded_hint_fa": "در گزینه‌ها دنبال شکلی بگرد که ۲ ضلع بلند و ۲ ضلع کوتاه دارد.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! جلد کتاب داستان به شکل «مستطیل» است.",
         "post_submit_feedback_fa": "درست است! جلد کتاب داستان به شکل «مستطیل» است."
       }
@@ -151,7 +151,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "geometry_shape_builder",
-      "prompt_fa": "امیر روی میز کلاس به «بشقاب گرد» نگاه می‌کند که کاملاً گرد است و هیچ گوشه‌ای ندارد؛ شکل هندسی «دایره» را روی تخته هندسه انتخاب کن.",
+      "prompt_fa": "امیر سر سفره یک بشقاب می‌بیند که گرد است و هیچ گوشه‌ای ندارد. شکلش را روی تخته هندسه انتخاب کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -168,8 +168,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "ویژگی «دایره»: کاملاً گرد است و هیچ گوشه‌ای ندارد.",
-        "scaffolded_hint_fa": "روی دکمه شکل «دایره» کلیک کن.",
+        "hint_on_first_error_fa": "دور لبه‌اش را با انگشت دنبال کن؛ به گوشه‌ای می‌رسی؟",
+        "scaffolded_hint_fa": "شکلی را انتخاب کن که هیچ گوشه و ضلع صافی ندارد.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل «دایره» مشابه بشقاب گرد به‌درستی انتخاب شد.",
         "post_submit_feedback_fa": "شکل «دایره» مشابه بشقاب گرد به‌درستی انتخاب شد."
       }
@@ -183,7 +183,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در مشاهده وسایل در باغچه مدرسه توسط سارا، شکلِ «برش سه‌گوش پیتزا» که دقیقاً ۳ ضلع صاف و ۳ گوشه دارد چه نام دارد؟",
+      "prompt_fa": "سارا سر سفره یک ساندویچ سه‌گوش را می‌بیند که ۳ ضلع صاف و ۳ گوشه دارد. این شکل چه نام دارد؟",
       "options": [
         {
           "id": "opt_1",
@@ -222,7 +222,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد گوشه‌ها و گرد یا صاف بودن ضلع‌ها را بررسی کن.",
-        "scaffolded_hint_fa": "نام این شکل هندسی «مثلث» است.",
+        "scaffolded_hint_fa": "در گزینه‌ها دنبال شکلی بگرد که سه گوشه دارد.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! برش سه‌گوش پیتزا به شکل «مثلث» است.",
         "post_submit_feedback_fa": "درست است! برش سه‌گوش پیتزا به شکل «مثلث» است."
       }

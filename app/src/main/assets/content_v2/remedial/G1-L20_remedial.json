@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امروز صبح، پارسا تعداد ۹ ماشین اسباب‌بازی را با ۹ ماشین اسباب‌بازی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "prompt_fa": "امروز صبح، پارسا ۹ ماشین اسباب‌بازی دارد و دوستش هم ۹ ماشین اسباب‌بازی دارد؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
@@ -20,7 +20,7 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "⁦۹ = ۱۰⁩",
+          "label_fa": "⁦۹ = ۸⁩",
           "value": 102
         },
         {
@@ -49,8 +49,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۹ و ۹ عبارت ⁦۹ = ۹⁩ است.",
+        "hint_on_first_error_fa": "اول ببین دو عدد با هم برابرند یا یکی بزرگ‌تر است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۹ = ۹⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۹ = ۹⁩ کاملاً درست است."
       },
@@ -79,7 +79,7 @@
         },
         {
           "id": "opt_3",
-          "label_fa": "⁦۳ = ۳⁩",
+          "label_fa": "⁦۳ < ۲⁩",
           "value": 103
         },
         {
@@ -104,7 +104,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۲ و ۳ عبارت ⁦۲ < ۳⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۲ < ۳⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۲ < ۳⁩ کاملاً درست است."
       },
@@ -158,7 +158,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۵ و ۰ عبارت ⁦۵ > ۰⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ > ۰⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ > ۰⁩ کاملاً درست است."
       },
@@ -173,7 +173,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امروز صبح، بهار دو کارت عدد ۸ و ۷ (گیلاس) دارد؛ مکان عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "prompt_fa": "امروز صبح، بهار دو کارت عدد دارد: ۸ و ۷. عدد بزرگ‌تر را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -191,7 +191,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
-        "scaffolded_hint_fa": "مهره را روی عدد ۸ ببر.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ مهره را روی عددی ببر که سمت راست‌تر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۸ در سمت راستِ ۷ قرار دارد و بزرگ‌تر است.",
         "post_submit_feedback_fa": "عدد ۸ در سمت راستِ ۷ قرار دارد و بزرگ‌تر است."
       },
@@ -245,7 +245,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
-        "scaffolded_hint_fa": "رابطه درست بین ۱ و ۴ عبارت ⁦۱ < ۴⁩ است.",
+        "scaffolded_hint_fa": "اگر دو عدد برابر باشند علامت ⁦=⁩ می‌گذاریم؛ اگر نه، دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۱ < ۴⁩ کاملاً درست است.",
         "post_submit_feedback_fa": "آفرین! رابطه ⁦۱ < ۴⁩ کاملاً درست است."
       },

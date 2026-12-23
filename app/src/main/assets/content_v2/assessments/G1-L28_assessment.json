@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "ترانه روی فرش اتاق می‌پرسد اگر ۶ عدد مدادشمعی داشته باشیم، با چند مدادشمعی دیگر به ۱۰ می‌رسیم؟ (⁦۶ + □ = ۱۰⁩)",
+      "prompt_fa": "ترانه ۶ مدادشمعی دارد. چند مدادشمعی دیگر لازم است تا ۱۰ تا شود؟ (⁦۶ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -52,7 +52,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۴ است (⁦۶ + ۴ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۶ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۶ + ۴ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۶ + ۴ = ۱۰⁩."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "{{STUDENT_NAME}} در ویترین اسباب‌بازی برای ساختن عدد ۱۰ با دفترچه، مقدار ۷ را دارد (⁦۷ + □ = ۱۰⁩)؛ عددِ دوستِ ۷ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "{{STUDENT_NAME}} ۷ دفترچه دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۷ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -84,7 +84,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۷ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۳ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۷ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۷ + ۳ = ۱۰⁩."
       }
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "در قاب ده‌تاییِ مینا (کنار تخته کلاس)، ۸ خانه با سنجاقک پر شده است؛ تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
+      "prompt_fa": "در قاب ده‌تاییِ مینا، ۸ خانه با مهره پر شده است. تعداد خانه‌های خالی (⁦۸ + □ = ۱۰⁩) را با مکعب‌های یکی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -116,7 +116,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مجموع پر و خالی در قاب ده‌تایی برابر ۱۰ است.",
-        "scaffolded_hint_fa": "۲ مکعب یکی انتخاب کن.",
+        "scaffolded_hint_fa": "از ۸ تا ۱۰ بشمار و برای هر عدد یک مکعب بگذار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩.",
         "post_submit_feedback_fa": "دوست عدد ۱۰ ساخته شد: ⁦۸ + ۲ = ۱۰⁩."
       }
@@ -130,7 +130,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "امیر در کیف مدرسه می‌پرسد اگر ۹ عدد صدف دریایی داشته باشیم، با چند صدف دیگر به ۱۰ می‌رسیم؟ (⁦۹ + □ = ۱۰⁩)",
+      "prompt_fa": "امیر ۹ صدف دریایی دارد. چند صدف دیگر لازم است تا ۱۰ تا شود؟ (⁦۹ + □ = ۱۰⁩)",
       "options": [
         {
           "id": "opt_1",
@@ -169,7 +169,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از ۱۰ انگشت دو دستت کمک بگیر.",
-        "scaffolded_hint_fa": "پاسخ درست ۱ است (⁦۹ + ۱ = ۱۰⁩).",
+        "scaffolded_hint_fa": "۱۰ انگشتت را باز کن و ۹ انگشت را ببند؛ انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! ⁦۹ + ۱ = ۱۰⁩.",
         "post_submit_feedback_fa": "آفرین! ⁦۹ + ۱ = ۱۰⁩."
       }
@@ -183,7 +183,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سارا روی نیمکت حیاط برای ساختن عدد ۱۰ با فرفره رنگی، مقدار ۱ را دارد (⁦۱ + □ = ۱۰⁩)؛ عددِ دوستِ ۱ را در کفه راست ترازو قرار بده.",
+      "prompt_fa": "سارا ۱ فرفره رنگی دارد و می‌خواهد ۱۰ تا داشته باشد (⁦۱ + □ = ۱۰⁩). عدد جای خالی را در کفهٔ راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -201,7 +201,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "فکر کن ۱ با چند جمع شود تا ۱۰ شود.",
-        "scaffolded_hint_fa": "وزنه ۹ را در کفه راست بگذار.",
+        "scaffolded_hint_fa": "از ۱ شروع کن و تا ۱۰ بشمار؛ چند عدد شمردی؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩.",
         "post_submit_feedback_fa": "ترکیب ده‌تایی درست است: ⁦۱ + ۹ = ۱۰⁩."
       }

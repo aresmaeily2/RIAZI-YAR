@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ روی فرش اتاق که بهار نشان می‌دهد، کفش‌ها زیر جاکفشی و کلاه روی طبقه بالای جاکفشی است؛ چه چیزی در قسمت «پایین» قرار دارد؟",
+      "prompt_fa": "در تصویرِ بهار، کفش‌ها پایینِ جاکفشی‌اند و کلاه بالای آن است. چه چیزی «پایین» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -52,7 +52,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کفش‌ها» است.",
+        "scaffolded_hint_fa": "با دستت پایین را نشان بده و ببین در تصویر چه چیزی آنجاست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کفش‌ها.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کفش‌ها."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ در ویترین اسباب‌بازی که {{STUDENT_NAME}} نشان می‌دهد، چراغ به سقف آویزان است و فرش روی کف اتاق پهن شده است؛ کدام مورد در «بالاترین» بخش اتاق است؟",
+      "prompt_fa": "در اتاقِ {{STUDENT_NAME}}، چراغ از سقف آویزان است و فرش روی زمین پهن است. کدام یکی از همه «بالاتر» است؟",
       "options": [
         {
           "id": "opt_1",
@@ -92,7 +92,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "چراغ سقفی"
+        "criteria": "اتاق: چراغ و فرش"
       },
       "correct_answer": {
         "value": 1,
@@ -105,7 +105,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «چراغ سقفی» است.",
+        "scaffolded_hint_fa": "سرت را بالا بگیر و ببین نزدیکِ سقف چه چیزی است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: چراغ سقفی.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: چراغ سقفی."
       }
@@ -119,7 +119,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ کنار تخته کلاس که سارا نشان می‌دهد، در ردیف «🍎 در چپ — ⭐ در وسط — 📘 در راست»، کدام شکل در سمت «راست» ستاره دیده می‌شود؟",
+      "prompt_fa": "در تصویرِ سارا، ستاره وسط است؛ سیب سمتِ چپِ ستاره و کتاب سمتِ راستِ ستاره است. کدام یکی «سمتِ راستِ» ستاره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -158,7 +158,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کتاب آبی 📘» است.",
+        "scaffolded_hint_fa": "دست راستت را بالا ببر و ببین کدام چیز در آن طرفِ ستاره است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کتاب آبی 📘.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کتاب آبی 📘."
       }
@@ -172,7 +172,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در تصویرِ در کیف مدرسه که کیان نشان می‌دهد، در چیدمان «🟢 توپ در چپ — 🧸 عروسک در وسط — 🚗 ماشین در راست»، کدام وسیله در سمت «چپ» عروسک است؟",
+      "prompt_fa": "در تصویرِ کیان، عروسک وسط است؛ توپ سمتِ چپِ عروسک و ماشین سمتِ راستِ عروسک است. کدام یکی «سمتِ چپِ» عروسک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -211,7 +211,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «توپ سبز 🟢» است.",
+        "scaffolded_hint_fa": "دست چپت را بالا ببر و ببین کدام چیز در آن طرفِ عروسک است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: توپ سبز 🟢.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: توپ سبز 🟢."
       }
@@ -225,7 +225,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "در تصویرِ روی نیمکت حیاط که نیلوفر نشان می‌دهد، در قفسه «🥛 لیوان در چپ — 🍽️ بشقاب در وسط — 🥄 قاشق در راست»، قاشق در کدام سمت بشقاب قرار گرفته است؟",
+      "prompt_fa": "روی سفره‌ی نیلوفر، بشقاب وسط است؛ لیوان سمتِ چپِ بشقاب و قاشق سمتِ راستِ بشقاب است. قاشق کدام طرفِ بشقاب است؟",
       "options": [
         {
           "id": "opt_1",
@@ -251,7 +251,7 @@
       "interaction_payload": {
         "target_value": 1,
         "items_count": 4,
-        "criteria": "سمت راست بشقاب"
+        "criteria": "لیوان، بشقاب، قاشق"
       },
       "correct_answer": {
         "value": 1,
@@ -264,7 +264,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
-        "scaffolded_hint_fa": "موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «سمت راست بشقاب» است.",
+        "scaffolded_hint_fa": "اول دست راست و دست چپت را پیدا کن، بعد ببین قاشق کنارِ کدام دست است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: سمت راست بشقاب.",
         "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: سمت راست بشقاب."
       }

@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "پویا روی میز کلاس ردیفِ از چپ به راستِ «🔴 🔵 🔴 🔵 🔴 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "پویا روی میز کلاس این ردیف را چیده است: «🔴 🔵 🔴 🔵 🔴 ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -49,8 +49,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «🔵 دایره آبی» می‌رسد.",
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🔵 دایره آبی» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «🔵 دایره آبی» کامل شد."
       },
@@ -65,7 +65,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تیام روی فرش اتاق ردیفِ از چپ به راستِ «🟩 🟨 🟩 🟨 🟩 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "تیام روی فرش اتاق این ردیف را چیده است: «🟩 🟨 🟩 🟨 🟩 ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -103,8 +103,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «🟨 مربع زرد» می‌رسد.",
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🟨 مربع زرد» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «🟨 مربع زرد» کامل شد."
       },
@@ -119,7 +119,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "حسام در سینی میوه ردیفِ از چپ به راستِ «🔺 🔺 🔵 🔺 🔺 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "حسام با کارت‌های رنگی این ردیف را چیده است: «🔺 🔺 🔵 🔺 🔺 ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -157,8 +157,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «🔵 دایره آبی» می‌رسد.",
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🔵 دایره آبی» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «🔵 دایره آبی» کامل شد."
       },
@@ -173,7 +173,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "دانیال در باغچه مدرسه ردیفِ از چپ به راستِ «⭐ 🌙 ⭐ 🌙 ⭐ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "دانیال با برچسب‌هایش این ردیف را چیده است: «⭐ 🌙 ⭐ 🌙 ⭐ ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -211,8 +211,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «🌙 ماه نقره‌ای» می‌رسد.",
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🌙 ماه نقره‌ای» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «🌙 ماه نقره‌ای» کامل شد."
       },
@@ -227,7 +227,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "رادین در کیف مدرسه ردیفِ از چپ به راستِ «🍎 🍐 🍎 🍐 🍎 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "رادین در سبد میوه این ردیف را چیده است: «🍎 🍐 🍎 🍐 🍎 ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -265,8 +265,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «🍐 گلابی سبز» می‌رسد.",
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🍐 گلابی سبز» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «🍐 گلابی سبز» کامل شد."
       },

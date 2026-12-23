@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۴ تاییِ مرتب» همراه با رها، دقیقاً ۴ عدد گلبرگ در سبد بگذار.",
+      "prompt_fa": "به رها کمک کن: ۴ تا گلبرگ را یکی‌یکی و مرتب در سبد بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -45,7 +45,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۴ تاییِ هم‌رنگ» همراه با پارسا، دقیقاً ۴ عدد سیب سرخ در سبد بگذار.",
+      "prompt_fa": "به پارسا کمک کن: ۴ تا سیب سرخ هم‌رنگ پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -77,7 +77,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۴ تاییِ هم‌اندازه» همراه با نیلوفر، دقیقاً ۴ عدد مداد رنگی در سبد بگذار.",
+      "prompt_fa": "به نیلوفر کمک کن: ۴ تا مداد رنگی هم‌اندازه پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -109,7 +109,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۴ تاییِ هم‌شکل» همراه با امید، دقیقاً ۴ عدد ستاره طلایی در سبد بگذار.",
+      "prompt_fa": "به امید کمک کن: ۴ تا ستاره طلایی هم‌شکل پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -141,7 +141,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "برای تکمیل سبدِ گروهِ «۵ تاییِ هم‌رنگ» همراه با نرگس، دقیقاً ۵ عدد مداد رنگی در سبد بگذار.",
+      "prompt_fa": "به نرگس کمک کن: ۵ تا مداد رنگی هم‌رنگ پیدا کن و در سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,

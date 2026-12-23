@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "عصر امروز، نیلوفر می‌خواهد در ویترین اسباب‌بازی دقیقاً ۷ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "عصر امروز، نیلوفر می‌خواهد در کلاس کاردستی دقیقاً ۷ پروانهٔ کاغذی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -133,7 +133,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۶ عدد گل لاله که پویا در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "پویا در باغچه ۶ گل لاله شمرد. با چوب‌خط، عدد ۶ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -165,7 +165,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ مینا در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ مینا این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -204,7 +204,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۷ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۷ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۷ است."
       }
@@ -252,7 +252,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۷ عدد توپ کوچک که رها در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "رها در جعبهٔ اسباب‌بازی ۷ توپ کوچک شمرد. با چوب‌خط، عدد ۷ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -284,7 +284,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ امید در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ امید این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -323,7 +323,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۶ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۶ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۶ است."
       }
@@ -337,7 +337,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "عصر امروز، ترانه می‌خواهد در ویترین اسباب‌بازی دقیقاً ۷ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "عصر امروز، ترانه می‌خواهد در حیاط مدرسه دقیقاً ۷ برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -369,7 +369,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "بعد از زنگ تفریح، تعداد ۶ عدد گنجشک که امیر در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "امیر در حیاط مدرسه ۶ گنجشک شمرد. با چوب‌خط، عدد ۶ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -401,7 +401,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ نرگس در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ نرگس این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -440,7 +440,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۷ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۷ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۷ است."
       }
@@ -486,7 +486,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "بعد از زنگ تفریح، تعداد ۷ عدد بادکنک رنگی که بهار در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "بهار در جشن کلاس ۷ بادکنک رنگی شمرد. با چوب‌خط، عدد ۷ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -518,7 +518,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ {{STUDENT_NAME}} در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ {{STUDENT_NAME}} این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -557,7 +557,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۶ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۶ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۶ است."
       }
@@ -571,7 +571,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "عصر امروز، سارا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۷ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "عصر امروز، سارا می‌خواهد در باغ دقیقاً ۷ گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -603,7 +603,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۶ عدد پرتقال که کیان در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "کیان در سبد میوه ۶ پرتقال شمرد. با چوب‌خط، عدد ۶ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -635,7 +635,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ نیلوفر در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ نیلوفر این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -674,7 +674,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۷ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۷ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۷ است."
       }
@@ -720,7 +720,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "بعد از زنگ تفریح، تعداد ۷ عدد سنجاقک که مینا در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "مینا در باغچه ۷ سنجاقک شمرد. با چوب‌خط، عدد ۷ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -752,7 +752,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ آرش در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ آرش این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -791,7 +791,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۶ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۶ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۶ است."
       }
@@ -837,7 +837,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "بعد از زنگ تفریح، تعداد ۶ عدد مهره چوبی که امید در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "امید در جعبهٔ کاردستی ۶ مهره چوبی شمرد. با چوب‌خط، عدد ۶ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -869,7 +869,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ ترانه در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ ترانه این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -908,7 +908,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۷ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۷ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۷ است."
       }
@@ -954,7 +954,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "بعد از زنگ تفریح، تعداد ۷ عدد مداد رنگی که نرگس در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "نرگس در جامدادی‌اش ۷ مداد رنگی شمرد. با چوب‌خط، عدد ۷ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -986,7 +986,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ پارسا در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ پارسا این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1025,7 +1025,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۶ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۶ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۶ است."
       }
@@ -1039,7 +1039,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "عصر امروز، بهار می‌خواهد در ویترین اسباب‌بازی دقیقاً ۷ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "عصر امروز، بهار می‌خواهد در کلاس کاردستی دقیقاً ۷ پروانهٔ کاغذی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -1071,7 +1071,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "بعد از زنگ تفریح، تعداد ۶ عدد گل لاله که {{STUDENT_NAME}} در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "{{STUDENT_NAME}} در باغچه ۶ گل لاله شمرد. با چوب‌خط، عدد ۶ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -1103,7 +1103,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ سارا در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ سارا این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1142,7 +1142,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۷ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۷ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۷ است."
       }
@@ -1188,7 +1188,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۷ عدد توپ کوچک که نیلوفر در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "نیلوفر در جعبهٔ اسباب‌بازی ۷ توپ کوچک شمرد. با چوب‌خط، عدد ۷ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -1220,7 +1220,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ پویا در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ پویا این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1259,7 +1259,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۶ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۶ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۶ است."
       }
@@ -1273,7 +1273,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "عصر امروز، مینا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۷ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "عصر امروز، مینا می‌خواهد در حیاط مدرسه دقیقاً ۷ برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -1305,7 +1305,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۶ عدد گنجشک که آرش در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "آرش در حیاط مدرسه ۶ گنجشک شمرد. با چوب‌خط، عدد ۶ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -1337,7 +1337,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ رها در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ رها این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1376,7 +1376,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۷ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۷ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۷ است."
       }

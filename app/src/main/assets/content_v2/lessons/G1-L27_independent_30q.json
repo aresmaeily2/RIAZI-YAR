@@ -12,7 +12,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "کیان در ویترین اسباب‌بازی ۱۰ عدد کتاب داستان تکی جمع کرده است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
+      "prompt_fa": "کیان ۱۰ کتاب داستان روی میزش گذاشته است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ رها در مسابقهِ کنار تخته کلاس با کمک توپ کوچک، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "رها در مسابقهٔ توپ‌اندازی ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -76,7 +76,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ پارسا (در کیف مدرسه) اکنون ۹ عدد مکعب چوبی قرار دارد؛ چند مکعب دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ پارسا، ۹ مکعب چوبی هست. چند مکعب دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -114,8 +114,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۹ تا ۱۰ بشمار؛ ۱ مورد کم است.",
+        "hint_on_first_error_fa": "از ۹ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۹، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۱ مکعب بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۱ مکعب بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩)."
       }
@@ -161,7 +161,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ امید در مسابقهِ در سینی میوه با کمک گنجشک، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "امید در مسابقهٔ طناب‌بازی ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -193,7 +193,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ بهار (در کارگاه ریاضی) اکنون ۳ عدد توت‌فرنگی قرار دارد؛ چند توت‌فرنگی دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ بهار، ۳ توت‌فرنگی هست. چند توت‌فرنگی دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -231,8 +231,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۳ تا ۱۰ بشمار؛ ۷ مورد کم است.",
+        "hint_on_first_error_fa": "از ۳ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۳، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۷ توت‌فرنگی بسته ۱۰تایی کامل می‌شود (⁦۳ + ۷ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۷ توت‌فرنگی بسته ۱۰تایی کامل می‌شود (⁦۳ + ۷ = ۱۰⁩)."
       }
@@ -278,7 +278,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ ترانه در مسابقهِ در سبد پیک‌نیک با کمک بادکنک رنگی، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "ترانه در مسابقهٔ لی‌لی ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -310,7 +310,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ {{STUDENT_NAME}} (در قفسه کتابخانه) اکنون ۶ عدد گردو قرار دارد؛ چند گردو دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ {{STUDENT_NAME}}، ۶ گردو هست. چند گردو دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -348,8 +348,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۶ تا ۱۰ بشمار؛ ۴ مورد کم است.",
+        "hint_on_first_error_fa": "از ۶ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۶، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۴ گردو بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۴ گردو بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩)."
       }
@@ -395,7 +395,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ امیر در مسابقهِ در جعبه کاردستی با کمک پرتقال، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "امیر در مسابقهٔ دارت ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -427,7 +427,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ سارا (روی فرش اتاق) اکنون ۹ عدد مدادشمعی قرار دارد؛ چند مدادشمعی دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ سارا، ۹ مدادشمعی هست. چند مدادشمعی دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -465,8 +465,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۹ تا ۱۰ بشمار؛ ۱ مورد کم است.",
+        "hint_on_first_error_fa": "از ۹ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۹، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۱ مدادشمعی بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۱ مدادشمعی بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩)."
       }
@@ -480,7 +480,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "آرش در ویترین اسباب‌بازی ۱۰ عدد دفترچه تکی جمع کرده است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
+      "prompt_fa": "آرش ۱۰ دفترچه روی میزش گذاشته است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -512,7 +512,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ نرگس در مسابقهِ کنار تخته کلاس با کمک سنجاقک، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "نرگس در مسابقهٔ حافظه ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -544,7 +544,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ کیان (در کیف مدرسه) اکنون ۳ عدد صدف دریایی قرار دارد؛ چند صدف دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ کیان، ۳ صدف دریایی هست. چند صدف دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -582,8 +582,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۳ تا ۱۰ بشمار؛ ۷ مورد کم است.",
+        "hint_on_first_error_fa": "از ۳ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۳، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۷ صدف بسته ۱۰تایی کامل می‌شود (⁦۳ + ۷ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۷ صدف بسته ۱۰تایی کامل می‌شود (⁦۳ + ۷ = ۱۰⁩)."
       }
@@ -629,7 +629,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ پارسا در مسابقهِ در سینی میوه با کمک مهره چوبی، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "پارسا در مسابقهٔ توپ‌اندازی ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -661,7 +661,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ نیلوفر (در کارگاه ریاضی) اکنون ۶ عدد گلبرگ قرار دارد؛ چند گلبرگ دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ نیلوفر، ۶ گلبرگ هست. چند گلبرگ دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -699,8 +699,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۶ تا ۱۰ بشمار؛ ۴ مورد کم است.",
+        "hint_on_first_error_fa": "از ۶ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۶، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۴ گلبرگ بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۴ گلبرگ بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩)."
       }
@@ -746,7 +746,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ بهار در مسابقهِ در سبد پیک‌نیک با کمک مداد رنگی، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "بهار در مسابقهٔ طناب‌بازی ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -778,7 +778,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ پویا (در قفسه کتابخانه) اکنون ۹ عدد ستاره طلایی قرار دارد؛ چند ستاره دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ پویا، ۹ ستاره طلایی هست. چند ستاره دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -816,8 +816,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۹ تا ۱۰ بشمار؛ ۱ مورد کم است.",
+        "hint_on_first_error_fa": "از ۹ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۹، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۱ ستاره بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۱ ستاره بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩)."
       }
@@ -831,7 +831,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "ترانه در باغچه مدرسه ۱۰ عدد پروانه آبی تکی جمع کرده است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
+      "prompt_fa": "ترانه ۱۰ برچسب پروانه روی میزش گذاشته است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -863,7 +863,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ {{STUDENT_NAME}} در مسابقهِ در جعبه کاردستی با کمک گل لاله، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "{{STUDENT_NAME}} در مسابقهٔ لی‌لی ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -895,7 +895,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ مینا (روی فرش اتاق) اکنون ۳ عدد تیله شیشه‌ای قرار دارد؛ چند تیله دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ مینا، ۳ تیله شیشه‌ای هست. چند تیله دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -933,8 +933,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۳ تا ۱۰ بشمار؛ ۷ مورد کم است.",
+        "hint_on_first_error_fa": "از ۳ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۳، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۷ تیله بسته ۱۰تایی کامل می‌شود (⁦۳ + ۷ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۷ تیله بسته ۱۰تایی کامل می‌شود (⁦۳ + ۷ = ۱۰⁩)."
       }
@@ -948,7 +948,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "امیر در ویترین اسباب‌بازی ۱۰ عدد کتاب داستان تکی جمع کرده است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
+      "prompt_fa": "امیر ۱۰ کتاب داستان روی میزش گذاشته است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -980,7 +980,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ سارا در مسابقهِ کنار تخته کلاس با کمک توپ کوچک، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "سارا در مسابقهٔ دارت ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -1012,7 +1012,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ آرش (در کیف مدرسه) اکنون ۶ عدد مکعب چوبی قرار دارد؛ چند مکعب دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ آرش، ۶ مکعب چوبی هست. چند مکعب دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -1050,8 +1050,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۶ تا ۱۰ بشمار؛ ۴ مورد کم است.",
+        "hint_on_first_error_fa": "از ۶ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۶، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۴ مکعب بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۴ مکعب بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩)."
       }
@@ -1097,7 +1097,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "برای ثبت ۱۰ امتیازِ کیان در مسابقهِ در سینی میوه با کمک گنجشک، عدد ۱۰ را با دو بسته چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "کیان در مسابقهٔ حافظه ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -1129,7 +1129,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در جعبه ده‌تاییِ رها (در کارگاه ریاضی) اکنون ۹ عدد توت‌فرنگی قرار دارد؛ چند توت‌فرنگی دیگر لازم است تا ۱ بسته ۱۰تایی پر شود؟",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ رها، ۹ توت‌فرنگی هست. چند توت‌فرنگی دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
@@ -1167,8 +1167,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "خانه‌های خالی قاب ۱۰تایی را بشمار.",
-        "scaffolded_hint_fa": "از ۹ تا ۱۰ بشمار؛ ۱ مورد کم است.",
+        "hint_on_first_error_fa": "از ۹ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۹، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۱ توت‌فرنگی بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩).",
         "post_submit_feedback_fa": "با افزودن ۱ توت‌فرنگی بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩)."
       }

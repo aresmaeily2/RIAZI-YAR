@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "روز شنبه، نیلوفر می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "روز شنبه، نیلوفر می‌خواهد در کلاس کاردستی دقیقاً ۹ پروانهٔ کاغذی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -133,7 +133,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "روز شنبه، تعداد ۸ عدد گل لاله که پویا در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "پویا لاله‌های باغچه را شمرد؛ ۸ گل لاله بود. بیا عدد ۸ را با چوب‌خط بسازیم.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -165,7 +165,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ مینا در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ مینا این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -174,8 +174,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۱ مهره",
-          "value": 11
+          "label_fa": "۷ مهره",
+          "value": 7
         },
         {
           "id": "opt_3",
@@ -184,8 +184,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -204,7 +204,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
       }
@@ -252,7 +252,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "روز شنبه، تعداد ۹ عدد توپ کوچک که رها در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "رها ۹ توپ کوچک را از جعبهٔ اسباب‌بازی بیرون آورد. عدد ۹ را با چوب‌خط بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -284,7 +284,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ امید در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ امید این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -303,8 +303,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -323,7 +323,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
       }
@@ -337,7 +337,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "روز شنبه، ترانه می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "روز شنبه، ترانه می‌خواهد در حیاط مدرسه دقیقاً ۹ برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -369,7 +369,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۸ عدد گنجشک که امیر در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "امیر زنگ تفریح ۸ گنجشک روی درخت حیاط مدرسه دید. چوب‌خطِ ۸ را بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -401,7 +401,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ نرگس در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ نرگس این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -410,8 +410,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۷ مهره",
+          "value": 7
         },
         {
           "id": "opt_3",
@@ -420,8 +420,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۱ مهره",
-          "value": 11
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -440,7 +440,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
       }
@@ -486,7 +486,7 @@
       "sequence_number": 8,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۹ عدد بادکنک رنگی که بهار در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "برای جشن کلاس، بهار ۹ بادکنک رنگی آورد. عدد ۹ را با چوب‌خط نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -518,7 +518,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ {{STUDENT_NAME}} در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ {{STUDENT_NAME}} این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -527,8 +527,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         },
         {
           "id": "opt_3",
@@ -557,7 +557,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
       }
@@ -571,7 +571,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "روز شنبه، سارا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "روز شنبه، سارا می‌خواهد در باغ دقیقاً ۹ گیلاس بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -603,7 +603,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "روز شنبه، تعداد ۸ عدد پرتقال که کیان در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "در سبد میوهٔ کیان ۸ پرتقال هست. با کشیدن چوب‌خط، عدد ۸ را بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -635,7 +635,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ نیلوفر در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ نیلوفر این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -644,8 +644,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۱ مهره",
-          "value": 11
+          "label_fa": "۷ مهره",
+          "value": 7
         },
         {
           "id": "opt_3",
@@ -654,8 +654,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -674,7 +674,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
       }
@@ -720,7 +720,7 @@
       "sequence_number": 14,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۹ عدد سنجاقک که مینا در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "مینا در باغچه دنبال سنجاقک‌ها گشت و ۹ تا پیدا کرد. چوب‌خطِ عدد ۹ را بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -752,7 +752,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ آرش در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ آرش این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -771,8 +771,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -791,7 +791,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
       }
@@ -837,7 +837,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۸ عدد مهره چوبی که امید در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "امید برای کاردستی ۸ مهرهٔ چوبی از جعبه برداشت. با چوب‌خط عدد ۸ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -869,7 +869,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ ترانه در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ ترانه این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -878,8 +878,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۷ مهره",
+          "value": 7
         },
         {
           "id": "opt_3",
@@ -888,8 +888,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۱ مهره",
-          "value": 11
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -908,7 +908,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
       }
@@ -954,7 +954,7 @@
       "sequence_number": 20,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۹ عدد مداد رنگی که نرگس در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "در جامدادی نرگس ۹ مداد رنگی هست. عدد ۹ را با چوب‌خط نمایش بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -986,7 +986,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ پارسا در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ پارسا این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -995,8 +995,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         },
         {
           "id": "opt_3",
@@ -1025,7 +1025,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
       }
@@ -1039,7 +1039,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "روز شنبه، بهار می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد پروانه آبی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "روز شنبه، بهار می‌خواهد در کلاس کاردستی دقیقاً ۹ پروانهٔ کاغذی بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -1071,7 +1071,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "عصر امروز، تعداد ۸ عدد گل لاله که {{STUDENT_NAME}} در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "{{STUDENT_NAME}} ۸ گل لاله در باغچهٔ مدرسه کاشت. چوب‌خطِ عدد ۸ را بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -1103,7 +1103,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ سارا در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ سارا این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1112,8 +1112,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۱ مهره",
-          "value": 11
+          "label_fa": "۷ مهره",
+          "value": 7
         },
         {
           "id": "opt_3",
@@ -1122,8 +1122,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -1142,7 +1142,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
       }
@@ -1188,7 +1188,7 @@
       "sequence_number": 26,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "روز شنبه، تعداد ۹ عدد توپ کوچک که نیلوفر در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "نیلوفر موقع مرتب کردن اتاقش ۹ توپ کوچک در جعبهٔ اسباب‌بازی گذاشت. عدد ۹ را با چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -1220,7 +1220,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ پویا در جعبه کاردستی الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ پویا این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1239,8 +1239,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -1259,7 +1259,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۸ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۸ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۸ است."
       }
@@ -1273,7 +1273,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "روز شنبه، مینا می‌خواهد در ویترین اسباب‌بازی دقیقاً ۹ عدد برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "روز شنبه، مینا می‌خواهد در حیاط مدرسه دقیقاً ۹ برگ سبز بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -1305,7 +1305,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "روز شنبه، تعداد ۸ عدد گنجشک که آرش در کیف مدرسه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "آرش ۸ گنجشک را دید که در حیاط مدرسه دانه می‌خوردند. با چوب‌خط، ۸ را نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -1337,7 +1337,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ رها در سینی میوه الگوی «🟢🟢🟢🟢🟢🔵 🔵 🔵 🔵» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ رها این مهره‌ها را می‌بینی: «🟢🟢🟢🟢🟢 🔵🔵🔵🔵». روی هم چند مهره است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1346,8 +1346,8 @@
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ مهره",
-          "value": 10
+          "label_fa": "۷ مهره",
+          "value": 7
         },
         {
           "id": "opt_3",
@@ -1356,8 +1356,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۱ مهره",
-          "value": 11
+          "label_fa": "۶ مهره",
+          "value": 6
         }
       ],
       "interaction_payload": {
@@ -1376,7 +1376,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۹ است.",
+        "scaffolded_hint_fa": "۵ مهرهٔ سبز را با هم در نظر بگیر و از ۵ جلو برو؛ برای هر مهرهٔ آبی یک عدد بگو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۹ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۹ است."
       }

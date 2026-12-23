@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "روی فرش اتاق ترازوی آموزشی کفه چپ را با ۳ مدادشمعی نشان می‌دهد؛ کفه راست را برای تعادل با سارا تنظیم کن.",
+      "prompt_fa": "به سارا کمک کن: در کفه چپ ترازو ۳ مدادشمعی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -45,7 +45,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در ویترین اسباب‌بازی ترازوی آموزشی کفه چپ را با ۴ دفترچه نشان می‌دهد؛ کفه راست را برای تعادل با آرش تنظیم کن.",
+      "prompt_fa": "به آرش کمک کن: در کفه چپ ترازو ۴ دفترچه هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -77,7 +77,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "کنار تخته کلاس ترازوی آموزشی کفه چپ را با ۵ سنجاقک نشان می‌دهد؛ کفه راست را برای تعادل با نرگس تنظیم کن.",
+      "prompt_fa": "به نرگس کمک کن: در کفه چپ ترازو ۵ سنجاقک هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -109,7 +109,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "در کیف مدرسه ترازوی آموزشی کفه چپ را با ۱ صدف دریایی نشان می‌دهد؛ کفه راست را برای تعادل با کیان تنظیم کن.",
+      "prompt_fa": "به کیان کمک کن: در کفه چپ ترازو ۱ صدف دریایی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -141,7 +141,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "روی نیمکت حیاط ترازوی آموزشی کفه چپ را با ۲ فرفره رنگی نشان می‌دهد؛ کفه راست را برای تعادل با رها تنظیم کن.",
+      "prompt_fa": "به رها کمک کن: در کفه چپ ترازو ۲ فرفره رنگی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,

@@ -101,7 +101,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "سارا اندازه «طول جامدادی رنگی» را بدون فاصله برابر ۶ «پاک‌کن هم‌اندازه» یافته است؛ همین تعداد واحد (۶) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "سارا طول جامدادی رنگی را با پاک‌کن‌های هم‌اندازه اندازه گرفت؛ بدون فاصله ۶ پاک‌کن شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -172,7 +172,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۹ > ۷⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار چوب‌بستنی بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۹ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۹ واحدی بلندتر است."
       }
@@ -186,7 +186,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «عرض تخته کوچک» متعلق به نرگس، از ابتدا تا انتها دقیقاً ۸ عدد «گام کوچک» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "نرگس طول تخته‌سیاه کلاس را با گام‌های کوچکش، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج، شش، هفت، هشت». این طول چند گام کوچک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -225,7 +225,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۸ گام کوچک است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۸ گام کوچک.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۸ گام کوچک."
       }
@@ -241,7 +241,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "کیان اندازه «عرض میز تحریر» را بدون فاصله برابر ۹ «گیره کاغذ» یافته است؛ همین تعداد واحد (۹) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "کیان عرض میز تحریر را با گیره‌های کاغذ اندازه گرفت؛ بدون فاصله ۹ گیره شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -312,7 +312,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۱۳ > ۱۰⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار وجب بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۱۳ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۱۳ واحدی بلندتر است."
       }
@@ -326,7 +326,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «طول کتاب ریاضی» متعلق به پارسا، از ابتدا تا انتها دقیقاً ۳ عدد «مکعب چوبی یکسان» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "پارسا طول کتاب ریاضی را با مکعب‌های چوبی یکسان، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه». این طول چند مکعب چوبی است؟",
       "options": [
         {
           "id": "opt_1",
@@ -365,7 +365,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۳ مکعب چوبی یکسان است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۳ مکعب چوبی یکسان.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۳ مکعب چوبی یکسان."
       }
@@ -379,7 +379,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "نیلوفر اندازه «طول دفتر نقاشی» را بدون فاصله برابر ۴ «پاک‌کن هم‌اندازه» یافته است؛ همین تعداد واحد (۴) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "نیلوفر طول دفتر نقاشی را با پاک‌کن‌های هم‌اندازه اندازه گرفت؛ بدون فاصله ۴ پاک‌کن شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -450,7 +450,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۷ > ۵⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار چوب‌بستنی بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۷ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۷ واحدی بلندتر است."
       }
@@ -464,7 +464,7 @@
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «طول جامدادی رنگی» متعلق به بهار، از ابتدا تا انتها دقیقاً ۶ عدد «گام کوچک» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "بهار عرض راهروی کلاس را با گام‌های کوچکش، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج، شش». این طول چند گام کوچک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -503,7 +503,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۶ گام کوچک است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۶ گام کوچک.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۶ گام کوچک."
       }
@@ -517,7 +517,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "پویا اندازه «درازای نوار کاغذی» را بدون فاصله برابر ۷ «گیره کاغذ» یافته است؛ همین تعداد واحد (۷) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "پویا درازای نوار کاغذی را با گیره‌های کاغذ اندازه گرفت؛ بدون فاصله ۷ گیره شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -588,7 +588,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۱۱ > ۸⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار وجب بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۱۱ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۱۱ واحدی بلندتر است."
       }
@@ -602,7 +602,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «عرض میز تحریر» متعلق به {{STUDENT_NAME}}، از ابتدا تا انتها دقیقاً ۹ عدد «مکعب چوبی یکسان» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "{{STUDENT_NAME}} عرض میز تحریر را با مکعب‌های چوبی یکسان، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج، شش، هفت، هشت، نه». این طول چند مکعب چوبی است؟",
       "options": [
         {
           "id": "opt_1",
@@ -641,7 +641,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۹ مکعب چوبی یکسان است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۹ مکعب چوبی یکسان.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۹ مکعب چوبی یکسان."
       }
@@ -655,7 +655,7 @@
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "مینا اندازه «طول جعبه مدادها» را بدون فاصله برابر ۱۰ «پاک‌کن هم‌اندازه» یافته است؛ همین تعداد واحد (۱۰) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "مینا طول جعبه مدادها را با پاک‌کن‌های هم‌اندازه اندازه گرفت؛ بدون فاصله ۱۰ پاک‌کن شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 10,
@@ -726,7 +726,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۵ > ۳⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار چوب‌بستنی بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۵ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۵ واحدی بلندتر است."
       }
@@ -740,7 +740,7 @@
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «طول دفتر نقاشی» متعلق به سارا، از ابتدا تا انتها دقیقاً ۴ عدد «گام کوچک» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "سارا طول فرش اتاق را با گام‌های کوچکش، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار». این طول چند گام کوچک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -779,7 +779,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۴ گام کوچک است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۴ گام کوچک.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۴ گام کوچک."
       }
@@ -793,7 +793,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "آرش اندازه «طول قاب عکس» را بدون فاصله برابر ۵ «گیره کاغذ» یافته است؛ همین تعداد واحد (۵) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "آرش طول قاب عکس را با گیره‌های کاغذ اندازه گرفت؛ بدون فاصله ۵ گیره شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -864,7 +864,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۹ > ۶⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار وجب بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۹ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۹ واحدی بلندتر است."
       }
@@ -878,7 +878,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «درازای نوار کاغذی» متعلق به کیان، از ابتدا تا انتها دقیقاً ۷ عدد «مکعب چوبی یکسان» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "کیان درازای نوار کاغذی را با مکعب‌های چوبی یکسان، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج، شش، هفت». این طول چند مکعب چوبی است؟",
       "options": [
         {
           "id": "opt_1",
@@ -917,7 +917,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۷ مکعب چوبی یکسان است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۷ مکعب چوبی یکسان.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۷ مکعب چوبی یکسان."
       }
@@ -931,7 +931,7 @@
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "رها اندازه «عرض تخته کوچک» را بدون فاصله برابر ۸ «پاک‌کن هم‌اندازه» یافته است؛ همین تعداد واحد (۸) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "رها عرض تخته کوچک را با پاک‌کن‌های هم‌اندازه اندازه گرفت؛ بدون فاصله ۸ پاک‌کن شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 8,
@@ -1002,7 +1002,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۱۱ > ۹⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار چوب‌بستنی بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۱۱ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۱۱ واحدی بلندتر است."
       }
@@ -1016,7 +1016,7 @@
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «طول جعبه مدادها» متعلق به نیلوفر، از ابتدا تا انتها دقیقاً ۱۰ عدد «گام کوچک» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "نیلوفر طول حیاط کوچک خانه را با گام‌های کوچکش، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج، شش، هفت، هشت، نه، ده». این طول چند گام کوچک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1055,7 +1055,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۱۰ گام کوچک است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۱۰ گام کوچک.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۱۰ گام کوچک."
       }
@@ -1069,7 +1069,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "امید اندازه «طول کتاب ریاضی» را بدون فاصله برابر ۳ «گیره کاغذ» یافته است؛ همین تعداد واحد (۳) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "امید طول کتاب ریاضی را با گیره‌های کاغذ اندازه گرفت؛ بدون فاصله ۳ گیره شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1140,7 +1140,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۷ > ۴⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار وجب بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۷ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۷ واحدی بلندتر است."
       }
@@ -1154,7 +1154,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «طول قاب عکس» متعلق به پویا، از ابتدا تا انتها دقیقاً ۵ عدد «مکعب چوبی یکسان» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "پویا طول قاب عکس را با مکعب‌های چوبی یکسان، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج». این طول چند مکعب چوبی است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1193,7 +1193,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۵ مکعب چوبی یکسان است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۵ مکعب چوبی یکسان.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۵ مکعب چوبی یکسان."
       }
@@ -1207,7 +1207,7 @@
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "ترانه اندازه «طول جامدادی رنگی» را بدون فاصله برابر ۶ «پاک‌کن هم‌اندازه» یافته است؛ همین تعداد واحد (۶) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "ترانه طول جامدادی رنگی را با پاک‌کن‌های هم‌اندازه اندازه گرفت؛ بدون فاصله ۶ پاک‌کن شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 6,
@@ -1278,7 +1278,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۹ > ۷⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار چوب‌بستنی بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۹ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۹ واحدی بلندتر است."
       }
@@ -1292,7 +1292,7 @@
       "sequence_number": 24,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «عرض تخته کوچک» متعلق به مینا، از ابتدا تا انتها دقیقاً ۸ عدد «گام کوچک» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "مینا طول تخته‌سیاه کلاس را با گام‌های کوچکش، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج، شش، هفت، هشت». این طول چند گام کوچک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1331,7 +1331,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۸ گام کوچک است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۸ گام کوچک.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۸ گام کوچک."
       }
@@ -1345,7 +1345,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "امیر اندازه «عرض میز تحریر» را بدون فاصله برابر ۹ «گیره کاغذ» یافته است؛ همین تعداد واحد (۹) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "امیر عرض میز تحریر را با گیره‌های کاغذ اندازه گرفت؛ بدون فاصله ۹ گیره شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 9,
@@ -1416,7 +1416,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۱۳ > ۱۰⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار وجب بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۱۳ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۱۳ واحدی بلندتر است."
       }
@@ -1430,7 +1430,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «طول کتاب ریاضی» متعلق به آرش، از ابتدا تا انتها دقیقاً ۳ عدد «مکعب چوبی یکسان» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "آرش طول کتاب ریاضی را با مکعب‌های چوبی یکسان، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه». این طول چند مکعب چوبی است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1469,7 +1469,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۳ مکعب چوبی یکسان است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۳ مکعب چوبی یکسان.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۳ مکعب چوبی یکسان."
       }
@@ -1483,7 +1483,7 @@
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "نرگس اندازه «طول دفتر نقاشی» را بدون فاصله برابر ۴ «پاک‌کن هم‌اندازه» یافته است؛ همین تعداد واحد (۴) را روی ابزار مکعبی بچین.",
+      "prompt_fa": "نرگس طول دفتر نقاشی را با پاک‌کن‌های هم‌اندازه اندازه گرفت؛ بدون فاصله ۴ پاک‌کن شد. همین تعداد مکعب یکی روی ابزار بچین.",
       "options": [],
       "interaction_payload": {
         "target_value": 4,
@@ -1554,7 +1554,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
-        "scaffolded_hint_fa": "چون ⁦۷ > ۵⁩ است، نوار دوم بلندتر است.",
+        "scaffolded_hint_fa": "ببین کدام نوار چوب‌بستنی بیشتری لازم داشت؛ همان نوار بلندتر است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۷ واحدی بلندتر است.",
         "post_submit_feedback_fa": "درست است! نوار ۷ واحدی بلندتر است."
       }
@@ -1568,7 +1568,7 @@
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "کنار «طول جامدادی رنگی» متعلق به رها، از ابتدا تا انتها دقیقاً ۶ عدد «گام کوچک» بدون فاصله و بدون هم‌پوشانی جا شده است؛ طول آن چقدر است؟",
+      "prompt_fa": "رها عرض راهروی کلاس را با گام‌های کوچکش، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج، شش». این طول چند گام کوچک است؟",
       "options": [
         {
           "id": "opt_1",
@@ -1607,7 +1607,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
-        "scaffolded_hint_fa": "طول برابر ۶ گام کوچک است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۶ گام کوچک.",
         "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۶ گام کوچک."
       }

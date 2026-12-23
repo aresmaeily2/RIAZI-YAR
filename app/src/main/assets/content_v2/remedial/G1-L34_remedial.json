@@ -11,7 +11,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "پارسا هنگام چیدن ماشین اسباب‌بازی، الگوی شمارش دوتا دوتا (⁦۱ ، ۳ ، ۵ ، ؟⁩) را روی محور دنبال می‌کند؛ عدد بعدی را روی محور نشان بده.",
+      "prompt_fa": "پارسا ماشین‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۱ ، ۳ ، ۵ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 7,
@@ -29,7 +29,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
-        "scaffolded_hint_fa": "حاصل ⁦۵ + ۲ = ۷⁩ است.",
+        "scaffolded_hint_fa": "مهره را روی ۵ بگذار و ۲ خانه به راست برو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۷ رسید.",
         "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۷ رسید."
       },
@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "نیلوفر بادکنک رنگیها را با نظم دوتا دوتا به صورت ⁦۳ ، ۵ ، ۷ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "prompt_fa": "نیلوفر شمردن بادکنک‌ها را از ۳ شروع کرد و دوتا دوتا جلو رفت: ⁦۳ ، ۵ ، ۷ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
@@ -83,7 +83,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "به عدد ۷ مقدار ۲ اضافه کن.",
-        "scaffolded_hint_fa": "پاسخ درست ۹ است.",
+        "scaffolded_hint_fa": "از ۷، ۲ عدد جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۹ است.",
         "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۹ است."
       },
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "امید گردوها را با نظم دوتا دوتا به صورت ⁦۵ ، ۷ ، ۹ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
+      "prompt_fa": "امید شمردن گردوها را از ۵ شروع کرد و دوتا دوتا جلو رفت: ⁦۵ ، ۷ ، ۹ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
@@ -137,7 +137,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "به عدد ۹ مقدار ۲ اضافه کن.",
-        "scaffolded_hint_fa": "پاسخ درست ۱۱ است.",
+        "scaffolded_hint_fa": "از ۹، ۲ عدد جلو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۱ است.",
         "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۱ است."
       },
@@ -152,7 +152,7 @@
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "بهار هنگام چیدن گیلاس، الگوی شمارش دوتا دوتا (⁦۷ ، ۹ ، ۱۱ ، ؟⁩) را روی محور دنبال می‌کند؛ عدد بعدی را روی محور نشان بده.",
+      "prompt_fa": "بهار گیلاس‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۷ ، ۹ ، ۱۱ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 13,
@@ -170,7 +170,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
-        "scaffolded_hint_fa": "حاصل ⁦۱۱ + ۲ = ۱۳⁩ است.",
+        "scaffolded_hint_fa": "مهره را روی ۱۱ بگذار و ۲ خانه به راست برو.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۳ رسید.",
         "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۳ رسید."
       },
@@ -185,7 +185,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "در شمارش پنج‌تا پنج‌تا بسته‌های پرتقال توسط پویا (⁦۰ ، ۵ ، ۱۰ ، ؟⁩)، عدد بعدی الگو را با دسته‌های چوب‌خط ۵تایی بساز.",
+      "prompt_fa": "پویا پرتقال‌ها را پنج‌تا پنج‌تا می‌شمارد: ⁦۰ ، ۵ ، ۱۰ ، ؟⁩. عدد بعدی را با دسته‌های چوب‌خط ۵تایی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 15,
@@ -203,7 +203,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر پرش ۵تایی یک بسته چوب‌خط اضافه می‌کند.",
-        "scaffolded_hint_fa": "عدد ۱۵ یعنی ۳ دسته ۵تایی.",
+        "scaffolded_hint_fa": "هر بار که ۵ تا جلو می‌روی یک دستهٔ ۵تایی اضافه کن و دسته‌ها را تا عدد بعدیِ الگو بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط الگوی ۵تایی (۱۵) درست است.",
         "post_submit_feedback_fa": "نمایش چوب‌خط الگوی ۵تایی (۱۵) درست است."
       },

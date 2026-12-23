@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "هلیا در سبد پیک‌نیک ردیفِ از چپ به راستِ «کوچک، متوسط، بزرگ، کوچک، متوسط، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "هلیا در سبد پیک‌نیک این الگو را چیده است: «کوچک، متوسط، بزرگ، کوچک، متوسط، ؟». اندازه‌ی بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -51,8 +51,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «بزرگ» می‌رسد.",
+        "hint_on_first_error_fa": "ببین کدام قسمت از الگو دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "الگو را از اول بلند بخوان و بعد ادامه بده.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «بزرگ» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «بزرگ» کامل شد."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "یگانه در ویترین اسباب‌بازی ردیفِ از چپ به راستِ «کوتاه، بلند، کوتاه، بلند، کوتاه، ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "یگانه در ویترین اسباب‌بازی این الگو را چیده است: «کوتاه، بلند، کوتاه، بلند، کوتاه، ؟». اندازه‌ی بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -104,8 +104,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «بلند» می‌رسد.",
+        "hint_on_first_error_fa": "ببین کدام قسمت از الگو دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "الگو را از اول بلند بخوان و بعد ادامه بده.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «بلند» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «بلند» کامل شد."
       }
@@ -119,7 +119,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "آوا در کارگاه ریاضی ردیفِ از چپ به راستِ «◯ △ □ ◯ △ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "آوا در کارگاه ریاضی این الگو را چیده است: «◯ △ □ ◯ △ ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -157,8 +157,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «□ مربع» می‌رسد.",
+        "hint_on_first_error_fa": "ببین کدام قسمت از الگو دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "الگو را از اول بلند بخوان و بعد ادامه بده.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «□ مربع» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «□ مربع» کامل شد."
       }
@@ -172,7 +172,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "بیتا در جعبه کاردستی ردیفِ از چپ به راستِ «△ □ □ △ □ ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "بیتا در جعبه کاردستی این الگو را چیده است: «△ □ □ △ □ ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -210,8 +210,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «□ مربع» می‌رسد.",
+        "hint_on_first_error_fa": "ببین کدام قسمت از الگو دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "الگو را از اول بلند بخوان و بعد ادامه بده.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «□ مربع» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «□ مربع» کامل شد."
       }
@@ -225,7 +225,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "پانیذ روی نیمکت حیاط ردیفِ از چپ به راستِ «🌸 🌸 🍃 🌸 🌸 ؟» را چیده است؛ شکل بعدی کدام است؟",
+      "prompt_fa": "پانیذ روی نیمکت حیاط این الگو را چیده است: «🌸 🌸 🍃 🌸 🌸 ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
@@ -263,8 +263,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "واحد تکرارشونده الگو را از چپ به راست بخوان.",
-        "scaffolded_hint_fa": "پس از بررسی نظم تکرار، نوبت به «🍃 برگ سبز» می‌رسد.",
+        "hint_on_first_error_fa": "ببین کدام قسمت از الگو دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "الگو را از اول بلند بخوان و بعد ادامه بده.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🍃 برگ سبز» کامل شد.",
         "post_submit_feedback_fa": "نظم الگو با «🍃 برگ سبز» کامل شد."
       }

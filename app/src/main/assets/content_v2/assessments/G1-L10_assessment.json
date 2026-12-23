@@ -13,7 +13,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ بهار در سینی میوه الگوی «🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ بهار این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -51,8 +51,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۱ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
       }
@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "بعد از زنگ تفریح، {{STUDENT_NAME}} می‌خواهد روی میز کلاس دقیقاً ۲ عدد دفترچه بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "prompt_fa": "{{STUDENT_NAME}} برای کلاس ۲ دفترچه می‌خواهد. دفترچه‌ها را بشمار و داخل سبد بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 2,
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "امروز صبح، تعداد ۳ عدد سنجاقک که سارا در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
+      "prompt_fa": "سارا کنار حوض ۳ سنجاقک دید. برای هر سنجاقک یک چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -116,7 +116,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
-        "scaffolded_hint_fa": "برای ۳ به ۰ بسته ۵تایی و ۳ خط تکی نیاز داری.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۳ به‌درستی ساخته شد.",
         "post_submit_feedback_fa": "چوب‌خط عدد ۳ به‌درستی ساخته شد."
       }
@@ -130,7 +130,7 @@
       "sequence_number": 4,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در کارت تصویریِ کیان در جعبه کاردستی الگوی «🟢🟢🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
+      "prompt_fa": "روی کارتِ کیان این مهره‌ها هست: «🟢🟢🟢🟢». چند مهره می‌بینی؟",
       "options": [
         {
           "id": "opt_1",
@@ -149,8 +149,8 @@
         },
         {
           "id": "opt_4",
-          "label_fa": "۶ مهره",
-          "value": 6
+          "label_fa": "۱ مهره",
+          "value": 1
         }
       ],
       "interaction_payload": {
@@ -168,8 +168,8 @@
         "show_immediate_feedback": false,
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "مهره‌ها را از چپ به راست یک‌به‌یک بشمار.",
-        "scaffolded_hint_fa": "مجموع مهره‌ها برابر ۴ است.",
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۴ است.",
         "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۴ است."
       }
@@ -183,7 +183,7 @@
       "sequence_number": 5,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "در ویترین اسباب‌بازی در ظرفِ نیلوفر ۲ فرفره رنگی بود و همه آن‌ها برداشته شد؛ اکنون چند فرفره در ظرف باقی مانده است؟",
+      "prompt_fa": "در ظرفِ نیلوفر ۲ فرفره رنگی بود. همه را برداشتند. حالا چند فرفره در ظرف مانده است؟",
       "options": [
         {
           "id": "opt_1",
@@ -222,7 +222,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟",
-        "scaffolded_hint_fa": "هیچ شیئی نمانده است، یعنی عدد ۰.",
+        "scaffolded_hint_fa": "همه را برداشتند و هیچ چیزی نماند. عددی را پیدا کن که یعنی «هیچ».",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ظرف خالی با عدد ۰ نشان داده می‌شود.",
         "post_submit_feedback_fa": "ظرف خالی با عدد ۰ نشان داده می‌شود."
       }

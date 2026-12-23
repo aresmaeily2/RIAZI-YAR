@@ -154,7 +154,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "آرش ۴ گل لاله در جعبه کاردستی دارد؛ برای ساختن ترکیب عدد ۵ (⁦۴ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "آرش ۴ گل لاله دارد. چند گل لاله دیگر لازم دارد تا ۵ تا شود؟ ⁦۴ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -171,8 +171,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۴ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۱ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۴ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۴ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩."
       }
@@ -241,7 +241,7 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "کیان ۰ کتاب داستان در ویترین اسباب‌بازی دارد؛ برای ساختن ترکیب عدد ۵ (⁦۰ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "کیان اصلاً کتاب داستان ندارد (۰ تا). چند کتاب داستان لازم دارد تا ۵ تا شود؟ ⁦۰ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -258,8 +258,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۰ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۵ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۰ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۰ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩."
       }
@@ -305,7 +305,7 @@
       "sequence_number": 3,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "پارسا ۲ مکعب چوبی در کیف مدرسه دارد؛ برای ساختن ترکیب عدد ۵ (⁦۲ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "پارسا ۲ مکعب چوبی دارد. چند مکعب چوبی دیگر لازم دارد تا ۵ تا شود؟ ⁦۲ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -322,8 +322,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۲ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۳ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۲ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۲ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩."
       }
@@ -390,7 +390,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "امید ۴ گنجشک در سینی میوه دارد؛ برای ساختن ترکیب عدد ۵ (⁦۴ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "امید ۴ گنجشک دارد. چند گنجشک دیگر لازم دارد تا ۵ تا شود؟ ⁦۴ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -407,8 +407,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۴ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۱ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۴ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۴ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩."
       }
@@ -475,7 +475,7 @@
       "sequence_number": 7,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "پویا ۰ ماشین اسباب‌بازی روی میز کلاس دارد؛ برای ساختن ترکیب عدد ۵ (⁦۰ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "پویا اصلاً ماشین اسباب‌بازی ندارد (۰ تا). چند ماشین اسباب‌بازی لازم دارد تا ۵ تا شود؟ ⁦۰ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -492,8 +492,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۰ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۵ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۰ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۰ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩."
       }
@@ -539,7 +539,7 @@
       "sequence_number": 9,
       "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "{{STUDENT_NAME}} ۲ گردو در قفسه کتابخانه دارد؛ برای ساختن ترکیب عدد ۵ (⁦۲ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "{{STUDENT_NAME}} ۲ گردو دارد. چند گردو دیگر لازم دارد تا ۵ تا شود؟ ⁦۲ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -556,8 +556,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۲ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۳ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۲ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۲ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩."
       }
@@ -624,7 +624,7 @@
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "امیر ۴ پرتقال در جعبه کاردستی دارد؛ برای ساختن ترکیب عدد ۵ (⁦۴ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "امیر ۴ پرتقال دارد. چند پرتقال دیگر لازم دارد تا ۵ تا شود؟ ⁦۴ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -641,8 +641,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۴ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۱ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۴ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۴ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩."
       }
@@ -709,7 +709,7 @@
       "sequence_number": 13,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "آرش ۰ دفترچه در ویترین اسباب‌بازی دارد؛ برای ساختن ترکیب عدد ۵ (⁦۰ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "آرش اصلاً دفترچه ندارد (۰ تا). چند دفترچه لازم دارد تا ۵ تا شود؟ ⁦۰ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -726,8 +726,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۰ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۵ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۰ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۰ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩."
       }
@@ -773,7 +773,7 @@
       "sequence_number": 15,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "کیان ۲ صدف دریایی در کیف مدرسه دارد؛ برای ساختن ترکیب عدد ۵ (⁦۲ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "کیان ۲ صدف دریایی دارد. چند صدف دریایی دیگر لازم دارد تا ۵ تا شود؟ ⁦۲ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -790,8 +790,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۲ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۳ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۲ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۲ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩."
       }
@@ -858,7 +858,7 @@
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "پارسا ۴ مهره چوبی در سینی میوه دارد؛ برای ساختن ترکیب عدد ۵ (⁦۴ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "پارسا ۴ مهره چوبی دارد. چند مهره چوبی دیگر لازم دارد تا ۵ تا شود؟ ⁦۴ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -875,8 +875,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۴ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۱ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۴ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۴ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩."
       }
@@ -943,7 +943,7 @@
       "sequence_number": 19,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "امید ۰ سیب سرخ روی میز کلاس دارد؛ برای ساختن ترکیب عدد ۵ (⁦۰ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "امید اصلاً سیب سرخ ندارد (۰ تا). چند سیب سرخ لازم دارد تا ۵ تا شود؟ ⁦۰ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -960,8 +960,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۰ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۵ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۰ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۰ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩."
       }
@@ -1007,7 +1007,7 @@
       "sequence_number": 21,
       "difficulty": "medium",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "پویا ۲ ستاره طلایی در قفسه کتابخانه دارد؛ برای ساختن ترکیب عدد ۵ (⁦۲ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "پویا ۲ ستاره طلایی دارد. چند ستاره طلایی دیگر لازم دارد تا ۵ تا شود؟ ⁦۲ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1024,8 +1024,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۲ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۳ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۲ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۲ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩."
       }
@@ -1092,7 +1092,7 @@
       "sequence_number": 23,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "{{STUDENT_NAME}} ۴ گل لاله در جعبه کاردستی دارد؛ برای ساختن ترکیب عدد ۵ (⁦۴ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "{{STUDENT_NAME}} ۴ گل لاله دارد. چند گل لاله دیگر لازم دارد تا ۵ تا شود؟ ⁦۴ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -1109,8 +1109,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۴ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۱ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۴ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۴ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩."
       }
@@ -1177,7 +1177,7 @@
       "sequence_number": 25,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "امیر ۰ کتاب داستان در ویترین اسباب‌بازی دارد؛ برای ساختن ترکیب عدد ۵ (⁦۰ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "امیر اصلاً کتاب داستان ندارد (۰ تا). چند کتاب داستان لازم دارد تا ۵ تا شود؟ ⁦۰ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 5,
@@ -1194,8 +1194,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۰ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۵ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۰ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۰ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩."
       }
@@ -1241,7 +1241,7 @@
       "sequence_number": 27,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "آرش ۲ مکعب چوبی در کیف مدرسه دارد؛ برای ساختن ترکیب عدد ۵ (⁦۲ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "آرش ۲ مکعب چوبی دارد. چند مکعب چوبی دیگر لازم دارد تا ۵ تا شود؟ ⁦۲ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 3,
@@ -1258,8 +1258,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۲ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۳ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۲ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۲ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩."
       }
@@ -1326,7 +1326,7 @@
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "کیان ۴ گنجشک در سینی میوه دارد؛ برای ساختن ترکیب عدد ۵ (⁦۴ + □ = ۵⁩) چه مقداری در کفه راست ترازو بگذارد؟",
+      "prompt_fa": "کیان ۴ گنجشک دارد. چند گنجشک دیگر لازم دارد تا ۵ تا شود؟ ⁦۴ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
       "options": [],
       "interaction_payload": {
         "target_value": 1,
@@ -1343,8 +1343,8 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "از ۴ تا ۵ بشمار ببین چند واحد کم است.",
-        "scaffolded_hint_fa": "مقدار ۱ را در کفه راست قرار بده.",
+        "hint_on_first_error_fa": "از ۴ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۴ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩.",
         "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۴ + ۱ = ۵⁩."
       }

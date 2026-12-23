@@ -66,7 +66,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "place_value_blocks",
-      "prompt_fa": "امروز صبح، {{STUDENT_NAME}} در ویترین اسباب‌بازی می‌خواهد تعداد ۱۸ عدد دفترچه (۱ بسته ده‌تایی و ۸ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "prompt_fa": "امروز صبح، {{STUDENT_NAME}} ۱۸ دفترچه روی میزش دارد (۱ بسته ده‌تایی و ۸ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
       "options": [],
       "interaction_payload": {
         "target_value": 18,
@@ -98,7 +98,7 @@
       "sequence_number": 3,
       "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امروز صبح، برای نمایش تعداد سنجاقکهایِ مینا (کنار تخته کلاس)، مکان عددِ «۱ ده‌تایی و ۹ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "امروز صبح، مینا یک بستهٔ ده‌تایی و ۹ مداد تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 19,
@@ -116,7 +116,7 @@
         "max_attempts": 1,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۹ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۹ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۹ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۹ (⁦۱۰ + ۹ = ۱۹⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۹ (⁦۱۰ + ۹ = ۱۹⁩) درست تعیین شد."
       }

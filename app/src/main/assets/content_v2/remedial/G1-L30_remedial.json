@@ -44,7 +44,7 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امروز صبح، برای نمایش تعداد بادکنک رنگیهایِ نیلوفر (در سبد پیک‌نیک)، مکان عددِ «۱ ده‌تایی و ۸ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "امروز صبح، نیلوفر یک بستهٔ ده‌تایی و ۸ بادکنک تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 18,
@@ -62,7 +62,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۸ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۸ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۸ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۸ (⁦۱۰ + ۸ = ۱۸⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۸ (⁦۱۰ + ۸ = ۱۸⁩) درست تعیین شد."
       },
@@ -148,7 +148,7 @@
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "ابتدا ۲ بسته ۱۰تایی و سپس ۰ یکی اضافه کن.",
+        "hint_on_first_error_fa": "دو بستهٔ ۱۰تایی بگذار؛ این عدد مکعب یکی لازم ندارد.",
         "scaffolded_hint_fa": "مجموع روی ابزار باید ۲۰ شود.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۲۰ + ۰ = ۲۰⁩.",
         "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۲۰ + ۰ = ۲۰⁩."
@@ -164,7 +164,7 @@
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "امروز صبح، برای نمایش تعداد پرتقالهایِ پویا (در جعبه کاردستی)، مکان عددِ «۱ ده‌تایی و ۶ یکی» را روی محور تا ۲۰ مشخص کن.",
+      "prompt_fa": "امروز صبح، پویا یک بستهٔ ده‌تایی و ۶ پرتقال تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
       "options": [],
       "interaction_payload": {
         "target_value": 16,
@@ -182,7 +182,7 @@
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
         "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۶ واحد به راست برو.",
-        "scaffolded_hint_fa": "مهره را روی ۱۶ قرار بده.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۶ بار دکمهٔ «+۱ راست» را بزن.",
         "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۶ (⁦۱۰ + ۶ = ۱۶⁩) درست تعیین شد.",
         "post_submit_feedback_fa": "مکان عدد ۱۶ (⁦۱۰ + ۶ = ۱۶⁩) درست تعیین شد."
       },
