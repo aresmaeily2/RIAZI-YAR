@@ -24,18 +24,28 @@ class MainNavigationUiTest {
         composeTestRule.onNodeWithText("بازگشت به صفحه اصلی").performClick()
 
         // Verify switched profile "سارا" is shown dynamically on Home
+        composeTestRule.waitUntil(timeoutMillis = 8_000) {
+            composeTestRule.onAllNodesWithText("سلام سارا عزیز!", substring = true).fetchSemanticsNodes().isNotEmpty()
+        }
         composeTestRule.onNodeWithText("سلام سارا عزیز!", substring = true).assertIsDisplayed()
 
         // 3. Navigate to Chapters -> Chapter 3 -> G1-L15 (Subtraction) and verify live visual model & audio bar
         composeTestRule.onNodeWithTag("btn_start_learning").performClick()
+        composeTestRule.waitUntil(timeoutMillis = 8_000) {
+            composeTestRule.onAllNodesWithText("انتخاب فصل").fetchSemanticsNodes().isNotEmpty()
+        }
         composeTestRule.onNodeWithText("انتخاب فصل").assertIsDisplayed()
         composeTestRule.onNodeWithTag("chapter_card_3").performClick()
         composeTestRule.onNodeWithTag("lesson_card_G1-L15").performScrollTo().performClick()
 
         composeTestRule.waitUntil(timeoutMillis = 8_000) {
-            composeTestRule.onAllNodesWithTag("lesson_visual_model_subtraction_crossout").fetchSemanticsNodes().isNotEmpty()
+            composeTestRule.onAllNodesWithTag("lesson_intro_list").fetchSemanticsNodes().isNotEmpty()
         }
+        // The film card sits above the visual model, so the model can be below the fold.
+        composeTestRule.onNodeWithTag("lesson_intro_list").performScrollToNode(hasTestTag("lesson_visual_model_subtraction_crossout"))
         composeTestRule.onNodeWithTag("lesson_visual_model_subtraction_crossout").assertIsDisplayed()
+        // Smaller/slower screens (API 29 emulator) can leave the audio bar below the fold.
+        composeTestRule.onNodeWithTag("lesson_intro_list").performScrollToNode(hasTestTag("audio_btn_play"))
         composeTestRule.onNodeWithTag("audio_btn_play").assertIsDisplayed().performClick()
         composeTestRule.onNodeWithTag("audio_btn_stop").assertIsDisplayed().performClick()
 
