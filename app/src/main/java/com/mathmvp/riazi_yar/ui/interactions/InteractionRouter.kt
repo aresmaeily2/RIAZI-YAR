@@ -8,7 +8,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -20,31 +19,37 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.mathmvp.riazi_yar.R
 import com.mathmvp.riazi_yar.content.PracticeQuestion
 import com.mathmvp.riazi_yar.core.PersianMathFormatter
 import com.mathmvp.riazi_yar.core.PersianUtils.toFa
-import kotlin.math.cos
+import com.mathmvp.riazi_yar.core.StudentNames
 import kotlin.math.roundToInt
-import kotlin.math.sin
 
 @Composable
 fun InteractionRouter(
     question: PracticeQuestion,
-    studentName: String = "هانا",
+    studentName: String = StudentNames.NEUTRAL,
     onSpeakText: ((String) -> Unit)? = null,
     onEvaluated: (outcome: ValidationOutcome, hintsUsed: Int) -> Unit
 ) {
     var hintsUsed by rememberSaveable(question.questionId) { mutableIntStateOf(0) }
     var hintStage by rememberSaveable(question.questionId) { mutableIntStateOf(0) }
+    val policy = question.feedbackPolicy
+    val hintLevels = HintPolicy.availableLevels(policy)
 
     Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
         when (question.interactionType) {
@@ -69,14 +74,18 @@ fun InteractionRouter(
             }
         }
 
-        if (question.feedbackPolicy.showImmediateFeedback) {
+        // Offered in IMMEDIATE and DEFERRED (assessment) mode alike whenever the question has hint text.
+        if (HintPolicy.isHintButtonVisible(policy)) {
             OutlinedButton(
                 onClick = {
-                    hintsUsed++
-                    hintStage = (hintStage + 1).coerceAtMost(2)
-                    val hText = if (hintStage == 1) question.feedbackPolicy.hintOnFirstErrorFa else question.feedbackPolicy.scaffoldedHintFa
-                    if (hText.isNotBlank()) onSpeakText?.invoke(hText)
+                    if (hintStage < hintLevels) {
+                        hintsUsed++
+                        hintStage++
+                        val hText = HintPolicy.hintText(policy, hintStage)
+                        if (hText.isNotBlank()) onSpeakText?.invoke(hText)
+                    }
                 },
+                enabled = hintStage < hintLevels,
                 modifier = Modifier
                     .heightIn(min = 52.dp)
                     .testTag("btn_step_hint")
@@ -85,19 +94,19 @@ fun InteractionRouter(
                 Text("💡 راهنمای گام‌به‌گام هانا (${hintsUsed.toFa()})")
             }
 
-            if (hintStage >= 1 && question.feedbackPolicy.hintOnFirstErrorFa.isNotBlank()) {
+            if (hintStage >= 1) {
                 Card(
                     colors = CardDefaults.cardColors(containerColor = Color(0xFFFFF8E1)),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.fillMaxWidth().testTag("hint_panel")
                 ) {
                     Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         Text(
-                            text = "راهنمای سطح ۱: ${PersianMathFormatter.formatForUi(question.feedbackPolicy.hintOnFirstErrorFa, studentName)}",
+                            text = "راهنمای سطح ۱: ${PersianMathFormatter.formatForUi(HintPolicy.hintText(policy, 1), studentName)}",
                             color = Color(0xFFE65100)
                         )
-                        if (hintStage >= 2 && question.feedbackPolicy.scaffoldedHintFa.isNotBlank()) {
+                        if (hintStage >= 2) {
                             Text(
-                                text = "راهنمای سطح ۲: ${PersianMathFormatter.formatForUi(question.feedbackPolicy.scaffoldedHintFa, studentName)}",
+                                text = "راهنمای سطح ۲: ${PersianMathFormatter.formatForUi(HintPolicy.hintText(policy, 2), studentName)}",
                                 color = Color(0xFF2E7D32)
                             )
                         }
@@ -108,76 +117,136 @@ fun InteractionRouter(
     }
 }
 
+private fun Int.hasBit(i: Int): Boolean = ((this shr i) and 1) == 1
+
+@Composable
+private fun PoolItemGlyph(setup: PayloadInterpreter.DragSetup, item: PayloadInterpreter.PoolItem, size: Dp) {
+    val palette = PayloadInterpreter.distractorPalette.filter { it != setup.targetColor.argb }
+    val itemColor = if (item.matches || setup.attribute != PayloadInterpreter.SortAttribute.COLOR) {
+        setup.targetColor.argb
+    } else {
+        palette[item.distractorIndex % palette.size]
+    }
+    val glyphSize = if (!item.matches && setup.attribute == PayloadInterpreter.SortAttribute.SIZE) size * 0.55f else size
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = Modifier
+            .size(size)
+            .then(
+                if (setup.attribute == PayloadInterpreter.SortAttribute.COLOR && setup.emoji != null) {
+                    Modifier.background(Color(itemColor).copy(alpha = 0.45f), RoundedCornerShape(10.dp))
+                } else Modifier
+            )
+    ) {
+        if (!item.matches && setup.attribute == PayloadInterpreter.SortAttribute.SHAPE) {
+            val glyphs = listOf("▲", "■", "◆")
+            Text(glyphs[item.distractorIndex % glyphs.size], color = Color(itemColor), fontSize = (size.value * 0.6f).sp)
+        } else {
+            CounterGlyph(setup.emoji, itemColor, size = glyphSize)
+        }
+    }
+}
+
 @Composable
 private fun DragAndDropCountView(q: PracticeQuestion, onResult: (ValidationOutcome) -> Unit) {
     val target = q.correctAnswer.value ?: q.payload.targetValue
-    val totalPool = q.payload.itemsCount.coerceAtLeast(target + 2).coerceIn(3, 18)
-    var droppedCount by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
+    val setup = remember(q.questionId, q.payload, q.promptFa) {
+        PayloadInterpreter.dragSetup(q.payload, q.promptFa, target, q.questionId)
+    }
+    // Bit i set = pool item i is in the basket (pool is at most 20 items).
+    var droppedMask by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
+    val pool = setup.pool
+    val droppedIdx = pool.indices.filter { droppedMask.hasBit(it) }
+    val remainingIdx = pool.indices.filterNot { droppedMask.hasBit(it) }
+    val objectLabel = setup.objectName ?: "شیء"
 
     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text("اشیاء را لمس کن یا به داخل سبد بکش (${droppedCount.toFa()} عدد در سبد)")
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            val remaining = (totalPool - droppedCount).coerceIn(0, 6)
-            for (idx in 1..remaining) {
-                var offsetX by remember(q.questionId, droppedCount, idx) { mutableFloatStateOf(0f) }
-                var offsetY by remember(q.questionId, droppedCount, idx) { mutableFloatStateOf(0f) }
-                Box(
-                    modifier = Modifier
-                        .offset { IntOffset(offsetX.roundToInt(), offsetY.roundToInt()) }
-                        .size(52.dp)
-                        .clickable { if (droppedCount < totalPool) droppedCount++ }
-                        .pointerInput(q.questionId, droppedCount, idx) {
-                            detectDragGestures(
-                                onDragEnd = {
-                                    if (offsetY > 25f && droppedCount < totalPool) droppedCount++
-                                    offsetX = 0f
-                                    offsetY = 0f
-                                },
-                                onDrag = { change, dragAmount ->
-                                    change.consume()
-                                    offsetX += dragAmount.x
-                                    offsetY += dragAmount.y
+        Text("${objectLabel}‌ها را لمس کن یا به داخل سبد بکش.")
+        if (setup.emoji == null && setup.objectName != null) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                CounterGlyph(null, setup.targetColor.argb, size = 20.dp)
+                Text("= ${setup.objectName}", style = MaterialTheme.typography.labelLarge)
+            }
+        }
+        Column(verticalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.fillMaxWidth()) {
+            remainingIdx.chunked(6).forEach { rowIdx ->
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    rowIdx.forEach { idx ->
+                        var offsetX by remember(q.questionId, droppedMask, idx) { mutableFloatStateOf(0f) }
+                        var offsetY by remember(q.questionId, droppedMask, idx) { mutableFloatStateOf(0f) }
+                        Box(
+                            modifier = Modifier
+                                .absoluteOffset { IntOffset(offsetX.roundToInt(), offsetY.roundToInt()) }
+                                .size(48.dp)
+                                .clickable { droppedMask = droppedMask or (1 shl idx) }
+                                .pointerInput(q.questionId, droppedMask, idx) {
+                                    detectDragGestures(
+                                        onDragEnd = {
+                                            if (offsetY > 25f) droppedMask = droppedMask or (1 shl idx)
+                                            offsetX = 0f
+                                            offsetY = 0f
+                                        },
+                                        onDrag = { change, dragAmount ->
+                                            change.consume()
+                                            offsetX += dragAmount.x
+                                            offsetY += dragAmount.y
+                                        }
+                                    )
                                 }
-                            )
+                                .semantics { contentDescription = "$objectLabel شماره ${(idx + 1).toFa()}" }
+                        ) {
+                            PoolItemGlyph(setup, pool[idx], 48.dp)
                         }
-                        .semantics { contentDescription = "سیب شمارشی شماره ${idx.toFa()}" }
-                ) {
-                    Image(
-                        painter = painterResource(R.drawable.ic_apple_counter),
-                        contentDescription = null,
-                        modifier = Modifier.fillMaxSize()
-                    )
+                    }
                 }
             }
         }
-        Box(
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(4.dp),
             modifier = Modifier
                 .fillMaxWidth()
-                .height(84.dp)
+                .heightIn(min = 84.dp)
                 .border(2.dp, MaterialTheme.colorScheme.primary, RoundedCornerShape(16.dp))
-                .background(Color(0xFFE3F2FD), RoundedCornerShape(16.dp)),
-            contentAlignment = Alignment.Center
+                .background(Color(0xFFE3F2FD), RoundedCornerShape(16.dp))
+                .padding(8.dp)
         ) {
-            Text(
-                text = "🧺 سبد شمارش: ${droppedCount.toFa()} شیء",
-                style = MaterialTheme.typography.titleMedium
-            )
+            Text("🧺 سبد شمارش (برای برداشتن، لمس کن)", style = MaterialTheme.typography.titleSmall)
+            droppedIdx.chunked(8).forEach { rowIdx ->
+                Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    rowIdx.forEach { idx ->
+                        Box(
+                            Modifier
+                                .clickable { droppedMask = droppedMask and (1 shl idx).inv() }
+                                .semantics { contentDescription = "برداشتن $objectLabel از سبد" }
+                        ) { PoolItemGlyph(setup, pool[idx], 34.dp) }
+                    }
+                }
+            }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             OutlinedButton(
-                onClick = { if (droppedCount > 0) droppedCount-- },
+                onClick = { droppedIdx.lastOrNull()?.let { droppedMask = droppedMask and (1 shl it).inv() } },
                 modifier = Modifier.heightIn(min = 52.dp)
             ) { Text("➖ کم کن") }
-            OutlinedButton(
-                onClick = { if (droppedCount < totalPool) droppedCount++ },
-                modifier = Modifier.heightIn(min = 52.dp).testTag("drag_add_one")
-            ) { Text("➕ اضافه کن") }
+            if (setup.attribute == null) {
+                // With a sorting criterion the child has to pick each object, so no blind "add one".
+                OutlinedButton(
+                    onClick = { remainingIdx.firstOrNull()?.let { droppedMask = droppedMask or (1 shl it) } },
+                    modifier = Modifier.heightIn(min = 52.dp).testTag("drag_add_one")
+                ) { Text("➕ اضافه کن") }
+            }
             Button(
-                onClick = { onResult(InteractionValidator.validateDragCount(droppedCount, target)) },
+                onClick = {
+                    val matching = droppedIdx.count { pool[it].matches }
+                    val wrong = droppedIdx.size - matching
+                    val outcome = if (setup.attribute != null) {
+                        InteractionValidator.validateDragSort(matching, wrong, target)
+                    } else {
+                        InteractionValidator.validateDragCount(droppedIdx.size, target)
+                    }
+                    onResult(outcome)
+                },
                 modifier = Modifier.weight(1f).heightIn(min = 52.dp).testTag("submit_interaction")
             ) { Text("بررسی پاسخ") }
         }
@@ -186,40 +255,79 @@ private fun DragAndDropCountView(q: PracticeQuestion, onResult: (ValidationOutco
 
 @Composable
 private fun NumberLineJumpView(q: PracticeQuestion, onResult: (ValidationOutcome) -> Unit) {
-    var pos by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
     val target = q.correctAnswer.value ?: q.payload.targetValue
-    val maxTick = 20
+    val range = remember(q.questionId, q.payload, q.promptFa) { PayloadInterpreter.numberLineRange(q.payload, q.promptFa, target) }
+    val minTick = range.first
+    val maxTick = range.last
+    val span = (maxTick - minTick).coerceAtLeast(1)
+    var pos by rememberSaveable(q.questionId) { mutableIntStateOf(minTick) }
+    val labelEvery = when {
+        span <= 20 -> 1
+        span <= 50 -> 5
+        else -> 10
+    }
+    val density = LocalDensity.current
 
     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text("موقعیت مهره روی محور اعداد (چپ به راست): ${pos.toFa()}", style = MaterialTheme.typography.titleMedium)
-        Canvas(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(82.dp)
-                .pointerInput(q.questionId) {
-                    detectTapGestures { offset ->
-                        val step = (size.width - 40f).coerceAtLeast(1f) / maxTick
-                        val tapped = ((offset.x - 20f) / step).roundToInt().coerceIn(0, maxTick)
-                        pos = tapped
+        Text("مهره نارنجی را روی محور جابه‌جا کن.", style = MaterialTheme.typography.titleMedium)
+        // Number lines read left to right whatever the page direction.
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            BoxWithConstraints(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(104.dp)
+                    .semantics { contentDescription = "محور اعداد از ${minTick.toFa()} تا ${maxTick.toFa()}" }
+            ) {
+                val padDp = 16.dp
+                val widthDp = maxWidth
+                val stepDp = (widthDp - padDp * 2) / span
+                Canvas(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(70.dp)
+                        .pointerInput(q.questionId, span) {
+                            detectTapGestures { offset ->
+                                val padPx = with(density) { padDp.toPx() }
+                                val step = (size.width - 2 * padPx).coerceAtLeast(1f) / span
+                                pos = minTick + ((offset.x - padPx) / step).roundToInt().coerceIn(0, span)
+                            }
+                        }
+                ) {
+                    val padPx = padDp.toPx()
+                    val y = size.height * 0.62f
+                    drawLine(Color.DarkGray, Offset(padPx, y), Offset(size.width - padPx, y), strokeWidth = 6f)
+                    val step = (size.width - 2 * padPx) / span
+                    for (i in 0..span) {
+                        val x = padPx + i * step
+                        val major = (minTick + i) % 5 == 0
+                        val tickH = if (major) 18f else 10f
+                        drawLine(Color.Gray, Offset(x, y - tickH), Offset(x, y + tickH), strokeWidth = if (major) 4f else 2f)
                     }
+                    val markerX = padPx + (pos - minTick) * step
+                    drawCircle(Color(0xFFFB8C00), radius = 16f, center = Offset(markerX, y - 22f))
                 }
-                .semantics { contentDescription = "محور اعداد از ۰ تا ۲۰، مکان فعلی ${pos.toFa()}" }
-        ) {
-            val y = size.height * 0.65f
-            drawLine(Color.DarkGray, Offset(20f, y), Offset(size.width - 20f, y), strokeWidth = 6f)
-            val step = (size.width - 40f) / maxTick
-            for (i in 0..maxTick) {
-                val x = 20f + i * step
-                val tickH = if (i % 5 == 0) 18f else 10f
-                drawLine(Color.Gray, Offset(x, y - tickH), Offset(x, y + tickH), strokeWidth = if (i % 5 == 0) 4f else 2f)
+                for (v in minTick..maxTick) {
+                    if ((v - minTick) % labelEvery != 0 && v != maxTick) continue
+                    val labelWidth = 26.dp
+                    Text(
+                        text = v.toFa(),
+                        fontSize = if (span > 12) 11.sp else 14.sp,
+                        textAlign = TextAlign.Center,
+                        maxLines = 1,
+                        softWrap = false,
+                        modifier = Modifier
+                            .width(labelWidth)
+                            .absoluteOffset(x = padDp + stepDp * (v - minTick) - labelWidth / 2, y = 74.dp)
+                    )
+                }
             }
-            val markerX = 20f + pos * step
-            drawCircle(Color(0xFFFB8C00), radius = 16f, center = Offset(markerX, y - 16f))
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            OutlinedButton(onClick = { pos = (pos - 1).coerceAtLeast(0) }, modifier = Modifier.weight(1f).heightIn(min = 52.dp)) { Text("−۱ چپ") }
+            OutlinedButton(onClick = { pos = (pos - 1).coerceAtLeast(minTick) }, modifier = Modifier.weight(1f).heightIn(min = 52.dp)) { Text("−۱ چپ") }
             Button(onClick = { pos = (pos + 1).coerceAtMost(maxTick) }, modifier = Modifier.weight(1f).heightIn(min = 52.dp).testTag("numline_plus_one")) { Text("+۱ راست") }
-            OutlinedButton(onClick = { pos = (pos + 5).coerceAtMost(maxTick) }, modifier = Modifier.heightIn(min = 52.dp)) { Text("+۵") }
+            if (span >= 10) {
+                OutlinedButton(onClick = { pos = (pos + 5).coerceAtMost(maxTick) }, modifier = Modifier.heightIn(min = 52.dp)) { Text("+۵") }
+            }
         }
         Button(
             onClick = { onResult(InteractionValidator.validateNumberLine(pos, target)) },
@@ -230,37 +338,55 @@ private fun NumberLineJumpView(q: PracticeQuestion, onResult: (ValidationOutcome
 
 @Composable
 private fun TallyMarkBuilderView(q: PracticeQuestion, onResult: (ValidationOutcome) -> Unit) {
+    val target = q.correctAnswer.value ?: q.payload.targetValue
+    val allowBundles = remember(q.questionId, q.payload, q.promptFa) { PayloadInterpreter.tallyAllowsBundles(q.payload, q.promptFa, target) }
+    val maxStrokes = PayloadInterpreter.tallyMaxStrokes(q.payload, target)
     var bundles by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
     var singles by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
-    val target = q.correctAnswer.value ?: q.payload.targetValue
-    val currentTotal = bundles * 5 + singles
+    val strokes = bundles * 5 + singles
 
     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text("بسته‌های ۵تایی: ${bundles.toFa()} | چوب‌خط تکی: ${singles.toFa()} | مجموع: ${currentTotal.toFa()}")
-        Canvas(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(68.dp)
-                .background(Color(0xFFF5F5F5), RoundedCornerShape(12.dp))
-        ) {
-            var x = 24f
-            repeat(bundles) {
-                for (i in 0..3) drawLine(Color(0xFF1E88E5), Offset(x + i * 10f, 12f), Offset(x + i * 10f, 54f), 5f)
-                drawLine(Color(0xFFE53935), Offset(x - 4f, 48f), Offset(x + 36f, 16f), 5f)
-                x += 58f
-            }
-            repeat(singles) {
-                drawLine(Color(0xFF1E88E5), Offset(x, 12f), Offset(x, 54f), 5f)
-                x += 12f
+        Text(if (allowBundles) "هر ۴ خط با خط پنجم (خط کج) یک دسته ۵تایی می‌شود." else "برای هر چیز یک خط بکش.")
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            Canvas(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(68.dp)
+                    .background(Color(0xFFF5F5F5), RoundedCornerShape(12.dp))
+                    .semantics { contentDescription = "چوب‌خط‌های کشیده‌شده" }
+            ) {
+                var x = 24f
+                repeat(bundles) {
+                    for (i in 0..3) drawLine(Color(0xFF1E88E5), Offset(x + i * 10f, 12f), Offset(x + i * 10f, 54f), 5f)
+                    drawLine(Color(0xFFE53935), Offset(x - 4f, 48f), Offset(x + 36f, 16f), 5f)
+                    x += 58f
+                }
+                repeat(singles) {
+                    drawLine(Color(0xFF1E88E5), Offset(x, 12f), Offset(x, 54f), 5f)
+                    x += 12f
+                }
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Button(onClick = { bundles++ }, modifier = Modifier.weight(1f).heightIn(min = 52.dp)) { Text("+ بسته ۵تایی") }
-            Button(onClick = { singles++ }, modifier = Modifier.weight(1f).heightIn(min = 52.dp)) { Text("+ خط تکی") }
+            if (allowBundles) {
+                Button(
+                    onClick = { if (strokes + 5 <= maxStrokes) bundles++ },
+                    modifier = Modifier.weight(1f).heightIn(min = 52.dp).testTag("tally_add_bundle")
+                ) { Text("+ بسته ۵تایی") }
+            }
+            Button(
+                onClick = {
+                    if (strokes < maxStrokes) {
+                        // The fifth stroke is the diagonal that closes four singles into a bundle.
+                        if (allowBundles && singles == 4) { bundles++; singles = 0 } else singles++
+                    }
+                },
+                modifier = Modifier.weight(1f).heightIn(min = 52.dp).testTag("tally_add_single")
+            ) { Text(if (allowBundles && singles == 4) "+ خط کج (پنجمی)" else "+ خط تکی") }
             OutlinedButton(onClick = { bundles = 0; singles = 0 }, modifier = Modifier.heightIn(min = 52.dp)) { Text("پاک") }
         }
         Button(
-            onClick = { onResult(InteractionValidator.validateTallyMarks(bundles, singles, target)) },
+            onClick = { onResult(InteractionValidator.validateTallyMarks(bundles, singles, target, allowBundles)) },
             modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("submit_interaction")
         ) { Text("بررسی چوب‌خط") }
     }
@@ -273,17 +399,9 @@ private fun PatternCompleterView(
     onSpeakText: ((String) -> Unit)?,
     onResult: (ValidationOutcome) -> Unit
 ) {
+    // payload.criteria is NOT shown: for many questions it is the answer itself. The pattern the
+    // child must continue is part of the prompt.
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Card(
-            colors = CardDefaults.cardColors(containerColor = Color(0xFFE8F5E9)),
-            modifier = Modifier.fillMaxWidth()
-        ) {
-            Text(
-                text = "الگو: ${PersianMathFormatter.formatForUi(q.payload.criteria, studentName)}",
-                style = MaterialTheme.typography.titleMedium,
-                modifier = Modifier.padding(14.dp)
-            )
-        }
         q.options.forEach { opt ->
             val formattedLabel = PersianMathFormatter.formatForUi(opt.labelFa, studentName)
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -308,68 +426,131 @@ private fun PatternCompleterView(
 
 @Composable
 private fun BalanceScaleView(q: PracticeQuestion, onResult: (ValidationOutcome) -> Unit) {
-    var rightWeight by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
-    val leftTarget = q.correctAnswer.value ?: q.payload.targetValue
-    val diff = rightWeight - leftTarget
+    val answer = q.correctAnswer.value ?: q.payload.targetValue
+    val setup = remember(q.questionId, q.payload, q.promptFa) { PayloadInterpreter.balanceSetup(q.payload, q.promptFa, answer) }
+    var added by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
+    val rightTotal = setup.rightKnownValue + added
+    val diff = rightTotal - setup.leftValue
     val tiltOffset = diff.coerceIn(-5, 5) * 6f
 
-    val balanceStatusFa = when {
-        diff == 0 -> PersianMathFormatter.formatForUi("⚖️ ترازو در تعادل کامل است! ($leftTarget = $rightWeight)")
-        diff < 0 -> "⬇️ کفه چپ سنگین‌تر است؛ به کفه راست وزنه اضافه کن"
-        else -> "⬇️ کفه راست سنگین‌تر شد؛ از کفه راست کم کن"
-    }
+    // Only the known terms are printed; the child's part is «؟» until they place weights.
+    val leftText = setup.leftLabel?.let { PersianMathFormatter.formatEquationLtr(it) } ?: "؟"
+    val rightText = PersianMathFormatter.formatEquationLtr(
+        if (setup.rightKnownLabel != null) "${setup.rightKnownLabel} + ؟" else "؟"
+    )
 
     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Text(
-            text = "کفه چپ (هدف): ${leftTarget.toFa()} | کفه راست (شما): ${rightWeight.toFa()}",
-            style = MaterialTheme.typography.titleMedium
+            text = "کفه چپ: $leftText | کفه راست: $rightText",
+            style = MaterialTheme.typography.titleMedium,
+            modifier = Modifier.testTag("balance_pans_label")
         )
-        Text(
-            text = balanceStatusFa,
-            color = if (diff == 0) Color(0xFF2E7D32) else Color(0xFFE65100)
-        )
+        Text("وزنه‌هایی که تو در کفه راست گذاشتی: ${added.toFa()}")
 
-        Canvas(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(110.dp)
-                .background(Color(0xFFFAFAFA), RoundedCornerShape(12.dp))
-        ) {
-            val cx = size.width / 2f
-            val baseY = size.height - 14f
-            val pivotY = 42f
-            val fulcrum = Path().apply {
-                moveTo(cx, pivotY)
-                lineTo(cx - 24f, baseY)
-                lineTo(cx + 24f, baseY)
-                close()
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            Canvas(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(110.dp)
+                    .background(Color(0xFFFAFAFA), RoundedCornerShape(12.dp))
+            ) {
+                val cx = size.width / 2f
+                val baseY = size.height - 14f
+                val pivotY = 42f
+                val fulcrum = Path().apply {
+                    moveTo(cx, pivotY)
+                    lineTo(cx - 24f, baseY)
+                    lineTo(cx + 24f, baseY)
+                    close()
+                }
+                drawPath(fulcrum, Color(0xFF546E7A))
+                val leftX = cx - 105f
+                val rightX = cx + 105f
+                val leftY = pivotY - tiltOffset
+                val rightY = pivotY + tiltOffset
+                drawLine(Color(0xFF37474F), Offset(leftX, leftY), Offset(rightX, rightY), strokeWidth = 7f)
+                drawRoundRect(Color(0xFF42A5F5), Offset(leftX - 36f, leftY), Size(72f, 16f), CornerRadius(6f, 6f))
+                drawRoundRect(Color(0xFFFFA726), Offset(rightX - 36f, rightY), Size(72f, 16f), CornerRadius(6f, 6f))
             }
-            drawPath(fulcrum, Color(0xFF546E7A))
-            val leftX = cx - 105f
-            val rightX = cx + 105f
-            val leftY = pivotY - tiltOffset
-            val rightY = pivotY + tiltOffset
-            drawLine(Color(0xFF37474F), Offset(leftX, leftY), Offset(rightX, rightY), strokeWidth = 7f)
-            drawRoundRect(Color(0xFF42A5F5), Offset(leftX - 36f, leftY), Size(72f, 16f), CornerRadius(6f, 6f))
-            drawRoundRect(
-                if (diff == 0) Color(0xFF66BB6A) else Color(0xFFFFA726),
-                Offset(rightX - 36f, rightY),
-                Size(72f, 16f),
-                CornerRadius(6f, 6f)
-            )
         }
 
         Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            OutlinedButton(onClick = { rightWeight = (rightWeight - 1).coerceAtLeast(0) }, modifier = Modifier.weight(1f).heightIn(min = 48.dp)) { Text("−۱") }
-            Button(onClick = { rightWeight += 1 }, modifier = Modifier.weight(1f).heightIn(min = 48.dp)) { Text("+۱") }
-            Button(onClick = { rightWeight += 2 }, modifier = Modifier.weight(1f).heightIn(min = 48.dp)) { Text("+۲") }
-            Button(onClick = { rightWeight += 5 }, modifier = Modifier.weight(1f).heightIn(min = 48.dp)) { Text("+۵") }
-            OutlinedButton(onClick = { rightWeight = 0 }, modifier = Modifier.heightIn(min = 48.dp)) { Text("صفر") }
+            OutlinedButton(onClick = { added = (added - 1).coerceAtLeast(0) }, modifier = Modifier.weight(1f).heightIn(min = 48.dp)) { Text("−۱") }
+            Button(onClick = { added = (added + 1).coerceAtMost(setup.maxAdd) }, modifier = Modifier.weight(1f).heightIn(min = 48.dp)) { Text("+۱") }
+            Button(onClick = { added = (added + 2).coerceAtMost(setup.maxAdd) }, modifier = Modifier.weight(1f).heightIn(min = 48.dp)) { Text("+۲") }
+            if (setup.maxAdd >= 5) {
+                Button(onClick = { added = (added + 5).coerceAtMost(setup.maxAdd) }, modifier = Modifier.weight(1f).heightIn(min = 48.dp)) { Text("+۵") }
+            }
+            OutlinedButton(onClick = { added = 0 }, modifier = Modifier.heightIn(min = 48.dp)) { Text("صفر") }
         }
         Button(
-            onClick = { onResult(InteractionValidator.validateBalanceScale(rightWeight, leftTarget)) },
+            onClick = { onResult(InteractionValidator.validateBalanceScale(added, setup.answer)) },
             modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("submit_interaction")
         ) { Text("ثبت تعادل ترازو") }
+    }
+}
+
+@Composable
+private fun SymmetryBoard(q: PracticeQuestion, target: Int, onResult: (ValidationOutcome) -> Unit) {
+    val setup = remember(q.questionId, q.payload, q.promptFa) {
+        PayloadInterpreter.symmetrySetup(q.payload, q.promptFa, target, q.questionId)
+    }
+    var rightMask by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
+    val cellColor = Color(setup.color.argb)
+    // The axis is red unless the cells themselves are red.
+    val axisColor = if (setup.color.argb == 0xFFE53935) Color(0xFF263238) else Color(0xFFE53935)
+    val cellSize = 34.dp
+
+    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text("خانه‌های سمت راستِ خط تقارن را طوری روشن کن که قرینهٔ دقیقِ سمت چپ شوند:")
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.padding(vertical = 6.dp).testTag("symmetry_board")
+            ) {
+                // Left half: outer column (d = 1) first, then the column next to the axis (d = 0).
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    repeat(setup.rows) { r ->
+                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            for (d in listOf(1, 0)) {
+                                val lit = setup.leftMask.hasBit(r * 2 + d)
+                                Box(
+                                    modifier = Modifier
+                                        .size(cellSize)
+                                        .background(if (lit) cellColor else Color(0xFFECEFF1), RoundedCornerShape(6.dp))
+                                        .border(1.dp, Color.Gray, RoundedCornerShape(6.dp))
+                                )
+                            }
+                        }
+                    }
+                }
+                Box(modifier = Modifier.width(4.dp).height(cellSize * setup.rows + 6.dp * (setup.rows - 1)).background(axisColor))
+                // Right half: column next to the axis (d = 0) first, then the outer one (d = 1).
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    repeat(setup.rows) { r ->
+                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            for (d in listOf(0, 1)) {
+                                val bit = r * 2 + d
+                                val isOn = rightMask.hasBit(bit)
+                                Box(
+                                    modifier = Modifier
+                                        .size(cellSize)
+                                        .background(if (isOn) cellColor else Color.White, RoundedCornerShape(6.dp))
+                                        .border(1.5.dp, Color(0xFF1565C0), RoundedCornerShape(6.dp))
+                                        .clickable { rightMask = rightMask xor (1 shl bit) }
+                                        .testTag("sym_right_$bit")
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        Button(
+            onClick = { onResult(InteractionValidator.validateSymmetryMirror(setup.leftMask, rightMask)) },
+            modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("submit_interaction")
+        ) { Text("تأیید پاسخ هندسه") }
     }
 }
 
@@ -377,51 +558,16 @@ private fun BalanceScaleView(q: PracticeQuestion, onResult: (ValidationOutcome) 
 private fun GeometryShapeBuilderView(q: PracticeQuestion, onResult: (ValidationOutcome) -> Unit) {
     val target = q.correctAnswer.value ?: q.payload.targetValue
     val criteria = q.payload.criteria
-    val isSymmetry = criteria.startsWith("تقارن")
+    if (criteria.startsWith("تقارن")) {
+        SymmetryBoard(q, target, onResult)
+        return
+    }
     val isSides = criteria.startsWith("اضلاع")
-    var selectedVal by rememberSaveable(q.questionId) { mutableIntStateOf(if (isSymmetry) 0 else 1) }
+    var selectedVal by rememberSaveable(q.questionId) { mutableIntStateOf(if (isSides) -1 else 0) }
 
     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        if (isSymmetry) {
-            Text("خانه‌های سمت راستِ خط تقارن قرمز را روشن کن تا قرینه سمت چپ (${target.toFa()} خانه) شود:")
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-                modifier = Modifier.padding(vertical = 6.dp)
-            ) {
-                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    repeat(4) { idx ->
-                        val lit = idx < target
-                        Box(
-                            modifier = Modifier
-                                .size(38.dp)
-                                .background(if (lit) Color(0xFF42A5F5) else Color(0xFFECEFF1), RoundedCornerShape(6.dp))
-                                .border(1.dp, Color.Gray, RoundedCornerShape(6.dp))
-                        )
-                    }
-                }
-                Box(modifier = Modifier.width(4.dp).height(170.dp).background(Color(0xFFE53935)))
-                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    var mask by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
-                    repeat(4) { idx ->
-                        val isOn = ((mask shr idx) and 1) == 1
-                        Box(
-                            modifier = Modifier
-                                .size(38.dp)
-                                .background(if (isOn) Color(0xFF42A5F5) else Color.White, RoundedCornerShape(6.dp))
-                                .border(1.5.dp, Color(0xFF1565C0), RoundedCornerShape(6.dp))
-                                .clickable {
-                                    mask = mask xor (1 shl idx)
-                                    selectedVal = Integer.bitCount(mask)
-                                }
-                        )
-                    }
-                }
-            }
-            Text("خانه‌های روشن‌شده در سمت راست: ${selectedVal.toFa()}")
-        } else if (isSides) {
-            val shapeNames = mapOf(0 to "دایره (۰ گوشه)", 3 to "مثلث (۳ ضلع)", 4 to "مربع/مستطیل (۴ ضلع)", 5 to "پنج‌ضلعی (۵ ضلع)", 6 to "شش‌ضلعی (۶ ضلع)")
-            Text("تعداد ضلع/گوشه انتخاب‌شده: ${selectedVal.toFa()} (${shapeNames[selectedVal] ?: "چندضلعی"})", style = MaterialTheme.typography.titleMedium)
+        if (isSides) {
+            Text("تعداد ضلع‌ها را انتخاب کن:", style = MaterialTheme.typography.titleMedium)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 listOf(0, 3, 4, 5, 6).forEach { v ->
                     FilterChip(
@@ -451,7 +597,7 @@ private fun GeometryShapeBuilderView(q: PracticeQuestion, onResult: (ValidationO
         }
 
         Button(
-            onClick = { onResult(InteractionValidator.validateGeometryBuilder(selectedVal, target, isSymmetry)) },
+            onClick = { onResult(InteractionValidator.validateGeometryBuilder(selectedVal, target, isSymmetry = false)) },
             modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("submit_interaction")
         ) {
             Text("تأیید پاسخ هندسه")
@@ -462,35 +608,18 @@ private fun GeometryShapeBuilderView(q: PracticeQuestion, onResult: (ValidationO
 @Composable
 private fun AnalogClockSetterView(q: PracticeQuestion, onResult: (ValidationOutcome) -> Unit) {
     val targetHour = (q.correctAnswer.value ?: q.payload.targetValue).coerceIn(1, 12)
+    val numerals = remember(q.questionId, q.payload) { PayloadInterpreter.clockNumerals(q.payload) }
     var currentHour by rememberSaveable(q.questionId) { mutableIntStateOf(12) }
 
     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text(
-            text = PersianMathFormatter.formatForUi("ساعت تنظیم‌شده فعلی: ساعت ${currentHour.toFa()} تمام ($currentHour:00)"),
-            style = MaterialTheme.typography.titleMedium
-        )
-        Canvas(modifier = Modifier.size(164.dp)) {
-            val c = Offset(size.width / 2f, size.height / 2f)
-            val r = size.minDimension / 2f - 8f
-            drawCircle(Color(0xFFFFFDE7), radius = r, center = c)
-            drawCircle(Color(0xFF1565C0), radius = r, center = c, style = Stroke(width = 7f))
-            for (h in 1..12) {
-                val rad = Math.toRadians((h * 30 - 90).toDouble())
-                val p1 = Offset(c.x + (r - 14f) * cos(rad).toFloat(), c.y + (r - 14f) * sin(rad).toFloat())
-                val p2 = Offset(c.x + (r - 4f) * cos(rad).toFloat(), c.y + (r - 4f) * sin(rad).toFloat())
-                drawLine(Color(0xFF263238), p1, p2, strokeWidth = if (h % 3 == 0) 6f else 3f)
-            }
-            // Long minute hand at 12
-            drawLine(Color(0xFF1E88E5), c, Offset(c.x, c.y - r * 0.76f), strokeWidth = 5f)
-            // Short hour hand at currentHour
-            val hRad = Math.toRadians((currentHour * 30 - 90).toDouble())
-            drawLine(
-                Color(0xFFD32F2F),
-                c,
-                Offset(c.x + r * 0.50f * cos(hRad).toFloat(), c.y + r * 0.50f * sin(hRad).toFloat()),
-                strokeWidth = 9f
-            )
-            drawCircle(Color.Black, radius = 7f, center = c)
+        // No digital read-out of the set time: the child reads it from the hands.
+        Text("عقربهٔ کوتاه (قرمز) را جابه‌جا کن.", style = MaterialTheme.typography.titleMedium)
+        Canvas(
+            modifier = Modifier
+                .size(164.dp)
+                .semantics { contentDescription = "ساعت آموزشی" }
+        ) {
+            drawClockFace(currentHour, numerals)
         }
 
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
@@ -513,29 +642,23 @@ private fun AnalogClockSetterView(q: PracticeQuestion, onResult: (ValidationOutc
 @Composable
 private fun PlaceValueBlocksView(q: PracticeQuestion, onResult: (ValidationOutcome) -> Unit) {
     val target = q.correctAnswer.value ?: q.payload.targetValue
+    val setup = remember(q.questionId, q.payload, q.promptFa) { PayloadInterpreter.placeValueSetup(q.payload, q.promptFa, target) }
     var tens by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
     var ones by rememberSaveable(q.questionId) { mutableIntStateOf(0) }
     val total = tens * 10 + ones
 
     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text(
-            text = PersianMathFormatter.formatForUi(
-                "بسته ۱۰تایی: ${tens.toFa()} | مکعب یکی: ${ones.toFa()} | مجموع فعلی: ${total.toFa()}"
-            ),
-            style = MaterialTheme.typography.titleMedium
-        )
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-            verticalAlignment = Alignment.CenterVertically,
+        Column(
+            verticalArrangement = Arrangement.spacedBy(10.dp),
             modifier = Modifier
                 .fillMaxWidth()
                 .background(Color(0xFFF1F8E9), RoundedCornerShape(14.dp))
                 .padding(12.dp)
         ) {
-            Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.weight(1f)) {
-                Text("میله‌های ۱۰تایی (${tens.toFa()})")
+            Text("بسته‌های ده‌تایی: ${tens.toFa()}")
+            (0 until tens).chunked(5).forEach { row ->
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    repeat(tens.coerceAtMost(3)) {
+                    row.forEach {
                         Box(
                             modifier = Modifier
                                 .width(18.dp)
@@ -546,10 +669,10 @@ private fun PlaceValueBlocksView(q: PracticeQuestion, onResult: (ValidationOutco
                     }
                 }
             }
-            Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.weight(1f)) {
-                Text("مکعب‌های یکی (${ones.toFa()})")
+            Text("مکعب‌های یکی: ${ones.toFa()}")
+            (0 until ones).chunked(10).forEach { row ->
                 Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    repeat(ones.coerceAtMost(9)) {
+                    row.forEach {
                         Image(
                             painter = painterResource(R.drawable.ic_cube_block),
                             contentDescription = null,
@@ -560,12 +683,24 @@ private fun PlaceValueBlocksView(q: PracticeQuestion, onResult: (ValidationOutco
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Button(onClick = { if (tens < 2) tens++ }, modifier = Modifier.weight(1f).heightIn(min = 50.dp)) { Text("+ بسته ۱۰تایی") }
-            Button(onClick = { if (ones < 20) ones++ }, modifier = Modifier.weight(1f).heightIn(min = 50.dp).testTag("pv_plus_one")) { Text("+ مکعب یکی") }
+            Button(
+                onClick = { if (tens < setup.maxTens && total + 10 <= setup.maxTotal) tens++ },
+                modifier = Modifier.weight(1f).heightIn(min = 50.dp).testTag("pv_plus_ten")
+            ) { Text("+ بسته ۱۰تایی") }
+            Button(
+                onClick = { if (ones < setup.maxOnes && total < setup.maxTotal) ones++ },
+                modifier = Modifier.weight(1f).heightIn(min = 50.dp).testTag("pv_plus_one")
+            ) { Text("+ مکعب یکی") }
             OutlinedButton(onClick = { tens = 0; ones = 0 }, modifier = Modifier.heightIn(min = 50.dp)) { Text("پاک") }
         }
+        if (ones >= 10 && tens < setup.maxTens) {
+            OutlinedButton(
+                onClick = { tens++; ones -= 10 },
+                modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp).testTag("pv_make_bundle")
+            ) { Text("🔗 ۱۰ مکعب یکی را یک بسته ده‌تایی کن") }
+        }
         Button(
-            onClick = { onResult(InteractionValidator.validatePlaceValueBlocks(tens, ones, target)) },
+            onClick = { onResult(InteractionValidator.validatePlaceValueBlocks(tens, ones, target, setup.requireBundle)) },
             modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp).testTag("submit_interaction")
         ) { Text("بررسی مقدار ساخته‌شده") }
     }
@@ -578,7 +713,10 @@ private fun VisualMultipleChoiceView(
     onSpeakText: ((String) -> Unit)?,
     onResult: (ValidationOutcome) -> Unit
 ) {
+    val answer = q.correctAnswer.value ?: q.payload.targetValue
+    val visual = remember(q.questionId, q.payload, q.promptFa) { PayloadInterpreter.multipleChoiceVisual(q.payload, q.promptFa, answer) }
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        if (visual != null) QuestionVisualView(visual)
         if (q.options.isEmpty()) {
             Card(
                 colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer),
