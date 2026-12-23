@@ -159,8 +159,13 @@ object PayloadInterpreter {
     private val stopWords = setOf(
         "را", "در", "داخل", "روی", "کنار", "از", "به", "با", "و", "که", "هم", "دیگر", "تا", "عدد",
         "لازم", "پیدا", "بردار", "بگذار", "بچین", "داشت", "دارد", "دارم", "گرفت", "برداشت", "بشمار",
-        "بشمارد", "بشمارید", "یکی‌یکی", "می‌خواهد", "است", "هست", "بود", "شمرده", "شمرد", "دید"
+        "بشمارد", "بشمارید", "یکی‌یکی", "می‌خواهد", "است", "هست", "بود", "شمرده", "شمرد", "دید",
+        "برای", "داشته", "باشد", "خواست", "جمع", "کرد", "کرده", "شد", "شده", "بگذارد", "آورد", "بیاور", "بیاورد"
     )
+
+    /** «پروانهٔ» / «پروانهِ» → «پروانه» so ezafe marks do not break word lookups. */
+    private fun stripEzafe(word: String): String =
+        word.replace("\u0654", "").replace("\u0650", "").replace("\u06C0", "ه")
     private val sameAttributeWords = listOf("همرنگ", "هماندازه", "همشکل")
 
     /** The counted object named in a prompt: «۴ تا سیب سرخ هم‌رنگ پیدا کن» → «سیب سرخ». */
@@ -170,7 +175,8 @@ object PayloadInterpreter {
         for (m in numberThenWords.findAll(text)) {
             val words = m.groupValues[1].split(Regex("\\s+"))
             val picked = mutableListOf<String>()
-            for (w in words) {
+            for (raw in words) {
+                val w = stripEzafe(raw)
                 val n = normalizeHam(w)
                 if (w in stopWords || n in sameAttributeWords || w.startsWith("بشمار") || w.startsWith("می") && picked.isNotEmpty()) break
                 if (w.any { it.isDigit() }) break
@@ -198,7 +204,7 @@ object PayloadInterpreter {
     /** Emoji for an object name; matches the whole first word or first two words only. */
     fun emojiFor(objectName: String?): String? {
         if (objectName.isNullOrBlank()) return null
-        val words = objectName.trim().split(Regex("\\s+"))
+        val words = objectName.trim().split(Regex("\\s+")).map { stripEzafe(it) }
         if (words.size >= 2) emojiByNoun[words[0] + " " + words[1]]?.let { return it }
         return emojiByNoun[words[0]]
     }
@@ -219,7 +225,7 @@ object PayloadInterpreter {
     /** First colour word in [text], matched as a whole word. */
     fun colorFromText(text: String?): NamedColor? {
         if (text.isNullOrBlank()) return null
-        val words = plain(text).split(Regex("[\\s،,.؛:()«»]+")).map { it.removeSuffix("ِ") }
+        val words = plain(text).split(Regex("[\\s،,.؛:()«»]+")).map { stripEzafe(it) }
         for (w in words) colors.firstOrNull { it.nameFa == w }?.let { return it }
         return null
     }
@@ -336,8 +342,21 @@ object PayloadInterpreter {
                 val order = (0 until cells).shuffled(Random(seedKey.hashCode()))
                 order.take(count.coerceAtMost(cells)).fold(0) { acc, i -> acc or (1 shl i) }
             }
-        val color = payload.color?.let { colorFromText(it) } ?: colorFromText(prompt) ?: defaultColor
+        val color = payload.color?.let { colorFromText(it) } ?: cellColorFromPrompt(prompt) ?: defaultColor
         return SymmetrySetup(rows, mask, color)
+    }
+
+    private val lineColorPhrase = Regex("""خط(?:\s+تقارن)?\s+\S+""")
+
+    /**
+     * Colour of the coloured cells named in a symmetry prompt. «خط قرمز» / «خط تقارن قرمز» is
+     * the axis, not the cells, so those phrases are ignored.
+     */
+    fun cellColorFromPrompt(prompt: String): NamedColor? {
+        val withoutAxis = lineColorPhrase.replace(plain(prompt)) { m ->
+            if (colorFromText(m.value.substringAfterLast(' ')) != null) " " else m.value
+        }
+        return colorFromText(withoutAxis)
     }
 
     // ------------------------------------------------------------------ multiple-choice picture
