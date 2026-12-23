@@ -10,12 +10,12 @@ class MainNavigationUiTest {
 
     @Test
     fun homeWelcomeHanaProfileEditLessonVisualAndInteractiveToolsFlow() {
-        // 1. Verify Welcome screen with Hana mascot and default name "هانا"
+        // 1. Verify Welcome screen with Hana mascot; no name yet -> neutral «دوست من» (not the mascot name)
         composeTestRule.waitUntil(timeoutMillis = 10_000) {
             composeTestRule.onAllNodesWithTag("hana_mascot_hana_happy_welcome").fetchSemanticsNodes().isNotEmpty()
         }
         composeTestRule.onNodeWithTag("hana_mascot_hana_happy_welcome").assertIsDisplayed()
-        composeTestRule.onNodeWithText("سلام هانا عزیز! خوش آمدی 🌸", substring = true).assertIsDisplayed()
+        composeTestRule.onNodeWithText("سلام دوست من! خوش آمدی 🌸", substring = true).assertIsDisplayed()
 
         // 2. Open Profiles screen, rename default profile and create a second student profile
         composeTestRule.onNodeWithTag("btn_manage_profiles").performClick()
