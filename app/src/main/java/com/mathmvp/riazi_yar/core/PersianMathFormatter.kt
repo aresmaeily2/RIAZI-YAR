@@ -12,52 +12,115 @@ import com.mathmvp.riazi_yar.core.PersianUtils.toFa
  */
 object PersianMathFormatter {
 
-    // Matches equations, comparisons, multi-operator expressions, clock times, and comma sequences
+    // Equations, comparisons, multi-operator expressions and clock times written without isolates.
+    // «،» is NOT an operator: «۲، ۳ و ۴» in a sentence is Persian text, not a formula. Number
+    // sequences that should read left-to-right are already wrapped in U+2066…U+2069 by content.
     private val mathSpanRegex = Regex(
-        """([۰-۹0-9□]+(?:\s*(?:[+−\-×*÷/=<>≤≥≠:]|،)\s*[۰-۹0-9□؟?]+)+)"""
+        """([۰-۹0-9□]+(?:\s*[+−\-×*÷/=<>≤≥≠:]\s*[۰-۹0-9□؟?]+)+)"""
+    )
+
+    // Inside an existing isolate the author marked the span as math, so a «،» sequence is spoken too.
+    private val isolatedMathRegex = Regex(
+        """([۰-۹0-9□؟?]+(?:\s*(?:[+−\-×*÷/=<>≤≥≠:]|،)\s*[۰-۹0-9□؟?]+)+)"""
     )
 
     private val operatorFixMinus = Regex("""(?<=[۰-۹0-9□\s])\-(?=\s*[۰-۹0-9□؟?])""")
     private val operatorFixMul = Regex("""(?<=[۰-۹0-9□\s])\*(?=\s*[۰-۹0-9□؟?])""")
     private val operatorFixDiv = Regex("""(?<=[۰-۹0-9□\s])/(?=\s*[۰-۹0-9□؟?])""")
 
-    fun personalize(rawText: String, studentName: String = "هانا"): String {
-        val cleanName = studentName.trim().ifBlank { "هانا" }
-        return rawText.replace("{{STUDENT_NAME}}", cleanName)
+    private const val NAME_TOKEN = "{{STUDENT_NAME}}"
+    private val nameWithHonorific = Regex("""\{\{STUDENT_NAME\}\}\s*(?:جان|عزیز)""")
+
+    /**
+     * Replaces {{STUDENT_NAME}}. Without a real name the neutral «دوست من» is used (never the
+     * mascot's name), and «{{STUDENT_NAME}} جان/عزیز» collapses to just «دوست من».
+     */
+    fun personalize(rawText: String, studentName: String = StudentNames.NEUTRAL): String {
+        val cleanName = studentName.trim()
+        return if (StudentNames.isNeutral(cleanName)) {
+            nameWithHonorific.replace(rawText, StudentNames.NEUTRAL).replace(NAME_TOKEN, StudentNames.NEUTRAL)
+        } else {
+            rawText.replace(NAME_TOKEN, cleanName)
+        }
     }
 
+    /** Persian digits and typographic operators. Existing bidi isolates are kept. */
     fun normalizeOperatorsAndDigits(text: String): String {
-        var res = text
-            .replace(LRI.toString(), "")
-            .replace(PDI.toString(), "")
-            .toFa()
+        var res = text.toFa()
         res = operatorFixMinus.replace(res, "−")
         res = operatorFixMul.replace(res, "×")
         res = operatorFixDiv.replace(res, "÷")
         return res
     }
 
+    private fun stripIsolates(text: String): String =
+        text.filterNot { it == LRI || it == PDI || it == '\u2067' || it == '\u2068' }
+
+    /**
+     * Splits [text] into runs outside and inside bidi isolates (LRI/RLI/FSI … PDI) and maps each
+     * run; inside runs keep their isolate marks around them.
+     */
+    private fun mapAroundIsolates(text: String, outside: (String) -> String, inside: (String) -> String): String {
+        val sb = StringBuilder()
+        var i = 0
+        val plainRun = StringBuilder()
+        fun flushPlain() {
+            if (plainRun.isNotEmpty()) { sb.append(outside(plainRun.toString())); plainRun.clear() }
+        }
+        while (i < text.length) {
+            val c = text[i]
+            if (c == LRI || c == '\u2067' || c == '\u2068') {
+                flushPlain()
+                var depth = 1
+                var j = i + 1
+                while (j < text.length && depth > 0) {
+                    when (text[j]) {
+                        LRI, '\u2067', '\u2068' -> depth++
+                        PDI -> depth--
+                    }
+                    if (depth > 0) j++
+                }
+                val body = text.substring(i + 1, minOf(j, text.length))
+                sb.append(c).append(inside(body)).append(PDI)
+                i = j + 1
+            } else if (c == PDI) {
+                i++ // stray PDI without an opener: drop it
+            } else {
+                plainRun.append(c)
+                i++
+            }
+        }
+        flushPlain()
+        return sb.toString()
+    }
+
     /**
      * Formats any UI string (question prompt, option, worked example, step, hint, feedback)
      * with student name substitution, Persian digits, mathematical operators, and LRI..PDI isolation.
+     * Spans the content already isolated are kept as they are.
      */
-    fun formatForUi(rawText: String, studentName: String = "هانا"): String {
+    fun formatForUi(rawText: String, studentName: String = StudentNames.NEUTRAL): String {
         if (rawText.isBlank()) return rawText
         val personalized = personalize(rawText, studentName)
-        val normalized = normalizeOperatorsAndDigits(personalized)
-        return mathSpanRegex.replace(normalized) { match ->
-            val expr = match.value.trim()
-            val leadingSpace = if (match.value.startsWith(" ")) " " else ""
-            val trailingSpace = if (match.value.endsWith(" ")) " " else ""
-            "$leadingSpace$LRI$expr$PDI$trailingSpace"
-        }
+        return mapAroundIsolates(
+            personalized,
+            outside = { run ->
+                mathSpanRegex.replace(normalizeOperatorsAndDigits(run)) { match ->
+                    val expr = match.value.trim()
+                    val leadingSpace = if (match.value.startsWith(" ")) " " else ""
+                    val trailingSpace = if (match.value.endsWith(" ")) " " else ""
+                    "$leadingSpace$LRI$expr$PDI$trailingSpace"
+                }
+            },
+            inside = { run -> normalizeOperatorsAndDigits(run) }
+        )
     }
 
     /**
      * Formats a standalone formula strictly as LTR isolated Persian expression, e.g. "13 - 6 = 7" -> "\u2066۱۳ − ۶ = ۷\u2069"
      */
     fun formatEquationLtr(equation: String): String {
-        val clean = normalizeOperatorsAndDigits(equation).trim()
+        val clean = normalizeOperatorsAndDigits(stripIsolates(equation)).trim()
         return "$LRI$clean$PDI"
     }
 
@@ -65,15 +128,18 @@ object PersianMathFormatter {
      * Converts Persian text + mathematical formulas into clear, logical-order spoken Persian for TTS.
      * Example: "حاصل ⁦۱۳ − ۶ = ۷⁩ است" -> "حاصل سیزده منهای شش مساوی هفت است"
      */
-    fun toSpokenPersian(rawText: String, studentName: String = "هانا"): String {
+    fun toSpokenPersian(rawText: String, studentName: String = StudentNames.NEUTRAL): String {
         if (rawText.isBlank()) return ""
         val personalized = personalize(rawText, studentName)
-        val normalized = normalizeOperatorsAndDigits(personalized)
 
-        // Expand mathematical spans first in strict LTR token order
-        val expandedMath = mathSpanRegex.replace(normalized) { match ->
-            expandMathSpanToWords(match.value)
-        }
+        // Expand mathematical spans in strict LTR token order; isolated spans may be «،» sequences.
+        val expandedMath = stripIsolates(
+            mapAroundIsolates(
+                personalized,
+                outside = { run -> mathSpanRegex.replace(normalizeOperatorsAndDigits(run)) { expandMathSpanToWords(it.value) } },
+                inside = { run -> isolatedMathRegex.replace(normalizeOperatorsAndDigits(run)) { expandMathSpanToWords(it.value) } }
+            )
+        )
 
         // Clean decorative emojis that confuse TTS while keeping words crystal clear
         return expandedMath

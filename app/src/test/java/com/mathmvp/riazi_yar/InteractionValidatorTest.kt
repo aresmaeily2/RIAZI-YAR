@@ -241,9 +241,10 @@ class InteractionValidatorTest {
         val dao = InMemoryProfileScopedDao()
         val adaptive = AdaptiveLearningEngine(dao)
 
-        // 1. Default profile is Hana
+        // 1. Default profile has no name yet (the UI then says «دوست من», never the mascot's name)
         val defaultProfile = StudentProfileEntity()
-        assertEquals("هانا", defaultProfile.name)
+        assertEquals("", defaultProfile.name)
+        assertEquals("دوست من", com.mathmvp.riazi_yar.core.StudentNames.display(defaultProfile.name, defaultProfile.profileId))
         dao.upsertProfile(defaultProfile)
 
         // 2. Edit name (Persian and English)

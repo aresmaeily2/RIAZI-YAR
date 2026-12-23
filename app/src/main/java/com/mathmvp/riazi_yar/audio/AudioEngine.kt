@@ -1,5 +1,6 @@
 package com.mathmvp.riazi_yar.audio
 
+import com.mathmvp.riazi_yar.core.StudentNames
 import android.content.Context
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
@@ -185,7 +186,7 @@ class AudioEngine internal constructor(
      * and supports pause/resume/stop/repeat.
      */
     @Synchronized
-    fun speak(rawText: String, studentName: String = "هانا"): Boolean {
+    fun speak(rawText: String, studentName: String = StudentNames.NEUTRAL): Boolean {
         if (!ttsEnabled || rawText.isBlank()) return false
         val spoken = PersianMathFormatter.toSpokenPersian(rawText, studentName)
         if (spoken.isBlank()) return false
@@ -238,10 +239,10 @@ class AudioEngine internal constructor(
     }
 
     fun speakWelcome(studentName: String): Boolean =
-        speak("سلام $studentName عزیز! به ریاضی‌یار هانا خوش آمدی. بیا با هم شاد و گام‌به‌گام ریاضی یاد بگیریم.", studentName)
+        speak("سلام ${StudentNames.withHonorific(studentName, "عزیز")}! به ریاضی‌یار هانا خوش آمدی. بیا با هم شاد و گام‌به‌گام ریاضی یاد بگیریم.", studentName)
 
     fun speakLessonInstruction(titleFa: String, summaryFa: String, studentName: String): Boolean =
-        speak("$studentName جان، درس امروز «$titleFa» است. $summaryFa", studentName)
+        speak("${StudentNames.withHonorific(studentName, "جان")}، درس امروز «$titleFa» است. $summaryFa", studentName)
 
     fun speakQuestion(promptFa: String, studentName: String): Boolean =
         speak(promptFa, studentName)
@@ -258,7 +259,7 @@ class AudioEngine internal constructor(
         speak("راهنمایی برای $studentName: $hintFa", studentName)
 
     fun speakFeedback(isCorrect: Boolean, feedbackFa: String, studentName: String): Boolean {
-        val prefix = if (isCorrect) "آفرین $studentName جان!" else "$studentName عزیز، دقت کن:"
+        val prefix = if (isCorrect) "آفرین ${StudentNames.withHonorific(studentName, "جان")}!" else "${StudentNames.withHonorific(studentName, "عزیز")}، دقت کن:"
         val body = PersianMathFormatter.personalize(feedbackFa, studentName)
         val combined = if (body.contains(studentName)) body else "$prefix $body"
         return speak(combined, studentName)

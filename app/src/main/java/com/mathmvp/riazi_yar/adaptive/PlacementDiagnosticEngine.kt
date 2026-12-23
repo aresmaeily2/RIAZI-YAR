@@ -1,5 +1,6 @@
 package com.mathmvp.riazi_yar.adaptive
 
+import com.mathmvp.riazi_yar.core.StudentNames
 import com.mathmvp.riazi_yar.content.*
 import com.mathmvp.riazi_yar.data.LessonProgressEntity
 import com.mathmvp.riazi_yar.data.ReviewQueueEntity
@@ -118,20 +119,20 @@ object PlacementDiagnosticEngine {
         )
     )
 
-    fun evaluatePlacement(correctFlags: List<Boolean>, studentName: String = "هانا"): PlacementRecommendation {
+    fun evaluatePlacement(correctFlags: List<Boolean>, studentName: String = StudentNames.NEUTRAL): PlacementRecommendation {
         val score = correctFlags.count { it }
         return when {
             score <= 1 -> PlacementRecommendation(
                 recommendedTerm = 1,
                 recommendedLessonId = "G1-L01",
                 scoreOutOfSix = score,
-                summaryFa = "$studentName عزیز، بهترین نقطه شروع برای تو «ترم اول — فصل ۱ (درس ۱: مقایسه و دسته‌بندی)» است تا پایه ریاضی را گام‌به‌گام بسازیم."
+                summaryFa = "${StudentNames.withHonorific(studentName, "عزیز")}، بهترین نقطه شروع برای تو «ترم اول — فصل ۱ (درس ۱: مقایسه و دسته‌بندی)» است تا پایه ریاضی را گام‌به‌گام بسازیم."
             )
             score == 2 -> PlacementRecommendation(
                 recommendedTerm = 1,
                 recommendedLessonId = "G1-L11",
                 scoreOutOfSix = score,
-                summaryFa = "$studentName جان، مفاهیم پایه را بلدی! پیشنهاد هانا شروع از «ترم اول — فصل ۳ (درس ۱۱: مفهوم جمع تا ۵)» است."
+                summaryFa = "${StudentNames.withHonorific(studentName, "جان")}، مفاهیم پایه را بلدی! پیشنهاد هانا شروع از «ترم اول — فصل ۳ (درس ۱۱: مفهوم جمع تا ۵)» است."
             )
             score == 3 -> PlacementRecommendation(
                 recommendedTerm = 2,

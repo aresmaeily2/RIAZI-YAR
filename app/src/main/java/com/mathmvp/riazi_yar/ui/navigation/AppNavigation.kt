@@ -1,5 +1,6 @@
 package com.mathmvp.riazi_yar.ui.navigation
 
+import com.mathmvp.riazi_yar.core.StudentNames
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -92,7 +93,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
     val settings by viewModel.settings.collectAsState()
     val ttsStatus by audioEngine.status.collectAsState()
 
-    val studentName = activeProfile.name.ifBlank { "هانا" }
+    val studentName = StudentNames.display(activeProfile.name, activeProfile.profileId)
 
     LaunchedEffect(settings) {
         audioEngine.ttsEnabled = settings.ttsEnabled
@@ -131,7 +132,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                     )
                     HanaMascotCard(
                         pose = HanaPose.HAPPY_WELCOME,
-                        headlineFa = "سلام $studentName عزیز! خوش آمدی 🌸",
+                        headlineFa = "سلام ${StudentNames.withHonorific(studentName, "عزیز")}! خوش آمدی 🌸",
                         messageFa = "پیشرفت $studentName: ${completedLessonsCount.toFa()} از ${totalLessonsCount.toFa()} درس پایه اول | ⭐ ${totalStars.toFa()} ستاره",
                         onSpeakClick = { audioEngine.speakWelcome(studentName) }
                     )
@@ -277,7 +278,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                             Button(
                                 onClick = {
                                     viewModel.updateActiveProfileName(editedName)
-                                    audioEngine.speakWelcome(editedName.ifBlank { "هانا" })
+                                    audioEngine.speakWelcome(StudentNames.display(editedName))
                                 },
                                 modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp).testTag("btn_save_profile_name")
                             ) {
@@ -927,7 +928,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                             HanaMascotCard(
                                 pose = HanaPose.CELEBRATING,
-                                headlineFa = "آفرین $studentName جان!",
+                                headlineFa = "آفرین ${StudentNames.withHonorific(studentName, "جان")}!",
                                 messageFa = "مسیر جبرانی (${totalRem.toFa()} سؤال) با موفقیت کامل شد."
                             )
                             Button(

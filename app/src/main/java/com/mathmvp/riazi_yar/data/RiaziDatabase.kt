@@ -1,12 +1,14 @@
 package com.mathmvp.riazi_yar.data
 
+import com.mathmvp.riazi_yar.core.StudentNames
 import androidx.room.*
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.flow.Flow
 
 const val DEFAULT_PROFILE_ID = "profile_hana_default"
-const val DEFAULT_STUDENT_NAME = "هانا"
+/** Blank = no name entered yet; the UI then addresses the child as «دوست من» (StudentNames). */
+const val DEFAULT_STUDENT_NAME = ""
 
 @Entity(tableName = "student_profiles")
 data class StudentProfileEntity(
