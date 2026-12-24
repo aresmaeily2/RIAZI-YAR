@@ -10,6 +10,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import androidx.navigation.compose.*
@@ -124,7 +125,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
             val completedLessonsCount = progressList.count { it.completed }
             val totalStars = progressList.sumOf { it.starsEarned }
 
-            LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            LazyColumn(modifier = Modifier.testTag("home_list"), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 item {
                     Text(
                         text = "Hana Math — ریاضی‌یار هانا (نسخه ۳.۰.۰)",
@@ -253,8 +254,13 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
         composable(AppRoutes.PROFILES) {
             var editedName by rememberSaveable(activeProfile.profileId) { mutableStateOf(activeProfile.name) }
             var newProfileName by rememberSaveable { mutableStateOf("") }
+            val focusManager = LocalFocusManager.current
 
-            LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            LazyColumn(
+                contentPadding = PaddingValues(16.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier.testTag("profiles_list")
+            ) {
                 item {
                     Text("مدیریت پروفایل‌های دانش‌آموز", style = MaterialTheme.typography.headlineSmall)
                     HanaMascotCard(
@@ -305,6 +311,8 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                                         viewModel.createAndSwitchProfile(newProfileName)
                                         newProfileName = ""
                                     }
+                                    // Close the soft keyboard so the profile list and the back button are visible on small phones.
+                                    focusManager.clearFocus()
                                 },
                                 modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp).testTag("btn_create_profile")
                             ) {
@@ -335,7 +343,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                     }
                 }
                 item {
-                    OutlinedButton(onClick = { nav.navigate(AppRoutes.HOME) }, modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp)) {
+                    OutlinedButton(onClick = { nav.navigate(AppRoutes.HOME) }, modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp).testTag("btn_back_home")) {
                         Text("بازگشت به صفحه اصلی")
                     }
                 }
@@ -435,7 +443,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
         composable(AppRoutes.CHAPTERS) {
             val lessonsAll = (manifestState as? UiState.Success)?.data?.lessons.orEmpty()
             val chapters = lessonsAll.map { it.chapterNumber }.distinct().sorted()
-            LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            LazyColumn(modifier = Modifier.testTag("chapters_list"), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 item {
                     Text("انتخاب فصل", style = MaterialTheme.typography.headlineSmall)
                     Text("پایه اول ابتدایی — ۳ ترم و ۸ فصل (${lessonsAll.size.toFa()} درس ممیزی‌شده)")

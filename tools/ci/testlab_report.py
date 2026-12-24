@@ -56,12 +56,18 @@ for ex in matrix.get("testExecutions", []):
     failed = sum(int(s.get("failureCount", 0)) + int(s.get("errorCount", 0)) for s in suites)
     tests = f"{total - failed}/{total} pass" if total else outcome
     # Crash count from the device logcat in the results bucket
-    crashes, displayed = 0, []
+    crashes, displayed, gfx = 0, [], {}
     devdirs = [p for p in local.rglob("logcat") if f"{model}-{ver}-" in str(p)]
     for p in devdirs:
         txt = p.read_text(errors="ignore")
         blocks = re.findall(r"FATAL EXCEPTION[^\n]*\n(?:[^\n]*\n){0,3}", txt)
         crashes += sum(1 for b in blocks if PKG in b or "riazi_yar" in b)
+        g = "\n".join(re.findall(r"RiaziGfx\s*:\s*(.*)", txt))
+        for key, rx_ in (("total", r"Total frames rendered:\s*(\d+)"), ("janky", r"Janky frames:\s*(\d+)"),
+                         ("p50", r"50th percentile:\s*(\d+)ms"), ("p90", r"90th percentile:\s*(\d+)ms")):
+            mm = re.search(rx_, g)
+            if mm:
+                gfx[key] = int(mm.group(1))
         for m in re.finditer(rf"Displayed {re.escape(PKG)}/\S+(?: for user \d+)?: \+(?:(\d+)s)?(\d+)ms", txt):
             displayed.append(int(m.group(1) or 0) * 1000 + int(m.group(2)))
     if fd.get("crashed") and crashes == 0:
@@ -115,22 +121,26 @@ for ex in matrix.get("testExecutions", []):
     net_unit = vals.get("networkReceived", {}).get("unit") or ""
     mult = 1024 if "kibi" in net_unit.lower() else 1
     net = None if rx is None and tx is None else ((rx or 0) + (tx or 0)) * mult
+    if net is None and ("networkReceived" in vals or "networkSent" in vals):
+        net = 0.0  # series present but Test Lab recorded no traffic samples
     jank = None
-    if gs.get("totalFrames"):
+    if gfx.get("total"):
+        jank = f"{gfx.get('janky', 0)}/{gfx['total']} ({100*gfx.get('janky', 0)/gfx['total']:.1f}%), p50 {gfx.get('p50','?')} ms, p90 {gfx.get('p90','?')} ms"
+    elif gs.get("totalFrames"):
         jank = f"{int(gs.get('jankyFrames', 0))}/{int(gs['totalFrames'])} ({100*int(gs.get('jankyFrames',0))/int(gs['totalFrames']):.1f}%)"
     ok = outcome == "success" and failed == 0 and crashes == 0
     all_pass &= ok
 
     def f(v, fmt, scale=1):
         return "n/a" if v is None else fmt.format(v / scale)
-    fps_jank = f(fps_avg, "{:.0f} fps") + (f", jank {jank}" if jank else "")
+    fps_jank = (f(fps_avg, "{:.0f} fps, ") if fps_avg is not None else "") + (f"jank {jank}" if jank else "n/a")
     row = [model, f"API {ver}", "PASS" if ok else f"FAIL ({outcome})", tests, str(crashes),
            f(start, "{:.0f}", 0.001) if start else "n/a",
            f(mem_avg, "{:.1f}", 1024), f(mem_peak, "{:.1f}", 1024), f(cpu_avg, "{:.1f}"),
            fps_jank, (f(net, "{:.2f}", 1048576) if flavor == "online" else (f(net, "{:.3f}", 1048576) + " (offline, no INTERNET)" if net is not None else "n/a (offline, no INTERNET)"))]
     rows.append(row)
     metrics.append({"model": model, "version": ver, "outcome": outcome, "tests_total": total, "tests_failed": failed,
-                    "crashes": crashes, "startup_s": start, "startup_source": start_src, "logcat_displayed_ms": displayed, "graphicsStats": gs, "mem_label": mem_label,
+                    "crashes": crashes, "gfxinfo": gfx, "startup_s": start, "startup_source": start_src, "logcat_displayed_ms": displayed, "graphicsStats": gs, "mem_label": mem_label,
                     "series": {k: {"unit": v["unit"], "n": len(v["points"])} for k, v in vals.items()},
                     "mem_avg_kib": mem_avg, "mem_peak_kib": mem_peak, "cpu_avg_pct": cpu_avg, "fps_avg": fps_avg,
                     "net_bytes": net, "step": st, "summary_raw": summ})
@@ -140,7 +150,7 @@ md = [f"## Firebase Test Lab — {flavor} edition, matrix `{matrix_id}`", "",
       f"Matrix state: {matrix.get('state')} / outcome: {matrix.get('outcomeSummary', '?')}", "",
       "| " + " | ".join(hdr) + " |", "|" + "---|" * len(hdr)]
 md += ["| " + " | ".join(r) + " |" for r in rows]
-md += ["", "Startup = Test Lab app start time (fully drawn, else initial display); if Test Lab reports none, the first `ActivityTaskManager: Displayed` time of MainActivity in the device logcat (cold launch by the test). Memory/CPU/FPS/network = Test Lab performance samples during the instrumented UI test (Tool Results API perfSampleSeries); jank from perfMetricsSummary.graphicsStats when Test Lab reports it."]
+md += ["", "Startup = Test Lab app start time (fully drawn, else initial display); if Test Lab reports none, the first `ActivityTaskManager: Displayed` time of MainActivity in the device logcat (cold launch by the test). Memory/CPU/FPS/network = Test Lab performance samples during the instrumented UI test (Tool Results API perfSampleSeries); Test Lab gives no FPS for instrumentation runs, so jank and frame-time percentiles come from `dumpsys gfxinfo` logged by the UI test (tag RiaziGfx) over the whole flow. Network 0 = Test Lab network series present with no traffic samples."]
 (outdir / "testlab_report.md").write_text("\n".join(md) + "\n")
 (outdir / "testlab_metrics.json").write_text(json.dumps(metrics, indent=1))
 (outdir / "testlab_status.txt").write_text("PASS\n" if all_pass and rows else "FAIL\n")

@@ -5,6 +5,7 @@ Input: JSON from `gcloud firebase test android models list --format=json`.
 Output (stdout): one `model=X,version=Y,locale=en,orientation=portrait` line per device.
 A markdown note of the choices (and any nearest-API substitution) is written to the path in argv[3].
 Usage: testlab_select_devices.py models.json physical|virtual note.md [api ...]
+(virtual picks the smallest-screen phone per API, for small-screen smoke checks)
 """
 import json, sys
 
@@ -40,7 +41,16 @@ def cands(v):
 
 
 def take(api, version, c):
+    def dp_height(m):
+        try:
+            return int(m.get("screenY")) * 160 / int(m.get("screenDensity"))
+        except Exception:
+            return 10_000
+
     def score(m):
+        if mode != "physical":
+            # virtual runs are for small-screen checks: smallest phone screen first
+            return (m["id"] not in used, (m.get("formFactor") or "PHONE") == "PHONE", -dp_height(m), m["id"])
         return (m["id"] not in used, capacity(m, version),
                 (m.get("formFactor") or "PHONE") == "PHONE",
                 (m.get("manufacturer") or "").lower() in ("google", "samsung"), m["id"])
@@ -49,8 +59,6 @@ def take(api, version, c):
     chosen[api] = (best, version)
 
 
-if mode != "physical":
-    apis = apis[:1]  # virtual smoke: a single device
 # Pass 1: exact API matches, scarcest first. Pass 2: nearest API for the rest.
 for api in sorted(apis, key=lambda a: len(cands(a))):
     if cands(api):

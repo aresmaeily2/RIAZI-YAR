@@ -20,6 +20,10 @@ on:
         type: choice
         options: [physical, virtual-smoke, dry-run, report-only]
         default: physical
+      virtual_apis:
+        description: 'virtual-smoke: API levels to test, space separated (one smallest-screen virtual phone each; uses the 10/day virtual quota)'
+        type: string
+        default: '34'
       matrix_id:
         description: 'report-only: existing Test Lab matrix id (matrix-...) to rebuild the table from, no new test run'
         type: string
@@ -91,12 +95,13 @@ jobs:
         if: inputs.mode != 'report-only'
         env:
           MODE: ${{ inputs.mode }}
+          VIRTUAL_APIS: ${{ inputs.virtual_apis }}
         run: |
           mkdir -p testlab_out
           KIND=physical; FORM=PHYSICAL
           if [ "$MODE" = "virtual-smoke" ]; then KIND=virtual; FORM=VIRTUAL; fi
           gcloud firebase test android models list --project "$GCP_PROJECT" --filter="form=$FORM" --format=json > testlab_out/models.json
-          APIS="29 30 31 33 34"; [ "$KIND" = virtual ] && APIS="34"
+          APIS="29 30 31 33 34"; [ "$KIND" = virtual ] && APIS="${VIRTUAL_APIS:-34}"
           python3 tools/ci/testlab_select_devices.py testlab_out/models.json "$KIND" testlab_out/devices_note.md $APIS > testlab_out/devices.txt
           echo "### Devices picked ($KIND)" >> "$GITHUB_STEP_SUMMARY"
           cat testlab_out/devices_note.md | tee -a "$GITHUB_STEP_SUMMARY"
