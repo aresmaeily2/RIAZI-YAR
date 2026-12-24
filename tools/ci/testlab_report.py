@@ -56,17 +56,22 @@ for ex in matrix.get("testExecutions", []):
     failed = sum(int(s.get("failureCount", 0)) + int(s.get("errorCount", 0)) for s in suites)
     tests = f"{total - failed}/{total} pass" if total else outcome
     # Crash count from the device logcat in the results bucket
-    crashes = 0
+    crashes, displayed = 0, []
     devdirs = [p for p in local.rglob("logcat") if f"{model}-{ver}-" in str(p)]
     for p in devdirs:
         txt = p.read_text(errors="ignore")
         blocks = re.findall(r"FATAL EXCEPTION[^\n]*\n(?:[^\n]*\n){0,3}", txt)
         crashes += sum(1 for b in blocks if PKG in b or "riazi_yar" in b)
+        for m in re.finditer(rf"Displayed {re.escape(PKG)}/\S+(?: for user \d+)?: \+(?:(\d+)s)?(\d+)ms", txt):
+            displayed.append(int(m.group(1) or 0) * 1000 + int(m.group(2)))
     if fd.get("crashed") and crashes == 0:
         crashes = 1
     summ = get(f"{base}/perfMetricsSummary") if st else {}
     ast = summ.get("appStartTime") or {}
     start = secs(ast.get("fullyDrawnTime")) or secs(ast.get("initialDisplayTime"))
+    start_src = "Test Lab appStartTime" if start else None
+    if not start and displayed:
+        start, start_src = displayed[0] / 1000.0, "logcat Displayed (first launch)"
     gs = summ.get("graphicsStats") or {}
     series = (get(f"{base}/perfSampleSeries") if st else {}).get("perfSampleSeries", [])
     vals = {}
@@ -125,7 +130,7 @@ for ex in matrix.get("testExecutions", []):
            fps_jank, (f(net, "{:.2f}", 1048576) if flavor == "online" else (f(net, "{:.3f}", 1048576) + " (offline, no INTERNET)" if net is not None else "n/a (offline, no INTERNET)"))]
     rows.append(row)
     metrics.append({"model": model, "version": ver, "outcome": outcome, "tests_total": total, "tests_failed": failed,
-                    "crashes": crashes, "startup_s": start, "graphicsStats": gs, "mem_label": mem_label,
+                    "crashes": crashes, "startup_s": start, "startup_source": start_src, "logcat_displayed_ms": displayed, "graphicsStats": gs, "mem_label": mem_label,
                     "series": {k: {"unit": v["unit"], "n": len(v["points"])} for k, v in vals.items()},
                     "mem_avg_kib": mem_avg, "mem_peak_kib": mem_peak, "cpu_avg_pct": cpu_avg, "fps_avg": fps_avg,
                     "net_bytes": net, "step": st, "summary_raw": summ})
@@ -135,7 +140,7 @@ md = [f"## Firebase Test Lab — {flavor} edition, matrix `{matrix_id}`", "",
       f"Matrix state: {matrix.get('state')} / outcome: {matrix.get('outcomeSummary', '?')}", "",
       "| " + " | ".join(hdr) + " |", "|" + "---|" * len(hdr)]
 md += ["| " + " | ".join(r) + " |" for r in rows]
-md += ["", "Startup = Test Lab app start time (fully drawn, else initial display). Memory/CPU/FPS/network = Test Lab performance samples during the instrumented UI test (Tool Results API perfSampleSeries); jank from perfMetricsSummary.graphicsStats when Test Lab reports it."]
+md += ["", "Startup = Test Lab app start time (fully drawn, else initial display); if Test Lab reports none, the first `ActivityTaskManager: Displayed` time of MainActivity in the device logcat (cold launch by the test). Memory/CPU/FPS/network = Test Lab performance samples during the instrumented UI test (Tool Results API perfSampleSeries); jank from perfMetricsSummary.graphicsStats when Test Lab reports it."]
 (outdir / "testlab_report.md").write_text("\n".join(md) + "\n")
 (outdir / "testlab_metrics.json").write_text(json.dumps(metrics, indent=1))
 (outdir / "testlab_status.txt").write_text("PASS\n" if all_pass and rows else "FAIL\n")
