@@ -18,8 +18,12 @@ on:
       mode:
         description: 'physical = 5 real devices (uses the daily quota); virtual-smoke = 1 virtual device; dry-run = build + device pick only'
         type: choice
-        options: [physical, virtual-smoke, dry-run]
+        options: [physical, virtual-smoke, dry-run, report-only]
         default: physical
+      matrix_id:
+        description: 'report-only: existing Test Lab matrix id (matrix-...) to rebuild the table from, no new test run'
+        type: string
+        default: ''
 
 concurrency:
   group: firebase-testlab
@@ -39,22 +43,26 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up JDK 17
+        if: inputs.mode != 'report-only'
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
           java-version: '17'
 
       - name: Setup Android SDK
+        if: inputs.mode != 'report-only'
         uses: android-actions/setup-android@v3
         with:
           packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
 
       - name: Setup Gradle 8.10.2
+        if: inputs.mode != 'report-only'
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.10.2'
 
       - name: Build app APK + androidTest APK (retries transient Maven 429s)
+        if: inputs.mode != 'report-only'
         env:
           FLAVOR: ${{ inputs.flavor }}
         run: |
@@ -80,6 +88,7 @@ jobs:
         uses: google-github-actions/setup-gcloud@v2
 
       - name: Pick devices (one per Android 10/11/12/13/14)
+        if: inputs.mode != 'report-only'
         env:
           MODE: ${{ inputs.mode }}
         run: |
@@ -95,7 +104,7 @@ jobs:
           [ -s testlab_out/devices.txt ] || { echo "no devices picked"; exit 1; }
 
       - name: Run instrumentation on Firebase Test Lab
-        if: inputs.mode != 'dry-run'
+        if: inputs.mode == 'physical' || inputs.mode == 'virtual-smoke'
         env:
           FLAVOR: ${{ inputs.flavor }}
           MODE: ${{ inputs.mode }}
@@ -126,7 +135,7 @@ jobs:
           [ -n "$MATRIX" ] || exit 1
 
       - name: Check offline edition has no INTERNET permission (airplane-mode proof on physical devices)
-        if: inputs.flavor == 'offline'
+        if: inputs.mode != 'report-only' && inputs.flavor == 'offline'
         run: |
           AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
           "$AAPT" dump permissions "$APP_APK" | tee testlab_out/offline_permissions.txt
@@ -134,6 +143,15 @@ jobs:
             echo "::error::offline edition declares INTERNET"; exit 1
           fi
           echo "- Offline edition APK declares no INTERNET permission (aapt dump permissions)." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Use the given matrix (report-only)
+        if: inputs.mode == 'report-only'
+        env:
+          IN_MATRIX: ${{ inputs.matrix_id }}
+        run: |
+          mkdir -p testlab_out
+          echo "MATRIX_ID=$IN_MATRIX" >> "$GITHUB_ENV"
+          echo "GCLOUD_RC=report-only" >> "$GITHUB_ENV"
 
       - name: Download results from the Test Lab bucket and build the device table
         if: always() && env.MATRIX_ID != ''
