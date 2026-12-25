@@ -1,176 +1,231 @@
 {
   "lesson_id": "G1-L24",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L24-ASM-01",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (شمارش اضلاع و گوشه‌های اشکال هندسی): حاصل ترکیب ۸ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_4",
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «شمارش اضلاع و گوشه‌های اشکال هندسی»، مقدار هدف ۱۰ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      },
+      "prompt_fa": "وقتی ترانه شکل «مثلث» را با نوار کاغذی می‌سازد، این شکل چند گوشه دارد؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۱۱ شکل",
-          "value": 11
+          "label_fa": "۲ گوشه",
+          "value": 2
         },
         {
           "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "۵ گوشه",
+          "value": 5
         },
         {
           "id": "opt_3",
-          "label_fa": "۱۲ شکل",
-          "value": 12
+          "label_fa": "۳ گوشه",
+          "value": 3
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
+          "label_fa": "۴ گوشه",
+          "value": 4
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "مثلث:۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "یک مثلث را در ذهنت تصور کن یا روی کاغذ بکش و گوشه‌هایش را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "هر جا دو ضلع به هم می‌رسند یک گوشه است؛ همه را بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مثلث دقیقاً ۳ گوشه دارد.",
+        "post_submit_feedback_fa": "شکل مثلث دقیقاً ۳ گوشه دارد."
+      }
     },
     {
       "question_id": "G1-L24-ASM-02",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (شمارش اضلاع و گوشه‌های اشکال هندسی): به تعداد ۳ سیب داخل سبد قرار بده.",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "{{STUDENT_NAME}} می‌خواهد با خمیر بازی یک مربع بسازد. مربع چند ضلع دارد؟ روی ابزار هندسه انتخاب کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "اضلاع:مربع:4"
+      },
       "correct_answer": {
-        "value": 3,
+        "value": 4,
         "option_id": null,
-        "canonical_form": "VAL_3"
+        "canonical_form": "VAL_4"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «شمارش اضلاع و گوشه‌های اشکال هندسی»، مقدار هدف ۳ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اضلاع و گوشه‌های مربع را یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "ضلع‌های مربع را یکی‌یکی بشمار؛ هر خط صاف یک ضلع است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مربع دارای ۴ ضلع برابر است.",
+        "post_submit_feedback_fa": "آفرین! مربع دارای ۴ ضلع برابر است."
+      }
     },
     {
       "question_id": "G1-L24-ASM-03",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (شمارش اضلاع و گوشه‌های اشکال هندسی): عدد ۵ را با چوب‌خط استاندارد نشان بده.",
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "وقتی مینا شکل «مربع» را با خمیر بازی می‌سازد، این شکل چند گوشه دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۵ گوشه",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ گوشه",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۶ گوشه",
+          "value": 6
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ گوشه",
+          "value": 4
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "مربع:۴"
+      },
       "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
+        "value": 4,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «شمارش اضلاع و گوشه‌های اشکال هندسی»، مقدار هدف ۵ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "یک مربع را در ذهنت تصور کن یا روی کاغذ بکش و گوشه‌هایش را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "هر جا دو ضلع به هم می‌رسند یک گوشه است؛ همه را بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مربع دقیقاً ۴ گوشه دارد.",
+        "post_submit_feedback_fa": "شکل مربع دقیقاً ۴ گوشه دارد."
+      }
     },
     {
       "question_id": "G1-L24-ASM-04",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (شمارش اضلاع و گوشه‌های اشکال هندسی): مهره را روی محور اعداد به عدد ۷ برسان.",
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "geometry_shape_builder",
+      "prompt_fa": "امیر می‌خواهد با مقوای رنگی یک مستطیل بسازد. مستطیل چند ضلع دارد؟ روی ابزار هندسه انتخاب کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "اضلاع:مستطیل:4"
+      },
       "correct_answer": {
-        "value": 7,
+        "value": 4,
         "option_id": null,
-        "canonical_form": "VAL_7"
+        "canonical_form": "VAL_4"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «شمارش اضلاع و گوشه‌های اشکال هندسی»، مقدار هدف ۷ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "اضلاع و گوشه‌های مستطیل را یک‌به‌یک بشمار.",
+        "scaffolded_hint_fa": "ضلع‌های مستطیل را یکی‌یکی بشمار؛ هر خط صاف یک ضلع است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! مستطیل دارای ۴ ضلع است.",
+        "post_submit_feedback_fa": "آفرین! مستطیل دارای ۴ ضلع است."
+      }
     },
     {
       "question_id": "G1-L24-ASM-05",
       "lesson_id": "G1-L24",
+      "skill_code": "G1_SN24",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (شمارش اضلاع و گوشه‌های اشکال هندسی): ترازو را برای وزنه هدف ۹ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "وقتی سارا شکل «مستطیل» را با مقوای رنگی می‌سازد، این شکل چند گوشه دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۶ گوشه",
+          "value": 6
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۴ گوشه",
+          "value": 4
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۵ گوشه",
+          "value": 5
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ گوشه",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "مستطیل:۴"
+      },
       "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
+        "value": 4,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «شمارش اضلاع و گوشه‌های اشکال هندسی»، مقدار هدف ۹ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN24",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "شمارش اضلاع و گوشه‌های اشکال هندسی"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "یک مستطیل را در ذهنت تصور کن یا روی کاغذ بکش و گوشه‌هایش را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "هر جا دو ضلع به هم می‌رسند یک گوشه است؛ همه را بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شکل مستطیل دقیقاً ۴ گوشه دارد.",
+        "post_submit_feedback_fa": "شکل مستطیل دقیقاً ۴ گوشه دارد."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

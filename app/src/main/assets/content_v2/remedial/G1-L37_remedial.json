@@ -1,258 +1,234 @@
 {
   "lesson_id": "G1-L37",
-  "section": "remedial_practice",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
   "questions": [
     {
       "question_id": "G1-L37-REM-01",
       "lesson_id": "G1-L37",
+      "skill_code": "G1_SN37",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "OVERCOUNT_BY_ONE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۱ (مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)): اگر ۷ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ],
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "پارسا درازای نوار کاغذی را با گیره‌های کاغذ اندازه گرفت؛ بدون فاصله ۷ گیره شد. همین تعداد مکعب یکی روی ابزار بچین.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 15,
+        "criteria": "۷ گیره کاغذ"
+      },
       "correct_answer": {
-        "value": 8,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_8"
+        "value": 7,
+        "option_id": null,
+        "canonical_form": "VAL_7"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "واحدها باید کنار هم و بدون فاصله شمرده شوند.",
+        "scaffolded_hint_fa": "تعداد ۷ واحد انتخاب کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه درازای نوار کاغذی برابر ۷ گیره کاغذ ثبت شد.",
+        "post_submit_feedback_fa": "اندازه درازای نوار کاغذی برابر ۷ گیره کاغذ ثبت شد."
       },
-      "skill_code": "G1_SN06",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     },
     {
       "question_id": "G1-L37-REM-02",
       "lesson_id": "G1-L37",
+      "skill_code": "G1_SN37",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "UNDERCOUNT_BY_ONE",
+      "sequence_number": 2,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۲ (مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)): اگر ۸ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "prompt_fa": "نیلوفر با واحد یکسان «وجب دست» دو نوار را اندازه گرفت: نوار اول ۸ وجب دست و نوار دوم ۱۱ وجب دست شد؛ کدام نتیجه درست است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۱۱ شکل",
-          "value": 11
+          "label_fa": "مورد اول (۸ وجب دست) بلندتر است",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "هر دو هم‌طول هستند",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۱۰ شکل",
-          "value": 10
+          "label_fa": "هیچ‌کدام طولی ندارند",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "مورد دوم (۱۱ وجب دست) بلندتر است",
+          "value": 11
         }
       ],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 15,
+        "criteria": "مقایسه طول با وجب دست"
+      },
       "correct_answer": {
-        "value": 9,
-        "option_id": "opt_2",
-        "canonical_form": "VAL_9"
+        "value": 11,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
+        "scaffolded_hint_fa": "ببین کدام نوار وجب بیشتری لازم داشت؛ همان نوار بلندتر است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۱۱ واحدی بلندتر است.",
+        "post_submit_feedback_fa": "درست است! نوار ۱۱ واحدی بلندتر است."
       },
-      "skill_code": "G1_SN06",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     },
     {
       "question_id": "G1-L37-REM-03",
       "lesson_id": "G1-L37",
+      "skill_code": "G1_SN37",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "COUNTING_START_NODE",
+      "sequence_number": 3,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۳ (مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)): اگر ۱ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "prompt_fa": "امید عرض میز تحریر را با مکعب‌های چوبی یکسان، بدون فاصله، اندازه گرفت و شمرد: «یک، دو، سه، چهار، پنج، شش، هفت، هشت، نه». این طول چند مکعب چوبی است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
+          "label_fa": "۱۰ مکعب چوبی یکسان",
+          "value": 10
         },
         {
           "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "۸ مکعب چوبی یکسان",
+          "value": 8
         },
         {
           "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
+          "label_fa": "۱۱ مکعب چوبی یکسان",
+          "value": 11
         },
         {
           "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "۹ مکعب چوبی یکسان",
+          "value": 9
         }
       ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 15,
+        "criteria": "۹ مکعب چوبی یکسان"
+      },
       "correct_answer": {
-        "value": 2,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_2"
+        "value": 9,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "تعداد واحدهای چیده‌شده از ابتدا تا انتها همان طول است.",
+        "scaffolded_hint_fa": "واحدها را یکی‌یکی بشمار؛ آخرین عددی که می‌گویی همان طول است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه‌گیری صحیح است: ۹ مکعب چوبی یکسان.",
+        "post_submit_feedback_fa": "اندازه‌گیری صحیح است: ۹ مکعب چوبی یکسان."
       },
-      "skill_code": "G1_SN06",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     },
     {
       "question_id": "G1-L37-REM-04",
       "lesson_id": "G1-L37",
+      "skill_code": "G1_SN37",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "UNBUNDLED_FIVE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۴ (مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)): اگر ۲ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
-        }
-      ],
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "بهار طول جعبه مدادها را با پاک‌کن‌های هم‌اندازه اندازه گرفت؛ بدون فاصله ۱۰ پاک‌کن شد. همین تعداد مکعب یکی روی ابزار بچین.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 10,
+        "items_count": 15,
+        "criteria": "۱۰ پاک‌کن هم‌اندازه"
+      },
       "correct_answer": {
-        "value": 3,
-        "option_id": "opt_4",
-        "canonical_form": "VAL_3"
+        "value": 10,
+        "option_id": null,
+        "canonical_form": "VAL_10"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "واحدها باید کنار هم و بدون فاصله شمرده شوند.",
+        "scaffolded_hint_fa": "تعداد ۱۰ واحد انتخاب کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! اندازه طول جعبه مدادها برابر ۱۰ پاک‌کن هم‌اندازه ثبت شد.",
+        "post_submit_feedback_fa": "اندازه طول جعبه مدادها برابر ۱۰ پاک‌کن هم‌اندازه ثبت شد."
       },
-      "skill_code": "G1_SN06",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     },
     {
       "question_id": "G1-L37-REM-05",
       "lesson_id": "G1-L37",
+      "skill_code": "G1_SN37",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "OFF_BY_ONE_BALANCE",
+      "sequence_number": 5,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۵ (مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)): اگر ۳ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "prompt_fa": "پویا با واحد یکسان «چوب‌بستنی هم‌طول» دو نوار را اندازه گرفت: نوار اول ۳ چوب‌بستنی هم‌طول و نوار دوم ۵ چوب‌بستنی هم‌طول شد؛ کدام نتیجه درست است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "هیچ‌کدام طولی ندارند",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "مورد دوم (۵ چوب‌بستنی هم‌طول) بلندتر است",
+          "value": 5
         },
         {
           "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "مورد اول (۳ چوب‌بستنی هم‌طول) بلندتر است",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "هر دو هم‌طول هستند",
+          "value": 104
         }
       ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 15,
+        "criteria": "مقایسه طول با چوب‌بستنی هم‌طول"
+      },
       "correct_answer": {
-        "value": 4,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_4"
+        "value": 5,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی واحد اندازه‌گیری یکسان است، عدد بزرگ‌تر یعنی طول بیشتر.",
+        "scaffolded_hint_fa": "ببین کدام نوار چوب‌بستنی بیشتری لازم داشت؛ همان نوار بلندتر است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! نوار ۵ واحدی بلندتر است.",
+        "post_submit_feedback_fa": "درست است! نوار ۵ واحدی بلندتر است."
       },
-      "skill_code": "G1_SN06",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "مقایسه طول‌ها با واحدهای غیراستاندارد (وجب، گام، مداد)"
-      }
+      "target_misconception_code": "COUNT_MISMATCH"
     }
   ]
 }

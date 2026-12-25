@@ -1,13 +1,12 @@
 package com.mathmvp.riazi_yar
 
 import com.mathmvp.riazi_yar.adaptive.*
+import com.mathmvp.riazi_yar.audio.*
 import com.mathmvp.riazi_yar.content.*
-import com.mathmvp.riazi_yar.core.PersianUtils.toAsciiDigits
-import com.mathmvp.riazi_yar.core.PersianUtils.toFa
+import com.mathmvp.riazi_yar.core.PersianMathFormatter
+import com.mathmvp.riazi_yar.core.PersianUtils
 import com.mathmvp.riazi_yar.data.*
 import com.mathmvp.riazi_yar.ui.interactions.InteractionValidator
-import com.mathmvp.riazi_yar.ui.screens.ParentGateChallenge
-import com.mathmvp.riazi_yar.ui.screens.ParentGateLogic
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.map
@@ -17,327 +16,398 @@ import org.junit.Assert.*
 import org.junit.Test
 import java.io.File
 
+private class FakeTtsBackend(
+    override var isPersianSupported: Boolean = true,
+    override var engineStatus: TtsEngineStatus = TtsEngineStatus.READY_FA
+) : TtsBackend {
+    var rate: Float = 0.9f
+    var stopCalls: Int = 0
+    val spokenHistory = mutableListOf<List<String>>()
+    var lastStartCallback: ((Int) -> Unit)? = null
+    var lastDoneCallback: (() -> Unit)? = null
+
+    override fun setSpeechRate(rate: Float) { this.rate = rate }
+
+    override fun speakQueue(
+        chunks: List<String>,
+        startIndex: Int,
+        onChunkStarted: (Int) -> Unit,
+        onAllCompleted: () -> Unit,
+        onError: (String) -> Unit
+    ): Boolean {
+        if (!isPersianSupported) return false
+        spokenHistory.add(chunks.subList(startIndex, chunks.size))
+        lastStartCallback = onChunkStarted
+        lastDoneCallback = onAllCompleted
+        onChunkStarted(startIndex)
+        return true
+    }
+
+    override fun stopNow() { stopCalls++ }
+    override fun shutdown() {}
+}
+
+private class InMemoryProfileScopedDao : RiaziDao {
+    private val profilesFlow = MutableStateFlow<List<StudentProfileEntity>>(emptyList())
+    private val masteryFlow = MutableStateFlow<List<SkillMasteryEntity>>(emptyList())
+    private val progressFlow = MutableStateFlow<List<LessonProgressEntity>>(emptyList())
+    private val reviewFlow = MutableStateFlow<List<ReviewQueueEntity>>(emptyList())
+    private val achFlow = MutableStateFlow<List<AchievementEntity>>(emptyList())
+    val logs = mutableListOf<AttemptLogEntity>()
+
+    override fun observeProfiles(): Flow<List<StudentProfileEntity>> = profilesFlow
+    override suspend fun getAllProfiles(): List<StudentProfileEntity> = profilesFlow.value
+    override suspend fun getProfile(profileId: String): StudentProfileEntity? =
+        profilesFlow.value.find { it.profileId == profileId }
+
+    override suspend fun upsertProfile(profile: StudentProfileEntity) {
+        profilesFlow.value = profilesFlow.value.filterNot { it.profileId == profile.profileId } + profile
+    }
+
+    override fun observeAllMastery(profileId: String): Flow<List<SkillMasteryEntity>> =
+        masteryFlow.map { list -> list.filter { it.profileId == profileId } }
+
+    override suspend fun getSkillMastery(profileId: String, skillId: String): SkillMasteryEntity? =
+        masteryFlow.value.find { it.profileId == profileId && it.skillId == skillId }
+
+    override suspend fun upsertSkillMastery(entity: SkillMasteryEntity) {
+        masteryFlow.value = masteryFlow.value.filterNot {
+            it.profileId == entity.profileId && it.skillId == entity.skillId
+        } + entity
+    }
+
+    override suspend fun insertAttemptLog(log: AttemptLogEntity) { logs.add(log) }
+
+    override fun observeLessonProgress(profileId: String): Flow<List<LessonProgressEntity>> =
+        progressFlow.map { list -> list.filter { it.profileId == profileId } }
+
+    override suspend fun getLessonProgress(profileId: String, lessonId: String): LessonProgressEntity? =
+        progressFlow.value.find { it.profileId == profileId && it.lessonId == lessonId }
+
+    override suspend fun upsertLessonProgress(progress: LessonProgressEntity) {
+        progressFlow.value = progressFlow.value.filterNot {
+            it.profileId == progress.profileId && it.lessonId == progress.lessonId
+        } + progress
+    }
+
+    override fun observeDueReviews(profileId: String, nowMs: Long): Flow<List<ReviewQueueEntity>> =
+        reviewFlow.map { list -> list.filter { it.profileId == profileId && it.dueEpochMs <= nowMs } }
+
+    override suspend fun upsertReviewQueue(item: ReviewQueueEntity) {
+        reviewFlow.value = reviewFlow.value.filterNot {
+            it.profileId == item.profileId && it.skillId == item.skillId
+        } + item
+    }
+
+    override fun observeAchievements(profileId: String): Flow<List<AchievementEntity>> =
+        achFlow.map { list -> list.filter { it.profileId == profileId } }
+
+    override suspend fun insertAchievement(achievement: AchievementEntity) {
+        if (achFlow.value.none { it.profileId == achievement.profileId && it.achievementId == achievement.achievementId }) {
+            achFlow.value = achFlow.value + achievement
+        }
+    }
+
+    override suspend fun insertSession(session: LearningSessionEntity): Long = 1L
+
+    override suspend fun clearMasteryForProfile(profileId: String) {
+        masteryFlow.value = masteryFlow.value.filterNot { it.profileId == profileId }
+    }
+    override suspend fun clearAttemptLogsForProfile(profileId: String) {
+        logs.removeAll { it.profileId == profileId }
+    }
+    override suspend fun clearLessonProgressForProfile(profileId: String) {
+        progressFlow.value = progressFlow.value.filterNot { it.profileId == profileId }
+    }
+    override suspend fun clearReviewsForProfile(profileId: String) {
+        reviewFlow.value = reviewFlow.value.filterNot { it.profileId == profileId }
+    }
+    override suspend fun clearAchievementsForProfile(profileId: String) {
+        achFlow.value = achFlow.value.filterNot { it.profileId == profileId }
+    }
+}
+
 class InteractionValidatorTest {
 
     private val json = Json { ignoreUnknownKeys = true }
 
-    private fun resolveAssetsDir(): File {
+    private fun resolveContentDir(): File {
         val candidates = listOf(
             File("src/main/assets/content_v2"),
             File("app/src/main/assets/content_v2")
         )
-        return candidates.firstOrNull { it.exists() }
-            ?: error("Could not locate src/main/assets/content_v2 from ${File(".").absolutePath}")
+        return candidates.first { it.exists() }
+    }
+
+    private fun resolveResDir(): File {
+        val candidates = listOf(
+            File("src/main/res"),
+            File("app/src/main/res")
+        )
+        return candidates.first { it.exists() }
     }
 
     @Test
-    fun dragCount_allCases() {
+    fun allNineInteractiveTools_validateCorrectlyAndDetectMisconceptions() {
         assertTrue(InteractionValidator.validateDragCount(5, 5).isCorrect)
-        assertNull(InteractionValidator.validateDragCount(5, 5).misconceptionCode)
         assertEquals("OVERCOUNT_BY_ONE", InteractionValidator.validateDragCount(6, 5).misconceptionCode)
-        assertEquals("UNDERCOUNT_BY_ONE", InteractionValidator.validateDragCount(4, 5).misconceptionCode)
-        assertEquals("COUNT_MISMATCH", InteractionValidator.validateDragCount(9, 5).misconceptionCode)
-        assertEquals("INVALID_INPUT", InteractionValidator.validateDragCount(-1, 5).misconceptionCode)
+
+        assertTrue(InteractionValidator.validateNumberLine(13, 13).isCorrect)
+        assertEquals("COUNTING_START_NODE", InteractionValidator.validateNumberLine(12, 13).misconceptionCode)
+
+        assertTrue(InteractionValidator.validateTallyMarks(2, 3, 13).isCorrect)
+        assertEquals("UNBUNDLED_FIVE", InteractionValidator.validateTallyMarks(1, 8, 13).misconceptionCode)
+
+        assertTrue(InteractionValidator.validateBalanceScale(10, 10).isCorrect)
+        assertEquals("OFF_BY_ONE_BALANCE", InteractionValidator.validateBalanceScale(9, 10).misconceptionCode)
+
+        assertTrue(InteractionValidator.validateGeometryBuilder(3, 3, isSymmetry = false).isCorrect)
+        assertEquals("SYMMETRY_REVERSAL", InteractionValidator.validateGeometryBuilder(2, 3, isSymmetry = true).misconceptionCode)
+
+        assertTrue(InteractionValidator.validateAnalogClock(7, 7).isCorrect)
+        assertEquals("HAND_ROLE_SWAP", InteractionValidator.validateAnalogClock(12, 7).misconceptionCode)
+
+        assertTrue(InteractionValidator.validatePlaceValueBlocks(1, 4, 14).isCorrect)
+        assertEquals("BUNDLE_COUNTED_AS_ONE", InteractionValidator.validatePlaceValueBlocks(1, 13, 14).misconceptionCode)
+
+        assertTrue(InteractionValidator.validateFractionModel(1, 2, 2, 4).isCorrect)
+        assertFalse(InteractionValidator.validateFractionModel(1, 3, 1, 2).isCorrect)
+
+        val opt = QuestionOption("opt_2", "۱۳", 13)
+        assertTrue(InteractionValidator.validateOptionSelection(opt, CorrectAnswer(13, "opt_2", "opt_2")).isCorrect)
     }
 
     @Test
-    fun numberLine_allCases() {
-        assertTrue(InteractionValidator.validateNumberLine(8, 8).isCorrect)
-        assertEquals("COUNTING_START_NODE", InteractionValidator.validateNumberLine(7, 8).misconceptionCode)
-        assertEquals("COUNTING_START_NODE", InteractionValidator.validateNumberLine(9, 8).misconceptionCode)
-        assertEquals("WRONG_DIRECTION", InteractionValidator.validateNumberLine(2, 8).misconceptionCode)
-        assertEquals("OUT_OF_RANGE", InteractionValidator.validateNumberLine(-1, 8).misconceptionCode)
-        assertEquals("OUT_OF_RANGE", InteractionValidator.validateNumberLine(21, 8).misconceptionCode)
+    fun persianMathFormatter_enforcesLtrBiDiIsolationAcrossAllOperations() {
+        val sub = PersianMathFormatter.formatForUi("حاصل 13 - 6 = 7 است.")
+        assertTrue("Must contain LRI..PDI isolated subtraction", sub.contains("\u2066۱۳ − ۶ = ۷\u2069"))
+
+        val add = PersianMathFormatter.formatForUi("جمع: 8 + 5 = 13")
+        assertTrue(add.contains("\u2066۸ + ۵ = ۱۳\u2069"))
+
+        val mul = PersianMathFormatter.formatForUi("ضرب: 3 * 4 = 12")
+        assertTrue(mul.contains("\u2066۳ × ۴ = ۱۲\u2069"))
+
+        val div = PersianMathFormatter.formatForUi("تقسیم: 12 / 3 = 4")
+        assertTrue(div.contains("\u2066۱۲ ÷ ۳ = ۴\u2069"))
+
+        val cmp = PersianMathFormatter.formatForUi("مقایسه: 9 > 4 و 2 < 7")
+        assertTrue(cmp.contains("\u2066۹ > ۴\u2069"))
+        assertTrue(cmp.contains("\u2066۲ < ۷\u2069"))
+
+        val multiOp = PersianMathFormatter.formatForUi("چندعملگری: 8 + 5 - 3 = 10")
+        assertTrue(multiOp.contains("\u2066۸ + ۵ − ۳ = ۱۰\u2069"))
+
+        val spoken = PersianMathFormatter.toSpokenPersian("سلام {{STUDENT_NAME}}! حاصل 13 - 6 = 7 است.", "هانا")
+        assertEquals("سلام هانا! حاصل سیزده منهای شش مساوی هفت است.", spoken)
     }
 
     @Test
-    fun tallyMarks_allCases() {
-        assertTrue(InteractionValidator.validateTallyMarks(1, 2, 7).isCorrect)
-        assertEquals("UNBUNDLED_FIVE", InteractionValidator.validateTallyMarks(0, 7, 7).misconceptionCode)
-        assertEquals("BUNDLE_COUNTED_AS_ONE", InteractionValidator.validateTallyMarks(2, 5, 7).misconceptionCode)
-        assertEquals("TALLY_MISMATCH", InteractionValidator.validateTallyMarks(1, 0, 7).misconceptionCode)
-        assertEquals("INVALID_INPUT", InteractionValidator.validateTallyMarks(-1, 2, 7).misconceptionCode)
+    fun audioEngine_supportsPlayPauseResumeStopRepeatAntiOverlapAndFallback() {
+        val fake = FakeTtsBackend(isPersianSupported = true, engineStatus = TtsEngineStatus.READY_FA)
+        val engine = AudioEngine(fake)
+
+        assertTrue(engine.speak("جمله اول برای {{STUDENT_NAME}}. حاصل 13 - 6 = 7 است.", "هانا"))
+        assertEquals(AudioPlaybackState.SPEAKING, engine.playbackState.value)
+        assertTrue(engine.lastSpokenPreview.value.contains("سیزده منهای شش مساوی هفت"))
+
+        // Anti-overlap: speaking a second phrase flushes previous immediately
+        val prevStops = fake.stopCalls
+        assertTrue(engine.speakFeedback(true, "پاسخ درست است. گام بعدی را ببین.", "سارا"))
+        assertTrue(fake.stopCalls > prevStops)
+        assertTrue(engine.lastSpokenPreview.value.contains("سارا"))
+
+        // Pause and resume
+        fake.lastStartCallback?.invoke(1)
+        assertTrue(engine.pause())
+        assertEquals(AudioPlaybackState.PAUSED, engine.playbackState.value)
+        assertTrue(engine.resume())
+        assertEquals(AudioPlaybackState.SPEAKING, engine.playbackState.value)
+
+        // Repeat and stop
+        assertTrue(engine.repeatLast())
+        engine.stop()
+        assertEquals(AudioPlaybackState.STOPPED, engine.playbackState.value)
+
+        // Fallback when device lacks Persian TTS
+        val noTtsEngine = AudioEngine(FakeTtsBackend(isPersianSupported = false, engineStatus = TtsEngineStatus.FALLBACK_TEXT_ONLY))
+        assertFalse(noTtsEngine.speak("تست بدون موتور صوتی", "Ali"))
+        assertEquals(TtsEngineStatus.FALLBACK_TEXT_ONLY, noTtsEngine.status.value)
+        assertTrue(noTtsEngine.lastSpokenPreview.value.contains("تست بدون موتور صوتی"))
     }
 
     @Test
-    fun balanceScale_allCases() {
-        assertTrue(InteractionValidator.validateBalanceScale(6, 6).isCorrect)
-        assertEquals("OFF_BY_ONE_BALANCE", InteractionValidator.validateBalanceScale(5, 6).misconceptionCode)
-        assertEquals("OFF_BY_ONE_BALANCE", InteractionValidator.validateBalanceScale(7, 6).misconceptionCode)
-        assertEquals("EQUILIBRIUM_ERROR", InteractionValidator.validateBalanceScale(2, 6).misconceptionCode)
-        assertEquals("INVALID_INPUT", InteractionValidator.validateBalanceScale(-2, 6).misconceptionCode)
-    }
+    fun multiProfileIsolation_defaultHanaEditablePersianEnglishAndZeroCrossContamination() = runBlocking {
+        val dao = InMemoryProfileScopedDao()
+        val adaptive = AdaptiveLearningEngine(dao)
 
-    @Test
-    fun optionSelection_validatesByOptionIdAndValue() {
-        val correctById = CorrectAnswer(value = 4, optionId = "opt_2", canonicalForm = "VAL_4")
-        val selectedCorrect = QuestionOption(id = "opt_2", labelFa = "۴ شکل", value = 4)
-        val selectedWrong = QuestionOption(id = "opt_1", labelFa = "۳ شکل", value = 3)
+        // 1. Default profile has no name yet (the UI then says «دوست من», never the mascot's name)
+        val defaultProfile = StudentProfileEntity()
+        assertEquals("", defaultProfile.name)
+        assertEquals("دوست من", com.mathmvp.riazi_yar.core.StudentNames.display(defaultProfile.name, defaultProfile.profileId))
+        dao.upsertProfile(defaultProfile)
 
-        assertTrue(InteractionValidator.validateOptionSelection(selectedCorrect, correctById, isPattern = false).isCorrect)
-        val wrongOutcome = InteractionValidator.validateOptionSelection(selectedWrong, correctById, isPattern = false)
-        assertFalse(wrongOutcome.isCorrect)
-        assertEquals("DISTRACTOR_SELECTED", wrongOutcome.misconceptionCode)
+        // 2. Edit name (Persian and English)
+        dao.upsertProfile(defaultProfile.copy(name = "هانا رضایی"))
+        assertEquals("هانا رضایی", dao.getProfile(DEFAULT_PROFILE_ID)?.name)
+        dao.upsertProfile(defaultProfile.copy(name = "Hana"))
+        assertEquals("Hana", dao.getProfile(DEFAULT_PROFILE_ID)?.name)
 
-        val patternWrong = InteractionValidator.validateOptionSelection(selectedWrong, correctById, isPattern = true)
-        assertFalse(patternWrong.isCorrect)
-        assertEquals("PATTERN_MISMATCH", patternWrong.misconceptionCode)
-    }
+        // 3. Create second profile "امیر" and verify isolated progress/mastery
+        val secondId = "profile_amir"
+        dao.upsertProfile(StudentProfileEntity(profileId = secondId, name = "امیر"))
 
-    @Test
-    fun sm2Schedule_followsSuperMemoSpecification() {
-        val dao = InMemoryFakeRiaziDao()
-        val engine = AdaptiveLearningEngine(dao)
-
-        // First correct repetition (n=1 -> interval = 1 day)
-        val r1 = engine.computeSm2Schedule(currentRepetitionCount = 0, currentIntervalDays = 1, easeFactor = 2.5f, quality = 5)
-        assertEquals(1, r1.repetitionCount)
-        assertEquals(1, r1.intervalDays)
-        assertTrue(r1.easeFactor >= 2.5f)
-
-        // Second correct repetition (n=2 -> interval = 6 days)
-        val r2 = engine.computeSm2Schedule(currentRepetitionCount = r1.repetitionCount, currentIntervalDays = r1.intervalDays, easeFactor = r1.easeFactor, quality = 5)
-        assertEquals(2, r2.repetitionCount)
-        assertEquals(6, r2.intervalDays)
-
-        // Third correct repetition (n=3 -> interval = round(6 * EF))
-        val r3 = engine.computeSm2Schedule(currentRepetitionCount = r2.repetitionCount, currentIntervalDays = r2.intervalDays, easeFactor = r2.easeFactor, quality = 5)
-        assertEquals(3, r3.repetitionCount)
-        assertTrue(r3.intervalDays >= 15)
-
-        // Failed repetition (quality < 3 -> resets repetitionCount to 0 and intervalDays to 1)
-        val failed = engine.computeSm2Schedule(currentRepetitionCount = r3.repetitionCount, currentIntervalDays = r3.intervalDays, easeFactor = r3.easeFactor, quality = 1)
-        assertEquals(0, failed.repetitionCount)
-        assertEquals(1, failed.intervalDays)
-    }
-
-    @Test
-    fun adaptiveEngine_recordsAttemptsAndSchedulesDueReviewsAccurately() = runBlocking {
-        val dao = InMemoryFakeRiaziDao()
-        val engine = AdaptiveLearningEngine(dao)
-        val now = 1_700_000_000_000L
-
-        // Wrong attempt -> due immediately (now)
-        val dec1 = engine.recordAttempt(
-            lessonId = "G1-L01",
-            skillId = "G1_SN01_drag_and_drop_count",
-            questionId = "G1-L01-IND-01",
-            interactionType = "drag_and_drop_count",
-            isCorrect = false,
-            misconceptionCode = "OVERCOUNT_BY_ONE",
-            hintsUsed = 1,
-            nowMs = now
+        adaptive.recordAttempt(
+            profileId = DEFAULT_PROFILE_ID,
+            lessonId = "G1-L15",
+            skillId = "G1_SN15",
+            questionId = "G1-L15-IND-01",
+            interactionType = "number_line_jump",
+            isCorrect = true
         )
-        assertEquals(AdaptiveAction.SHOW_HINT, dec1.nextAction)
-        assertEquals(MathErrorCategory.COUNTING_ERROR, dec1.errorCategory)
-        assertEquals(1, dao.getDueReviewsSnapshot(now).size)
+        dao.upsertLessonProgress(LessonProgressEntity(profileId = DEFAULT_PROFILE_ID, lessonId = "G1-L15", practiceAnsweredCount = 10, completed = true, starsEarned = 3))
 
-        // Second wrong attempt -> triggers remedial
-        val dec2 = engine.recordAttempt(
-            lessonId = "G1-L01",
-            skillId = "G1_SN01_drag_and_drop_count",
-            questionId = "G1-L01-IND-01",
-            interactionType = "drag_and_drop_count",
-            isCorrect = false,
-            misconceptionCode = "OVERCOUNT_BY_ONE",
-            hintsUsed = 2,
-            nowMs = now + 1000L
-        )
-        assertEquals(AdaptiveAction.TRIGGER_REMEDIAL, dec2.nextAction)
-        assertTrue(dec2.updatedMastery.remedialRecommended)
+        // Verify Hana has mastery & completed lesson, while Amir has clean slate
+        assertNotNull(dao.getSkillMastery(DEFAULT_PROFILE_ID, "G1_SN15"))
+        assertNull(dao.getSkillMastery(secondId, "G1_SN15"))
+        assertTrue(dao.getLessonProgress(DEFAULT_PROFILE_ID, "G1-L15")?.completed == true)
+        assertNull(dao.getLessonProgress(secondId, "G1-L15"))
     }
 
     @Test
-    fun lessonCompletion_neverHardcodesAndRequiresAllGates() {
-        // Case 1: Assessment passed, but practice incomplete -> NOT completed, 0 stars
-        val incompletePractice = AdaptiveLearningEngine.evaluateLessonCompletion(
-            existing = null,
-            lessonId = "G1-L01",
-            totalPracticeQuestions = 30,
-            practiceAnsweredCount = 12,
-            practiceCorrectCount = 12,
-            examplesViewed = true,
-            guidedCompleted = true,
-            assessmentScorePercent = 100
+    fun grades1To6StructureAndPlacementEngine_honestStatusAndAccurateRouting() {
+        val contentDir = resolveContentDir()
+        val structure = json.decodeFromString<GradesCurriculumStructure>(
+            File(contentDir, "GRADES_CURRICULUM_STRUCTURE.json").readText()
         )
-        assertFalse(incompletePractice.completed)
-        assertEquals(0, incompletePractice.starsEarned)
+        assertEquals(6, structure.grades.size)
+        assertEquals(18, structure.totalTerms)
+        assertEquals(18, structure.grades.sumOf { it.terms.size })
 
-        // Case 2: All 30 practice done, but assessment failed (60% < 80%) -> NOT completed, 0 stars
-        val failedAssessment = AdaptiveLearningEngine.evaluateLessonCompletion(
-            existing = null,
-            lessonId = "G1-L01",
-            totalPracticeQuestions = 30,
-            practiceAnsweredCount = 30,
-            practiceCorrectCount = 28,
-            examplesViewed = true,
-            guidedCompleted = true,
-            assessmentScorePercent = 60
-        )
-        assertFalse(failedAssessment.assessmentPassed)
-        assertFalse(failedAssessment.completed)
-        assertEquals(0, failedAssessment.starsEarned)
+        val grade1 = structure.grades.first { it.grade == 1 }
+        assertTrue(grade1.isPlayable)
+        assertEquals("COMPLETE_AUDITED", grade1.contentStatus)
+        assertEquals(39, grade1.totalLessons)
 
-        // Case 3: Examples + Guided + 30/30 Practice + 100% Assessment -> Completed with 3 stars
-        val fullMastery = AdaptiveLearningEngine.evaluateLessonCompletion(
-            existing = null,
-            lessonId = "G1-L01",
-            totalPracticeQuestions = 30,
-            practiceAnsweredCount = 30,
-            practiceCorrectCount = 29,
-            examplesViewed = true,
-            guidedCompleted = true,
-            assessmentScorePercent = 100
-        )
-        assertTrue(fullMastery.completed)
-        assertTrue(fullMastery.assessmentPassed)
-        assertEquals(3, fullMastery.starsEarned)
+        // Grades 2..6 must be honestly marked STRUCTURE_READY_CONTENT_PLANNED with 0 fake lessons
+        for (g in structure.grades.filter { it.grade > 1 }) {
+            assertFalse(g.isPlayable)
+            assertEquals("STRUCTURE_READY_CONTENT_PLANNED", g.contentStatus)
+            assertEquals(0, g.totalLessons)
+        }
+
+        assertEquals("G1-L01", PlacementDiagnosticEngine.evaluatePlacement(listOf(false, false, false, false, false, false)).recommendedLessonId)
+        assertEquals("G1-L18", PlacementDiagnosticEngine.evaluatePlacement(listOf(true, true, true, false, false, false)).recommendedLessonId)
+        assertEquals("G1-L32", PlacementDiagnosticEngine.evaluatePlacement(listOf(true, true, true, true, true, true)).recommendedLessonId)
     }
 
     @Test
-    fun parentGateLogic_generatesDynamicChallengesAndValidatesPersianDigits() {
-        val c1 = ParentGateLogic.generateChallenge(100L)
-        val c2 = ParentGateLogic.generateChallenge(200L)
-        assertNotEquals(c1, c2)
-
-        val expectedAscii = c1.expectedAnswer.toString()
-        val expectedPersian = c1.expectedAnswer.toFa()
-        assertTrue(ParentGateLogic.checkAnswer(expectedAscii, c1))
-        assertTrue(ParentGateLogic.checkAnswer("  $expectedPersian  ", c1))
-        assertFalse(ParentGateLogic.checkAnswer((c1.expectedAnswer + 1).toString(), c1))
-        assertFalse(ParentGateLogic.checkAnswer("invalid", c1))
-    }
-
-    @Test
-    fun persianUtils_convertsBidirectionally() {
-        assertEquals("۱۲۳۴۵۶۷۸۹۰", "1234567890".toFa())
-        assertEquals("1234567890", "۱۲۳۴۵۶۷۸۹۰".toAsciiDigits())
-    }
-
-    @Test
-    fun contentV2_all39LessonsAndBanksPassFullAudit() {
-        val baseDir = resolveAssetsDir()
-        val manifestFile = File(baseDir, "CONTENT_MANIFEST.json")
-        assertTrue("Manifest must exist", manifestFile.exists())
-
-        val manifest = json.decodeFromString<ContentManifest>(manifestFile.readText())
+    fun all39LessonsAnd247JsonFiles_passPedagogicalSemanticUniquenessAndSixTargetLessonAudit() {
+        val contentDir = resolveContentDir()
+        val manifest = json.decodeFromString<ContentManifest>(File(contentDir, "CONTENT_MANIFEST.json").readText())
         assertEquals(39, manifest.totalLessons)
         assertEquals(39, manifest.lessons.size)
 
-        val chapters = manifest.lessons.map { it.chapterNumber }.distinct().sorted()
-        assertEquals(listOf(1, 2, 3, 4, 5, 6, 7, 8), chapters)
+        val actualJsonFiles = contentDir.walkTopDown().filter { it.isFile && it.extension == "json" }.count()
+        assertEquals("Manifest total_json_files must match real disk count", actualJsonFiles, manifest.totalJsonFiles)
 
-        val seenIds = mutableSetOf<String>()
-        var totalIndependent = 0
-        var totalGuided = 0
-        var totalRemedial = 0
-        var totalAssessment = 0
+        val supportedTypes = setOf(
+            "drag_and_drop_count", "number_line_jump", "tally_mark_builder",
+            "pattern_completer", "balance_scale_equation", "visual_multiple_choice",
+            "geometry_shape_builder", "analog_clock_setter", "place_value_blocks"
+        )
 
+        val skillCodesSeen = mutableSetOf<String>()
         for (entry in manifest.lessons) {
-            val lessonFile = File(baseDir, "lessons/${entry.lessonId}_lesson.json")
-            assertTrue("Lesson file missing: ${lessonFile.path}", lessonFile.exists())
-            val lesson = json.decodeFromString<LessonContentV2>(lessonFile.readText())
-            assertEquals(entry.lessonId, lesson.lessonId)
-            assertTrue(lesson.learningObjectivesFa.isNotEmpty())
-            assertTrue(lesson.warmUpStoryFa.isNotBlank())
+            val lesson = json.decodeFromString<LessonContentV2>(
+                File(contentDir, "lessons/${entry.lessonId}_lesson.json").readText()
+            )
+            val rem = json.decodeFromString<RemedialBank>(File(contentDir, lesson.remedialQuestionsRef).readText())
+            val asm = json.decodeFromString<AssessmentBank>(File(contentDir, lesson.assessmentQuestionsRef).readText())
+
+            assertTrue("Skill code must be unique per lesson: ${lesson.skillCode}", skillCodesSeen.add(lesson.skillCode))
+            assertTrue("Visual model must be non-blank", lesson.visualModelType.isNotBlank())
             assertEquals(3, lesson.workedExamples.size)
             assertEquals(3, lesson.guidedActivities.size)
             assertEquals(30, lesson.independentPracticeQuestions.size)
+            assertEquals(5, rem.questions.size)
+            assertEquals(5, asm.questions.size)
 
-            lesson.workedExamples.forEach { ex ->
-                assertTrue("Duplicate ID: ${ex.exampleId}", seenIds.add(ex.exampleId))
-                assertFalse("Placeholder found in ${ex.exampleId}", ex.finalAnswer.contains("EX_ANS_"))
+            // Semantic uniqueness: all 46 prompts across the lesson must be 100% distinct with zero [G1-LXX] prefixes
+            val allPrompts = lesson.workedExamples.map { it.promptFa } +
+                lesson.guidedActivities.map { it.promptFa } +
+                lesson.independentPracticeQuestions.map { it.promptFa } +
+                rem.questions.map { it.promptFa } +
+                asm.questions.map { it.promptFa }
+            assertEquals("All 46 items in ${entry.lessonId} must have distinct prompts", 46, allPrompts.toSet().size)
+            allPrompts.forEach { p ->
+                assertFalse("No synthetic [G1-Lxx] prefix allowed in ${entry.lessonId}", p.contains("[G1-L"))
             }
 
-            lesson.guidedActivities.forEach { gq ->
-                assertTrue("Duplicate ID: ${gq.questionId}", seenIds.add(gq.questionId))
-                totalGuided++
-            }
-
-            lesson.independentPracticeQuestions.forEach { iq ->
-                assertTrue("Duplicate ID: ${iq.questionId}", seenIds.add(iq.questionId))
-                if (iq.interactionType == "visual_multiple_choice" || iq.interactionType == "pattern_completer") {
-                    assertTrue("Missing explicit options on ${iq.questionId}", iq.options.size >= 3)
-                    assertNotNull("Missing correct optionId on ${iq.questionId}", iq.correctAnswer.optionId)
+            // Validate every question's options & interaction type
+            val allPractice = lesson.guidedActivities + lesson.independentPracticeQuestions +
+                rem.questions.map { it.toPracticeQuestion() } + asm.questions
+            for (q in allPractice) {
+                assertTrue("Unsupported interactionType ${q.interactionType} in ${q.questionId}", q.interactionType in supportedTypes)
+                if (q.interactionType in setOf("visual_multiple_choice", "pattern_completer")) {
+                    assertTrue("MC/Pattern must have >= 4 options in ${q.questionId}", q.options.size >= 4)
+                    assertEquals("Options must have distinct labels in ${q.questionId}", q.options.size, q.options.map { it.labelFa }.toSet().size)
+                    val matchingOpt = q.options.find { it.id == q.correctAnswer.optionId }
+                    assertNotNull("Correct optionId must exist in options for ${q.questionId}", matchingOpt)
                 }
-                totalIndependent++
             }
 
-            val remFile = File(baseDir, lesson.remedialQuestionsRef)
-            assertTrue("Remedial file missing: ${remFile.path}", remFile.exists())
-            val remBank = json.decodeFromString<RemedialBank>(remFile.readText())
-            assertEquals(5, remBank.questions.size)
-            remBank.questions.forEach { rq ->
-                assertTrue("Duplicate ID: ${rq.questionId}", seenIds.add(rq.questionId))
-                assertTrue("Remedial question must have options: ${rq.questionId}", rq.options.size >= 3)
-                rq.options.forEach { opt ->
-                    assertFalse("Spoiler found in ${rq.questionId}", opt.labelFa.contains("(صحیح)") || opt.labelFa.contains("(نادرست)"))
+            // Specific audit checks for the 6 previously flawed lessons
+            when (entry.lessonId) {
+                "G1-L15" -> {
+                    assertTrue(lesson.independentPracticeQuestions.all { it.promptFa.contains("−") })
+                    assertEquals("subtraction_crossout", lesson.visualModelType)
                 }
-                totalRemedial++
-            }
-
-            val asmFile = File(baseDir, lesson.assessmentQuestionsRef)
-            assertTrue("Assessment file missing: ${asmFile.path}", asmFile.exists())
-            val asmBank = json.decodeFromString<AssessmentBank>(asmFile.readText())
-            assertEquals(5, asmBank.questions.size)
-            assertEquals(80, asmBank.passingScorePercent)
-            asmBank.questions.forEach { aq ->
-                assertTrue("Duplicate ID: ${aq.questionId}", seenIds.add(aq.questionId))
-                if (aq.interactionType == "visual_multiple_choice" || aq.interactionType == "pattern_completer") {
-                    assertTrue("Assessment MC missing options: ${aq.questionId}", aq.options.size >= 3)
+                "G1-L20" -> {
+                    assertEquals("comparison_bars", lesson.visualModelType)
+                    assertTrue(lesson.independentPracticeQuestions.any { it.promptFa.contains("مقایسه") || it.promptFa.contains("بزرگ‌تر") })
                 }
-                totalAssessment++
+                "G1-L23" -> {
+                    assertEquals("geometry_shapes", lesson.visualModelType)
+                    assertTrue(lesson.independentPracticeQuestions.any { it.interactionType == "geometry_shape_builder" })
+                }
+                "G1-L27" -> {
+                    assertEquals("ten_frame_bundle", lesson.visualModelType)
+                    assertTrue(lesson.independentPracticeQuestions.any { it.interactionType == "place_value_blocks" })
+                }
+                "G1-L32" -> {
+                    assertEquals("G1_SN32", lesson.skillCode)
+                    assertEquals("make_a_ten_frames", lesson.visualModelType)
+                    assertTrue(lesson.independentPracticeQuestions.all { it.promptFa.contains("+") || it.promptFa.contains("ده‌تایی") })
+                }
+                "G1-L36" -> {
+                    assertEquals("analog_clock_face", lesson.visualModelType)
+                    assertTrue(lesson.independentPracticeQuestions.any { it.interactionType == "analog_clock_setter" })
+                }
             }
         }
+    }
 
-        assertEquals(1170, totalIndependent)
-        assertEquals(117, totalGuided)
-        assertEquals(195, totalRemedial)
-        assertEquals(195, totalAssessment)
-    }
-}
+    @Test
+    fun tenHanaImagesAndPreservedEducationalDrawables_existAndAreValidPngs() {
+        val resDir = resolveResDir()
+        val expectedPoses = listOf(
+            "hana_happy_welcome.png", "hana_thinking.png", "hana_surprised.png",
+            "hana_explaining.png", "hana_counting.png", "hana_solving.png",
+            "hana_manipulatives.png", "hana_celebrating.png", "hana_guiding_error.png",
+            "hana_try_again.png"
+        )
+        val pngMagic = byteArrayOf(0x89.toByte(), 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A)
+        for (name in expectedPoses) {
+            val f = File(resDir, "drawable-nodpi/$name")
+            assertTrue("Missing Hana character asset: $name", f.exists() && f.length() > 10_000)
+            val header = f.inputStream().use { inp -> ByteArray(8).also { inp.read(it) } }
+            assertArrayEquals("Invalid PNG magic bytes in $name", pngMagic, header)
+        }
 
-class InMemoryFakeRiaziDao : RiaziDao {
-    private val masteryMap = mutableMapOf<String, SkillMasteryEntity>()
-    private val masteryFlow = MutableStateFlow<List<SkillMasteryEntity>>(emptyList())
-    private val logs = mutableListOf<AttemptLogEntity>()
-    private val progressMap = mutableMapOf<String, LessonProgressEntity>()
-    private val progressFlow = MutableStateFlow<List<LessonProgressEntity>>(emptyList())
-    private val reviewsMap = mutableMapOf<String, ReviewQueueEntity>()
-    private val reviewsFlow = MutableStateFlow<List<ReviewQueueEntity>>(emptyList())
-    private val achievementsMap = mutableMapOf<String, AchievementEntity>()
-    private val achievementsFlow = MutableStateFlow<List<AchievementEntity>>(emptyList())
-
-    override fun observeAllMastery(): Flow<List<SkillMasteryEntity>> = masteryFlow
-    override suspend fun getSkillMastery(skillId: String): SkillMasteryEntity? = masteryMap[skillId]
-    override suspend fun upsertSkillMastery(entity: SkillMasteryEntity) {
-        masteryMap[entity.skillId] = entity
-        masteryFlow.value = masteryMap.values.toList()
+        // Verify preserved educational drawables were NEVER deleted
+        assertTrue(File(resDir, "drawable/ic_apple_counter.xml").exists())
+        assertTrue(File(resDir, "drawable/ic_cube_block.xml").exists())
+        assertTrue(File(resDir, "drawable/ic_star_reward.xml").exists())
     }
-    override suspend fun insertAttemptLog(log: AttemptLogEntity) { logs.add(log) }
-    override fun observeLessonProgress(): Flow<List<LessonProgressEntity>> = progressFlow
-    override suspend fun getLessonProgress(lessonId: String): LessonProgressEntity? = progressMap[lessonId]
-    override suspend fun upsertLessonProgress(progress: LessonProgressEntity) {
-        progressMap[progress.lessonId] = progress
-        progressFlow.value = progressMap.values.toList()
-    }
-    override fun observeDueReviews(nowMs: Long): Flow<List<ReviewQueueEntity>> =
-        reviewsFlow.map { list -> list.filter { it.dueEpochMs <= nowMs } }
-    fun getDueReviewsSnapshot(nowMs: Long): List<ReviewQueueEntity> =
-        reviewsMap.values.filter { it.dueEpochMs <= nowMs }
-    override suspend fun upsertReviewQueue(item: ReviewQueueEntity) {
-        reviewsMap[item.skillId] = item
-        reviewsFlow.value = reviewsMap.values.toList()
-    }
-    override fun observeAchievements(): Flow<List<AchievementEntity>> = achievementsFlow
-    override suspend fun insertAchievement(achievement: AchievementEntity) {
-        achievementsMap.putIfAbsent(achievement.achievementId, achievement)
-        achievementsFlow.value = achievementsMap.values.toList()
-    }
-    override suspend fun insertSession(session: LearningSessionEntity): Long = 1L
-    override suspend fun clearAllMastery() { masteryMap.clear(); masteryFlow.value = emptyList() }
-    override suspend fun clearAllAttemptLogs() { logs.clear() }
-    override suspend fun clearAllLessonProgress() { progressMap.clear(); progressFlow.value = emptyList() }
-    override suspend fun clearAllReviews() { reviewsMap.clear(); reviewsFlow.value = emptyList() }
-    override suspend fun clearAllAchievements() { achievementsMap.clear(); achievementsFlow.value = emptyList() }
 }

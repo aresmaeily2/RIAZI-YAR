@@ -24,15 +24,6 @@ data class AdaptiveDecision(
 
 class AdaptiveLearningEngine(private val dao: RiaziDao) {
 
-    /**
-     * Authentic SuperMemo SM-2 algorithm:
-     * - If quality < 3: repetitionCount resets to 0, intervalDays resets to 1
-     * - If quality >= 3:
-     *     n = 1 -> interval = 1 day
-     *     n = 2 -> interval = 6 days
-     *     n > 2 -> interval = round(previousInterval * easeFactor)
-     * - EF' = max(1.3, EF + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)))
-     */
     fun computeSm2Schedule(
         currentRepetitionCount: Int,
         currentIntervalDays: Int,
@@ -67,6 +58,7 @@ class AdaptiveLearningEngine(private val dao: RiaziDao) {
     }
 
     suspend fun recordAttempt(
+        profileId: String,
         lessonId: String,
         skillId: String,
         questionId: String,
@@ -77,7 +69,8 @@ class AdaptiveLearningEngine(private val dao: RiaziDao) {
         responseTimeMs: Long = 3000L,
         nowMs: Long = System.currentTimeMillis()
     ): AdaptiveDecision {
-        val current = dao.getSkillMastery(skillId) ?: SkillMasteryEntity(skillId = skillId, lessonId = lessonId)
+        val current = dao.getSkillMastery(profileId, skillId)
+            ?: SkillMasteryEntity(profileId = profileId, skillId = skillId, lessonId = lessonId)
         val quality = when {
             isCorrect && hintsUsed == 0 -> 5
             isCorrect && hintsUsed == 1 -> 4
@@ -97,7 +90,6 @@ class AdaptiveLearningEngine(private val dao: RiaziDao) {
             easeFactor = current.easeFactor,
             quality = quality
         )
-        // If remediation is needed or answer was wrong, review is due immediately (nowMs) so child can practice it
         val nextReviewMs = if (isCorrect) {
             nowMs + sm2.intervalDays * 86_400_000L
         } else {
@@ -111,6 +103,7 @@ class AdaptiveLearningEngine(private val dao: RiaziDao) {
         }
 
         val updated = current.copy(
+            profileId = profileId,
             masteryScore = newScore,
             attemptsCount = current.attemptsCount + 1,
             correctCount = current.correctCount + if (isCorrect) 1 else 0,
@@ -144,38 +137,48 @@ class AdaptiveLearningEngine(private val dao: RiaziDao) {
             else -> "سطح فعلی: $difficulty (تسلط: ${(newScore * 100).roundToInt()}٪)."
         }
 
-        val logEntity = AttemptLogEntity(
+        val log = AttemptLogEntity(
+            profileId = profileId,
             lessonId = lessonId,
             skillId = skillId,
             questionId = questionId,
             interactionType = interactionType,
             isCorrect = isCorrect,
-            misconceptionCode = misconceptionCode,
+            misconceptionCode = if (isCorrect) null else misconceptionCode,
             hintsUsed = hintsUsed,
             responseTimeMs = responseTimeMs,
             timestampEpochMs = nowMs
         )
-        val reviewEntity = ReviewQueueEntity(
+        val reviewItem = ReviewQueueEntity(
+            profileId = profileId,
             skillId = skillId,
             lessonId = lessonId,
             dueEpochMs = nextReviewMs,
             priorityReasonFa = reasonFa
         )
-        val achievementEntity = if (newScore >= 0.85f) {
-            AchievementEntity("ach_${lessonId}_$skillId", "تسلط بر مهارت $skillId در درس $lessonId", nowMs)
+        val masteryAchievement = if (newScore >= 0.85f && current.masteryScore < 0.85f) {
+            AchievementEntity(
+                profileId = profileId,
+                achievementId = "mastery_$skillId",
+                titleFa = "تسلط پایدار در مهارت $skillId (درس $lessonId)",
+                unlockedAtEpochMs = nowMs
+            )
         } else null
 
-        dao.recordAttemptTransaction(updated, logEntity, reviewEntity, achievementEntity)
+        dao.recordAttemptTransaction(updated, log, reviewItem, masteryAchievement)
 
-        return AdaptiveDecision(updated, action, errCat, reasonFa)
+        return AdaptiveDecision(
+            updatedMastery = updated,
+            nextAction = action,
+            errorCategory = errCat,
+            parentExplanationFa = reasonFa
+        )
     }
 
     companion object {
-        /**
-         * Pure function to compute real lesson completion and stars (0..3) without any hardcoded values.
-         */
         fun evaluateLessonCompletion(
             existing: LessonProgressEntity?,
+            profileId: String = DEFAULT_PROFILE_ID,
             lessonId: String,
             totalPracticeQuestions: Int,
             practiceAnsweredCount: Int,
@@ -183,35 +186,35 @@ class AdaptiveLearningEngine(private val dao: RiaziDao) {
             examplesViewed: Boolean,
             guidedCompleted: Boolean,
             assessmentScorePercent: Int,
-            passingThresholdPercent: Int = 80,
-            nowMs: Long = System.currentTimeMillis()
+            passingThresholdPercent: Int = 80
         ): LessonProgressEntity {
-            val safeTotal = max(1, totalPracticeQuestions)
-            val assessmentPassed = assessmentScorePercent >= passingThresholdPercent
+            val safeTotal = totalPracticeQuestions.coerceAtLeast(1)
             val allPracticeDone = practiceAnsweredCount >= safeTotal
-            val completed = examplesViewed && guidedCompleted && allPracticeDone && assessmentPassed
+            val passedAssessment = assessmentScorePercent >= passingThresholdPercent
+            val isFullyCompleted = examplesViewed && guidedCompleted && allPracticeDone && passedAssessment
 
-            val practiceAccuracy = (practiceCorrectCount.toFloat() / safeTotal.toFloat()).coerceIn(0f, 1f)
             val stars = when {
-                !completed -> 0
-                assessmentScorePercent >= 95 && practiceAccuracy >= 0.90f -> 3
-                assessmentScorePercent >= 85 && practiceAccuracy >= 0.75f -> 2
-                else -> 1
+                !passedAssessment -> 0
+                isFullyCompleted && assessmentScorePercent >= 95 -> 3
+                isFullyCompleted && assessmentScorePercent >= 85 -> 2
+                passedAssessment -> 1
+                else -> 0
             }
 
             return LessonProgressEntity(
+                profileId = profileId,
                 lessonId = lessonId,
-                currentQuestionIndex = (existing?.currentQuestionIndex ?: 0).coerceAtMost(safeTotal - 1),
+                currentQuestionIndex = existing?.currentQuestionIndex ?: 0,
                 totalQuestionsCount = safeTotal,
-                practiceAnsweredCount = practiceAnsweredCount,
-                practiceCorrectCount = practiceCorrectCount,
-                examplesViewed = examplesViewed,
-                guidedCompleted = guidedCompleted,
-                assessmentScorePercent = assessmentScorePercent,
-                assessmentPassed = assessmentPassed,
-                completed = completed,
-                starsEarned = max(existing?.starsEarned ?: 0, stars),
-                lastVisitedEpochMs = nowMs
+                practiceAnsweredCount = maxOf(existing?.practiceAnsweredCount ?: 0, practiceAnsweredCount),
+                practiceCorrectCount = maxOf(existing?.practiceCorrectCount ?: 0, practiceCorrectCount),
+                examplesViewed = (existing?.examplesViewed == true) || examplesViewed,
+                guidedCompleted = (existing?.guidedCompleted == true) || guidedCompleted,
+                assessmentScorePercent = maxOf(existing?.assessmentScorePercent ?: 0, assessmentScorePercent),
+                assessmentPassed = (existing?.assessmentPassed == true) || passedAssessment,
+                completed = (existing?.completed == true) || isFullyCompleted,
+                starsEarned = maxOf(existing?.starsEarned ?: 0, stars),
+                lastVisitedEpochMs = System.currentTimeMillis()
             )
         }
     }

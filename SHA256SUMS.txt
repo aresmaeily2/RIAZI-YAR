@@ -1,0 +1,9 @@
+# SHA-256 خروجی‌های ساخت Hana Math 3.0.0
+# منبع: GitHub Actions run 50277310446 (https://github.com/aresmaeily2/RIAZI-YAR/actions/runs/50277310446)
+# commit شاخه: fe9737f9e36bd61b5a5c5330c00fb01ccb2ebd23
+# این فایل‌ها در Artifact با نام hana-math-v3.0.0-artifacts قرار دارند (هنوز در GitHub Release منتشر نشده‌اند).
+# app-release-unsigned.apk و app-release.aab بدون امضای مالک هستند و نسخه نهایی نیستند.
+
+33adabfe037ae6d93c7a4a30b776ff1b4e4582caf3ff50267cb3be28344623e1  app-debug.apk  (12,197,774 bytes)
+40f3efc1de42ce4fc691f75075d52d177a719b7e2c50c450ca30f460acfbd591  app-release-unsigned.apk  (3,108,461 bytes)
+df6250ad131abb2b4e20d0a060352e5f546720eccdb0c05795ee27a7ad2a3b38  app-release.aab  (5,244,333 bytes)

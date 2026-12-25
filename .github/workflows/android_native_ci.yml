@@ -1,8 +1,8 @@
-name: Android Native V2 CI & Release
+name: Hana Math 3.0.0 CI, Emulator & Release
 
 on:
   push:
-    branches: [ "feat/android-native-v2", "master" ]
+    branches: [ "feat/hana-math-v3.0.0", "feat/android-native-v2", "master" ]
     tags: [ "v*" ]
   pull_request:
     branches: [ "master" ]
@@ -10,7 +10,7 @@ on:
 
 jobs:
   build-test-and-lint:
-    name: JDK 17 + Android SDK 35 + Unit Tests + Lint + APK/AAB
+    name: JDK 17 + Android SDK 35 + Unit Tests + Owner Panel Security + Lint + APK/AAB
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
@@ -32,50 +32,110 @@ jobs:
         with:
           gradle-version: '8.10.2'
 
-      - name: Run JUnit Test Suite (All 235 JSONs & Engine)
-        run: ./gradlew testDebugUnitTest --no-daemon --stacktrace
+      - name: Set up Node.js 22 (owner panel uses built-in node:sqlite)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify media-pack math
+        run: python3 tools/media_pack/verify_math.py
+
+      - name: Verify content manifest (SHA-256 of every content file and film) and content audit
+        run: |
+          python3 tools/build_content_manifest.py --check
+          python3 tools/audit_content.py
+
+      - name: Run Owner Panel 8-Digit Security, Persistence & HTTP API Tests
+        working-directory: owner-panel
+        run: npm test
+
+      - name: Run JUnit Test Suite (All 39 Lessons, 247 JSONs, 9 Tools, BiDi, Audio, Profiles)
+        run: ./gradlew testOfflineDebugUnitTest --no-daemon --stacktrace
 
       - name: Run Android Lint Static Analysis
-        run: ./gradlew lintDebug --no-daemon
+        run: ./gradlew lintOfflineDebug --no-daemon
+
+      - name: Decode Release Keystore (only when KEYSTORE_BASE64 secret is configured)
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "KEYSTORE_BASE64 secret is not configured; skipping keystore decode (release will be UNSIGNED)."
+            exit 0
+          fi
+          printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+          chmod 600 "$RUNNER_TEMP/release.keystore"
+          echo "Release keystore decoded."
 
       - name: Assemble Debug & Release APKs and Release AAB
         env:
-          KEYSTORE_PATH: ${{ secrets.KEYSTORE_PATH }}
+          KEYSTORE_PATH: ${{ secrets.KEYSTORE_BASE64 != '' && format('{0}/release.keystore', runner.temp) || '' }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: ./gradlew assembleDebug assembleRelease bundleRelease --no-daemon
 
+      - name: Verify Release APK Signature (fails if release is unsigned)
+        env:
+          HAS_KEYSTORE: ${{ secrets.KEYSTORE_BASE64 != '' }}
+        run: |
+          if [ "$HAS_KEYSTORE" != "true" ]; then
+            echo "Release APK is UNSIGNED because KEYSTORE_BASE64 secret is not configured." > apksigner_verify.txt
+            echo "::warning::Release APK is UNSIGNED because KEYSTORE_BASE64 secret is not configured; signed release is BLOCKED_OWNER_INPUT."
+            exit 0
+          fi
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          : > apksigner_verify.txt
+          for APK in app/build/outputs/apk/offline/release/*.apk app/build/outputs/apk/online/release/*.apk; do
+            echo "== $APK" >> apksigner_verify.txt
+            "$BT/apksigner" verify --verbose --print-certs "$APK" >> apksigner_verify.txt
+            "$BT/zipalign" -c -P 16 4 "$APK" && echo "zipalign: OK" >> apksigner_verify.txt
+          done
+          for AAB in app/build/outputs/bundle/*Release/*.aab; do
+            echo "== $AAB" >> apksigner_verify.txt
+            jarsigner -verify "$AAB" >> apksigner_verify.txt
+          done
+          cat apksigner_verify.txt
+
       - name: Compute SHA-256 Checksums of Artifacts
         run: |
-          sha256sum app/build/outputs/apk/debug/*.apk \
-                    app/build/outputs/apk/release/*.apk \
-                    app/build/outputs/bundle/release/*.aab | tee SHA256SUMS_ARTIFACTS.txt
+          sha256sum app/build/outputs/apk/*/debug/*.apk \
+                    app/build/outputs/apk/*/release/*.apk \
+                    app/build/outputs/bundle/*Release/*.aab | tee SHA256SUMS_ARTIFACTS.txt
 
       - name: Upload JUnit & Lint Reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: qa-test-and-lint-reports
+          name: hana-math-v3.0.0-qa-reports
           path: |
-            app/build/test-results/testDebugUnitTest/*.xml
-            app/build/reports/tests/testDebugUnitTest/
-            app/build/reports/lint-results-debug.*
+            app/build/test-results/testOfflineDebugUnitTest/*.xml
+            app/build/reports/tests/testOfflineDebugUnitTest/
+            app/build/reports/lint-results-offlineDebug.*
 
-      - name: Upload APK & AAB Release Artifacts
+      - name: Upload APK & AAB Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: riazi-yar-v2.1.0-beta.1-artifacts
+          name: hana-math-v3.0.0-artifacts
           path: |
-            app/build/outputs/apk/debug/*.apk
-            app/build/outputs/apk/release/*.apk
-            app/build/outputs/bundle/release/*.aab
+            app/build/outputs/apk/*/debug/*.apk
+            app/build/outputs/apk/*/release/*.apk
+            app/build/outputs/bundle/*Release/*.aab
             SHA256SUMS_ARTIFACTS.txt
 
   instrumented-emulator-tests:
-    name: Connected Android Emulator UI Tests (API 34)
-    runs-on: macos-latest
+    name: Emulator tests Android ${{ matrix.android }} (API ${{ matrix.api }})
+    runs-on: ubuntu-latest
     needs: build-test-and-lint
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { api: 29, android: "10" }
+          - { api: 30, android: "11" }
+          - { api: 31, android: "12" }
+          - { api: 33, android: "13" }
+          - { api: 34, android: "14" }
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -86,16 +146,47 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
+      - name: Enable KVM group permissions on Linux Runner
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
       - name: Setup Gradle 8.10.2
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.10.2'
 
-      - name: Run Compose Instrumentation Tests on Android Emulator
+      - name: Build test APKs before the emulator starts (retries transient Maven 429s)
+        run: |
+          for i in 1 2 3; do
+            ./gradlew --no-daemon assembleOfflineDebug assembleOfflineDebugAndroidTest assembleOnlineDebug && break
+            echo "retry $i"; sleep $((20*i))
+          done
+
+      - name: Run instrumentation, airplane-mode offline check and performance capture
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 34
+          api-level: ${{ matrix.api }}
           arch: x86_64
-          profile: Nexus 6
+          target: google_apis
+          profile: pixel_6
           disable-animations: true
-          script: ./gradlew connectedDebugAndroidTest --no-daemon
+          script: bash tools/ci/emulator_device_report.sh ${{ matrix.android }} ${{ matrix.api }}
+
+      - name: Upload Release Signature Verification Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hana-math-v3.0.0-signing-report-api${{ matrix.api }}
+          path: apksigner_verify.txt
+          if-no-files-found: ignore
+
+      - name: Upload Emulator Screenshots, Logcat & Test XML
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hana-math-v3.0.0-emulator-evidence-api${{ matrix.api }}
+          path: |
+            emulator_evidence/
+            app/build/outputs/androidTest-results/connected/

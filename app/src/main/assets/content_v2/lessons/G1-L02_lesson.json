@@ -2,1234 +2,95 @@
   "lesson_id": "G1-L02",
   "lesson_number": 2,
   "chapter_number": 1,
-  "title_fa": "مفاهیم فضایی (بالا و پایین، چپ و راست)",
+  "term_number": 1,
   "grade": 1,
+  "title_fa": "مفاهیم فضایی (بالا و پایین، چپ و راست)",
+  "skill_code": "G1_SN02",
+  "visual_model_type": "spatial_grid",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PENDING_TEACHER_REVIEW",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «مفاهیم فضایی (بالا و پایین، چپ و راست)» با مدل تصویری زنده (spatial_grid)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «مفاهیم فضایی (بالا و پایین، چپ و راست)» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «مفاهیم فضایی (بالا و پایین، چپ و راست)» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L01: مقایسه و دسته‌بندی اشیاء (رنگ، شکل، اندازه))",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۱ (ترم ۱) می‌خواهیم با هم راز شیرین «مفاهیم فضایی (بالا و پایین، چپ و راست)» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L02-DISC-01",
+    "visual_model_type": "spatial_grid",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «مفاهیم فضایی (بالا و پایین، چپ و راست)» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «مفاهیم فضایی (بالا و پایین، چپ و راست)» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «مفاهیم فضایی (بالا و پایین، چپ و راست)» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۲ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «مفاهیم فضایی (بالا و پایین، چپ و راست)» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۲: در «مفاهیم فضایی (بالا و پایین، چپ و راست)» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری مفاهیم فضایی (بالا و پایین، چپ و راست)",
-      "کاربرد عملی مفاهیم فضایی (بالا و پایین، چپ و راست) در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «مفاهیم فضایی (بالا و پایین، چپ و راست)» (ترم ۱ - فصل ۱)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۲"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 2: یادگیری گام‌به‌گام مفاهیم فضایی (بالا و پایین، چپ و راست) با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «مفاهیم فضایی (بالا و پایین، چپ و راست)» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۲: تسلط گام‌به‌گام بر «مفاهیم فضایی (بالا و پایین، چپ و راست)» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «مفاهیم فضایی (بالا و پایین، چپ و راست)» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L02-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (مفاهیم فضایی (بالا و پایین، چپ و راست)): اگر در سبد اول ۴ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «مفاهیم فضایی (بالا و پایین، چپ و راست)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در تصویرِ روی میز کلاس که {{STUDENT_NAME}} نشان می‌دهد، پرنده روی شاخه بالای درخت نشسته و خرگوش پای تنه درخت است؛ کدام موجود در قسمت «بالا» قرار دارد؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۴ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۵ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «مفاهیم فضایی (بالا و پایین، چپ و راست)» مشخص می‌کنیم (پرنده).",
+        "گام ۲ (راهبرد حل با ابزار): جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن. موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «پرنده» است.",
+        "گام ۳ (نتیجه و کنترل درستی): تشخیص جهت مکانی درست بود: پرنده."
       ],
-      "final_answer": "۵ شیء (پاسخ عددی: ۵)"
+      "final_answer": "پرنده"
     },
     {
       "example_id": "G1-L02-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (مفاهیم فضایی (بالا و پایین، چپ و راست)): اگر در سبد اول ۵ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «مفاهیم فضایی (بالا و پایین، چپ و راست)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در تصویرِ در سبد پیک‌نیک که سارا نشان می‌دهد، کفش‌ها زیر جاکفشی و کلاه روی طبقه بالای جاکفشی است؛ چه چیزی در قسمت «پایین» قرار دارد؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۵ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۶ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «مفاهیم فضایی (بالا و پایین، چپ و راست)» مشخص می‌کنیم (کفش‌ها).",
+        "گام ۲ (راهبرد حل با ابزار): جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن. موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «کفش‌ها» است.",
+        "گام ۳ (نتیجه و کنترل درستی): تشخیص جهت مکانی درست بود: کفش‌ها."
       ],
-      "final_answer": "۶ شیء (پاسخ عددی: ۶)"
+      "final_answer": "کفش‌ها"
     },
     {
       "example_id": "G1-L02-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (مفاهیم فضایی (بالا و پایین، چپ و راست)): اگر در سبد اول ۶ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «مفاهیم فضایی (بالا و پایین، چپ و راست)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در تصویرِ در قفسه کتابخانه که کیان نشان می‌دهد، چراغ به سقف آویزان است و فرش روی کف اتاق پهن شده است؛ کدام مورد در «بالاترین» بخش اتاق است؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۶ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۷ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «مفاهیم فضایی (بالا و پایین، چپ و راست)» مشخص می‌کنیم (چراغ سقفی).",
+        "گام ۲ (راهبرد حل با ابزار): جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن. موقعیت شکل‌ها را نسبت به هم بسنج؛ پاسخ «چراغ سقفی» است.",
+        "گام ۳ (نتیجه و کنترل درستی): تشخیص جهت مکانی درست بود: چراغ سقفی."
       ],
-      "final_answer": "۷ شیء (پاسخ عددی: ۷)"
+      "final_answer": "چراغ سقفی"
     }
   ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L02-IND-01",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱ (مفاهیم فضایی (بالا و پایین، چپ و راست)): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-02",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲ (مفاهیم فضایی (بالا و پایین، چپ و راست)): اگر در دسته اول ۱ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-03",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۳ (مفاهیم فضایی (بالا و پایین، چپ و راست)): در کفه چپ ترازو وزنه ۴ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-04",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۴ (مفاهیم فضایی (بالا و پایین، چپ و راست)): دقیقاً ۵ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-05",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۵ (مفاهیم فضایی (بالا و پایین، چپ و راست)): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-06",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۶ (مفاهیم فضایی (بالا و پایین، چپ و راست)): عدد ۷ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-07",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۷ (مفاهیم فضایی (بالا و پایین، چپ و راست)): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 11
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-08",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۸ (مفاهیم فضایی (بالا و پایین، چپ و راست)): اگر در دسته اول ۴ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-09",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۹ (مفاهیم فضایی (بالا و پایین، چپ و راست)): در کفه چپ ترازو وزنه ۱۰ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-10",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۰ (مفاهیم فضایی (بالا و پایین، چپ و راست)): دقیقاً ۱ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-11",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۱ (مفاهیم فضایی (بالا و پایین، چپ و راست)): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-12",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۲ (مفاهیم فضایی (بالا و پایین، چپ و راست)): عدد ۳ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-13",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۳ (مفاهیم فضایی (بالا و پایین، چپ و راست)): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-14",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۴ (مفاهیم فضایی (بالا و پایین، چپ و راست)): اگر در دسته اول ۲ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-15",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۵ (مفاهیم فضایی (بالا و پایین، چپ و راست)): در کفه چپ ترازو وزنه ۶ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-16",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۶ (مفاهیم فضایی (بالا و پایین، چپ و راست)): دقیقاً ۷ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-17",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۷ (مفاهیم فضایی (بالا و پایین، چپ و راست)): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-18",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۸ (مفاهیم فضایی (بالا و پایین، چپ و راست)): عدد ۹ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-19",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۹ (مفاهیم فضایی (بالا و پایین، چپ و راست)): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 11
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 13
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 14
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-20",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۰ (مفاهیم فضایی (بالا و پایین، چپ و راست)): اگر در دسته اول ۰ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۰ شکل",
-          "value": 0
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۲ شکل",
-          "value": 2
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-21",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۱ (مفاهیم فضایی (بالا و پایین، چپ و راست)): در کفه چپ ترازو وزنه ۲ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-22",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۲ (مفاهیم فضایی (بالا و پایین، چپ و راست)): دقیقاً ۳ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-23",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۳ (مفاهیم فضایی (بالا و پایین، چپ و راست)): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-24",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۴ (مفاهیم فضایی (بالا و پایین، چپ و راست)): عدد ۵ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-25",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۵ (مفاهیم فضایی (بالا و پایین، چپ و راست)): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-26",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۶ (مفاهیم فضایی (بالا و پایین، چپ و راست)): اگر در دسته اول ۳ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L02-IND-27",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۷ (مفاهیم فضایی (بالا و پایین، چپ و راست)): در کفه چپ ترازو وزنه ۸ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-28",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۸ (مفاهیم فضایی (بالا و پایین، چپ و راست)): دقیقاً ۹ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-29",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۹ (مفاهیم فضایی (بالا و پایین، چپ و راست)): روی محور اعداد از صفر شروع کن، ابتدا ۵ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    },
-    {
-      "question_id": "G1-L02-IND-30",
-      "lesson_id": "G1-L02",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۳۰ (مفاهیم فضایی (بالا و پایین، چپ و راست)): عدد ۱ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN02",
-      "options": []
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L02_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L02_assessment.json",
-  "skill_code": "G1_SN02",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «مفاهیم فضایی (بالا و پایین، چپ و راست)» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «مفاهیم فضایی (بالا و پایین، چپ و راست)» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «مفاهیم فضایی (بالا و پایین، چپ و راست)» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۲: سینا و مینا در باغ ریاضی با چالش «مفاهیم فضایی (بالا و پایین، چپ و راست)» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L02-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۲: سینا و مینا در باغ ریاضی با چالش «مفاهیم فضایی (بالا و پایین، چپ و راست)» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «مفاهیم فضایی (بالا و پایین، چپ و راست)»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 2: یادگیری گام‌به‌گام مفاهیم فضایی (بالا و پایین، چپ و راست) با کمک اشیاء ملموس."
-  },
   "guided_activities": [
     {
       "question_id": "G1-L02-GUIDED-01",
@@ -1239,26 +100,49 @@
       "counts_toward_30_quota": false,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (مفاهیم فضایی (بالا و پایین، چپ و راست)): با راهنمایی گام‌به‌گام، مقدار ۵ را روی ابزار بساز.",
-      "options": [],
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در تصویرِ نیلوفر، ستاره وسط است؛ سیب سمتِ چپِ ستاره و کتاب سمتِ راستِ ستاره است. کدام یکی «سمتِ راستِ» ستاره است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "مداد زرد",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "کتاب آبی 📘",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "سیب سرخ 🍎",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ستاره ⭐",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "سیب، ستاره، کتاب"
       },
       "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "دست راستت را بالا ببر و ببین کدام چیز در آن طرفِ ستاره است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کتاب آبی 📘.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کتاب آبی 📘."
       }
     },
     {
@@ -1269,26 +153,49 @@
       "counts_toward_30_quota": false,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (مفاهیم فضایی (بالا و پایین، چپ و راست)): با راهنمایی گام‌به‌گام، مقدار ۶ را روی ابزار بساز.",
-      "options": [],
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ پویا، عروسک وسط است؛ توپ سمتِ چپِ عروسک و ماشین سمتِ راستِ عروسک است. کدام یکی «سمتِ چپِ» عروسک است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "قطار",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "توپ سبز 🟢",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ماشین 🚗",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "عروسک 🧸",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "توپ سبز 🟢"
       },
       "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "دست چپت را بالا ببر و ببین کدام چیز در آن طرفِ عروسک است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: توپ سبز 🟢.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: توپ سبز 🟢."
       }
     },
     {
@@ -1299,27 +206,1644 @@
       "counts_toward_30_quota": false,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (مفاهیم فضایی (بالا و پایین، چپ و راست)): با راهنمایی گام‌به‌گام، مقدار ۷ را روی ابزار بساز.",
-      "options": [],
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی سفره‌ی مینا، بشقاب وسط است؛ لیوان سمتِ چپِ بشقاب و قاشق سمتِ راستِ بشقاب است. قاشق کدام طرفِ بشقاب است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "سمت چپ بشقاب",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "زیر بشقاب",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "بالای سقف",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "سمت راست بشقاب",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مفاهیم فضایی (بالا و پایین، چپ و راست)"
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "سمت راست بشقاب"
       },
       "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "اول دست راست و دست چپت را پیدا کن، بعد ببین قاشق کنارِ کدام دست است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: سمت راست بشقاب.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: سمت راست بشقاب."
       }
     }
-  ]
+  ],
+  "independent_practice_questions": [
+    {
+      "question_id": "G1-L02-IND-01",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "آرش سه شکل را پشتِ سرِ هم چیده است: مثلث، دایره، مربع. کدام شکل «بینِ» مثلث و مربع است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ستاره",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دایره آبی 🔵",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مثلث 🔺",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "مربع 🟩",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "مثلث، دایره، مربع"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "شکلی که وسطِ دو شکلِ دیگر است را پیدا کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: دایره آبی 🔵.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: دایره آبی 🔵."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-02",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ رها، ماهی قرمز داخلِ تنگِ آب است و گربه از بیرونِ تنگ نگاه می‌کند. چه چیزی «داخلِ» تنگ است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ماهی قرمز",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "گربه",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "قفس پرنده",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "پروانه",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "ماهی قرمز"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "به آبِ داخلِ تنگ نگاه کن؛ چه چیزی در آن شنا می‌کند؟",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: ماهی قرمز.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: ماهی قرمز."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-03",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ امید، مدادهای رنگی داخلِ جامدادی‌اند و خط‌کش بیرونِ جامدادی است. کدام وسیله «بیرونِ» جامدادی است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "مداد آبی",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "مداد سبز",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "خط‌کش",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "مداد قرمز",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "خط‌کش"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "ببین کدام وسیله داخلِ جامدادی جا نشده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: خط‌کش.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: خط‌کش."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-04",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در تصویرِ ترانه، هواپیما بالای ابرها پرواز می‌کند و کشتی روی دریا می‌رود. کدام یکی «پایین‌تر» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "کشتی روی دریا",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "هواپیما",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "خورشید",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ستاره آسمان",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "هواپیما، ابر، کشتی، دریا"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "آسمان بالاست و دریا پایین؛ ببین کدام چیز نزدیکِ دریاست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کشتی روی دریا.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کشتی روی دریا."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-05",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ امیر، پرنده بالای درخت روی شاخه نشسته و خرگوش پایینِ درخت است. کدام یکی «بالا» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "خرگوش",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ریشه درخت",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "چمن پایین",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "پرنده",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "پرنده"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "به نوکِ درخت نگاه کن؛ چه کسی آنجا نشسته است؟",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: پرنده.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: پرنده."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-06",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ نرگس، کفش‌ها پایینِ جاکفشی‌اند و کلاه بالای آن است. چه چیزی «پایین» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت بالای دیوار",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "کفش‌ها",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "کلاه",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "آینه دیواری",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "کفش‌ها"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "با دستت پایین را نشان بده و ببین در تصویر چه چیزی آنجاست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کفش‌ها.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کفش‌ها."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-07",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در اتاقِ پارسا، چراغ از سقف آویزان است و فرش روی زمین پهن است. کدام یکی از همه «بالاتر» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "پایه مبل",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دمپایی",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "چراغ سقفی",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "فرش اتاق",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "اتاق: چراغ و فرش"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "سرت را بالا بگیر و ببین نزدیکِ سقف چه چیزی است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: چراغ سقفی.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: چراغ سقفی."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-08",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ بهار، ستاره وسط است؛ سیب سمتِ چپِ ستاره و کتاب سمتِ راستِ ستاره است. کدام یکی «سمتِ راستِ» ستاره است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "سیب سرخ 🍎",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ستاره ⭐",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مداد زرد",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "کتاب آبی 📘",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "کتاب آبی 📘"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "دست راستت را بالا ببر و ببین کدام چیز در آن طرفِ ستاره است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کتاب آبی 📘.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کتاب آبی 📘."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-09",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ {{STUDENT_NAME}}، عروسک وسط است؛ توپ سمتِ چپِ عروسک و ماشین سمتِ راستِ عروسک است. کدام یکی «سمتِ چپِ» عروسک است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ماشین 🚗",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "عروسک 🧸",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "قطار",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "توپ سبز 🟢",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "توپ سبز 🟢"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "دست چپت را بالا ببر و ببین کدام چیز در آن طرفِ عروسک است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: توپ سبز 🟢.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: توپ سبز 🟢."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-10",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "روی سفره‌ی سارا، بشقاب وسط است؛ لیوان سمتِ چپِ بشقاب و قاشق سمتِ راستِ بشقاب است. قاشق کدام طرفِ بشقاب است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "بالای سقف",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "سمت راست بشقاب",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "سمت چپ بشقاب",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "زیر بشقاب",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "لیوان، بشقاب، قاشق"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "اول دست راست و دست چپت را پیدا کن، بعد ببین قاشق کنارِ کدام دست است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: سمت راست بشقاب.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: سمت راست بشقاب."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-11",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کیان سه شکل را پشتِ سرِ هم چیده است: مثلث، دایره، مربع. کدام شکل «بینِ» مثلث و مربع است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "مثلث 🔺",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "مربع 🟩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ستاره",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دایره آبی 🔵",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "دایره آبی 🔵"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "شکلی که وسطِ دو شکلِ دیگر است را پیدا کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: دایره آبی 🔵.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: دایره آبی 🔵."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-12",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ نیلوفر، ماهی قرمز داخلِ تنگِ آب است و گربه از بیرونِ تنگ نگاه می‌کند. چه چیزی «داخلِ» تنگ است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "قفس پرنده",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "پروانه",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ماهی قرمز",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "گربه",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "ماهی قرمز"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "به آبِ داخلِ تنگ نگاه کن؛ چه چیزی در آن شنا می‌کند؟",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: ماهی قرمز.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: ماهی قرمز."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-13",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در تصویرِ پویا، مدادهای رنگی داخلِ جامدادی‌اند و خط‌کش بیرونِ جامدادی است. کدام وسیله «بیرونِ» جامدادی است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "خط‌کش",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "مداد قرمز",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مداد آبی",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "مداد سبز",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "جامدادی: مدادها و خط‌کش"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "ببین کدام وسیله داخلِ جامدادی جا نشده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: خط‌کش.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: خط‌کش."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-14",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ مینا، هواپیما بالای ابرها پرواز می‌کند و کشتی روی دریا می‌رود. کدام یکی «پایین‌تر» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "خورشید",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ستاره آسمان",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "کشتی روی دریا",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "هواپیما",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "کشتی روی دریا"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "آسمان بالاست و دریا پایین؛ ببین کدام چیز نزدیکِ دریاست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کشتی روی دریا.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کشتی روی دریا."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-15",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ آرش، پرنده بالای درخت روی شاخه نشسته و خرگوش پایینِ درخت است. کدام یکی «بالا» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "چمن پایین",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "پرنده",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "خرگوش",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ریشه درخت",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "پرنده"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "به نوکِ درخت نگاه کن؛ چه کسی آنجا نشسته است؟",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: پرنده.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: پرنده."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-16",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در تصویرِ رها، کفش‌ها پایینِ جاکفشی‌اند و کلاه بالای آن است. چه چیزی «پایین» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "کلاه",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "آینه دیواری",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت بالای دیوار",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "کفش‌ها",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "جاکفشی: کلاه و کفش‌ها"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "با دستت پایین را نشان بده و ببین در تصویر چه چیزی آنجاست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کفش‌ها.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کفش‌ها."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-17",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در اتاقِ امید، چراغ از سقف آویزان است و فرش روی زمین پهن است. کدام یکی از همه «بالاتر» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "چراغ سقفی",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "فرش اتاق",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "پایه مبل",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دمپایی",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "چراغ سقفی"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "سرت را بالا بگیر و ببین نزدیکِ سقف چه چیزی است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: چراغ سقفی.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: چراغ سقفی."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-18",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ ترانه، ستاره وسط است؛ سیب سمتِ چپِ ستاره و کتاب سمتِ راستِ ستاره است. کدام یکی «سمتِ راستِ» ستاره است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "مداد زرد",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "کتاب آبی 📘",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "سیب سرخ 🍎",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ستاره ⭐",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "کتاب آبی 📘"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "دست راستت را بالا ببر و ببین کدام چیز در آن طرفِ ستاره است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کتاب آبی 📘.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کتاب آبی 📘."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-19",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در تصویرِ امیر، عروسک وسط است؛ توپ سمتِ چپِ عروسک و ماشین سمتِ راستِ عروسک است. کدام یکی «سمتِ چپِ» عروسک است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "قطار",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "توپ سبز 🟢",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ماشین 🚗",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "عروسک 🧸",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "توپ، عروسک، ماشین"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "دست چپت را بالا ببر و ببین کدام چیز در آن طرفِ عروسک است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: توپ سبز 🟢.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: توپ سبز 🟢."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-20",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی سفره‌ی نرگس، بشقاب وسط است؛ لیوان سمتِ چپِ بشقاب و قاشق سمتِ راستِ بشقاب است. قاشق کدام طرفِ بشقاب است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "سمت چپ بشقاب",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "زیر بشقاب",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "بالای سقف",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "سمت راست بشقاب",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "سمت راست بشقاب"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "اول دست راست و دست چپت را پیدا کن، بعد ببین قاشق کنارِ کدام دست است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: سمت راست بشقاب.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: سمت راست بشقاب."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-21",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پارسا سه شکل را پشتِ سرِ هم چیده است: مثلث، دایره، مربع. کدام شکل «بینِ» مثلث و مربع است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ستاره",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دایره آبی 🔵",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مثلث 🔺",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "مربع 🟩",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "دایره آبی 🔵"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "شکلی که وسطِ دو شکلِ دیگر است را پیدا کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: دایره آبی 🔵.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: دایره آبی 🔵."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-22",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در تصویرِ بهار، ماهی قرمز داخلِ تنگِ آب است و گربه از بیرونِ تنگ نگاه می‌کند. چه چیزی «داخلِ» تنگ است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ماهی قرمز",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "گربه",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "قفس پرنده",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "پروانه",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تنگ آب: ماهی و گربه"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "به آبِ داخلِ تنگ نگاه کن؛ چه چیزی در آن شنا می‌کند؟",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: ماهی قرمز.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: ماهی قرمز."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-23",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ {{STUDENT_NAME}}، مدادهای رنگی داخلِ جامدادی‌اند و خط‌کش بیرونِ جامدادی است. کدام وسیله «بیرونِ» جامدادی است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "مداد آبی",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "مداد سبز",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "خط‌کش",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "مداد قرمز",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "خط‌کش"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "ببین کدام وسیله داخلِ جامدادی جا نشده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: خط‌کش.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: خط‌کش."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-24",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ سارا، هواپیما بالای ابرها پرواز می‌کند و کشتی روی دریا می‌رود. کدام یکی «پایین‌تر» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "کشتی روی دریا",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "هواپیما",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "خورشید",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ستاره آسمان",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "کشتی روی دریا"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "آسمان بالاست و دریا پایین؛ ببین کدام چیز نزدیکِ دریاست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کشتی روی دریا.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کشتی روی دریا."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-25",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در تصویرِ کیان، پرنده بالای درخت روی شاخه نشسته و خرگوش پایینِ درخت است. کدام یکی «بالا» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "خرگوش",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ریشه درخت",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "چمن پایین",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "پرنده",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "درخت: پرنده و خرگوش"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "به نوکِ درخت نگاه کن؛ چه کسی آنجا نشسته است؟",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: پرنده.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: پرنده."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-26",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ نیلوفر، کفش‌ها پایینِ جاکفشی‌اند و کلاه بالای آن است. چه چیزی «پایین» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت بالای دیوار",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "کفش‌ها",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "کلاه",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "آینه دیواری",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "کفش‌ها"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "با دستت پایین را نشان بده و ببین در تصویر چه چیزی آنجاست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کفش‌ها.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کفش‌ها."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-27",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در اتاقِ پویا، چراغ از سقف آویزان است و فرش روی زمین پهن است. کدام یکی از همه «بالاتر» است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "پایه مبل",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دمپایی",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "چراغ سقفی",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "فرش اتاق",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "چراغ سقفی"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "سرت را بالا بگیر و ببین نزدیکِ سقف چه چیزی است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: چراغ سقفی.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: چراغ سقفی."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-28",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "در تصویرِ مینا، ستاره وسط است؛ سیب سمتِ چپِ ستاره و کتاب سمتِ راستِ ستاره است. کدام یکی «سمتِ راستِ» ستاره است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "سیب سرخ 🍎",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ستاره ⭐",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "مداد زرد",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "کتاب آبی 📘",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "سیب، ستاره، کتاب"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "دست راستت را بالا ببر و ببین کدام چیز در آن طرفِ ستاره است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: کتاب آبی 📘.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: کتاب آبی 📘."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-29",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در تصویرِ آرش، عروسک وسط است؛ توپ سمتِ چپِ عروسک و ماشین سمتِ راستِ عروسک است. کدام یکی «سمتِ چپِ» عروسک است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ماشین 🚗",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "عروسک 🧸",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "قطار",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "توپ سبز 🟢",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "توپ سبز 🟢"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "دست چپت را بالا ببر و ببین کدام چیز در آن طرفِ عروسک است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: توپ سبز 🟢.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: توپ سبز 🟢."
+      }
+    },
+    {
+      "question_id": "G1-L02-IND-30",
+      "lesson_id": "G1-L02",
+      "skill_code": "G1_SN02",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی سفره‌ی رها، بشقاب وسط است؛ لیوان سمتِ چپِ بشقاب و قاشق سمتِ راستِ بشقاب است. قاشق کدام طرفِ بشقاب است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "بالای سقف",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "سمت راست بشقاب",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "سمت چپ بشقاب",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "زیر بشقاب",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "سمت راست بشقاب"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "جهت بالا، پایین، چپ و راست را با دست خودت امتحان کن.",
+        "scaffolded_hint_fa": "اول دست راست و دست چپت را پیدا کن، بعد ببین قاشق کنارِ کدام دست است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تشخیص جهت مکانی درست بود: سمت راست بشقاب.",
+        "post_submit_feedback_fa": "تشخیص جهت مکانی درست بود: سمت راست بشقاب."
+      }
+    }
+  ],
+  "remedial_questions_ref": "remedial/G1-L02_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L02_assessment.json"
 }

@@ -1,176 +1,210 @@
 {
   "lesson_id": "G1-L12",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L12-ASM-01",
       "lesson_id": "G1-L12",
+      "skill_code": "G1_SN12",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (ترکیب اعداد تا ۵ (دوست‌های عدد ۵)): حاصل ترکیب ۵ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_4",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «ترکیب اعداد تا ۵ (دوست‌های عدد ۵)»، مقدار هدف ۷ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN12",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "ترکیب اعداد تا ۵ (دوست‌های عدد ۵)"
-      },
+      "prompt_fa": "امروز صبح، روی فرش اتاق کنار دستِ ترانه، ۵ مدادشمعی در ظرف اول و ۰ مدادشمعی در ظرف دوم است؛ حاصل ⁦۵ + ۰ = ؟⁩ چند مدادشمعی می‌شود؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "۳ مدادشمعی",
+          "value": 3
         },
         {
           "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "۲ مدادشمعی",
+          "value": 2
         },
         {
           "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "۵ مدادشمعی",
+          "value": 5
         },
         {
           "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "۴ مدادشمعی",
+          "value": 4
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۵ + ۰ = ۵⁩"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۵ + ۰ = ۵⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۵ + ۰ = ۵⁩."
+      }
     },
     {
       "question_id": "G1-L12-ASM-02",
       "lesson_id": "G1-L12",
+      "skill_code": "G1_SN12",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (ترکیب اعداد تا ۵ (دوست‌های عدد ۵)): به تعداد ۹ سیب داخل سبد قرار بده.",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "{{STUDENT_NAME}} اصلاً دفترچه ندارد (۰ تا). چند دفترچه لازم دارد تا ۵ تا شود؟ ⁦۰ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۰ + ۵ = ۵⁩"
+      },
       "correct_answer": {
-        "value": 9,
+        "value": 5,
         "option_id": null,
-        "canonical_form": "VAL_9"
+        "canonical_form": "VAL_5"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «ترکیب اعداد تا ۵ (دوست‌های عدد ۵)»، مقدار هدف ۹ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN12",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "ترکیب اعداد تا ۵ (دوست‌های عدد ۵)"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۰ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۰ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩.",
+        "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۰ + ۵ = ۵⁩."
+      }
     },
     {
       "question_id": "G1-L12-ASM-03",
       "lesson_id": "G1-L12",
+      "skill_code": "G1_SN12",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (ترکیب اعداد تا ۵ (دوست‌های عدد ۵)): عدد ۲ را با چوب‌خط استاندارد نشان بده.",
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "امروز صبح، مینا کنار تخته کلاس ابتدا ۱ سنجاقک داشت و ۴ سنجاقک دیگر به آن از مادرش گرفت؛ مجموع (⁦۱ + ۴ = ؟⁩) را در سبد شمارش بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۱ + ۴ = ۵⁩"
+      },
       "correct_answer": {
-        "value": 2,
+        "value": 5,
         "option_id": null,
-        "canonical_form": "VAL_2"
+        "canonical_form": "VAL_5"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «ترکیب اعداد تا ۵ (دوست‌های عدد ۵)»، مقدار هدف ۲ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN12",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "ترکیب اعداد تا ۵ (دوست‌های عدد ۵)"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دسته ۱تایی و ۴تایی را با هم در سبد بگذار.",
+        "scaffolded_hint_fa": "در مجموع ۵ سنجاقک در سبد قرار می‌گیرد.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع شکل‌ها درست است: ⁦۱ + ۴ = ۵⁩.",
+        "post_submit_feedback_fa": "مجموع شکل‌ها درست است: ⁦۱ + ۴ = ۵⁩."
+      }
     },
     {
       "question_id": "G1-L12-ASM-04",
       "lesson_id": "G1-L12",
+      "skill_code": "G1_SN12",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (ترکیب اعداد تا ۵ (دوست‌های عدد ۵)): مهره را روی محور اعداد به عدد ۴ برسان.",
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "امیر ۲ صدف دریایی دارد. چند صدف دریایی دیگر لازم دارد تا ۵ تا شود؟ ⁦۲ + □ = ۵⁩ — جواب را در کفه راست ترازو بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "⁦۲ + ۳ = ۵⁩"
+      },
       "correct_answer": {
-        "value": 4,
+        "value": 3,
         "option_id": null,
-        "canonical_form": "VAL_4"
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «ترکیب اعداد تا ۵ (دوست‌های عدد ۵)»، مقدار هدف ۴ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN12",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "ترکیب اعداد تا ۵ (دوست‌های عدد ۵)"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۲ شروع کن و تا ۵ جلو برو.",
+        "scaffolded_hint_fa": "با انگشت‌هایت بشمار: بعد از ۲ هر عددی که تا ۵ می‌گویی یک انگشت باز کن؛ چند انگشت باز شد؟",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩.",
+        "post_submit_feedback_fa": "ترکیب عدد ۵ کامل شد: ⁦۲ + ۳ = ۵⁩."
+      }
     },
     {
       "question_id": "G1-L12-ASM-05",
       "lesson_id": "G1-L12",
+      "skill_code": "G1_SN12",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (ترکیب اعداد تا ۵ (دوست‌های عدد ۵)): ترازو را برای وزنه هدف ۶ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی نیمکت حیاط کنار دستِ سارا، ۳ فرفره رنگی در ظرف اول و ۲ فرفره رنگی در ظرف دوم است؛ حاصل ⁦۳ + ۲ = ؟⁩ چند فرفره می‌شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۴ فرفره",
+          "value": 4
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ فرفره",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ فرفره",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ فرفره",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "⁦۳ + ۲ = ۵⁩"
+      },
       "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
+        "value": 5,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «ترکیب اعداد تا ۵ (دوست‌های عدد ۵)»، مقدار هدف ۶ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN12",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "ترکیب اعداد تا ۵ (دوست‌های عدد ۵)"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو دسته را روی هم بشمار.",
+        "scaffolded_hint_fa": "حاصل برابر ۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! پاسخ درست: ⁦۳ + ۲ = ۵⁩.",
+        "post_submit_feedback_fa": "پاسخ درست: ⁦۳ + ۲ = ۵⁩."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

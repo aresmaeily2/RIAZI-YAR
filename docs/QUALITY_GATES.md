@@ -1,20 +1,50 @@
-# وضعیت ۱۶ گیت کیفیت اجباری (`docs/QUALITY_GATES.md`)
+# گیت‌های کیفیت — Hana Math 3.0.0 (به‌روزرسانی 2026-12-18)
 
-| کد گیت | عنوان گیت | معیار عبور | وضعیت واقعی | شاهد و مستند |
-|---|---|---|---|---|
-| **G1** | Source Integrity | صحت ZIP، هش‌ها، حفظ تاریخچه Flutter و نبود فایل مفقود | **TESTED / VERIFIED** | `docs/handoff/ZIP_INTEGRITY_REPORT.md`، تگ `archive/flutter-v1.0.3`، پوشه `legacy/flutter-v1.0.3/` |
-| **G2** | Architecture | معماری Native لایه‌ای با Kotlin، Compose، Room v3 و DataStore | **TESTED / VERIFIED** | `docs/ARCHITECTURE.md`، بیلد موفق Gradle |
-| **G3** | Content | اعتبارسنجی ۱۰۰٪ از ۲۳۵ فایل JSON و ۱,۷۹۴ آیتم (۰ خطا، ۰ تکرار، ۰ لو رفتن پاسخ) | **TESTED / VERIFIED** | تست `contentV2_all39LessonsAndBanksPassFullAudit` (Exit Code 0) |
-| **G4** | Interaction | اجرای واقعی هر ۶ نوع Interaction با داده واقعی JSON | **TESTED / VERIFIED** | `InteractionRouter.kt`، `InteractionValidatorTest.kt` |
-| **G5** | Educational Flow | مسیر کامل کشف مفهوم، مثال، فعالیت هدایت‌شده، تمرین، جبرانی و سنجش ۸۰٪ | **TESTED / VERIFIED** | `AppNavigation.kt`، تست `lessonCompletion_neverHardcodesAndRequiresAllGates` |
-| **G6** | Persistence | ذخیره تراکنشی در Room، مهاجرت `MIGRATION_1_2` و `MIGRATION_2_3` و حفظ اندیس تمرین | **TESTED / VERIFIED** | `RiaziDatabase.kt`، `RiaziViewModel.kt` |
-| **G7** | Adaptive Learning | الگوریتم استاندارد SuperMemo SM-2 و صف مرور واقعی (`dueEpochMs <= nowMs`) | **TESTED / VERIFIED** | تست `sm2Schedule_followsSuperMemoSpecification` |
-| **G8** | UI/UX | رابط فارسی RTL، فونت وزیرمتن، اندازه لمس حداقل 56dp، TalkBack semantics | **IMPLEMENTED & TESTED** | `Theme.kt`، `InteractionRouter.kt`، `AppNavigation.kt` |
-| **G9** | Unit/Integration Tests | صفر تست شکست‌خورده و صفر تست Skip در اجرای واقعی JUnit | **TESTED (11/11 PASS)** | `TEST-com.mathmvp.riazi_yar.InteractionValidatorTest.xml` |
-| **G10** | Lint/Static Analysis | اجرای موفق `./gradlew lintDebug` و بیلد بدون خطای کامپایل | **TESTED (PASS)** | `app/build/reports/lint-results-debug.html` |
-| **G11** | Emulator | اجرای شبیه‌ساز سخت‌افزاری Android | **BLOCKED (Local KVM) / CI Configured** | نبود `/dev/kvm` در کانتینر؛ تعبیه در `.github/workflows/android_native_ci.yml` + شبیه‌ساز وب |
-| **G12** | Security/Privacy | صفر Secret افشاشده، صفر مجوز سیستمی و `allowBackup="false"` | **TESTED / VERIFIED** | خروجی `aapt2 dump permissions` در `docs/SECURITY_PRIVACY.md` |
-| **G13** | CI/CD | فایل Workflow کامل و آماده اجرا در GitHub Actions | **IMPLEMENTED (Awaiting GitHub Push Token)** | `.github/workflows/android_native_ci.yml` |
-| **G14** | Release Artifacts | تولید واقعی `app-debug.apk`، `app-release-unsigned.apk` و `app-release.aab` با هش SHA-256 | **TESTED / VERIFIED (Signing BLOCKED on Owner Keystore)** | فایل‌های تولیدشده در `app/build/outputs/` با هش‌های ثبت‌شده |
-| **G15** | Teacher Review | تأیید کتبی انسانی متخصص آموزش پایه اول | **BLOCKED (`PEDAGOGICAL_PENDING_TEACHER_REVIEW`)** | طبق دستورالعمل، بدون تأیید انسانی معلم ادعای تأیید آموزشی نمی‌شود |
-| **G16** | Independent Audit | بازبینی مستقل Diff، تست‌ها، بیلد و رفع تمام ۱۱ یافته بحرانی | **TESTED / VERIFIED** | `docs/handoff/SOURCE_AUDIT.md` و `docs/FINAL_AUDIT_REPORT.md` |
+شاهد اصلی: اجرای CI https://github.com/aresmaeily2/RIAZI-YAR/actions/runs/50277310446 (commit `fe9737f`).
+علامت‌ها: PASS = با شاهد واقعی تأیید شد؛ PARTIAL = بخشی تأیید شد؛ FAIL/BLOCKED = عبور نکرده.
+
+## گیت ۱ — GitHub
+- شاخه سالم و همگام با `master` (merge-base `a020776`، ۰ عقب): **PASS**
+- هیچ secret در مخزن: **PASS**
+- کامیت همه تغییرات: **PASS**
+- PR نسخه ۳: **ساخته شد** (جزئیات در پیام نهایی و `docs/GITHUB_RELEASE_REPORT.md`)
+- CI موفق با لینک: **PASS** — اجرای 50277310446 (هر دو Job)
+
+## گیت ۲ — محتوای آموزشی: **PARTIAL**
+- ۳۹ درس ممیزی ساختاری و محاسباتی شد؛ ۰ خطا در ۵۳۳ جواب بازمحاسبه‌شده: PASS
+- ۱۷۹ پرامپت تکراری؛ ۱۱۴۴ سؤال بدون بازبینی انسانی؛ متن‌های قالبی: **FAIL**
+- مدل دیداری اختصاصی: ۱۸ نوع اختصاصی PASS؛ ۱۶ نوع فقط مدل عمومی سیب: **FAIL**
+- ابزار تعاملی واقعی (`InteractionRouter`، شش ابزار + آزمون تعریف سطح): PASS (تست واحد و UI)
+- محتوای پایه‌های ۲ تا ۶: صرفاً ساختار: **NOT DONE (صادقانه اعلام‌شده)**
+- تأیید معلم رسمی: **BLOCKED**
+
+## گیت ۳ — هویت بصری: **PARTIAL / NOT DONE**
+- ۱۰ تصویر PNG هانا با امضای معتبر و نمایش در برنامه: PASS (اسکرین‌شات واقعی)
+- حذف ماسکوت قدیمی بی‌استفاده (جغد): PASS (`fe9737f`)
+- حفظ اشیای آموزشی اصلی: PASS
+- یکپارچگی هویت هانا بین PNG و پرامپت ویدیو: **FAIL (ناهماهنگ)**
+- تصاویر اختصاصی ۳۹ درس: **NOT DONE**
+- فیلم/انیمیشن در برنامه: **NOT DONE**
+
+## گیت ۴ — صوت و زبان: **PARTIAL**
+- منطق صوت، جلوگیری از هم‌پوشانی، fallback، پخش/توقف/ادامه/تکرار در تست واحد: PASS
+- BiDi و نمایش LTR فرمول‌ها: PASS (تست واحد)
+- پخش واقعی صدای فارسی روی دستگاه/شبیه‌ساز: **تأیید نشده** (`tts_dumpsys.txt` خالی)
+
+## گیت ۵ — شخصی‌سازی و تعامل: **PASS (در محدوده تست‌شده)**
+- نام پیش‌فرض «هانا» و قابلیت تغییر: PASS (تست UI `homeWelcome...ProfileEdit...` و تست واحد چندپروفایلی)
+- چند پروفایل مستقل و ذخیره پایدار: PASS (تست واحد + تست relaunch)
+- ابزارها و آزمون/بازخورد: PASS (تست UI و واحد)
+
+## گیت ۶ — امنیت و پنل مالک: **PASS (با یک تبصره)**
+- کد ۸ رقمی، رد ۶ رقمی، salt+hash، انقضا، یک‌بارمصرف، ۳ تلاش/قفل، CSRF، مسدودسازی Push بدون تأیید، پاک‌سازی log، **پایداری پس از Restart**: PASS (۷/۷ تست محلی و CI)
+- تبصره: `/api/auth/history` بدون احراز هویت (فقط داده پاک‌سازی‌شده)
+
+## گیت ۷ — تست Android: **PASS** (با تبصره صوت)
+- تست واحد ۷/۷ PASS؛ Lint ۰ خطا/۱۸ هشدار PASS؛ Build debug/release/AAB PASS؛
+  نصب روی شبیه‌ساز API 34 PASS؛ اجرای تست UI PASS (۱/۱)؛ ۰ FATAL EXCEPTION در logcat؛
+  اسکرین‌شات صفحه خانه بررسی شد.
+- تبصره: صوت واقعی و اندازه صفحه‌های مختلف (تبلت/گوشی کوچک) جداگانه آزمایش نشد؛ آنچه دیده شد صفحه ۱۰۸۰×۲۴۰۰ شبیه‌ساز است.
+
+## گیت ۸ — تحویل و انتشار: **BLOCKED_OWNER_INPUT**
+- APK debug/AAB ساخته شد (Artifact)؛ Release unsigned است؛ امضا، تگ، GitHub Release و لینک دانلود: **انجام نشده / BLOCKED**.

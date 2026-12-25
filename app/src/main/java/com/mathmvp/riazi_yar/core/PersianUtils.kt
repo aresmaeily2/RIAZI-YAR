@@ -5,6 +5,9 @@ object PersianUtils {
     private val faDigits = charArrayOf('۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹')
     private val arDigits = charArrayOf('٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩')
 
+    const val LRI: Char = '\u2066' // Left-to-Right Isolate
+    const val PDI: Char = '\u2069' // Pop Directional Isolate
+
     fun Int.toFa(): String = this.toString().toFa()
     fun Long.toFa(): String = this.toString().toFa()
 
@@ -34,5 +37,22 @@ object PersianUtils {
             }
         }
         return sb.toString()
+    }
+
+    fun numberToPersianWords(n: Int): String {
+        if (n < 0) return "منفی ${numberToPersianWords(-n)}"
+        val under20 = arrayOf(
+            "صفر", "یک", "دو", "سه", "چهار", "پنج", "شش", "هفت", "هشت", "نه",
+            "ده", "یازده", "دوازده", "سیزده", "چهارده", "پانزده", "شانزده", "هفده", "هجده", "نوزده"
+        )
+        if (n < 20) return under20[n]
+        val tens = arrayOf("", "", "بیست", "سی", "چهل", "پنجاه", "شصت", "هفتاد", "هشتاد", "نود")
+        if (n < 100) {
+            val t = n / 10
+            val o = n % 10
+            return if (o == 0) tens[t] else "${tens[t]} و ${under20[o]}"
+        }
+        if (n == 100) return "صد"
+        return n.toFa()
     }
 }

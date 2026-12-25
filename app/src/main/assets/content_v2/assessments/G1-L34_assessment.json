@@ -1,176 +1,231 @@
 {
   "lesson_id": "G1-L34",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L34-ASM-01",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): حاصل ترکیب ۰ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_2",
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)»، مقدار هدف ۲ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN03",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
+      "prompt_fa": "ترانه شمردن مدادشمعی‌ها را از ۵ شروع کرد و پنج‌تا پنج‌تا جلو رفت: ⁦۵ ، ۱۰ ، ۱۵ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "۱۷ مدادشمعی",
+          "value": 17
         },
         {
           "id": "opt_2",
-          "label_fa": "۲ شکل",
-          "value": 2
+          "label_fa": "۲۰ مدادشمعی",
+          "value": 20
         },
         {
           "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "۱۹ مدادشمعی",
+          "value": 19
         },
         {
           "id": "opt_4",
-          "label_fa": "۱ شکل",
-          "value": 1
+          "label_fa": "۱۸ مدادشمعی",
+          "value": 18
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۵ ، ۱۰ ، ۱۵ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 20,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۱۵ مقدار ۵ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۵، ۵ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی پنج‌تا پنج‌تا برابر ۲۰ است.",
+        "post_submit_feedback_fa": "ادامه الگوی پنج‌تا پنج‌تا برابر ۲۰ است."
+      }
     },
     {
       "question_id": "G1-L34-ASM-02",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): به تعداد ۴ سیب داخل سبد قرار بده.",
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)»، مقدار هدف ۴ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN03",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "{{STUDENT_NAME}} دفترچه‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۰ ، ۲ ، ۴ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 6,
+        "items_count": 20,
+        "criteria": "⁦۰ ، ۲ ، ۴ ، ؟⁩"
       },
-      "options": []
-    },
-    {
-      "question_id": "G1-L34-ASM-03",
-      "lesson_id": "G1-L34",
-      "section": "summative_assessment",
-      "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): عدد ۶ را با چوب‌خط استاندارد نشان بده.",
       "correct_answer": {
         "value": 6,
         "option_id": null,
         "canonical_form": "VAL_6"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)»، مقدار هدف ۶ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN03",
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۴ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۶ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۶ رسید."
+      }
+    },
+    {
+      "question_id": "G1-L34-ASM-03",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "summative_assessment",
+      "counts_toward_30_quota": false,
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا شمردن سنجاقک‌ها را از ۲ شروع کرد و دوتا دوتا جلو رفت: ⁦۲ ، ۴ ، ۶ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ سنجاقک",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ سنجاقک",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ سنجاقک",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ سنجاقک",
+          "value": 9
+        }
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۲ ، ۴ ، ۶ ، ؟⁩"
       },
-      "options": []
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۶ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۶، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۸ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۸ است."
+      }
     },
     {
       "question_id": "G1-L34-ASM-04",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): مهره را روی محور اعداد به عدد ۸ برسان.",
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "امیر شمردن صدف‌ها را از ۴ شروع کرد و دوتا دوتا جلو رفت: ⁦۴ ، ۶ ، ۸ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۹ صدف",
+          "value": 9
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۲ صدف",
+          "value": 12
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۰ صدف",
+          "value": 10
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۱ صدف",
+          "value": 11
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 10,
+        "items_count": 20,
+        "criteria": "⁦۴ ، ۶ ، ۸ ، ؟⁩"
+      },
       "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
+        "value": 10,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)»، مقدار هدف ۸ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN03",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۸ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۸، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۰ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۰ است."
+      }
     },
     {
       "question_id": "G1-L34-ASM-05",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): ترازو را برای وزنه هدف ۱۰ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا فرفره‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۶ ، ۸ ، ۱۰ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۶ ، ۸ ، ۱۰ ، ؟⁩"
+      },
       "correct_answer": {
-        "value": 10,
+        "value": 12,
         "option_id": null,
-        "canonical_form": "VAL_10"
+        "canonical_form": "VAL_12"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)»، مقدار هدف ۱۰ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN03",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۱۰ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۲ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۲ رسید."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

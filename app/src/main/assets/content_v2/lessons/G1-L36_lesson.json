@@ -2,569 +2,676 @@
   "lesson_id": "G1-L36",
   "lesson_number": 36,
   "chapter_number": 8,
-  "title_fa": "آشنایی با ساعت و خواندن ساعت‌های تمام",
+  "term_number": 3,
   "grade": 1,
+  "title_fa": "آشنایی با ساعت و خواندن ساعت‌های تمام",
+  "skill_code": "G1_SN36",
+  "visual_model_type": "analog_clock_face",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PENDING_TEACHER_REVIEW",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «آشنایی با ساعت و خواندن ساعت‌های تمام» با مدل تصویری زنده (analog_clock_face)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «آشنایی با ساعت و خواندن ساعت‌های تمام» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «آشنایی با ساعت و خواندن ساعت‌های تمام» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L35: حل مسئله‌های دو مرحله‌ای ساده تا ۲۰)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۸ (ترم ۳) می‌خواهیم با هم راز شیرین «آشنایی با ساعت و خواندن ساعت‌های تمام» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L36-DISC-01",
+    "visual_model_type": "analog_clock_face",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «آشنایی با ساعت و خواندن ساعت‌های تمام» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «آشنایی با ساعت و خواندن ساعت‌های تمام» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «آشنایی با ساعت و خواندن ساعت‌های تمام» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۳۶ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «آشنایی با ساعت و خواندن ساعت‌های تمام» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۳۶: در «آشنایی با ساعت و خواندن ساعت‌های تمام» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری آشنایی با ساعت و خواندن ساعت‌های تمام",
-      "کاربرد عملی آشنایی با ساعت و خواندن ساعت‌های تمام در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «آشنایی با ساعت و خواندن ساعت‌های تمام» (ترم ۳ - فصل ۸)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۳۶"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 36: یادگیری گام‌به‌گام آشنایی با ساعت و خواندن ساعت‌های تمام با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «آشنایی با ساعت و خواندن ساعت‌های تمام» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۳۶: تسلط گام‌به‌گام بر «آشنایی با ساعت و خواندن ساعت‌های تمام» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «آشنایی با ساعت و خواندن ساعت‌های تمام» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L36-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (آشنایی با ساعت و خواندن ساعت‌های تمام): اگر در سبد اول ۸ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با ساعت و خواندن ساعت‌های تمام» به عدد کل می‌رسیم؟",
+      "prompt_fa": "برنامه روزانهِ {{STUDENT_NAME}} برای «استراحت کوتاه بعدازظهر» (در اتاق مطالعه) رأس ساعت ۱ تمام است؛ ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۸ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۹ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با ساعت و خواندن ساعت‌های تمام» مشخص می‌کنیم (ساعت ۱:۰۰).",
+        "گام ۲ (راهبرد حل با ابزار): در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد. عقربه کوتاه ساعت‌شمار را روی عدد ۱ قرار بده.",
+        "گام ۳ (نتیجه و کنترل درستی): ساعت ۱ تمام (⁦۱:۰۰⁩) به‌درستی تنظیم شد."
       ],
-      "final_answer": "۹ شیء (پاسخ عددی: ۹)"
+      "final_answer": "۱"
     },
     {
       "example_id": "G1-L36-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (آشنایی با ساعت و خواندن ساعت‌های تمام): اگر در سبد اول ۹ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با ساعت و خواندن ساعت‌های تمام» به عدد کل می‌رسیم؟",
+      "prompt_fa": "ساعت دیواری در اتاق مطالعه هنگام «شروع کاردستی و نقاشی» برای {{STUDENT_NAME}} عقربه بلند را روی ۱۲ و عقربه کوتاه را روی ۲ نشان می‌دهد؛ ساعت چند است؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۹ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۱۰ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با ساعت و خواندن ساعت‌های تمام» مشخص می‌کنیم (ساعت ۲ تمام).",
+        "گام ۲ (راهبرد حل با ابزار): وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است. عقربه کوتاه روی ۲ ایستاده است.",
+        "گام ۳ (نتیجه و کنترل درستی): درست خواندی! زمان «ساعت ۲ تمام» است."
       ],
-      "final_answer": "۱۰ شیء (پاسخ عددی: ۱۰)"
+      "final_answer": "ساعت ۲ تمام"
     },
     {
       "example_id": "G1-L36-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (آشنایی با ساعت و خواندن ساعت‌های تمام): اگر در سبد اول ۱۰ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با ساعت و خواندن ساعت‌های تمام» به عدد کل می‌رسیم؟",
+      "prompt_fa": "برنامه روزانهِ مینا برای «خوردن میوه عصرانه» (در اتاق مطالعه) رأس ساعت ۳ تمام است؛ ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۱۰ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۱۱ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با ساعت و خواندن ساعت‌های تمام» مشخص می‌کنیم (ساعت ۳:۰۰).",
+        "گام ۲ (راهبرد حل با ابزار): در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد. عقربه کوتاه ساعت‌شمار را روی عدد ۳ قرار بده.",
+        "گام ۳ (نتیجه و کنترل درستی): ساعت ۳ تمام (⁦۳:۰۰⁩) به‌درستی تنظیم شد."
       ],
-      "final_answer": "۱۱ شیء (پاسخ عددی: ۱۱)"
+      "final_answer": "۳"
+    }
+  ],
+  "guided_activities": [
+    {
+      "question_id": "G1-L36-GUIDED-01",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا در پارک دوچرخه‌سواری می‌کند. ساعت پارک عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۴ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۴ تمام",
+          "value": 4
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۶ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۹ تمام",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 12,
+        "criteria": "ساعت ۴ تمام"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۴ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۴ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۴ تمام» است."
+      }
+    },
+    {
+      "question_id": "G1-L36-GUIDED-02",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "امیر ساعت ۵ عصر کتاب داستان می‌خواند. ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 12,
+        "criteria": "ساعت ۵:۰۰"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۵ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۵ تمام (⁦۵:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۵ تمام (⁦۵:۰۰⁩) به‌درستی تنظیم شد."
+      }
+    },
+    {
+      "question_id": "G1-L36-GUIDED-03",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "امیر صبح از خواب بیدار شد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۶ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۲ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۶ تمام",
+          "value": 6
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۸ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۱۱ تمام",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 12,
+        "criteria": "ساعت ۶ تمام"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۶ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۶ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۶ تمام» است."
+      }
     }
   ],
   "independent_practice_questions": [
     {
       "question_id": "G1-L36-IND-01",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱ (آشنایی با ساعت و خواندن ساعت‌های تمام): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۱ واحد به راست بپر.",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "سارا ساعت ۷ صبح صبحانه می‌خورد. ساعت آموزشی را روی ساعت ۷ تنظیم کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "target_value": 7,
+        "items_count": 12,
+        "criteria": "ساعت ۷:۰۰"
       },
       "correct_answer": {
-        "value": 2,
+        "value": 7,
         "option_id": null,
-        "canonical_form": "VAL_2"
+        "canonical_form": "VAL_7"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۷ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۷ تمام (⁦۷:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۷ تمام (⁦۷:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-02",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲ (آشنایی با ساعت و خواندن ساعت‌های تمام): عدد ۳ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کلاسِ سارا شروع شد. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۸ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۴ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۸ تمام",
+          "value": 8
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۱۰ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۱ تمام",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "target_value": 8,
+        "items_count": 12,
+        "criteria": "ساعت ۸ تمام"
       },
       "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
-    },
-    {
-      "question_id": "G1-L36-IND-03",
-      "lesson_id": "G1-L36",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۳ (آشنایی با ساعت و خواندن ساعت‌های تمام): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 4,
+        "value": 8,
         "option_id": "opt_2",
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۸ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۸ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۸ تمام» است."
+      }
+    },
+    {
+      "question_id": "G1-L36-IND-03",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "زنگ تفریحِ آرش ساعت ۹ است. ساعت آموزشی را روی ساعت ۹ تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 12,
+        "criteria": "ساعت ۹:۰۰"
       },
-      "skill_code": "G1_SN05",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 8
-        }
-      ]
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۹ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۹ تمام (⁦۹:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۹ تمام (⁦۹:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-04",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 4,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۴ (آشنایی با ساعت و خواندن ساعت‌های تمام): اگر در دسته اول ۲ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
+      "prompt_fa": "آرش سر کلاس ریاضی است. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۰ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "ساعت ۳ تمام",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "ساعت ۶ تمام",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "ساعت ۱۰ تمام",
+          "value": 10
         },
         {
           "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 10,
+        "items_count": 12,
+        "criteria": "ساعت ۱۰ تمام"
+      },
+      "correct_answer": {
+        "value": 10,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۱۰ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۱۰ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۱۰ تمام» است."
+      }
     },
     {
       "question_id": "G1-L36-IND-05",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 5,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۵ (آشنایی با ساعت و خواندن ساعت‌های تمام): در کفه چپ ترازو وزنه ۶ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "مدرسهٔ نرگس ساعت ۱۱ تعطیل می‌شود. ساعت آموزشی را روی ساعت ۱۱ تنظیم کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "target_value": 11,
+        "items_count": 13,
+        "criteria": "ساعت ۱۱:۰۰"
       },
       "correct_answer": {
-        "value": 6,
+        "value": 11,
         "option_id": null,
-        "canonical_form": "VAL_6"
+        "canonical_form": "VAL_11"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۱۱ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۱۱ تمام (⁦۱۱:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۱۱ تمام (⁦۱۱:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-06",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 6,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۶ (آشنایی با ساعت و خواندن ساعت‌های تمام): دقیقاً ۷ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نرگس ناهار می‌خورد. ساعت آشپزخانه عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۲ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۵ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۸ تمام",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 12
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۲ تمام",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "target_value": 12,
+        "items_count": 14,
+        "criteria": "ساعت ۱۲ تمام"
       },
       "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
+        "value": 12,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۱۲ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۱۲ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۱۲ تمام» است."
+      }
     },
     {
       "question_id": "G1-L36-IND-07",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 7,
       "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۷ (آشنایی با ساعت و خواندن ساعت‌های تمام): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۴ واحد به راست بپر.",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "کیان ساعت ۱ بعدازظهر استراحت می‌کند. ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "target_value": 1,
+        "items_count": 12,
+        "criteria": "ساعت ۱:۰۰"
       },
       "correct_answer": {
-        "value": 8,
+        "value": 1,
         "option_id": null,
-        "canonical_form": "VAL_8"
+        "canonical_form": "VAL_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۱ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۱ تمام (⁦۱:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۱ تمام (⁦۱:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-08",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 8,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۸ (آشنایی با ساعت و خواندن ساعت‌های تمام): عدد ۹ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کیان بعدازظهر نقاشی می‌کشد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۲ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۱۰ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۲ تمام",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۴ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۷ تمام",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 9,
+        "target_value": 2,
         "items_count": 12,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "criteria": "ساعت ۲ تمام"
       },
       "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
-    },
-    {
-      "question_id": "G1-L36-IND-09",
-      "lesson_id": "G1-L36",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۹ (آشنایی با ساعت و خواندن ساعت‌های تمام): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 10,
+        "value": 2,
         "option_id": "opt_2",
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۲ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۲ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۲ تمام» است."
+      }
+    },
+    {
+      "question_id": "G1-L36-IND-09",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "رها ساعت ۳ عصر میوه می‌خورد. ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 12,
+        "criteria": "ساعت ۳:۰۰"
       },
-      "skill_code": "G1_SN05",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 11
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 13
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 14
-        }
-      ]
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۳ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۳ تمام (⁦۳:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۳ تمام (⁦۳:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-10",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 10,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۰ (آشنایی با ساعت و خواندن ساعت‌های تمام): اگر در دسته اول ۰ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
+      "prompt_fa": "رها در پارک دوچرخه‌سواری می‌کند. ساعت پارک عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۴ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۰ شکل",
-          "value": 0
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "ساعت ۴ تمام",
+          "value": 4
         },
         {
           "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
+          "label_fa": "ساعت ۶ تمام",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۲ شکل",
-          "value": 2
+          "label_fa": "ساعت ۹ تمام",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 12,
+        "criteria": "ساعت ۴ تمام"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۴ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۴ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۴ تمام» است."
+      }
     },
     {
       "question_id": "G1-L36-IND-11",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 11,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۱ (آشنایی با ساعت و خواندن ساعت‌های تمام): در کفه چپ ترازو وزنه ۲ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
-    },
-    {
-      "question_id": "G1-L36-IND-12",
-      "lesson_id": "G1-L36",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۲ (آشنایی با ساعت و خواندن ساعت‌های تمام): دقیقاً ۳ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
-    },
-    {
-      "question_id": "G1-L36-IND-13",
-      "lesson_id": "G1-L36",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۳ (آشنایی با ساعت و خواندن ساعت‌های تمام): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
-    },
-    {
-      "question_id": "G1-L36-IND-14",
-      "lesson_id": "G1-L36",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۴ (آشنایی با ساعت و خواندن ساعت‌های تمام): عدد ۵ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "پارسا ساعت ۵ عصر کتاب داستان می‌خواند. ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
+      "options": [],
       "interaction_payload": {
         "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "items_count": 12,
+        "criteria": "ساعت ۵:۰۰"
       },
       "correct_answer": {
         "value": 5,
@@ -572,30 +679,52 @@
         "canonical_form": "VAL_5"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۵ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۵ تمام (⁦۵:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۵ تمام (⁦۵:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
-      "question_id": "G1-L36-IND-15",
+      "question_id": "G1-L36-IND-12",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 15,
+      "sequence_number": 12,
       "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۵ (آشنایی با ساعت و خواندن ساعت‌های تمام): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پارسا صبح از خواب بیدار شد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۶ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۲ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۶ تمام",
+          "value": 6
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۸ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۱۱ تمام",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
         "target_value": 6,
-        "items_count": 9,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
+        "items_count": 12,
+        "criteria": "ساعت ۶ تمام"
       },
       "correct_answer": {
         "value": 6,
@@ -603,196 +732,286 @@
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۶ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۶ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۶ تمام» است."
+      }
+    },
+    {
+      "question_id": "G1-L36-IND-13",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "نیلوفر ساعت ۷ صبح صبحانه می‌خورد. ساعت آموزشی را روی ساعت ۷ تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 12,
+        "criteria": "ساعت ۷:۰۰"
       },
-      "skill_code": "G1_SN05",
+      "correct_answer": {
+        "value": 7,
+        "option_id": null,
+        "canonical_form": "VAL_7"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۷ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۷ تمام (⁦۷:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۷ تمام (⁦۷:۰۰⁩) به‌درستی تنظیم شد."
+      }
+    },
+    {
+      "question_id": "G1-L36-IND-14",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کلاسِ نیلوفر شروع شد. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۸ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 7
+          "label_fa": "ساعت ۴ تمام",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 6
+          "label_fa": "ساعت ۸ تمام",
+          "value": 8
         },
         {
           "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 9
+          "label_fa": "ساعت ۱۰ تمام",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 10
+          "label_fa": "ساعت ۱ تمام",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 12,
+        "criteria": "ساعت ۸ تمام"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۸ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۸ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۸ تمام» است."
+      }
+    },
+    {
+      "question_id": "G1-L36-IND-15",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "زنگ تفریحِ امید ساعت ۹ است. ساعت آموزشی را روی ساعت ۹ تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 12,
+        "criteria": "ساعت ۹:۰۰"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۹ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۹ تمام (⁦۹:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۹ تمام (⁦۹:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-16",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 16,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۶ (آشنایی با ساعت و خواندن ساعت‌های تمام): اگر در دسته اول ۳ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
+      "prompt_fa": "امید سر کلاس ریاضی است. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۰ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "ساعت ۳ تمام",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "ساعت ۶ تمام",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "ساعت ۱۰ تمام",
+          "value": 10
         },
         {
           "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 10,
+        "items_count": 12,
+        "criteria": "ساعت ۱۰ تمام"
+      },
+      "correct_answer": {
+        "value": 10,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۱۰ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۱۰ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۱۰ تمام» است."
+      }
     },
     {
       "question_id": "G1-L36-IND-17",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 17,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۷ (آشنایی با ساعت و خواندن ساعت‌های تمام): در کفه چپ ترازو وزنه ۸ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "مدرسهٔ بهار ساعت ۱۱ تعطیل می‌شود. ساعت آموزشی را روی ساعت ۱۱ تنظیم کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "target_value": 11,
+        "items_count": 13,
+        "criteria": "ساعت ۱۱:۰۰"
       },
       "correct_answer": {
-        "value": 8,
+        "value": 11,
         "option_id": null,
-        "canonical_form": "VAL_8"
+        "canonical_form": "VAL_11"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۱۱ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۱۱ تمام (⁦۱۱:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۱۱ تمام (⁦۱۱:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-18",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 18,
       "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۸ (آشنایی با ساعت و خواندن ساعت‌های تمام): دقیقاً ۹ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "بهار ناهار می‌خورد. ساعت آشپزخانه عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۲ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۵ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۸ تمام",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 12
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۲ تمام",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "target_value": 12,
+        "items_count": 14,
+        "criteria": "ساعت ۱۲ تمام"
       },
       "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
+        "value": 12,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۱۲ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۱۲ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۱۲ تمام» است."
+      }
     },
     {
       "question_id": "G1-L36-IND-19",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 19,
       "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۹ (آشنایی با ساعت و خواندن ساعت‌های تمام): روی محور اعداد از صفر شروع کن، ابتدا ۵ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
-    },
-    {
-      "question_id": "G1-L36-IND-20",
-      "lesson_id": "G1-L36",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۰ (آشنایی با ساعت و خواندن ساعت‌های تمام): عدد ۱ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "پویا ساعت ۱ بعدازظهر استراحت می‌کند. ساعت آموزشی را روی ساعت ۱ تنظیم کن.",
+      "options": [],
       "interaction_payload": {
         "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "items_count": 12,
+        "criteria": "ساعت ۱:۰۰"
       },
       "correct_answer": {
         "value": 1,
@@ -800,30 +1019,52 @@
         "canonical_form": "VAL_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۱ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۱ تمام (⁦۱:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۱ تمام (⁦۱:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
-      "question_id": "G1-L36-IND-21",
+      "question_id": "G1-L36-IND-20",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 21,
+      "sequence_number": 20,
       "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۱ (آشنایی با ساعت و خواندن ساعت‌های تمام): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پویا بعدازظهر نقاشی می‌کشد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۲ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۱۰ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۲ تمام",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۴ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۷ تمام",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
         "target_value": 2,
-        "items_count": 6,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
+        "items_count": 12,
+        "criteria": "ساعت ۲ تمام"
       },
       "correct_answer": {
         "value": 2,
@@ -831,134 +1072,116 @@
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۲ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۲ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۲ تمام» است."
+      }
+    },
+    {
+      "question_id": "G1-L36-IND-21",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "ترانه ساعت ۳ عصر میوه می‌خورد. ساعت آموزشی را روی ساعت ۳ تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 12,
+        "criteria": "ساعت ۳:۰۰"
       },
-      "skill_code": "G1_SN05",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 6
-        }
-      ]
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۳ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۳ تمام (⁦۳:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۳ تمام (⁦۳:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-22",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 22,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۲ (آشنایی با ساعت و خواندن ساعت‌های تمام): اگر در دسته اول ۱ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
+      "prompt_fa": "ترانه در پارک دوچرخه‌سواری می‌کند. ساعت پارک عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۴ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "ساعت ۴ تمام",
+          "value": 4
         },
         {
           "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "ساعت ۶ تمام",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "ساعت ۹ تمام",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 12,
+        "criteria": "ساعت ۴ تمام"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۴ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۴ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۴ تمام» است."
+      }
     },
     {
       "question_id": "G1-L36-IND-23",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 23,
       "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۳ (آشنایی با ساعت و خواندن ساعت‌های تمام): در کفه چپ ترازو وزنه ۴ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
-    },
-    {
-      "question_id": "G1-L36-IND-24",
-      "lesson_id": "G1-L36",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۴ (آشنایی با ساعت و خواندن ساعت‌های تمام): دقیقاً ۵ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "{{STUDENT_NAME}} ساعت ۵ عصر کتاب داستان می‌خواند. ساعت آموزشی را روی ساعت ۵ تنظیم کن.",
+      "options": [],
       "interaction_payload": {
         "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "items_count": 12,
+        "criteria": "ساعت ۵:۰۰"
       },
       "correct_answer": {
         "value": 5,
@@ -966,61 +1189,84 @@
         "canonical_form": "VAL_5"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۵ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۵ تمام (⁦۵:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۵ تمام (⁦۵:۰۰⁩) به‌درستی تنظیم شد."
+      }
+    },
+    {
+      "question_id": "G1-L36-IND-24",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "{{STUDENT_NAME}} صبح از خواب بیدار شد. ساعت اتاقش عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۶ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۲ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۶ تمام",
+          "value": 6
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۸ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۱۱ تمام",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 12,
+        "criteria": "ساعت ۶ تمام"
       },
-      "skill_code": "G1_SN05",
-      "options": []
+      "correct_answer": {
+        "value": 6,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۶ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۶ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۶ تمام» است."
+      }
     },
     {
       "question_id": "G1-L36-IND-25",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 25,
       "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۵ (آشنایی با ساعت و خواندن ساعت‌های تمام): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
-    },
-    {
-      "question_id": "G1-L36-IND-26",
-      "lesson_id": "G1-L36",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۶ (آشنایی با ساعت و خواندن ساعت‌های تمام): عدد ۷ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "مینا ساعت ۷ صبح صبحانه می‌خورد. ساعت آموزشی را روی ساعت ۷ تنظیم کن.",
+      "options": [],
       "interaction_payload": {
         "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "items_count": 12,
+        "criteria": "ساعت ۷:۰۰"
       },
       "correct_answer": {
         "value": 7,
@@ -1028,30 +1274,52 @@
         "canonical_form": "VAL_7"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۷ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۷ تمام (⁦۷:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۷ تمام (⁦۷:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
-      "question_id": "G1-L36-IND-27",
+      "question_id": "G1-L36-IND-26",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 27,
+      "sequence_number": 26,
       "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۷ (آشنایی با ساعت و خواندن ساعت‌های تمام): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کلاسِ مینا شروع شد. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۸ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۴ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۸ تمام",
+          "value": 8
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۱۰ تمام",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۱ تمام",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
         "target_value": 8,
-        "items_count": 11,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
+        "items_count": 12,
+        "criteria": "ساعت ۸ تمام"
       },
       "correct_answer": {
         "value": 8,
@@ -1059,267 +1327,187 @@
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۸ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۸ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۸ تمام» است."
+      }
+    },
+    {
+      "question_id": "G1-L36-IND-27",
+      "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "زنگ تفریحِ امیر ساعت ۹ است. ساعت آموزشی را روی ساعت ۹ تنظیم کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 12,
+        "criteria": "ساعت ۹:۰۰"
       },
-      "skill_code": "G1_SN05",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 11
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 12
-        }
-      ]
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۹ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۹ تمام (⁦۹:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۹ تمام (⁦۹:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-28",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 28,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۸ (آشنایی با ساعت و خواندن ساعت‌های تمام): اگر در دسته اول ۴ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
+      "prompt_fa": "امیر سر کلاس ریاضی است. ساعت کلاس عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۰ نشان می‌دهد. ساعت چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "ساعت ۳ تمام",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
+          "label_fa": "ساعت ۶ تمام",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "ساعت ۱۰ تمام",
+          "value": 10
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 104
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 10,
+        "items_count": 12,
+        "criteria": "ساعت ۱۰ تمام"
+      },
+      "correct_answer": {
+        "value": 10,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۱۰ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۱۰ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۱۰ تمام» است."
+      }
     },
     {
       "question_id": "G1-L36-IND-29",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 29,
       "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۹ (آشنایی با ساعت و خواندن ساعت‌های تمام): در کفه چپ ترازو وزنه ۱۰ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "analog_clock_setter",
+      "prompt_fa": "مدرسهٔ سارا ساعت ۱۱ تعطیل می‌شود. ساعت آموزشی را روی ساعت ۱۱ تنظیم کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 10,
+        "target_value": 11,
         "items_count": 13,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "criteria": "ساعت ۱۱:۰۰"
       },
       "correct_answer": {
-        "value": 10,
+        "value": 11,
         "option_id": null,
-        "canonical_form": "VAL_10"
+        "canonical_form": "VAL_11"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "در ساعت تمام عقربه بلند روی ۱۲ است و عقربه کوتاه عدد ساعت را نشان می‌دهد.",
+        "scaffolded_hint_fa": "عقربه کوتاه ساعت‌شمار را روی عدد ۱۱ قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساعت ۱۱ تمام (⁦۱۱:۰۰⁩) به‌درستی تنظیم شد.",
+        "post_submit_feedback_fa": "ساعت ۱۱ تمام (⁦۱۱:۰۰⁩) به‌درستی تنظیم شد."
+      }
     },
     {
       "question_id": "G1-L36-IND-30",
       "lesson_id": "G1-L36",
+      "skill_code": "G1_SN36",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 30,
       "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۳۰ (آشنایی با ساعت و خواندن ساعت‌های تمام): دقیقاً ۱ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا ناهار می‌خورد. ساعت آشپزخانه عقربهٔ بلند را روی ۱۲ و عقربهٔ کوتاه را روی ۱۲ نشان می‌دهد. ساعت چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "ساعت ۵ تمام",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "ساعت ۸ تمام",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "ساعت ۱۲ تمام",
+          "value": 12
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "ساعت ۲ تمام",
+          "value": 104
+        }
+      ],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
+        "target_value": 12,
+        "items_count": 14,
+        "criteria": "ساعت ۱۲ تمام"
       },
       "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
+        "value": 12,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN05",
-      "options": []
+        "hint_on_first_error_fa": "وقتی عقربه دقیقه‌شمار روی ۱۲ است، عدد مقابل عقربه کوتاه همان ساعت است.",
+        "scaffolded_hint_fa": "عقربه کوتاه روی ۱۲ ایستاده است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست خواندی! زمان «ساعت ۱۲ تمام» است.",
+        "post_submit_feedback_fa": "درست خواندی! زمان «ساعت ۱۲ تمام» است."
+      }
     }
   ],
   "remedial_questions_ref": "remedial/G1-L36_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L36_assessment.json",
-  "skill_code": "G1_SN05",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «آشنایی با ساعت و خواندن ساعت‌های تمام» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «آشنایی با ساعت و خواندن ساعت‌های تمام» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «آشنایی با ساعت و خواندن ساعت‌های تمام» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۳۶: سینا و مینا در باغ ریاضی با چالش «آشنایی با ساعت و خواندن ساعت‌های تمام» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L36-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۳۶: سینا و مینا در باغ ریاضی با چالش «آشنایی با ساعت و خواندن ساعت‌های تمام» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «آشنایی با ساعت و خواندن ساعت‌های تمام»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 36: یادگیری گام‌به‌گام آشنایی با ساعت و خواندن ساعت‌های تمام با کمک اشیاء ملموس."
-  },
-  "guided_activities": [
-    {
-      "question_id": "G1-L36-GUIDED-01",
-      "lesson_id": "G1-L36",
-      "skill_code": "G1_SN05",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (آشنایی با ساعت و خواندن ساعت‌های تمام): با راهنمایی گام‌به‌گام، مقدار ۴ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    },
-    {
-      "question_id": "G1-L36-GUIDED-02",
-      "lesson_id": "G1-L36",
-      "skill_code": "G1_SN05",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (آشنایی با ساعت و خواندن ساعت‌های تمام): با راهنمایی گام‌به‌گام، مقدار ۵ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    },
-    {
-      "question_id": "G1-L36-GUIDED-03",
-      "lesson_id": "G1-L36",
-      "skill_code": "G1_SN05",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (آشنایی با ساعت و خواندن ساعت‌های تمام): با راهنمایی گام‌به‌گام، مقدار ۶ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با ساعت و خواندن ساعت‌های تمام"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    }
-  ]
+  "assessment_questions_ref": "assessments/G1-L36_assessment.json"
 }

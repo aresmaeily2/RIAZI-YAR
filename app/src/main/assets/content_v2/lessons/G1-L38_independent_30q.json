@@ -1,1851 +1,172 @@
 {
   "lesson_id": "G1-L38",
   "section": "independent_practice",
-  "strict_quota": 30,
   "actual_count": 30,
   "questions": [
     {
       "question_id": "G1-L38-IND-01",
       "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 1: مسئله کاربردی شماره 1 متناسب با سطح easy.",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "کیان برای خرید پاک‌کن فانتزی، یک سکهٔ ۱۰ واحدی، یک سکهٔ ۵ واحدی و یک سکهٔ ۱ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
+        "target_value": 16,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۱ = ۱۶⁩"
       },
       "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
+        "value": 16,
+        "option_id": null,
+        "canonical_form": "VAL_16"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 1 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۶ واحد است (⁦۱۰ + ۵ + ۱ = ۱۶⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۶ واحد است (⁦۱۰ + ۵ + ۱ = ۱۶⁩)."
       }
     },
     {
       "question_id": "G1-L38-IND-02",
       "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 2: مسئله کاربردی شماره 2 متناسب با سطح easy.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "رها برای خرید تراش رنگی باید سه سکهٔ ۵ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۵ + ۵ = ۱۵⁩"
       },
       "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 2 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۵ واحد (⁦۵ + ۵ + ۵ = ۱۵⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۱۵ واحد (⁦۵ + ۵ + ۵ = ۱۵⁩) درست پرداخت شد."
       }
     },
     {
       "question_id": "G1-L38-IND-03",
       "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 3: مسئله کاربردی شماره 3 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 3 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-04",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 4: مسئله کاربردی شماره 4 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 4 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-05",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 5: مسئله کاربردی شماره 5 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 5 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-06",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 6: مسئله کاربردی شماره 6 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 6 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-07",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 7: مسئله کاربردی شماره 7 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 7 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-08",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 8: مسئله کاربردی شماره 8 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 8 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-09",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 9: مسئله کاربردی شماره 9 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 9 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-10",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 10: مسئله کاربردی شماره 10 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 10 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-11",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 11: مسئله کاربردی شماره 11 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 11 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-12",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 12: مسئله کاربردی شماره 12 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 12 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-13",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 13: مسئله کاربردی شماره 13 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 13 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-14",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 14: مسئله کاربردی شماره 14 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 14 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-15",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 15: مسئله کاربردی شماره 15 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 15 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-16",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 16: مسئله کاربردی شماره 16 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 16 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-17",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 17: مسئله کاربردی شماره 17 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 17 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-18",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 18: مسئله کاربردی شماره 18 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 18 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-19",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 19: مسئله کاربردی شماره 19 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 19 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-20",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 20: مسئله کاربردی شماره 20 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 20 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-21",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 21: مسئله کاربردی شماره 21 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 21 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-22",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 22: مسئله کاربردی شماره 22 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 22 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-23",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 23: مسئله کاربردی شماره 23 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 23 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-24",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 24: مسئله کاربردی شماره 24 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 24 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-25",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 25: مسئله کاربردی شماره 25 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 25 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-26",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 26: مسئله کاربردی شماره 26 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 26 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-27",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 27: مسئله کاربردی شماره 27 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 27 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-28",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 28: مسئله کاربردی شماره 28 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 28 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-29",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 29: مسئله کاربردی شماره 29 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 29 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L38-IND-30",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 38 (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد) - تمرین مستقل شماره 30: مسئله کاربردی شماره 30 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 30 از درس «آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    }
-  ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L38-IND-01",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
+      "prompt_fa": "پارسا برای خرید مداد مشکی، یک سکهٔ ۱۰ واحدی و دو سکهٔ ۲ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 3
+          "label_fa": "۱۴ واحد",
+          "value": 14
         },
         {
           "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 2
+          "label_fa": "۱۵ واحد",
+          "value": 15
         },
         {
           "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L38-IND-02",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): اگر در دسته اول ۱ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L38-IND-03",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۳ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): در کفه چپ ترازو وزنه ۴ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-04",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۴ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): دقیقاً ۵ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-05",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۵ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-06",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۶ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): عدد ۷ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-07",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۷ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 11
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L38-IND-08",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۸ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): اگر در دسته اول ۴ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L38-IND-09",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۹ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): در کفه چپ ترازو وزنه ۱۰ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-10",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۰ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): دقیقاً ۱ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-11",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۱ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-12",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۲ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): عدد ۳ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-13",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۳ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L38-IND-14",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۴ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): اگر در دسته اول ۲ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L38-IND-15",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۵ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): در کفه چپ ترازو وزنه ۶ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-16",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۶ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): دقیقاً ۷ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-17",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۷ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-18",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۸ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): عدد ۹ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-19",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۹ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 11
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
+          "label_fa": "۱۳ واحد",
           "value": 13
         },
         {
           "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 14
+          "label_fa": "۱۶ واحد",
+          "value": 16
         }
-      ]
-    },
-    {
-      "question_id": "G1-L38-IND-20",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۰ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): اگر در دسته اول ۰ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
+      ],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ + ۲ = ۱۴⁩"
       },
       "correct_answer": {
-        "value": 1,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۰ شکل",
-          "value": 0
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۲ شکل",
-          "value": 2
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L38-IND-21",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۱ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): در کفه چپ ترازو وزنه ۲ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-22",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۲ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): دقیقاً ۳ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-23",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۳ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-24",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۴ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): عدد ۵ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
-    },
-    {
-      "question_id": "G1-L38-IND-25",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۵ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L38-IND-26",
-      "lesson_id": "G1-L38",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۶ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): اگر در دسته اول ۳ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
-      },
-      "correct_answer": {
-        "value": 7,
+        "value": 14,
         "option_id": "opt_1",
-        "canonical_form": "VAL_7"
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ]
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۴ واحد است (⁦۱۰ + ۲ + ۲ = ۱۴⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۴ واحد است (⁦۱۰ + ۲ + ۲ = ۱۴⁩)."
+      }
     },
     {
-      "question_id": "G1-L38-IND-27",
+      "question_id": "G1-L38-IND-04",
       "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
+      "sequence_number": 4,
+      "difficulty": "easy",
       "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۷ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): در کفه چپ ترازو وزنه ۸ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "prompt_fa": "نیلوفر برای خرید برچسب ستاره‌ای، یک سکهٔ ۱۰ واحدی، یک سکهٔ ۵ واحدی، یک سکهٔ ۲ واحدی و یک سکهٔ ۱ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
+        "target_value": 18,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۲ + ۱ = ۱۸⁩"
       },
       "correct_answer": {
-        "value": 8,
+        "value": 18,
         "option_id": null,
-        "canonical_form": "VAL_8"
+        "canonical_form": "VAL_18"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۸ واحد است (⁦۱۰ + ۵ + ۲ + ۱ = ۱۸⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۸ واحد است (⁦۱۰ + ۵ + ۲ + ۱ = ۱۸⁩)."
+      }
     },
     {
-      "question_id": "G1-L38-IND-28",
+      "question_id": "G1-L38-IND-05",
       "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۸ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): دقیقاً ۹ سیب را به داخل سبد بکش یا لمس کن.",
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "امید برای خرید کارت تبریک باید یک سکهٔ ۵ واحدی و دو سکهٔ ۲ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
       "interaction_payload": {
         "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
+        "items_count": 20,
+        "criteria": "⁦۵ + ۲ + ۲ = ۹⁩"
       },
       "correct_answer": {
         "value": 9,
@@ -1853,78 +174,1004 @@
         "canonical_form": "VAL_9"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۹ واحد (⁦۵ + ۲ + ۲ = ۹⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۹ واحد (⁦۵ + ۲ + ۲ = ۹⁩) درست پرداخت شد."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-06",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "بهار برای خرید دفترچه یادداشت، یک سکهٔ ۱۰ واحدی و دو سکهٔ ۱ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۳ واحد",
+          "value": 13
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ واحد",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ واحد",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۲ واحد",
+          "value": 12
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱ + ۱ = ۱۲⁩"
       },
-      "skill_code": "G1_SN07",
-      "options": []
+      "correct_answer": {
+        "value": 12,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۲ واحد است (⁦۱۰ + ۱ + ۱ = ۱۲⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۲ واحد است (⁦۱۰ + ۱ + ۱ = ۱۲⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-07",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "پویا برای خرید خط‌کش کوچک، دو سکهٔ ۵ واحدی و یک سکهٔ ۱ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۵ + ۱ = ۱۱⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": null,
+        "canonical_form": "VAL_11"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۱ واحد است (⁦۵ + ۵ + ۱ = ۱۱⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۱ واحد است (⁦۵ + ۵ + ۱ = ۱۱⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-08",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "ترانه برای خرید گچ رنگی باید یک سکهٔ ۱۰ واحدی و دو سکهٔ ۵ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۵ = ۲۰⁩"
+      },
+      "correct_answer": {
+        "value": 20,
+        "option_id": null,
+        "canonical_form": "VAL_20"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۲۰ واحد (⁦۱۰ + ۵ + ۵ = ۲۰⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۲۰ واحد (⁦۱۰ + ۵ + ۵ = ۲۰⁩) درست پرداخت شد."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-09",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "{{STUDENT_NAME}} برای خرید پاک‌کن فانتزی، یک سکهٔ ۱۰ واحدی و یک سکهٔ ۵ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۷ واحد",
+          "value": 17
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۵ واحد",
+          "value": 15
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۶ واحد",
+          "value": 16
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۴ واحد",
+          "value": 14
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۵ واحد است (⁦۱۰ + ۵ = ۱۵⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۵ واحد است (⁦۱۰ + ۵ = ۱۵⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-10",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "مینا برای خرید تراش رنگی، یک سکهٔ ۱۰ واحدی، یک سکهٔ ۲ واحدی و یک سکهٔ ۱ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ + ۱ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": null,
+        "canonical_form": "VAL_13"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۳ واحد است (⁦۱۰ + ۲ + ۱ = ۱۳⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۳ واحد است (⁦۱۰ + ۲ + ۱ = ۱۳⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-11",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "امیر برای خرید مداد مشکی باید دو سکهٔ ۵ واحدی و یک سکهٔ ۲ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۵ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۲ واحد (⁦۵ + ۵ + ۲ = ۱۲⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۱۲ واحد (⁦۵ + ۵ + ۲ = ۱۲⁩) درست پرداخت شد."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-12",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا برای خرید برچسب ستاره‌ای، یک سکهٔ ۱۰ واحدی، یک سکهٔ ۵ واحدی و یک سکهٔ ۲ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۷ واحد",
+          "value": 17
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۸ واحد",
+          "value": 18
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۶ واحد",
+          "value": 16
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۹ واحد",
+          "value": 19
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 17,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۲ = ۱۷⁩"
+      },
+      "correct_answer": {
+        "value": 17,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۷ واحد است (⁦۱۰ + ۵ + ۲ = ۱۷⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-13",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "آرش برای خرید کارت تبریک، دو سکهٔ ۱۰ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱۰ = ۲۰⁩"
+      },
+      "correct_answer": {
+        "value": 20,
+        "option_id": null,
+        "canonical_form": "VAL_20"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۲۰ واحد است (⁦۱۰ + ۱۰ = ۲۰⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۲۰ واحد است (⁦۱۰ + ۱۰ = ۲۰⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-14",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "نرگس برای خرید دفترچه یادداشت باید یک سکهٔ ۵ واحدی، یک سکهٔ ۲ واحدی و یک سکهٔ ۱ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۲ + ۱ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۸ واحد (⁦۵ + ۲ + ۱ = ۸⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۸ واحد (⁦۵ + ۲ + ۱ = ۸⁩) درست پرداخت شد."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-15",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کیان برای خرید خط‌کش کوچک، یک سکهٔ ۱۰ واحدی، یک سکهٔ ۵ واحدی و یک سکهٔ ۱ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۵ واحد",
+          "value": 15
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۸ واحد",
+          "value": 18
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۶ واحد",
+          "value": 16
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۷ واحد",
+          "value": 17
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 16,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۱ = ۱۶⁩"
+      },
+      "correct_answer": {
+        "value": 16,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۶ واحد است (⁦۱۰ + ۵ + ۱ = ۱۶⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۶ واحد است (⁦۱۰ + ۵ + ۱ = ۱۶⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-16",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "رها برای خرید گچ رنگی، سه سکهٔ ۵ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۵ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۵ واحد است (⁦۵ + ۵ + ۵ = ۱۵⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۵ واحد است (⁦۵ + ۵ + ۵ = ۱۵⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-17",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "پارسا برای خرید پاک‌کن فانتزی باید یک سکهٔ ۱۰ واحدی و دو سکهٔ ۲ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ + ۲ = ۱۴⁩"
+      },
+      "correct_answer": {
+        "value": 14,
+        "option_id": null,
+        "canonical_form": "VAL_14"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۴ واحد (⁦۱۰ + ۲ + ۲ = ۱۴⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۱۴ واحد (⁦۱۰ + ۲ + ۲ = ۱۴⁩) درست پرداخت شد."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-18",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نیلوفر برای خرید تراش رنگی، یک سکهٔ ۱۰ واحدی، یک سکهٔ ۵ واحدی، یک سکهٔ ۲ واحدی و یک سکهٔ ۱ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲۰ واحد",
+          "value": 20
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۸ واحد",
+          "value": 18
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۹ واحد",
+          "value": 19
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۷ واحد",
+          "value": 17
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 18,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۲ + ۱ = ۱۸⁩"
+      },
+      "correct_answer": {
+        "value": 18,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۸ واحد است (⁦۱۰ + ۵ + ۲ + ۱ = ۱۸⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۸ واحد است (⁦۱۰ + ۵ + ۲ + ۱ = ۱۸⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-19",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "امید برای خرید مداد مشکی، یک سکهٔ ۵ واحدی و دو سکهٔ ۲ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۲ + ۲ = ۹⁩"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": null,
+        "canonical_form": "VAL_9"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۹ واحد است (⁦۵ + ۲ + ۲ = ۹⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۹ واحد است (⁦۵ + ۲ + ۲ = ۹⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-20",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "بهار برای خرید برچسب ستاره‌ای باید یک سکهٔ ۱۰ واحدی و دو سکهٔ ۱ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱ + ۱ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۲ واحد (⁦۱۰ + ۱ + ۱ = ۱۲⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۱۲ واحد (⁦۱۰ + ۱ + ۱ = ۱۲⁩) درست پرداخت شد."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-21",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پویا برای خرید کارت تبریک، دو سکهٔ ۵ واحدی و یک سکهٔ ۱ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۳ واحد",
+          "value": 13
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ واحد",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۲ واحد",
+          "value": 12
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ واحد",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۵ + ۱ = ۱۱⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۱ واحد است (⁦۵ + ۵ + ۱ = ۱۱⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۱ واحد است (⁦۵ + ۵ + ۱ = ۱۱⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-22",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "ترانه برای خرید دفترچه یادداشت، یک سکهٔ ۱۰ واحدی و دو سکهٔ ۵ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۵ = ۲۰⁩"
+      },
+      "correct_answer": {
+        "value": 20,
+        "option_id": null,
+        "canonical_form": "VAL_20"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۲۰ واحد است (⁦۱۰ + ۵ + ۵ = ۲۰⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۲۰ واحد است (⁦۱۰ + ۵ + ۵ = ۲۰⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-23",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "{{STUDENT_NAME}} برای خرید خط‌کش کوچک باید یک سکهٔ ۱۰ واحدی و یک سکهٔ ۵ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۵ واحد (⁦۱۰ + ۵ = ۱۵⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۱۵ واحد (⁦۱۰ + ۵ = ۱۵⁩) درست پرداخت شد."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-24",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا برای خرید گچ رنگی، یک سکهٔ ۱۰ واحدی، یک سکهٔ ۲ واحدی و یک سکهٔ ۱ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۳ واحد",
+          "value": 13
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۴ واحد",
+          "value": 14
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۲ واحد",
+          "value": 12
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۵ واحد",
+          "value": 15
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ + ۱ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۳ واحد است (⁦۱۰ + ۲ + ۱ = ۱۳⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۳ واحد است (⁦۱۰ + ۲ + ۱ = ۱۳⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-25",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "امیر برای خرید پاک‌کن فانتزی، دو سکهٔ ۵ واحدی و یک سکهٔ ۲ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۵ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۱۲ واحد است (⁦۵ + ۵ + ۲ = ۱۲⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۱۲ واحد است (⁦۵ + ۵ + ۲ = ۱۲⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-26",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "سارا برای خرید تراش رنگی باید یک سکهٔ ۱۰ واحدی، یک سکهٔ ۵ واحدی و یک سکهٔ ۲ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 17,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۲ = ۱۷⁩"
+      },
+      "correct_answer": {
+        "value": 17,
+        "option_id": null,
+        "canonical_form": "VAL_17"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۷ واحد (⁦۱۰ + ۵ + ۲ = ۱۷⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۱۷ واحد (⁦۱۰ + ۵ + ۲ = ۱۷⁩) درست پرداخت شد."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-27",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "آرش برای خرید مداد مشکی، دو سکهٔ ۱۰ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۹ واحد",
+          "value": 19
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۸ واحد",
+          "value": 18
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۷ واحد",
+          "value": 17
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲۰ واحد",
+          "value": 20
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱۰ = ۲۰⁩"
+      },
+      "correct_answer": {
+        "value": 20,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۱۰، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۲۰ واحد است (⁦۱۰ + ۱۰ = ۲۰⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۲۰ واحد است (⁦۱۰ + ۱۰ = ۲۰⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L38-IND-28",
+      "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "نرگس برای خرید برچسب ستاره‌ای، یک سکهٔ ۵ واحدی، یک سکهٔ ۲ واحدی و یک سکهٔ ۱ واحدی روی میز گذاشت. ارزش همهٔ سکه‌ها را با هم در کفهٔ راست ترازو نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۲ + ۱ = ۸⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": null,
+        "canonical_form": "VAL_8"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "عددِ ارزش هر سکه را با هم جمع کن، نه تعداد سکه‌ها را!",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ارزش کل سکه‌ها ۸ واحد است (⁦۵ + ۲ + ۱ = ۸⁩).",
+        "post_submit_feedback_fa": "ارزش کل سکه‌ها ۸ واحد است (⁦۵ + ۲ + ۱ = ۸⁩)."
+      }
     },
     {
       "question_id": "G1-L38-IND-29",
       "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 29,
       "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۹ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): روی محور اعداد از صفر شروع کن، ابتدا ۵ واحد و سپس ۵ واحد به راست بپر.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "کیان برای خرید کارت تبریک باید یک سکهٔ ۱۰ واحدی، یک سکهٔ ۵ واحدی و یک سکهٔ ۱ واحدی بدهد. این مبلغ را با بسته‌های ده‌تایی و مکعب‌های یکی بساز.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
+        "target_value": 16,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ + ۱ = ۱۶⁩"
       },
       "correct_answer": {
-        "value": 10,
+        "value": 16,
         "option_id": null,
-        "canonical_form": "VAL_10"
+        "canonical_form": "VAL_16"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
+        "hint_on_first_error_fa": "ابتدا سکه‌های بزرگ‌تر را جمع بزن و سپس یکان را اضافه کن.",
+        "scaffolded_hint_fa": "ارزش سکه‌ها را با هم جمع کن؛ برای هر ۱۰ واحد یک بستهٔ ده‌تایی بگذار و بقیه را با مکعب یکی نشان بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مبلغ ۱۶ واحد (⁦۱۰ + ۵ + ۱ = ۱۶⁩) درست پرداخت شد.",
+        "post_submit_feedback_fa": "مبلغ ۱۶ واحد (⁦۱۰ + ۵ + ۱ = ۱۶⁩) درست پرداخت شد."
+      }
     },
     {
       "question_id": "G1-L38-IND-30",
       "lesson_id": "G1-L38",
+      "skill_code": "G1_SN38",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 30,
       "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۳۰ (آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد): عدد ۱ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "رها برای خرید دفترچه یادداشت، سه سکهٔ ۵ واحدی در کیف پولش دارد. روی هم چند واحد پول دارد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۵ واحد",
+          "value": 15
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۶ واحد",
+          "value": 16
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ واحد",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۷ واحد",
+          "value": 17
+        }
+      ],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با سکه‌ها و شمارش پول تا ۲۰ واحد"
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۵ + ۵ + ۵ = ۱۵⁩"
       },
       "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
+        "value": 15,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN07",
-      "options": []
+        "hint_on_first_error_fa": "ارزش هر سکه را گام‌به‌گام با بعدی جمع کن.",
+        "scaffolded_hint_fa": "اول بگو ۵، بعد برای هر سکهٔ دیگر به اندازهٔ ارزشش جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مجموع پول برابر ۱۵ واحد است (⁦۵ + ۵ + ۵ = ۱۵⁩).",
+        "post_submit_feedback_fa": "مجموع پول برابر ۱۵ واحد است (⁦۵ + ۵ + ۵ = ۱۵⁩)."
+      }
     }
   ]
 }

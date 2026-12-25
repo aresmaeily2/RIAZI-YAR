@@ -1,6 +1,10 @@
 package com.mathmvp.riazi_yar.ui.screens
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -95,13 +99,15 @@ fun ParentGate(content: @Composable () -> Unit) {
             Surface(color = MaterialTheme.colorScheme.secondaryContainer, modifier = Modifier.fillMaxWidth()) {
                 Row(
                     modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
                 ) {
                     Text(
                         text = "🔒 بخش والدین (قفل خودکار پس از ۵ دقیقه یا خروج از برنامه)",
-                        style = MaterialTheme.typography.bodyLarge
+                        style = MaterialTheme.typography.bodyLarge,
+                        modifier = Modifier.weight(1f)
                     )
-                    TextButton(onClick = { unlocked = false; answer = "" }) {
+                    TextButton(onClick = { unlocked = false; answer = "" }, modifier = Modifier.heightIn(min = 48.dp)) {
                         Text("خروج و قفل")
                     }
                 }
@@ -109,7 +115,7 @@ fun ParentGate(content: @Composable () -> Unit) {
             content()
         }
     } else {
-        Column(Modifier.padding(24.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Text("ورود ویژه والدین و مربی", style = MaterialTheme.typography.headlineSmall)
             Text(
                 text = "توجه امنیتی: این گیت محاسباتی برای جلوگیری از ورود تصادفی کودک طراحی شده و جایگزین احراز هویت رمزنگاری سیستم‌عامل نیست.",
@@ -131,6 +137,8 @@ fun ParentGate(content: @Composable () -> Unit) {
                     value = answer,
                     onValueChange = { answer = it },
                     label = { Text("پاسخ عددی") },
+                    singleLine = true,
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
                     modifier = Modifier.fillMaxWidth()
                 )
                 if (feedbackMessage.isNotBlank()) {

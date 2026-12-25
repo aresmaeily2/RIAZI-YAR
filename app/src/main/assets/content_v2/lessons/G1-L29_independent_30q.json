@@ -1,1930 +1,1177 @@
 {
   "lesson_id": "G1-L29",
   "section": "independent_practice",
-  "strict_quota": 30,
   "actual_count": 30,
   "questions": [
     {
       "question_id": "G1-L29-IND-01",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 1: مسئله کاربردی شماره 1 متناسب با سطح easy.",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "کیان ۱۲ کتاب داستان روی میزش دارد (۱ بسته ده‌تایی و ۲ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ = ۱۲⁩"
       },
       "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 1 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۲ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۲ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۲ = ۱۲⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۲ = ۱۲⁩."
       }
     },
     {
       "question_id": "G1-L29-IND-02",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 2: مسئله کاربردی شماره 2 متناسب با سطح easy.",
+      "prompt_fa": "رها یک بستهٔ ده‌تایی و ۳ توپ تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۳ = ۱۳⁩"
       },
       "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
+        "value": 13,
+        "option_id": null,
+        "canonical_form": "VAL_13"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 2 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۳ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۳ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد."
       }
     },
     {
       "question_id": "G1-L29-IND-03",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 3: مسئله کاربردی شماره 3 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 3 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-04",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 4: مسئله کاربردی شماره 4 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 4 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-05",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 5: مسئله کاربردی شماره 5 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 5 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-06",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 6: مسئله کاربردی شماره 6 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 6 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-07",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 7: مسئله کاربردی شماره 7 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 7 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-08",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 8: مسئله کاربردی شماره 8 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 8 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-09",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 9: مسئله کاربردی شماره 9 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 9 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-10",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 10: مسئله کاربردی شماره 10 متناسب با سطح easy.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 10 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-11",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 11: مسئله کاربردی شماره 11 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 11 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-12",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 12: مسئله کاربردی شماره 12 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 12 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-13",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 13: مسئله کاربردی شماره 13 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 13 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-14",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 14: مسئله کاربردی شماره 14 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 14 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-15",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 15: مسئله کاربردی شماره 15 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 15 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-16",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 16: مسئله کاربردی شماره 16 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 16 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-17",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 17: مسئله کاربردی شماره 17 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 17 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-18",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 18: مسئله کاربردی شماره 18 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 18 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-19",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 19: مسئله کاربردی شماره 19 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 19 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-20",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 20: مسئله کاربردی شماره 20 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 20 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-21",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 21: مسئله کاربردی شماره 21 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 4,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 21 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-22",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 22: مسئله کاربردی شماره 22 متناسب با سطح medium.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 5,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 22 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-23",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 23: مسئله کاربردی شماره 23 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 23 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-24",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 24: مسئله کاربردی شماره 24 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 24 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-25",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 25: مسئله کاربردی شماره 25 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 25 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-26",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 26: مسئله کاربردی شماره 26 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 26 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-27",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 27: مسئله کاربردی شماره 27 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 27 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-28",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 28: مسئله کاربردی شماره 28 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 28 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-29",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 29: مسئله کاربردی شماره 29 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 12,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 29 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    },
-    {
-      "question_id": "G1-L29-IND-30",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "درس 29 (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)) - تمرین مستقل شماره 30: مسئله کاربردی شماره 30 متناسب با سطح challenge.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 3,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "دقت کن! در تمرین 30 از درس «آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)» دوباره بخش‌های تصویر را بررسی کن.",
-        "success_message_fa": "آفرین! پاسخ کاملاً درست است."
-      }
-    }
-  ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L29-IND-01",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): دقیقاً ۲ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-02",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-03",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۳ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): عدد ۴ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-04",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۴ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
+      "prompt_fa": "در کاردستیِ پارسا در کیف مدرسه، ۱ بسته ده‌تایی و ۴ تکی از مکعب چوبی داریم (⁦۱۰ + ۴ = ؟⁩)؛ کل تعداد چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 6
+          "label_fa": "۱۴ مکعب",
+          "value": 14
         },
         {
           "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 5
+          "label_fa": "۱۵ مکعب",
+          "value": 15
         },
         {
           "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 8
+          "label_fa": "۱۳ مکعب",
+          "value": 13
         },
         {
           "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 9
+          "label_fa": "۱۶ مکعب",
+          "value": 16
         }
-      ]
-    },
-    {
-      "question_id": "G1-L29-IND-05",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۵ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): اگر در دسته اول ۳ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۴ = ۱۴⁩"
       },
       "correct_answer": {
-        "value": 6,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L29-IND-06",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۶ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): در کفه چپ ترازو وزنه ۷ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-07",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۷ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): دقیقاً ۸ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-08",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۸ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-09",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۹ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): عدد ۱۰ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-10",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۰ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 1
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L29-IND-11",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۱ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): اگر در دسته اول ۱ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 2,
+        "value": 14,
         "option_id": "opt_1",
-        "canonical_form": "VAL_2"
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
-        }
-      ]
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۴ است (⁦۱۰ + ۴ = ۱۴⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۴ است (⁦۱۰ + ۴ = ۱۴⁩)."
+      }
     },
     {
-      "question_id": "G1-L29-IND-12",
+      "question_id": "G1-L29-IND-04",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۲ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): در کفه چپ ترازو وزنه ۳ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "نیلوفر روی نیمکت حیاط می‌خواهد تعداد ۱۵ عدد برگ سبز (۱ بسته ده‌تایی و ۵ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ = ۱۵⁩"
       },
       "correct_answer": {
-        "value": 3,
+        "value": 15,
         "option_id": null,
-        "canonical_form": "VAL_3"
+        "canonical_form": "VAL_15"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۵ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۵ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۵ = ۱۵⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۵ = ۱۵⁩."
+      }
     },
     {
-      "question_id": "G1-L29-IND-13",
+      "question_id": "G1-L29-IND-05",
       "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۳ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): دقیقاً ۴ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
       "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-14",
-      "lesson_id": "G1-L29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
+      "sequence_number": 5,
+      "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۴ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۳ واحد به راست بپر.",
+      "prompt_fa": "امید یک بستهٔ ده‌تایی و ۱ کارت تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱ = ۱۱⁩"
       },
       "correct_answer": {
-        "value": 5,
+        "value": 11,
         "option_id": null,
-        "canonical_form": "VAL_5"
+        "canonical_form": "VAL_11"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۱ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۱ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد."
+      }
     },
     {
-      "question_id": "G1-L29-IND-15",
+      "question_id": "G1-L29-IND-06",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۵ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): عدد ۶ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-16",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۶ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ بهار در کارگاه ریاضی، ۱ بسته ده‌تایی و ۲ تکی از توت‌فرنگی داریم (⁦۱۰ + ۲ = ؟⁩)؛ کل تعداد چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 8
+          "label_fa": "۱۳ توت‌فرنگی",
+          "value": 13
         },
         {
           "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
+          "label_fa": "۱۱ توت‌فرنگی",
           "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L29-IND-17",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۷ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): اگر در دسته اول ۴ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
         },
         {
           "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "۱۴ توت‌فرنگی",
+          "value": 14
         },
         {
           "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "۱۲ توت‌فرنگی",
+          "value": 12
         }
-      ]
-    },
-    {
-      "question_id": "G1-L29-IND-18",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۸ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): در کفه چپ ترازو وزنه ۹ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      ],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ = ۱۲⁩"
       },
       "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
+        "value": 12,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۲ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۲ است (⁦۱۰ + ۲ = ۱۲⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۲ است (⁦۱۰ + ۲ = ۱۲⁩)."
+      }
     },
     {
-      "question_id": "G1-L29-IND-19",
+      "question_id": "G1-L29-IND-07",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۹ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): دقیقاً ۱۰ سیب را به داخل سبد بکش یا لمس کن.",
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "پویا روی میز کلاس می‌خواهد تعداد ۱۳ عدد ماشین اسباب‌بازی (۱ بسته ده‌تایی و ۳ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۳ = ۱۳⁩"
       },
       "correct_answer": {
-        "value": 10,
+        "value": 13,
         "option_id": null,
-        "canonical_form": "VAL_10"
+        "canonical_form": "VAL_13"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۳ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۳ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۳ = ۱۳⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۳ = ۱۳⁩."
+      }
     },
     {
-      "question_id": "G1-L29-IND-20",
+      "question_id": "G1-L29-IND-08",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
+      "sequence_number": 8,
+      "difficulty": "easy",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۰ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): روی محور اعداد از صفر شروع کن، ابتدا ۰ واحد و سپس ۱ واحد به راست بپر.",
+      "prompt_fa": "ترانه یک بستهٔ ده‌تایی و ۴ بادکنک تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۴ = ۱۴⁩"
       },
       "correct_answer": {
-        "value": 1,
+        "value": 14,
         "option_id": null,
-        "canonical_form": "VAL_1"
+        "canonical_form": "VAL_14"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۴ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۴ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۴ (⁦۱۰ + ۴ = ۱۴⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۴ (⁦۱۰ + ۴ = ۱۴⁩) درست تعیین شد."
+      }
     },
     {
-      "question_id": "G1-L29-IND-21",
+      "question_id": "G1-L29-IND-09",
       "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۱ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): عدد ۲ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
       "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-22",
-      "lesson_id": "G1-L29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۲ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ {{STUDENT_NAME}} در قفسه کتابخانه، ۱ بسته ده‌تایی و ۵ تکی از گردو داریم (⁦۱۰ + ۵ = ؟⁩)؛ کل تعداد چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۷ گردو",
+          "value": 17
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۵ گردو",
+          "value": 15
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۶ گردو",
+          "value": 16
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۴ گردو",
+          "value": 14
+        }
+      ],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ = ۱۵⁩"
       },
       "correct_answer": {
-        "value": 3,
+        "value": 15,
         "option_id": "opt_2",
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 7
-        }
-      ]
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۵ است (⁦۱۰ + ۵ = ۱۵⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۵ است (⁦۱۰ + ۵ = ۱۵⁩)."
+      }
     },
     {
-      "question_id": "G1-L29-IND-23",
+      "question_id": "G1-L29-IND-10",
       "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۳ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): اگر در دسته اول ۲ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
       "skill_code": "G1_SN29",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۶ شکل",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L29-IND-24",
-      "lesson_id": "G1-L29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۴ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): در کفه چپ ترازو وزنه ۵ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "مینا در باغچه مدرسه می‌خواهد تعداد ۱۱ عدد گیلاس (۱ بسته ده‌تایی و ۱ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱ = ۱۱⁩"
       },
       "correct_answer": {
-        "value": 5,
+        "value": 11,
         "option_id": null,
-        "canonical_form": "VAL_5"
+        "canonical_form": "VAL_11"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۱ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۱ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۱ = ۱۱⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۱ = ۱۱⁩."
+      }
     },
     {
-      "question_id": "G1-L29-IND-25",
+      "question_id": "G1-L29-IND-11",
       "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۵ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): دقیقاً ۶ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
       "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-26",
-      "lesson_id": "G1-L29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
+      "sequence_number": 11,
+      "difficulty": "medium",
       "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۶ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۴ واحد به راست بپر.",
+      "prompt_fa": "امیر یک بستهٔ ده‌تایی و ۲ پرتقال تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ = ۱۲⁩"
       },
       "correct_answer": {
-        "value": 7,
+        "value": 12,
         "option_id": null,
-        "canonical_form": "VAL_7"
+        "canonical_form": "VAL_12"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۲ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۲ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۲ (⁦۱۰ + ۲ = ۱۲⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۲ (⁦۱۰ + ۲ = ۱۲⁩) درست تعیین شد."
+      }
     },
     {
-      "question_id": "G1-L29-IND-27",
+      "question_id": "G1-L29-IND-12",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۷ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): عدد ۸ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
-    },
-    {
-      "question_id": "G1-L29-IND-28",
-      "lesson_id": "G1-L29",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۸ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ سارا روی فرش اتاق، ۱ بسته ده‌تایی و ۳ تکی از مدادشمعی داریم (⁦۱۰ + ۳ = ؟⁩)؛ کل تعداد چند است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 10
+          "label_fa": "۱۴ مدادشمعی",
+          "value": 14
         },
         {
           "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
+          "label_fa": "۱۲ مدادشمعی",
           "value": 12
         },
         {
+          "id": "opt_3",
+          "label_fa": "۱۵ مدادشمعی",
+          "value": 15
+        },
+        {
           "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
+          "label_fa": "۱۳ مدادشمعی",
           "value": 13
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۳ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۳ است (⁦۱۰ + ۳ = ۱۳⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۳ است (⁦۱۰ + ۳ = ۱۳⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-13",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "آرش ۱۴ دفترچه روی میزش دارد (۱ بسته ده‌تایی و ۴ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۴ = ۱۴⁩"
+      },
+      "correct_answer": {
+        "value": 14,
+        "option_id": null,
+        "canonical_form": "VAL_14"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۴ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۴ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۴ = ۱۴⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۴ = ۱۴⁩."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-14",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "نرگس یک بستهٔ ده‌تایی و ۵ مداد تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۵ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۵ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-15",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ کیان در کیف مدرسه، ۱ بسته ده‌تایی و ۱ تکی از صدف دریایی داریم (⁦۱۰ + ۱ = ؟⁩)؛ کل تعداد چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۳ صدف",
+          "value": 13
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ صدف",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۲ صدف",
+          "value": 12
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۰ صدف",
+          "value": 10
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱ = ۱۱⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۱ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۱ است (⁦۱۰ + ۱ = ۱۱⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۱ است (⁦۱۰ + ۱ = ۱۱⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-16",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "رها روی نیمکت حیاط می‌خواهد تعداد ۱۲ عدد فرفره رنگی (۱ بسته ده‌تایی و ۲ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۲ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۲ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۲ = ۱۲⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۲ = ۱۲⁩."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-17",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "پارسا یک بستهٔ ده‌تایی و ۳ مهره تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": null,
+        "canonical_form": "VAL_13"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۳ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۳ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۳ (⁦۱۰ + ۳ = ۱۳⁩) درست تعیین شد."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-18",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ نیلوفر در کارگاه ریاضی، ۱ بسته ده‌تایی و ۴ تکی از گلبرگ داریم (⁦۱۰ + ۴ = ؟⁩)؛ کل تعداد چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۶ گلبرگ",
+          "value": 16
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۴ گلبرگ",
+          "value": 14
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۵ گلبرگ",
+          "value": 15
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۳ گلبرگ",
+          "value": 13
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۴ = ۱۴⁩"
+      },
+      "correct_answer": {
+        "value": 14,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۴ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۴ است (⁦۱۰ + ۴ = ۱۴⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۴ است (⁦۱۰ + ۴ = ۱۴⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-19",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "امید روی میز کلاس می‌خواهد تعداد ۱۵ عدد سیب سرخ (۱ بسته ده‌تایی و ۵ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۵ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۵ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۵ = ۱۵⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۵ = ۱۵⁩."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-20",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "بهار یک بستهٔ ده‌تایی و ۱ مدادرنگی تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱ = ۱۱⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": null,
+        "canonical_form": "VAL_11"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۱ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۱ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۱ (⁦۱۰ + ۱ = ۱۱⁩) درست تعیین شد."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-21",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ پویا در قفسه کتابخانه، ۱ بسته ده‌تایی و ۲ تکی از ستاره طلایی داریم (⁦۱۰ + ۲ = ؟⁩)؛ کل تعداد چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۳ ستاره",
+          "value": 13
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۱ ستاره",
+          "value": 11
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ ستاره",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۲ ستاره",
+          "value": 12
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۲ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۲ است (⁦۱۰ + ۲ = ۱۲⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۲ است (⁦۱۰ + ۲ = ۱۲⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-22",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "ترانه ۱۳ برچسب پروانه روی میزش دارد (۱ بسته ده‌تایی و ۳ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": null,
+        "canonical_form": "VAL_13"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۳ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۳ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۳ = ۱۳⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۳ = ۱۳⁩."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-23",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "{{STUDENT_NAME}} یک بستهٔ ده‌تایی و ۴ گل لاله تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۴ = ۱۴⁩"
+      },
+      "correct_answer": {
+        "value": 14,
+        "option_id": null,
+        "canonical_form": "VAL_14"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۴ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۴ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۴ (⁦۱۰ + ۴ = ۱۴⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۴ (⁦۱۰ + ۴ = ۱۴⁩) درست تعیین شد."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-24",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ مینا روی فرش اتاق، ۱ بسته ده‌تایی و ۵ تکی از تیله شیشه‌ای داریم (⁦۱۰ + ۵ = ؟⁩)؛ کل تعداد چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۵ تیله",
+          "value": 15
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۶ تیله",
+          "value": 16
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ تیله",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۷ تیله",
+          "value": 17
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ = ۱۵⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۵ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۵ است (⁦۱۰ + ۵ = ۱۵⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۵ است (⁦۱۰ + ۵ = ۱۵⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-25",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "امیر ۱۱ کتاب داستان روی میزش دارد (۱ بسته ده‌تایی و ۱ یکی)؛ این تعداد را روی ابزار ارزش مکانی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱ = ۱۱⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": null,
+        "canonical_form": "VAL_11"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۱ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۱ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۱ = ۱۱⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۱ = ۱۱⁩."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-26",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا یک بستهٔ ده‌تایی و ۲ توپ تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۲ = ۱۲⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۲ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۲ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۲ (⁦۱۰ + ۲ = ۱۲⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۲ (⁦۱۰ + ۲ = ۱۲⁩) درست تعیین شد."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-27",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ آرش در کیف مدرسه، ۱ بسته ده‌تایی و ۳ تکی از مکعب چوبی داریم (⁦۱۰ + ۳ = ؟⁩)؛ کل تعداد چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۵ مکعب",
+          "value": 15
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۳ مکعب",
+          "value": 13
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ مکعب",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۲ مکعب",
+          "value": 12
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۳ = ۱۳⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۳ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۳ است (⁦۱۰ + ۳ = ۱۳⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۳ است (⁦۱۰ + ۳ = ۱۳⁩)."
+      }
+    },
+    {
+      "question_id": "G1-L29-IND-28",
+      "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "نرگس روی نیمکت حیاط می‌خواهد تعداد ۱۴ عدد برگ سبز (۱ بسته ده‌تایی و ۴ یکی) را روی جدول ارزش مکانی بسازد؛ کمکش کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۴ = ۱۴⁩"
+      },
+      "correct_answer": {
+        "value": 14,
+        "option_id": null,
+        "canonical_form": "VAL_14"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "ابتدا ۱ بسته ۱۰تایی و سپس ۴ یکی اضافه کن.",
+        "scaffolded_hint_fa": "مجموع روی ابزار باید ۱۴ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ساخت ارزش مکانی درست است: ⁦۱۰ + ۴ = ۱۴⁩.",
+        "post_submit_feedback_fa": "ساخت ارزش مکانی درست است: ⁦۱۰ + ۴ = ۱۴⁩."
+      }
     },
     {
       "question_id": "G1-L29-IND-29",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 29,
       "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۹ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): اگر در دسته اول ۵ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "کیان یک بستهٔ ده‌تایی و ۵ کارت تکی دارد. جای این عدد را روی محور اعداد تا ۲۰ نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۵ = ۱۵⁩"
       },
       "correct_answer": {
-        "value": 10,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_10"
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۲ شکل",
-          "value": 12
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        }
-      ]
+        "hint_on_first_error_fa": "از عدد ۱۰ به اندازه ۵ واحد به راست برو.",
+        "scaffolded_hint_fa": "اول مهره را روی ۱۰ بگذار؛ بعد ۵ بار دکمهٔ «+۱ راست» را بزن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد.",
+        "post_submit_feedback_fa": "مکان عدد ۱۵ (⁦۱۰ + ۵ = ۱۵⁩) درست تعیین شد."
+      }
     },
     {
       "question_id": "G1-L29-IND-30",
       "lesson_id": "G1-L29",
+      "skill_code": "G1_SN29",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 30,
       "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۳۰ (آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)): در کفه چپ ترازو وزنه ۱ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در کاردستیِ رها در کارگاه ریاضی، ۱ بسته ده‌تایی و ۱ تکی از توت‌فرنگی داریم (⁦۱۰ + ۱ = ؟⁩)؛ کل تعداد چند است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۱ توت‌فرنگی",
+          "value": 11
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۲ توت‌فرنگی",
+          "value": 12
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۰ توت‌فرنگی",
+          "value": 10
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۳ توت‌فرنگی",
+          "value": 13
+        }
+      ],
       "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با اعداد ۱۱ تا ۱۵ (ده‌تایی و یکی)"
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۱۰ + ۱ = ۱۱⁩"
       },
       "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
+        "value": 11,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN29",
-      "options": []
+        "hint_on_first_error_fa": "هر بسته ده‌تایی ۱۰ واحد است؛ یکی‌ها را به آن بیفزا.",
+        "scaffolded_hint_fa": "پاسخ برابر ۱۱ است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعداد کل برابر ۱۱ است (⁦۱۰ + ۱ = ۱۱⁩).",
+        "post_submit_feedback_fa": "تعداد کل برابر ۱۱ است (⁦۱۰ + ۱ = ۱۱⁩)."
+      }
     }
   ]
 }

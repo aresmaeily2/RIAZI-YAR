@@ -2,1234 +2,95 @@
   "lesson_id": "G1-L04",
   "lesson_number": 4,
   "chapter_number": 1,
-  "title_fa": "مقایسه تعداد (بیشتر، کمتر، مساوی)",
+  "term_number": 1,
   "grade": 1,
+  "title_fa": "مقایسه تعداد (بیشتر، کمتر، مساوی)",
+  "skill_code": "G1_SN04",
+  "visual_model_type": "one_to_one_match",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PENDING_TEACHER_REVIEW",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «مقایسه تعداد (بیشتر، کمتر، مساوی)» با مدل تصویری زنده (one_to_one_match)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «مقایسه تعداد (بیشتر، کمتر، مساوی)» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «مقایسه تعداد (بیشتر، کمتر، مساوی)» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L03: الگویابی تصویری و رنگی ساده)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۱ (ترم ۱) می‌خواهیم با هم راز شیرین «مقایسه تعداد (بیشتر، کمتر، مساوی)» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L04-DISC-01",
+    "visual_model_type": "one_to_one_match",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «مقایسه تعداد (بیشتر، کمتر، مساوی)» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «مقایسه تعداد (بیشتر، کمتر، مساوی)» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «مقایسه تعداد (بیشتر، کمتر، مساوی)» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۴ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «مقایسه تعداد (بیشتر، کمتر، مساوی)» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۴: در «مقایسه تعداد (بیشتر، کمتر، مساوی)» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری مقایسه تعداد (بیشتر، کمتر، مساوی)",
-      "کاربرد عملی مقایسه تعداد (بیشتر، کمتر، مساوی) در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «مقایسه تعداد (بیشتر، کمتر، مساوی)» (ترم ۱ - فصل ۱)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۴"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 4: یادگیری گام‌به‌گام مقایسه تعداد (بیشتر، کمتر، مساوی) با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «مقایسه تعداد (بیشتر، کمتر، مساوی)» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۴: تسلط گام‌به‌گام بر «مقایسه تعداد (بیشتر، کمتر، مساوی)» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «مقایسه تعداد (بیشتر، کمتر، مساوی)» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L04-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر در سبد اول ۶ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «مقایسه تعداد (بیشتر، کمتر، مساوی)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در کفه چپ ترازوی امیر به تعداد ۱ گل لاله قرار دارد؛ در کفه راست به همان تعداد بگذار تا دو دسته «مساوی» شوند.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۶ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۷ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «مقایسه تعداد (بیشتر، کمتر، مساوی)» مشخص می‌کنیم (دو دسته مساوی ۱تایی).",
+        "گام ۲ (راهبرد حل با ابزار): وقتی دو دسته مساوی‌اند که به ازای هر شیء در چپ، یک شیء در راست باشد. در کفه راست دقیقاً ۱ واحد قرار بده.",
+        "گام ۳ (نتیجه و کنترل درستی): هر دو کفه دارای ۱ واحد و مساوی شدند."
       ],
-      "final_answer": "۷ شیء (پاسخ عددی: ۷)"
+      "final_answer": "۱"
     },
     {
       "example_id": "G1-L04-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر در سبد اول ۷ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «مقایسه تعداد (بیشتر، کمتر، مساوی)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "سارا یک دسته ۱تایی از تیله شیشه‌ای دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۲ تیله داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۷ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۸ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «مقایسه تعداد (بیشتر، کمتر، مساوی)» مشخص می‌کنیم (ساخت دسته ۲تایی بیشتر از ۱).",
+        "گام ۲ (راهبرد حل با ابزار): سبد جدید باید دقیقاً ۲ تیله داشته باشد. ۲ عدد داخل سبد قرار بده.",
+        "گام ۳ (نتیجه و کنترل درستی): سبد ۲تایی از دسته ۱تایی بیشتر شد."
       ],
-      "final_answer": "۸ شیء (پاسخ عددی: ۸)"
+      "final_answer": "۲"
     },
     {
       "example_id": "G1-L04-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر در سبد اول ۸ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «مقایسه تعداد (بیشتر، کمتر، مساوی)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "آرش یک دسته ۱تایی از کتاب داستان دارد و می‌خواهد سبد دومی بسازد که دقیقاً ۳ کتاب داشته باشد و «بیشتر» شود؛ سبد را پر کن.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۸ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۹ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «مقایسه تعداد (بیشتر، کمتر، مساوی)» مشخص می‌کنیم (ساخت دسته ۳تایی بیشتر از ۱).",
+        "گام ۲ (راهبرد حل با ابزار): سبد جدید باید دقیقاً ۳ کتاب داشته باشد. ۳ عدد داخل سبد قرار بده.",
+        "گام ۳ (نتیجه و کنترل درستی): سبد ۳تایی از دسته ۱تایی بیشتر شد."
       ],
-      "final_answer": "۹ شیء (پاسخ عددی: ۹)"
+      "final_answer": "۳"
     }
   ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L04-IND-01",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱ (مقایسه تعداد (بیشتر، کمتر، مساوی)): در کفه چپ ترازو وزنه ۲ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-02",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲ (مقایسه تعداد (بیشتر، کمتر، مساوی)): دقیقاً ۳ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-03",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۳ (مقایسه تعداد (بیشتر، کمتر، مساوی)): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-04",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۴ (مقایسه تعداد (بیشتر، کمتر، مساوی)): عدد ۵ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-05",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۵ (مقایسه تعداد (بیشتر، کمتر، مساوی)): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L04-IND-06",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۶ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر در دسته اول ۳ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L04-IND-07",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۷ (مقایسه تعداد (بیشتر، کمتر، مساوی)): در کفه چپ ترازو وزنه ۸ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-08",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۸ (مقایسه تعداد (بیشتر، کمتر، مساوی)): دقیقاً ۹ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-09",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۹ (مقایسه تعداد (بیشتر، کمتر، مساوی)): روی محور اعداد از صفر شروع کن، ابتدا ۵ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-10",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۰ (مقایسه تعداد (بیشتر، کمتر، مساوی)): عدد ۱ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-11",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۱ (مقایسه تعداد (بیشتر، کمتر، مساوی)): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L04-IND-12",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۲ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر در دسته اول ۱ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L04-IND-13",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۳ (مقایسه تعداد (بیشتر، کمتر، مساوی)): در کفه چپ ترازو وزنه ۴ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-14",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۴ (مقایسه تعداد (بیشتر، کمتر، مساوی)): دقیقاً ۵ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-15",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۵ (مقایسه تعداد (بیشتر، کمتر، مساوی)): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-16",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۶ (مقایسه تعداد (بیشتر، کمتر، مساوی)): عدد ۷ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-17",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۷ (مقایسه تعداد (بیشتر، کمتر، مساوی)): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 11
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L04-IND-18",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۸ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر در دسته اول ۴ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L04-IND-19",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۹ (مقایسه تعداد (بیشتر، کمتر، مساوی)): در کفه چپ ترازو وزنه ۱۰ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-20",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۰ (مقایسه تعداد (بیشتر، کمتر، مساوی)): دقیقاً ۱ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-21",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۱ (مقایسه تعداد (بیشتر، کمتر، مساوی)): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-22",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۲ (مقایسه تعداد (بیشتر، کمتر، مساوی)): عدد ۳ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-23",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۳ (مقایسه تعداد (بیشتر، کمتر، مساوی)): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L04-IND-24",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۴ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر در دسته اول ۲ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L04-IND-25",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۵ (مقایسه تعداد (بیشتر، کمتر، مساوی)): در کفه چپ ترازو وزنه ۶ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-26",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۶ (مقایسه تعداد (بیشتر، کمتر، مساوی)): دقیقاً ۷ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-27",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۷ (مقایسه تعداد (بیشتر، کمتر، مساوی)): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-28",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۸ (مقایسه تعداد (بیشتر، کمتر، مساوی)): عدد ۹ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": []
-    },
-    {
-      "question_id": "G1-L04-IND-29",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۹ (مقایسه تعداد (بیشتر، کمتر، مساوی)): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 11
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 13
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 14
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L04-IND-30",
-      "lesson_id": "G1-L04",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۳۰ (مقایسه تعداد (بیشتر، کمتر، مساوی)): اگر در دسته اول ۰ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN04",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۰ شکل",
-          "value": 0
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۲ شکل",
-          "value": 2
-        }
-      ]
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L04_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L04_assessment.json",
-  "skill_code": "G1_SN04",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «مقایسه تعداد (بیشتر، کمتر، مساوی)» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «مقایسه تعداد (بیشتر، کمتر، مساوی)» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «مقایسه تعداد (بیشتر، کمتر، مساوی)» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۴: سینا و مینا در باغ ریاضی با چالش «مقایسه تعداد (بیشتر، کمتر، مساوی)» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L04-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۴: سینا و مینا در باغ ریاضی با چالش «مقایسه تعداد (بیشتر، کمتر، مساوی)» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «مقایسه تعداد (بیشتر، کمتر، مساوی)»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 4: یادگیری گام‌به‌گام مقایسه تعداد (بیشتر، کمتر، مساوی) با کمک اشیاء ملموس."
-  },
   "guided_activities": [
     {
       "question_id": "G1-L04-GUIDED-01",
@@ -1240,25 +101,27 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (مقایسه تعداد (بیشتر، کمتر، مساوی)): با راهنمایی گام‌به‌گام، مقدار ۷ را روی ابزار بساز.",
+      "prompt_fa": "نرگس ۱ توپ کوچک دارد. در سبد دوم ۴ توپ بگذار تا از دسته‌ی نرگس بیشتر شود.",
       "options": [],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "ساخت دسته ۴تایی بیشتر از ۱"
       },
       "correct_answer": {
-        "value": 7,
+        "value": 4,
         "option_id": null,
-        "canonical_form": "VAL_7"
+        "canonical_form": "VAL_4"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "سبد جدید باید دقیقاً ۴ توپ داشته باشد.",
+        "scaffolded_hint_fa": "۴ عدد داخل سبد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! سبد ۴تایی از دسته ۱تایی بیشتر شد.",
+        "post_submit_feedback_fa": "سبد ۴تایی از دسته ۱تایی بیشتر شد."
       }
     },
     {
@@ -1269,26 +132,28 @@
       "counts_toward_30_quota": false,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (مقایسه تعداد (بیشتر، کمتر، مساوی)): با راهنمایی گام‌به‌گام، مقدار ۸ را روی ابزار بساز.",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "کیان ۱ مکعب چوبی دارد. در سبد دوم ۵ مکعب بگذار تا از دسته‌ی کیان بیشتر شود.",
       "options": [],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
+        "target_value": 5,
+        "items_count": 8,
+        "criteria": "ساخت دسته ۵تایی بیشتر از ۱"
       },
       "correct_answer": {
-        "value": 8,
+        "value": 5,
         "option_id": null,
-        "canonical_form": "VAL_8"
+        "canonical_form": "VAL_5"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "سبد جدید باید دقیقاً ۵ مکعب داشته باشد.",
+        "scaffolded_hint_fa": "۵ عدد داخل سبد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! سبد ۵تایی از دسته ۱تایی بیشتر شد.",
+        "post_submit_feedback_fa": "سبد ۵تایی از دسته ۱تایی بیشتر شد."
       }
     },
     {
@@ -1299,13 +164,68 @@
       "counts_toward_30_quota": false,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (مقایسه تعداد (بیشتر، کمتر، مساوی)): با راهنمایی گام‌به‌گام، مقدار ۲ را روی ابزار بساز.",
-      "options": [],
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا در ردیف بالا ۲ توپ کوچک و در ردیف پایین ۱ بادکنک رنگی چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "دسته بادکنک (۱ تایی) بیشتر است",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دسته توپ (۲ تایی) بیشتر است",
+          "value": 2
+        }
+      ],
       "interaction_payload": {
         "target_value": 2,
         "items_count": 6,
-        "criteria": "مقایسه تعداد (بیشتر، کمتر، مساوی)"
+        "criteria": "مقایسه ۲ و ۱"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۲ از ۱ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۲ از ۱ بیشتر است."
+      }
+    }
+  ],
+  "independent_practice_questions": [
+    {
+      "question_id": "G1-L04-IND-01",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در کفه چپ ترازوی آرش ۲ مکعب چوبی هست. در کفه راست هم همان‌قدر بگذار تا دو طرف «مساوی» شوند.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "دو دسته مساوی ۲تایی"
       },
       "correct_answer": {
         "value": 2,
@@ -1316,10 +236,1131 @@
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی دو دسته مساوی‌اند که به ازای هر شیء در چپ، یک شیء در راست باشد.",
+        "scaffolded_hint_fa": "در کفه راست دقیقاً ۲ واحد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! هر دو کفه دارای ۲ واحد و مساوی شدند.",
+        "post_submit_feedback_fa": "هر دو کفه دارای ۲ واحد و مساوی شدند."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-02",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "نرگس ۲ برگ سبز دارد. در سبد دوم ۳ برگ بگذار تا از دسته‌ی نرگس بیشتر شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "ساخت دسته ۳تایی بیشتر از ۲"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "سبد جدید باید دقیقاً ۳ برگ داشته باشد.",
+        "scaffolded_hint_fa": "۳ عدد داخل سبد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! سبد ۳تایی از دسته ۲تایی بیشتر شد.",
+        "post_submit_feedback_fa": "سبد ۳تایی از دسته ۲تایی بیشتر شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-03",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "کیان ۲ گنجشک دارد. در سبد دوم ۴ گنجشک بگذار تا از دسته‌ی کیان بیشتر شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "ساخت دسته ۴تایی بیشتر از ۲"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "سبد جدید باید دقیقاً ۴ گنجشک داشته باشد.",
+        "scaffolded_hint_fa": "۴ عدد داخل سبد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! سبد ۴تایی از دسته ۲تایی بیشتر شد.",
+        "post_submit_feedback_fa": "سبد ۴تایی از دسته ۲تایی بیشتر شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-04",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "رها ۲ توت‌فرنگی دارد. در سبد دوم ۵ توت‌فرنگی بگذار تا از دسته‌ی رها بیشتر شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 8,
+        "criteria": "ساخت دسته ۵تایی بیشتر از ۲"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "سبد جدید باید دقیقاً ۵ توت‌فرنگی داشته باشد.",
+        "scaffolded_hint_fa": "۵ عدد داخل سبد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! سبد ۵تایی از دسته ۲تایی بیشتر شد.",
+        "post_submit_feedback_fa": "سبد ۵تایی از دسته ۲تایی بیشتر شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-05",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "آرش در ردیف بالا ۳ گنجشک و در ردیف پایین ۱ دفترچه چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "دسته دفترچه (۱ تایی) بیشتر است",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دسته گنجشک (۳ تایی) بیشتر است",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "مقایسه ۳ و ۱"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۳ از ۱ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۳ از ۱ بیشتر است."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-06",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نرگس در ردیف بالا ۳ توت‌فرنگی و در ردیف پایین ۲ سنجاقک چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دسته توت‌فرنگی (۳ تایی) بیشتر است",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "دسته سنجاقک (۲ تایی) بیشتر است",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "مقایسه ۳ و ۲"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۳ از ۲ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۳ از ۲ بیشتر است."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-07",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در کفه چپ ترازوی کیان ۳ ماشین اسباب‌بازی هست. در کفه راست هم همان‌قدر بگذار تا دو طرف «مساوی» شوند.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "دو دسته مساوی ۳تایی"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی دو دسته مساوی‌اند که به ازای هر شیء در چپ، یک شیء در راست باشد.",
+        "scaffolded_hint_fa": "در کفه راست دقیقاً ۳ واحد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! هر دو کفه دارای ۳ واحد و مساوی شدند.",
+        "post_submit_feedback_fa": "هر دو کفه دارای ۳ واحد و مساوی شدند."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-08",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "رها ۳ بادکنک رنگی دارد. در سبد دوم ۴ بادکنک بگذار تا از دسته‌ی رها بیشتر شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "ساخت دسته ۴تایی بیشتر از ۳"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "سبد جدید باید دقیقاً ۴ بادکنک داشته باشد.",
+        "scaffolded_hint_fa": "۴ عدد داخل سبد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! سبد ۴تایی از دسته ۳تایی بیشتر شد.",
+        "post_submit_feedback_fa": "سبد ۴تایی از دسته ۳تایی بیشتر شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-09",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "پارسا ۳ گردو دارد. در سبد دوم ۵ گردو بگذار تا از دسته‌ی پارسا بیشتر شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 8,
+        "criteria": "ساخت دسته ۵تایی بیشتر از ۳"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "سبد جدید باید دقیقاً ۵ گردو داشته باشد.",
+        "scaffolded_hint_fa": "۵ عدد داخل سبد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! سبد ۵تایی از دسته ۳تایی بیشتر شد.",
+        "post_submit_feedback_fa": "سبد ۵تایی از دسته ۳تایی بیشتر شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-10",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نرگس در ردیف بالا ۴ بادکنک رنگی و در ردیف پایین ۱ گلبرگ چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دسته بادکنک (۴ تایی) بیشتر است",
+          "value": 4
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "دسته گلبرگ (۱ تایی) بیشتر است",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "مقایسه ۴ و ۱"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۴ از ۱ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۴ از ۱ بیشتر است."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-11",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کیان در ردیف بالا ۴ گردو و در ردیف پایین ۲ سیب سرخ چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "دسته سیب (۲ تایی) بیشتر است",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دسته گردو (۴ تایی) بیشتر است",
+          "value": 4
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "مقایسه ۴ و ۲"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۴ از ۲ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۴ از ۲ بیشتر است."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-12",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "رها در ردیف بالا ۴ گیلاس و در ردیف پایین ۳ مداد رنگی چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "دسته گیلاس (۴ تایی) بیشتر است",
+          "value": 4
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دسته مداد (۳ تایی) بیشتر است",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "مقایسه ۴ و ۳"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۴ از ۳ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۴ از ۳ بیشتر است."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-13",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در کفه چپ ترازوی پارسا ۴ پرتقال هست. در کفه راست هم همان‌قدر بگذار تا دو طرف «مساوی» شوند.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "دو دسته مساوی ۴تایی"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی دو دسته مساوی‌اند که به ازای هر شیء در چپ، یک شیء در راست باشد.",
+        "scaffolded_hint_fa": "در کفه راست دقیقاً ۴ واحد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! هر دو کفه دارای ۴ واحد و مساوی شدند.",
+        "post_submit_feedback_fa": "هر دو کفه دارای ۴ واحد و مساوی شدند."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-14",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "نیلوفر ۴ مدادشمعی دارد. در سبد دوم ۵ مدادشمعی بگذار تا از دسته‌ی نیلوفر بیشتر شود.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 8,
+        "criteria": "ساخت دسته ۵تایی بیشتر از ۴"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "سبد جدید باید دقیقاً ۵ مدادشمعی داشته باشد.",
+        "scaffolded_hint_fa": "۵ عدد داخل سبد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! سبد ۵تایی از دسته ۴تایی بیشتر شد.",
+        "post_submit_feedback_fa": "سبد ۵تایی از دسته ۴تایی بیشتر شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-15",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "کیان در ردیف بالا ۵ پرتقال و در ردیف پایین ۱ گل لاله چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "دسته گل (۱ تایی) بیشتر است",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دسته پرتقال (۵ تایی) بیشتر است",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "مقایسه ۵ و ۱"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۵ از ۱ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۵ از ۱ بیشتر است."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-16",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "رها در ردیف بالا ۵ مدادشمعی و در ردیف پایین ۲ تیله شیشه‌ای چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "دسته مدادشمعی (۵ تایی) بیشتر است",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "دسته تیله (۲ تایی) بیشتر است",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "مقایسه ۵ و ۲"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۵ از ۲ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۵ از ۲ بیشتر است."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-17",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "پارسا در ردیف بالا ۵ دفترچه و در ردیف پایین ۳ کتاب داستان چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "دسته کتاب (۳ تایی) بیشتر است",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دسته دفترچه (۵ تایی) بیشتر است",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "مقایسه ۵ و ۳"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۵ از ۳ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۵ از ۳ بیشتر است."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-18",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نیلوفر در ردیف بالا ۵ سنجاقک و در ردیف پایین ۴ توپ کوچک چیده است. آن‌ها را یکی‌یکی با هم جفت کن. کدام دسته بیشتر است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "دسته توپ (۴ تایی) بیشتر است",
+          "value": 101
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "هر دو دسته مساوی هستند",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "هیچ شیئی در دسته‌ها نیست",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "دسته سنجاقک (۵ تایی) بیشتر است",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "مقایسه ۵ و ۴"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر شیء بالا را به یک شیء پایین وصل کن ببین کدام ردیف عضو اضافه دارد.",
+        "scaffolded_hint_fa": "هر چیزِ بالا را به یک چیزِ پایین وصل کن و ببین در کدام ردیف چیزی بی‌جفت می‌ماند.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! درست است! ۵ از ۴ بیشتر است.",
+        "post_submit_feedback_fa": "درست است! ۵ از ۴ بیشتر است."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-19",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در کفه چپ ترازوی امید ۵ صدف دریایی هست. در کفه راست هم همان‌قدر بگذار تا دو طرف «مساوی» شوند.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 8,
+        "criteria": "دو دسته مساوی ۵تایی"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی دو دسته مساوی‌اند که به ازای هر شیء در چپ، یک شیء در راست باشد.",
+        "scaffolded_hint_fa": "در کفه راست دقیقاً ۵ واحد قرار بده.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! هر دو کفه دارای ۵ واحد و مساوی شدند.",
+        "post_submit_feedback_fa": "هر دو کفه دارای ۵ واحد و مساوی شدند."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-20",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به مینا کمک کن: در کفه چپ ترازو ۲ مداد رنگی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "تعادل ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۲ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۲ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۲ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-21",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به امیر کمک کن: در کفه چپ ترازو ۳ ستاره طلایی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "تعادل ۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۳ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۳ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۳ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-22",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به سارا کمک کن: در کفه چپ ترازو ۴ پروانه آبی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "تعادل ۴"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۴ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۴ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۴ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-23",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به آرش کمک کن: در کفه چپ ترازو ۵ گل لاله هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 8,
+        "criteria": "تعادل ۵"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۵ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۵ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۵ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-24",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به نرگس کمک کن: در کفه چپ ترازو ۱ تیله شیشه‌ای هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تعادل ۱"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۱ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۱ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۱ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-25",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به کیان کمک کن: در کفه چپ ترازو ۲ کتاب داستان هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "تعادل ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۲ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۲ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۲ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-26",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به رها کمک کن: در کفه چپ ترازو ۳ توپ کوچک هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "تعادل ۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۳ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۳ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۳ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-27",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به پارسا کمک کن: در کفه چپ ترازو ۴ مکعب چوبی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "تعادل ۴"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۴ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۴ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۴ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-28",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به نیلوفر کمک کن: در کفه چپ ترازو ۵ برگ سبز هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 8,
+        "criteria": "تعادل ۵"
+      },
+      "correct_answer": {
+        "value": 5,
+        "option_id": null,
+        "canonical_form": "VAL_5"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۵ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۵ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۵ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-29",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به امید کمک کن: در کفه چپ ترازو ۱ گنجشک هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 4,
+        "criteria": "تعادل ۱"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۱ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۱ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۱ برقرار شد."
+      }
+    },
+    {
+      "question_id": "G1-L04-IND-30",
+      "lesson_id": "G1-L04",
+      "skill_code": "G1_SN04",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "به بهار کمک کن: در کفه چپ ترازو ۲ توت‌فرنگی هست. در کفه راست هم به همان تعداد بگذار تا ترازو صاف بایستد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "تعادل ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر دو کفه باید هم‌اندازه باشند.",
+        "scaffolded_hint_fa": "مقدار ۲ را در کفه راست بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تعادل ۲ برقرار شد.",
+        "post_submit_feedback_fa": "تعادل ۲ برقرار شد."
       }
     }
-  ]
+  ],
+  "remedial_questions_ref": "remedial/G1-L04_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L04_assessment.json"
 }

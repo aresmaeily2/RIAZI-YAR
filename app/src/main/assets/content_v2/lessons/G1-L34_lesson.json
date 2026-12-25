@@ -2,310 +2,644 @@
   "lesson_id": "G1-L34",
   "lesson_number": 34,
   "chapter_number": 7,
-  "title_fa": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)",
+  "term_number": 3,
   "grade": 1,
+  "title_fa": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)",
+  "skill_code": "G1_SN34",
+  "visual_model_type": "skip_counting_jumps",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PENDING_TEACHER_REVIEW",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» با مدل تصویری زنده (skip_counting_jumps)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L33: تفریق از اعداد تا ۲۰ روی محور و شکل)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۷ (ترم ۳) می‌خواهیم با هم راز شیرین «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L34-DISC-01",
+    "visual_model_type": "skip_counting_jumps",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۳۴ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۳۴: در «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)",
-      "کاربرد عملی الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا) در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» (ترم ۳ - فصل ۷)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۳۴"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 34: یادگیری گام‌به‌گام الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا) با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۳۴: تسلط گام‌به‌گام بر «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L34-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): اگر در سبد اول ۶ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "{{STUDENT_NAME}} هنگام چیدن سیب سرخ، الگوی شمارش دوتا دوتا (⁦۰ ، ۲ ، ۴ ، ؟⁩) را روی محور دنبال می‌کند؛ عدد بعدی را روی محور نشان بده.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۶ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۷ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» مشخص می‌کنیم (⁦۰ ، ۲ ، ۴ ، ؟⁩).",
+        "گام ۲ (راهبرد حل با ابزار): در هر گام +۲ به جلو بپر. حاصل ⁦۴ + ۲ = ۶⁩ است.",
+        "گام ۳ (نتیجه و کنترل درستی): الگوی دوتا دوتا به عدد ۶ رسید."
       ],
-      "final_answer": "۷ شیء (پاسخ عددی: ۷)"
+      "final_answer": "۶"
     },
     {
       "example_id": "G1-L34-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): اگر در سبد اول ۷ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "مینا مداد رنگیها را با نظم دوتا دوتا به صورت ⁦۲ ، ۴ ، ۶ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۷ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۸ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» مشخص می‌کنیم (⁦۲ ، ۴ ، ۶ ، ؟⁩).",
+        "گام ۲ (راهبرد حل با ابزار): به عدد ۶ مقدار ۲ اضافه کن. پاسخ درست ۸ است.",
+        "گام ۳ (نتیجه و کنترل درستی): ادامه الگوی دوتا دوتا برابر ۸ است."
       ],
-      "final_answer": "۸ شیء (پاسخ عددی: ۸)"
+      "final_answer": "۸ مداد"
     },
     {
       "example_id": "G1-L34-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): اگر در سبد اول ۸ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» به عدد کل می‌رسیم؟",
+      "prompt_fa": "امیر ستاره طلاییها را با نظم دوتا دوتا به صورت ⁦۴ ، ۶ ، ۸ ، ؟⁩ می‌شمارد؛ کدام گزینه جای علامت سؤال می‌نشیند؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۸ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۹ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» مشخص می‌کنیم (⁦۴ ، ۶ ، ۸ ، ؟⁩).",
+        "گام ۲ (راهبرد حل با ابزار): به عدد ۸ مقدار ۲ اضافه کن. پاسخ درست ۱۰ است.",
+        "گام ۳ (نتیجه و کنترل درستی): ادامه الگوی دوتا دوتا برابر ۱۰ است."
       ],
-      "final_answer": "۹ شیء (پاسخ عددی: ۹)"
+      "final_answer": "۱۰ ستاره"
+    }
+  ],
+  "guided_activities": [
+    {
+      "question_id": "G1-L34-GUIDED-01",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا برچسب‌های پروانه را دوتا دوتا می‌چیند و می‌شمارد: ⁦۶ ، ۸ ، ۱۰ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۶ ، ۸ ، ۱۰ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": null,
+        "canonical_form": "VAL_12"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۱۰ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۲ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۲ رسید."
+      }
+    },
+    {
+      "question_id": "G1-L34-GUIDED-02",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "آرش شمردن گل‌های لاله را از ۸ شروع کرد و دوتا دوتا جلو رفت: ⁦۸ ، ۱۰ ، ۱۲ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۴ گل",
+          "value": 14
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۵ گل",
+          "value": 15
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۳ گل",
+          "value": 13
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۶ گل",
+          "value": 16
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۸ ، ۱۰ ، ۱۲ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 14,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۱۲ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۲، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۴ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۴ است."
+      }
+    },
+    {
+      "question_id": "G1-L34-GUIDED-03",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "guided_activity",
+      "counts_toward_30_quota": false,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نرگس شمردن تیله‌ها را از ۱۰ شروع کرد و دوتا دوتا جلو رفت: ⁦۱۰ ، ۱۲ ، ۱۴ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۷ تیله",
+          "value": 17
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۵ تیله",
+          "value": 15
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۸ تیله",
+          "value": 18
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۶ تیله",
+          "value": 16
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 16,
+        "items_count": 20,
+        "criteria": "⁦۱۰ ، ۱۲ ، ۱۴ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 16,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۱۴ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۴، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۶ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۶ است."
+      }
     }
   ],
   "independent_practice_questions": [
     {
       "question_id": "G1-L34-IND-01",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 1,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): در کفه چپ ترازو وزنه ۲ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "کیان کتاب‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۱۲ ، ۱۴ ، ۱۶ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 18,
+        "items_count": 20,
+        "criteria": "⁦۱۲ ، ۱۴ ، ۱۶ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 2,
+        "value": 18,
         "option_id": null,
-        "canonical_form": "VAL_2"
+        "canonical_form": "VAL_18"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۱۶ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۸ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۸ رسید."
+      }
     },
     {
       "question_id": "G1-L34-IND-02",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 2,
       "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): دقیقاً ۳ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "رها شمردن توپ‌ها را از ۱۴ شروع کرد و دوتا دوتا جلو رفت: ⁦۱۴ ، ۱۶ ، ۱۸ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۹ توپ",
+          "value": 19
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۸ توپ",
+          "value": 18
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۷ توپ",
+          "value": 17
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲۰ توپ",
+          "value": 20
+        }
+      ],
       "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۱۴ ، ۱۶ ، ۱۸ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
+        "value": 20,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "به عدد ۱۸ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۸، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۲۰ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۲۰ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-03",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۳ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۲ واحد به راست بپر.",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "پارسا شمردن مکعب‌ها را از ۱ شروع کرد و دوتا دوتا جلو رفت: ⁦۱ ، ۳ ، ۵ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۶ مکعب",
+          "value": 6
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۹ مکعب",
+          "value": 9
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۷ مکعب",
+          "value": 7
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۸ مکعب",
+          "value": 8
+        }
+      ],
       "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 7,
+        "items_count": 20,
+        "criteria": "⁦۱ ، ۳ ، ۵ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
+        "value": 7,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "به عدد ۵ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۵، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۷ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۷ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-04",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 4,
       "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۴ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): عدد ۵ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "نیلوفر برگ‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۳ ، ۵ ، ۷ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۳ ، ۵ ، ۷ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 5,
+        "value": 9,
         "option_id": null,
-        "canonical_form": "VAL_5"
+        "canonical_form": "VAL_9"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۷ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۹ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۹ رسید."
+      }
     },
     {
       "question_id": "G1-L34-IND-05",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 5,
       "difficulty": "easy",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۵ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
+      "prompt_fa": "امید شمردن گنجشک‌ها را از ۵ شروع کرد و دوتا دوتا جلو رفت: ⁦۵ ، ۷ ، ۹ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 7
+          "label_fa": "۱۰ گنجشک",
+          "value": 10
         },
         {
           "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 6
+          "label_fa": "۱۳ گنجشک",
+          "value": 13
         },
         {
           "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 9
+          "label_fa": "۱۱ گنجشک",
+          "value": 11
         },
         {
           "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 10
+          "label_fa": "۱۲ گنجشک",
+          "value": 12
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۵ ، ۷ ، ۹ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۹ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۹، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۱ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۱ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-06",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 6,
       "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۶ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): اگر در دسته اول ۳ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
+      "prompt_fa": "بهار شمردن توت‌فرنگی‌ها را از ۷ شروع کرد و دوتا دوتا جلو رفت: ⁦۷ ، ۹ ، ۱۱ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "۱۲ توت‌فرنگی",
+          "value": 12
         },
         {
           "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "۱۵ توت‌فرنگی",
+          "value": 15
         },
         {
           "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "۱۳ توت‌فرنگی",
+          "value": 13
         },
         {
           "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "۱۴ توت‌فرنگی",
+          "value": 14
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۷ ، ۹ ، ۱۱ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۱۱ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۱، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۳ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۳ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-07",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 7,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۷ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): در کفه چپ ترازو وزنه ۸ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "پویا ماشین‌ها را پنج‌تا پنج‌تا می‌چیند و می‌شمارد: ⁦۰ ، ۵ ، ۱۰ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۰ ، ۵ ، ۱۰ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": null,
+        "canonical_form": "VAL_15"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در هر گام +۵ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۱۰ بگذار و ۵ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی پنج‌تا پنج‌تا به عدد ۱۵ رسید.",
+        "post_submit_feedback_fa": "الگوی پنج‌تا پنج‌تا به عدد ۱۵ رسید."
+      }
+    },
+    {
+      "question_id": "G1-L34-IND-08",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "ترانه بادکنک‌ها را پنج‌تا پنج‌تا می‌شمارد: ⁦۵ ، ۱۰ ، ۱۵ ، ؟⁩. عدد بعدی را با دسته‌های چوب‌خط ۵تایی بساز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۵ ، ۱۰ ، ۱۵ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 20,
+        "option_id": null,
+        "canonical_form": "VAL_20"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر پرش ۵تایی یک بسته چوب‌خط اضافه می‌کند.",
+        "scaffolded_hint_fa": "هر بار که ۵ تا جلو می‌روی یک دستهٔ ۵تایی اضافه کن و دسته‌ها را تا عدد بعدیِ الگو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط الگوی ۵تایی (۲۰) درست است.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط الگوی ۵تایی (۲۰) درست است."
+      }
+    },
+    {
+      "question_id": "G1-L34-IND-09",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "{{STUDENT_NAME}} شمردن گردوها را از ۰ شروع کرد و دوتا دوتا جلو رفت: ⁦۰ ، ۲ ، ۴ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۸ گردو",
+          "value": 8
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۶ گردو",
+          "value": 6
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۷ گردو",
+          "value": 7
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ گردو",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 20,
+        "criteria": "⁦۰ ، ۲ ، ۴ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۴ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۴، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۶ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۶ است."
+      }
+    },
+    {
+      "question_id": "G1-L34-IND-10",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "مینا گیلاس‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۲ ، ۴ ، ۶ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
         "target_value": 8,
-        "items_count": 11,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "items_count": 20,
+        "criteria": "⁦۲ ، ۴ ، ۶ ، ؟⁩"
       },
       "correct_answer": {
         "value": 8,
@@ -313,455 +647,689 @@
         "canonical_form": "VAL_8"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
-    },
-    {
-      "question_id": "G1-L34-IND-08",
-      "lesson_id": "G1-L34",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۸ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): دقیقاً ۹ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
-    },
-    {
-      "question_id": "G1-L34-IND-09",
-      "lesson_id": "G1-L34",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۹ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): روی محور اعداد از صفر شروع کن، ابتدا ۵ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
-    },
-    {
-      "question_id": "G1-L34-IND-10",
-      "lesson_id": "G1-L34",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۰ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): عدد ۱ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۶ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۸ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۸ رسید."
+      }
     },
     {
       "question_id": "G1-L34-IND-11",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 11,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۱ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
+      "prompt_fa": "امیر شمردن پرتقال‌ها را از ۴ شروع کرد و دوتا دوتا جلو رفت: ⁦۴ ، ۶ ، ۸ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۲ پرتقال",
+          "value": 12
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ پرتقال",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۱ پرتقال",
+          "value": 11
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ پرتقال",
+          "value": 9
+        }
+      ],
       "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
+        "target_value": 10,
+        "items_count": 20,
+        "criteria": "⁦۴ ، ۶ ، ۸ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 2,
+        "value": 10,
         "option_id": "opt_2",
         "canonical_form": "opt_2"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 6
-        }
-      ]
+        "hint_on_first_error_fa": "به عدد ۸ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۸، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۰ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۰ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-12",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 12,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۲ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): اگر در دسته اول ۱ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
+      "prompt_fa": "سارا شمردن مدادشمعی‌ها را از ۶ شروع کرد و دوتا دوتا جلو رفت: ⁦۶ ، ۸ ، ۱۰ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
+          "label_fa": "۱۲ مدادشمعی",
+          "value": 12
         },
         {
           "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "۱۳ مدادشمعی",
+          "value": 13
         },
         {
           "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "۱۱ مدادشمعی",
+          "value": 11
         },
         {
           "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "۱۴ مدادشمعی",
+          "value": 14
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۶ ، ۸ ، ۱۰ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 12,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۱۰ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۰، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۲ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۲ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-13",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 13,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۳ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): در کفه چپ ترازو وزنه ۴ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "آرش دفترچه‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۸ ، ۱۰ ، ۱۲ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۸ ، ۱۰ ، ۱۲ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 4,
+        "value": 14,
         "option_id": null,
-        "canonical_form": "VAL_4"
+        "canonical_form": "VAL_14"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۱۲ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۴ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۴ رسید."
+      }
     },
     {
       "question_id": "G1-L34-IND-14",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 14,
       "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۴ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): دقیقاً ۵ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "نرگس شمردن سنجاقک‌ها را از ۱۰ شروع کرد و دوتا دوتا جلو رفت: ⁦۱۰ ، ۱۲ ، ۱۴ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۷ سنجاقک",
+          "value": 17
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۵ سنجاقک",
+          "value": 15
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۸ سنجاقک",
+          "value": 18
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۶ سنجاقک",
+          "value": 16
+        }
+      ],
       "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 16,
+        "items_count": 20,
+        "criteria": "⁦۱۰ ، ۱۲ ، ۱۴ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
+        "value": 16,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "به عدد ۱۴ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۴، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۶ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۶ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-15",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 15,
       "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۵ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۳ واحد به راست بپر.",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "کیان شمردن صدف‌ها را از ۱۲ شروع کرد و دوتا دوتا جلو رفت: ⁦۱۲ ، ۱۴ ، ۱۶ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۷ صدف",
+          "value": 17
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲۰ صدف",
+          "value": 20
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۸ صدف",
+          "value": 18
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۹ صدف",
+          "value": 19
+        }
+      ],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 18,
+        "items_count": 20,
+        "criteria": "⁦۱۲ ، ۱۴ ، ۱۶ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
+        "value": 18,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "به عدد ۱۶ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۶، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۸ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۸ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-16",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 16,
       "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۶ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): عدد ۷ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "رها فرفره‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۱۴ ، ۱۶ ، ۱۸ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۱۴ ، ۱۶ ، ۱۸ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 7,
+        "value": 20,
         "option_id": null,
-        "canonical_form": "VAL_7"
+        "canonical_form": "VAL_20"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۱۸ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۲۰ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۲۰ رسید."
+      }
     },
     {
       "question_id": "G1-L34-IND-17",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 17,
       "difficulty": "medium",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۷ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
+      "prompt_fa": "پارسا شمردن مهره‌ها را از ۱ شروع کرد و دوتا دوتا جلو رفت: ⁦۱ ، ۳ ، ۵ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
+          "label_fa": "۸ مهره",
           "value": 8
         },
         {
+          "id": "opt_2",
+          "label_fa": "۶ مهره",
+          "value": 6
+        },
+        {
           "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 11
+          "label_fa": "۹ مهره",
+          "value": 9
         },
         {
           "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 12
+          "label_fa": "۷ مهره",
+          "value": 7
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 7,
+        "items_count": 20,
+        "criteria": "⁦۱ ، ۳ ، ۵ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 7,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۵ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۵، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۷ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۷ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-18",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 18,
       "difficulty": "medium",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۸ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): اگر در دسته اول ۴ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
+      "prompt_fa": "نیلوفر شمردن گلبرگ‌ها را از ۳ شروع کرد و دوتا دوتا جلو رفت: ⁦۳ ، ۵ ، ۷ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "۱۱ گلبرگ",
+          "value": 11
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
+          "label_fa": "۹ گلبرگ",
+          "value": 9
         },
         {
           "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "۱۰ گلبرگ",
+          "value": 10
         },
         {
           "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
+          "label_fa": "۸ گلبرگ",
+          "value": 8
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 9,
+        "items_count": 20,
+        "criteria": "⁦۳ ، ۵ ، ۷ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 9,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۷ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۷، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۹ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۹ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-19",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 19,
       "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۹ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): در کفه چپ ترازو وزنه ۱۰ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "امید سیب‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۵ ، ۷ ، ۹ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 11,
+        "items_count": 20,
+        "criteria": "⁦۵ ، ۷ ، ۹ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 11,
+        "option_id": null,
+        "canonical_form": "VAL_11"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۹ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۱ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۱ رسید."
+      }
+    },
+    {
+      "question_id": "G1-L34-IND-20",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "بهار شمردن مدادرنگی‌ها را از ۷ شروع کرد و دوتا دوتا جلو رفت: ⁦۷ ، ۹ ، ۱۱ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۵ مداد",
+          "value": 15
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۳ مداد",
+          "value": 13
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ مداد",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۲ مداد",
+          "value": 12
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 13,
+        "items_count": 20,
+        "criteria": "⁦۷ ، ۹ ، ۱۱ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 13,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۱۱ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۱، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۳ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۳ است."
+      }
+    },
+    {
+      "question_id": "G1-L34-IND-21",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "پویا شمردن ستاره‌ها را از ۰ شروع کرد و پنج‌تا پنج‌تا جلو رفت: ⁦۰ ، ۵ ، ۱۰ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۵ ستاره",
+          "value": 15
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۶ ستاره",
+          "value": 16
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۴ ستاره",
+          "value": 14
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۷ ستاره",
+          "value": 17
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 15,
+        "items_count": 20,
+        "criteria": "⁦۰ ، ۵ ، ۱۰ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 15,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۱۰ مقدار ۵ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۰، ۵ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی پنج‌تا پنج‌تا برابر ۱۵ است.",
+        "post_submit_feedback_fa": "ادامه الگوی پنج‌تا پنج‌تا برابر ۱۵ است."
+      }
+    },
+    {
+      "question_id": "G1-L34-IND-22",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "ترانه برچسب‌های پروانه را پنج‌تا پنج‌تا می‌چیند و می‌شمارد: ⁦۵ ، ۱۰ ، ۱۵ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۵ ، ۱۰ ، ۱۵ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 20,
+        "option_id": null,
+        "canonical_form": "VAL_20"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "در هر گام +۵ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۱۵ بگذار و ۵ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی پنج‌تا پنج‌تا به عدد ۲۰ رسید.",
+        "post_submit_feedback_fa": "الگوی پنج‌تا پنج‌تا به عدد ۲۰ رسید."
+      }
+    },
+    {
+      "question_id": "G1-L34-IND-23",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "{{STUDENT_NAME}} شمردن گل‌های لاله را از ۰ شروع کرد و دوتا دوتا جلو رفت: ⁦۰ ، ۲ ، ۴ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ گل",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۵ گل",
+          "value": 5
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ گل",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۶ گل",
+          "value": 6
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 6,
+        "items_count": 20,
+        "criteria": "⁦۰ ، ۲ ، ۴ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 6,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۴ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۴، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۶ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۶ است."
+      }
+    },
+    {
+      "question_id": "G1-L34-IND-24",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "مینا شمردن تیله‌ها را از ۲ شروع کرد و دوتا دوتا جلو رفت: ⁦۲ ، ۴ ، ۶ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۷ تیله",
+          "value": 7
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۰ تیله",
+          "value": 10
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۸ تیله",
+          "value": 8
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۹ تیله",
+          "value": 9
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 8,
+        "items_count": 20,
+        "criteria": "⁦۲ ، ۴ ، ۶ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 8,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۶ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۶، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۸ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۸ است."
+      }
+    },
+    {
+      "question_id": "G1-L34-IND-25",
+      "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "امیر کتاب‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۴ ، ۶ ، ۸ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
         "target_value": 10,
-        "items_count": 13,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "items_count": 20,
+        "criteria": "⁦۴ ، ۶ ، ۸ ، ؟⁩"
       },
       "correct_answer": {
         "value": 10,
@@ -769,557 +1337,261 @@
         "canonical_form": "VAL_10"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
-    },
-    {
-      "question_id": "G1-L34-IND-20",
-      "lesson_id": "G1-L34",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۰ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): دقیقاً ۱ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
-    },
-    {
-      "question_id": "G1-L34-IND-21",
-      "lesson_id": "G1-L34",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۱ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
-    },
-    {
-      "question_id": "G1-L34-IND-22",
-      "lesson_id": "G1-L34",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۲ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): عدد ۳ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
-    },
-    {
-      "question_id": "G1-L34-IND-23",
-      "lesson_id": "G1-L34",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۳ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L34-IND-24",
-      "lesson_id": "G1-L34",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۴ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): اگر در دسته اول ۲ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۶ شکل",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L34-IND-25",
-      "lesson_id": "G1-L34",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۵ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): در کفه چپ ترازو وزنه ۶ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۸ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۰ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۰ رسید."
+      }
     },
     {
       "question_id": "G1-L34-IND-26",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 26,
       "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۶ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): دقیقاً ۷ سیب را به داخل سبد بکش یا لمس کن.",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "سارا شمردن توپ‌ها را از ۶ شروع کرد و دوتا دوتا جلو رفت: ⁦۶ ، ۸ ، ۱۰ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۱ توپ",
+          "value": 11
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۴ توپ",
+          "value": 14
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۲ توپ",
+          "value": 12
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۳ توپ",
+          "value": 13
+        }
+      ],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 12,
+        "items_count": 20,
+        "criteria": "⁦۶ ، ۸ ، ۱۰ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
+        "value": 12,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "به عدد ۱۰ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۰، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۲ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۲ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-27",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 27,
       "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۷ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۴ واحد به راست بپر.",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "آرش شمردن مکعب‌ها را از ۸ شروع کرد و دوتا دوتا جلو رفت: ⁦۸ ، ۱۰ ، ۱۲ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱۴ مکعب",
+          "value": 14
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱۵ مکعب",
+          "value": 15
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱۳ مکعب",
+          "value": 13
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱۶ مکعب",
+          "value": 16
+        }
+      ],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 14,
+        "items_count": 20,
+        "criteria": "⁦۸ ، ۱۰ ، ۱۲ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
+        "value": 14,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "به عدد ۱۲ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۲، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۴ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۴ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-28",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 28,
       "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۸ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): عدد ۹ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "نرگس برگ‌ها را دوتا دوتا می‌چیند و می‌شمارد: ⁦۱۰ ، ۱۲ ، ۱۴ ، ؟⁩. عدد بعدی را روی محور اعداد نشان بده.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
+        "target_value": 16,
+        "items_count": 20,
+        "criteria": "⁦۱۰ ، ۱۲ ، ۱۴ ، ؟⁩"
       },
       "correct_answer": {
-        "value": 9,
+        "value": 16,
         "option_id": null,
-        "canonical_form": "VAL_9"
+        "canonical_form": "VAL_16"
       },
       "feedback_policy": {
+        "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
         "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
-      "options": []
+        "hint_on_first_error_fa": "در هر گام +۲ به جلو بپر.",
+        "scaffolded_hint_fa": "مهره را روی ۱۴ بگذار و ۲ خانه به راست برو.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! الگوی دوتا دوتا به عدد ۱۶ رسید.",
+        "post_submit_feedback_fa": "الگوی دوتا دوتا به عدد ۱۶ رسید."
+      }
     },
     {
       "question_id": "G1-L34-IND-29",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 29,
       "difficulty": "challenge",
       "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۹ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
+      "prompt_fa": "کیان شمردن گنجشک‌ها را از ۱۲ شروع کرد و دوتا دوتا جلو رفت: ⁦۱۲ ، ۱۴ ، ۱۶ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 11
+          "label_fa": "۱۹ گنجشک",
+          "value": 19
         },
         {
           "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 10
+          "label_fa": "۱۷ گنجشک",
+          "value": 17
         },
         {
           "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 13
+          "label_fa": "۲۰ گنجشک",
+          "value": 20
         },
         {
           "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 14
+          "label_fa": "۱۸ گنجشک",
+          "value": 18
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 18,
+        "items_count": 20,
+        "criteria": "⁦۱۲ ، ۱۴ ، ۱۶ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 18,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۱۶ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۶، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۱۸ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۱۸ است."
+      }
     },
     {
       "question_id": "G1-L34-IND-30",
       "lesson_id": "G1-L34",
+      "skill_code": "G1_SN34",
       "section": "independent_practice",
       "counts_toward_30_quota": true,
       "sequence_number": 30,
       "difficulty": "challenge",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۳۰ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): اگر در دسته اول ۰ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN03",
+      "prompt_fa": "رها شمردن توت‌فرنگی‌ها را از ۱۴ شروع کرد و دوتا دوتا جلو رفت: ⁦۱۴ ، ۱۶ ، ۱۸ ، ؟⁩. به‌جای علامت سؤال چه عددی می‌آید؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۱ شکل",
-          "value": 1
+          "label_fa": "۲۰ توت‌فرنگی",
+          "value": 20
         },
         {
           "id": "opt_2",
-          "label_fa": "۲ شکل",
-          "value": 2
+          "label_fa": "۱۹ توت‌فرنگی",
+          "value": 19
         },
         {
           "id": "opt_3",
-          "label_fa": "۰ شکل",
-          "value": 0
+          "label_fa": "۱۸ توت‌فرنگی",
+          "value": 18
         },
         {
           "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "۱۷ توت‌فرنگی",
+          "value": 17
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 20,
+        "items_count": 20,
+        "criteria": "⁦۱۴ ، ۱۶ ، ۱۸ ، ؟⁩"
+      },
+      "correct_answer": {
+        "value": 20,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "به عدد ۱۸ مقدار ۲ اضافه کن.",
+        "scaffolded_hint_fa": "از ۱۸، ۲ عدد جلو بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ادامه الگوی دوتا دوتا برابر ۲۰ است.",
+        "post_submit_feedback_fa": "ادامه الگوی دوتا دوتا برابر ۲۰ است."
+      }
     }
   ],
   "remedial_questions_ref": "remedial/G1-L34_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L34_assessment.json",
-  "skill_code": "G1_SN03",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۳۴: سینا و مینا در باغ ریاضی با چالش «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L34-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۳۴: سینا و مینا در باغ ریاضی با چالش «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 34: یادگیری گام‌به‌گام الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا) با کمک اشیاء ملموس."
-  },
-  "guided_activities": [
-    {
-      "question_id": "G1-L34-GUIDED-01",
-      "lesson_id": "G1-L34",
-      "skill_code": "G1_SN03",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): با راهنمایی گام‌به‌گام، مقدار ۲ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    },
-    {
-      "question_id": "G1-L34-GUIDED-02",
-      "lesson_id": "G1-L34",
-      "skill_code": "G1_SN03",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): با راهنمایی گام‌به‌گام، مقدار ۳ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    },
-    {
-      "question_id": "G1-L34-GUIDED-03",
-      "lesson_id": "G1-L34",
-      "skill_code": "G1_SN03",
-      "section": "guided_activity",
-      "counts_toward_30_quota": false,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)): با راهنمایی گام‌به‌گام، مقدار ۴ را روی ابزار بساز.",
-      "options": [],
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "الگوهای عددی (شمارش دوتا دوتا و پنج‌تا پنج‌تا)"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "mode": "IMMEDIATE",
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
-      }
-    }
-  ]
+  "assessment_questions_ref": "assessments/G1-L34_assessment.json"
 }

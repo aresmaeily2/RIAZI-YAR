@@ -1,176 +1,210 @@
 {
   "lesson_id": "G1-L27",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L27-ASM-01",
       "lesson_id": "G1-L27",
+      "skill_code": "G1_SN27",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی): حاصل ترکیب ۲ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی»، مقدار هدف ۴ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN27",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی"
-      },
+      "prompt_fa": "در جعبهٔ ده‌تاییِ ترانه، ۶ مدادشمعی هست. چند مدادشمعی دیگر لازم است تا جعبه پر شود؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۵ شکل",
+          "label_fa": "۵ مدادشمعی",
           "value": 5
         },
         {
-          "id": "opt_3",
-          "label_fa": "۳ شکل",
+          "id": "opt_2",
+          "label_fa": "۳ مدادشمعی",
           "value": 3
         },
         {
-          "id": "opt_4",
-          "label_fa": "۶ شکل",
+          "id": "opt_3",
+          "label_fa": "۶ مدادشمعی",
           "value": 6
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ مدادشمعی",
+          "value": 4
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 10,
+        "criteria": "⁦۶ + ۴ = ۱۰⁩"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۶ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۶، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۴ مدادشمعی بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩).",
+        "post_submit_feedback_fa": "با افزودن ۴ مدادشمعی بسته ۱۰تایی کامل می‌شود (⁦۶ + ۴ = ۱۰⁩)."
+      }
     },
     {
       "question_id": "G1-L27-ASM-02",
       "lesson_id": "G1-L27",
-      "section": "summative_assessment",
-      "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی): به تعداد ۶ سیب داخل سبد قرار بده.",
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی»، مقدار هدف ۶ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
       "skill_code": "G1_SN27",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی"
-      },
-      "options": []
-    },
-    {
-      "question_id": "G1-L27-ASM-03",
-      "lesson_id": "G1-L27",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی): عدد ۸ را با چوب‌خط استاندارد نشان بده.",
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی»، مقدار هدف ۸ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN27",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "{{STUDENT_NAME}} ۱۰ دفترچه روی میزش گذاشته است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
+      "options": [],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی"
+        "target_value": 10,
+        "items_count": 12,
+        "criteria": "۱ بسته ده‌تایی = ۱۰ یکی"
       },
-      "options": []
-    },
-    {
-      "question_id": "G1-L27-ASM-04",
-      "lesson_id": "G1-L27",
-      "section": "summative_assessment",
-      "counts_toward_30_quota": false,
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی): مهره را روی محور اعداد به عدد ۱۰ برسان.",
       "correct_answer": {
         "value": 10,
         "option_id": null,
         "canonical_form": "VAL_10"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی»، مقدار هدف ۱۰ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "۱۰ یکی دقیقاً برابر با ۱ میله ده‌تایی است.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی (معادل عدد ۱۰) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ۱۰ عدد دفترچه تبدیل به ۱ بسته ده‌تایی شد.",
+        "post_submit_feedback_fa": "۱۰ عدد دفترچه تبدیل به ۱ بسته ده‌تایی شد."
+      }
+    },
+    {
+      "question_id": "G1-L27-ASM-03",
+      "lesson_id": "G1-L27",
       "skill_code": "G1_SN27",
+      "section": "summative_assessment",
+      "counts_toward_30_quota": false,
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "مینا در مسابقهٔ سرود ۱۰ امتیاز گرفت؛ عدد ۱۰ را با دو دسته چوب‌خط ۵تایی نشان بده.",
+      "options": [],
       "interaction_payload": {
         "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی"
+        "items_count": 12,
+        "criteria": "⁦۵ + ۵ = ۱۰⁩"
       },
-      "options": []
+      "correct_answer": {
+        "value": 10,
+        "option_id": null,
+        "canonical_form": "VAL_10"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر بسته چوب‌خط ۵ تاست؛ دو بسته ۵تایی برابر ۱۰ می‌شود.",
+        "scaffolded_hint_fa": "۲ بسته ۵تایی و ۰ خط تکی بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نمایش چوب‌خط عدد ۱۰ (⁦۵ + ۵ = ۱۰⁩) کامل شد.",
+        "post_submit_feedback_fa": "نمایش چوب‌خط عدد ۱۰ (⁦۵ + ۵ = ۱۰⁩) کامل شد."
+      }
+    },
+    {
+      "question_id": "G1-L27-ASM-04",
+      "lesson_id": "G1-L27",
+      "skill_code": "G1_SN27",
+      "section": "summative_assessment",
+      "counts_toward_30_quota": false,
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در جعبهٔ ده‌تاییِ امیر، ۹ صدف دریایی هست. چند صدف دیگر لازم است تا جعبه پر شود؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ صدف",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۴ صدف",
+          "value": 4
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱ صدف",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ صدف",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 10,
+        "criteria": "⁦۹ + ۱ = ۱۰⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از ۹ تا ۱۰ با انگشت‌هایت بشمار.",
+        "scaffolded_hint_fa": "بعد از ۹، عددها را تا ۱۰ بگو و برای هر عدد یک انگشت باز کن؛ بعد انگشت‌های باز را بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! با افزودن ۱ صدف بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩).",
+        "post_submit_feedback_fa": "با افزودن ۱ صدف بسته ۱۰تایی کامل می‌شود (⁦۹ + ۱ = ۱۰⁩)."
+      }
     },
     {
       "question_id": "G1-L27-ASM-05",
       "lesson_id": "G1-L27",
+      "skill_code": "G1_SN27",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی): ترازو را برای وزنه هدف ۳ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "place_value_blocks",
+      "prompt_fa": "سارا روی نیمکت حیاط ۱۰ عدد فرفره رنگی تکی جمع کرده است؛ آن‌ها را روی ابزار ارزش مکانی به ۱ بسته ده‌تایی (۱۰) تبدیل کن.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 10,
+        "items_count": 12,
+        "criteria": "۱ بسته ده‌تایی = ۱۰ یکی"
+      },
       "correct_answer": {
-        "value": 3,
+        "value": 10,
         "option_id": null,
-        "canonical_form": "VAL_3"
+        "canonical_form": "VAL_10"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی»، مقدار هدف ۳ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN27",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با عدد ۱۰ و مفهوم یک بسته ده‌تایی"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "۱۰ یکی دقیقاً برابر با ۱ میله ده‌تایی است.",
+        "scaffolded_hint_fa": "۱ بسته ده‌تایی (معادل عدد ۱۰) بساز.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ۱۰ عدد فرفره تبدیل به ۱ بسته ده‌تایی شد.",
+        "post_submit_feedback_fa": "۱۰ عدد فرفره تبدیل به ۱ بسته ده‌تایی شد."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

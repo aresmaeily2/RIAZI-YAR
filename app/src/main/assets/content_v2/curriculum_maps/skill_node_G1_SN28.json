@@ -1,8 +1,10 @@
 {
-  "skill_node_id": "G1-SN-28",
-  "linked_lesson_id": "G1-L28",
-  "mastery_threshold": 0.85,
-  "remedial_trigger_threshold": 0.5,
-  "technical_validation": "TECH_VALIDATED_PASS",
-  "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW"
+  "skill_code": "G1_SN28",
+  "lesson_id": "G1-L28",
+  "grade": 1,
+  "term": 2,
+  "chapter": 6,
+  "title_fa": "دوست‌های عدد ۱۰ (ترکیب‌های ده‌تایی)",
+  "visual_model_type": "ten_frame_bonds",
+  "prerequisite_skill": "G1_SN27"
 }

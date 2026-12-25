@@ -1,258 +1,276 @@
 {
   "lesson_id": "G1-L26",
-  "section": "remedial_practice",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
   "questions": [
     {
       "question_id": "G1-L26-REM-01",
       "lesson_id": "G1-L26",
+      "skill_code": "G1_SN26",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "OVERCOUNT_BY_ONE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۱ (ساخت الگوهای هندسی ترکیبی): اگر ۴ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "پویا روی میز کلاس این ردیف را چیده است: «🔴 🔵 🔴 🔵 🔴 ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "🔴 دایره قرمز",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "🟢 دایره سبز",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "🟡 دایره زرد",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "🔵 دایره آبی",
+          "value": 1
         }
       ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
+      },
       "correct_answer": {
-        "value": 5,
-        "option_id": "opt_2",
-        "canonical_form": "VAL_5"
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🔵 دایره آبی» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «🔵 دایره آبی» کامل شد."
       },
-      "skill_code": "G1_SN26",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 7,
-        "criteria": "ساخت الگوهای هندسی ترکیبی"
-      }
+      "target_misconception_code": "PATTERN_MISMATCH"
     },
     {
       "question_id": "G1-L26-REM-02",
       "lesson_id": "G1-L26",
+      "skill_code": "G1_SN26",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "UNDERCOUNT_BY_ONE",
+      "sequence_number": 2,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۲ (ساخت الگوهای هندسی ترکیبی): اگر ۵ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "prompt_fa": "تیام روی فرش اتاق این ردیف را چیده است: «🟩 🟨 🟩 🟨 🟩 ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "🟦 مربع آبی",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "🟥 مربع قرمز",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "🟨 مربع زرد",
+          "value": 1
         },
         {
           "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "🟩 مربع سبز",
+          "value": 104
         }
       ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "🟩 🟨 🟩 🟨 🟩 ؟"
+      },
       "correct_answer": {
-        "value": 6,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_6"
+        "value": 1,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🟨 مربع زرد» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «🟨 مربع زرد» کامل شد."
       },
-      "skill_code": "G1_SN26",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 8,
-        "criteria": "ساخت الگوهای هندسی ترکیبی"
-      }
+      "target_misconception_code": "PATTERN_MISMATCH"
     },
     {
       "question_id": "G1-L26-REM-03",
       "lesson_id": "G1-L26",
+      "skill_code": "G1_SN26",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "COUNTING_START_NODE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۳ (ساخت الگوهای هندسی ترکیبی): اگر ۶ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "حسام با کارت‌های رنگی این ردیف را چیده است: «🔺 🔺 🔵 🔺 🔺 ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "⭐ ستاره",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "🔵 دایره آبی",
+          "value": 1
         },
         {
           "id": "opt_3",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "🔺 مثلث قرمز",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "🟩 مربع سبز",
+          "value": 104
         }
       ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "🔺 🔺 🔵 🔺 🔺 ؟"
+      },
       "correct_answer": {
-        "value": 7,
-        "option_id": "opt_4",
-        "canonical_form": "VAL_7"
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🔵 دایره آبی» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «🔵 دایره آبی» کامل شد."
       },
-      "skill_code": "G1_SN26",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 9,
-        "criteria": "ساخت الگوهای هندسی ترکیبی"
-      }
+      "target_misconception_code": "PATTERN_MISMATCH"
     },
     {
       "question_id": "G1-L26-REM-04",
       "lesson_id": "G1-L26",
+      "skill_code": "G1_SN26",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "UNBUNDLED_FIVE",
+      "sequence_number": 4,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۴ (ساخت الگوهای هندسی ترکیبی): اگر ۷ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "prompt_fa": "دانیال با برچسب‌هایش این ردیف را چیده است: «⭐ 🌙 ⭐ 🌙 ⭐ ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
+          "label_fa": "☀️ خورشید",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
+          "label_fa": "☁️ ابر سفید",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "🌙 ماه نقره‌ای",
+          "value": 1
         },
         {
           "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "⭐ ستاره طلایی",
+          "value": 104
         }
       ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
+      },
       "correct_answer": {
-        "value": 8,
+        "value": 1,
         "option_id": "opt_3",
-        "canonical_form": "VAL_8"
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🌙 ماه نقره‌ای» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «🌙 ماه نقره‌ای» کامل شد."
       },
-      "skill_code": "G1_SN26",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 10,
-        "criteria": "ساخت الگوهای هندسی ترکیبی"
-      }
+      "target_misconception_code": "PATTERN_MISMATCH"
     },
     {
       "question_id": "G1-L26-REM-05",
       "lesson_id": "G1-L26",
+      "skill_code": "G1_SN26",
       "section": "remedial_practice",
       "counts_toward_30_quota": false,
-      "target_misconception_code": "OFF_BY_ONE_BALANCE",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین جبرانی ۵ (ساخت الگوهای هندسی ترکیبی): اگر ۸ مهره آبی داشته باشیم و ۱ مهره دیگر اضافه کنیم، در مجموع چند مهره داریم؟",
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "pattern_completer",
+      "prompt_fa": "رادین در سبد میوه این ردیف را چیده است: «🍎 🍐 🍎 🍐 🍎 ؟». بعدی کدام است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۱۱ شکل",
-          "value": 11
+          "label_fa": "🍇 انگور",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۹ شکل",
-          "value": 9
+          "label_fa": "🍐 گلابی سبز",
+          "value": 1
         },
         {
           "id": "opt_3",
-          "label_fa": "۱۰ شکل",
-          "value": 10
+          "label_fa": "🍎 سیب سرخ",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۸ شکل",
-          "value": 8
+          "label_fa": "🍊 پرتقال",
+          "value": 104
         }
       ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 6,
+        "criteria": "🍎 🍐 🍎 🍐 🍎 ؟"
+      },
       "correct_answer": {
-        "value": 9,
+        "value": 1,
         "option_id": "opt_2",
-        "canonical_form": "VAL_9"
+        "canonical_form": "opt_2"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "عجله نکن! ابتدا دسته اول را بشمار و سپس یکی به آن اضافه کن.",
-        "scaffolded_hint_fa": "روی انگشت‌های دستت ابتدا عدد اول را نشان بده و بعد یک انگشت دیگر باز کن.",
-        "success_message_fa": "عالی بود! حالا این مهارت را خوب یاد گرفتی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "از اول ردیف بخوان و ببین کدام تکه دوباره و دوباره تکرار می‌شود.",
+        "scaffolded_hint_fa": "تکهٔ تکراری را یک بار دیگر از اول بگو تا به جای ؟ برسی.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! نظم الگو با «🍐 گلابی سبز» کامل شد.",
+        "post_submit_feedback_fa": "نظم الگو با «🍐 گلابی سبز» کامل شد."
       },
-      "skill_code": "G1_SN26",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 11,
-        "criteria": "ساخت الگوهای هندسی ترکیبی"
-      }
+      "target_misconception_code": "PATTERN_MISMATCH"
     }
   ]
 }

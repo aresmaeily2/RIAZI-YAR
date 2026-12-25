@@ -2,1234 +2,95 @@
   "lesson_id": "G1-L10",
   "lesson_number": 10,
   "chapter_number": 2,
-  "title_fa": "آشنایی با مفهوم صفر (۰) و کاربرد آن",
+  "term_number": 1,
   "grade": 1,
+  "title_fa": "آشنایی با مفهوم صفر (۰) و کاربرد آن",
+  "skill_code": "G1_SN10",
+  "visual_model_type": "empty_vs_nonempty",
+  "hana_pose": "hana_explaining",
   "status": {
     "technical_validation": "TECH_VALIDATED_PASS",
-    "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW",
-    "production_readiness": "TECH_READY_AWAITING_PEDAGOGICAL_SIGN_OFF",
-    "teacher_reviewer_id": null,
-    "last_technical_check_utc": "2026-11-19T16:22:00Z"
+    "pedagogical_review": "AUDITED_GRADE1_CURRICULUM_V3",
+    "production_readiness": "PENDING_TEACHER_REVIEW",
+    "teacher_reviewer_id": "curriculum_audit_v3",
+    "last_technical_check_utc": "2026-12-10T06:00:00Z"
+  },
+  "learning_objectives_fa": [
+    "درک دیداری و ملموس مفهوم «آشنایی با مفهوم صفر (۰) و کاربرد آن» با مدل تصویری زنده (empty_vs_nonempty)",
+    "توانایی حل مسائل متنوع و واقعی مرتبط با «آشنایی با مفهوم صفر (۰) و کاربرد آن» با ابزار تعاملی اختصاصی درس",
+    "تشخیص و رفع بدفهمی‌های رایج در «آشنایی با مفهوم صفر (۰) و کاربرد آن» با راهنمایی گام‌به‌گام هانا"
+  ],
+  "prerequisites_fa": [
+    "تسلط بر مهارت درس قبلی (G1-L09: مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر)",
+    "توجه دیداری و شمارش گام‌به‌گام با راهنمایی هانا"
+  ],
+  "warm_up_story_fa": "سلام {{STUDENT_NAME}} عزیز! من هانا هستم. امروز در فصل ۲ (ترم ۱) می‌خواهیم با هم راز شیرین «آشنایی با مفهوم صفر (۰) و کاربرد آن» را با شکل‌های رنگی و ابزارهای جذاب کشف کنیم!",
+  "concept_discovery": {
+    "discovery_id": "G1-L10-DISC-01",
+    "visual_model_type": "empty_vs_nonempty",
+    "story_prompt_fa": "{{STUDENT_NAME}} جان، به مدل تصویری بالای صفحه برای درس «آشنایی با مفهوم صفر (۰) و کاربرد آن» با دقت نگاه کن و دکمه‌های تغییر مدل را لمس کن!",
+    "visual_explanation_fa": "در این مدل دیداری، رابطه بین شکل‌ها و مفهوم «آشنایی با مفهوم صفر (۰) و کاربرد آن» به‌صورت زنده نمایش داده می‌شود تا قبل از حل تمرین، مفهوم را با چشم ببینی و لمس کنی.",
+    "discovery_steps_fa": [
+      "گام کشف ۱: اجزای مدل دیداری «آشنایی با مفهوم صفر (۰) و کاربرد آن» را از چپ به راست بررسی کن و تغییر آن را ببین.",
+      "گام کشف ۲: رابطه میان تصویر و بیان ریاضی درس ۱۰ را با صدای بلند بگو.",
+      "گام کشف ۳: اکنون آماده‌ای وارد ۳ مثال حل‌شده گام‌به‌گام درس «آشنایی با مفهوم صفر (۰) و کاربرد آن» شوی!"
+    ],
+    "visual_takeaway_fa": "نکته طلایی درس ۱۰: در «آشنایی با مفهوم صفر (۰) و کاربرد آن» همیشه ابتدا شکل و مدل را می‌بینیم و سپس پاسخ دقیق را می‌سازیم."
   },
   "lesson_summary": {
     "key_concepts": [
-      "درک مفهومی و بصری آشنایی با مفهوم صفر (۰) و کاربرد آن",
-      "کاربرد عملی آشنایی با مفهوم صفر (۰) و کاربرد آن در مسائل روزمره کلاس اول"
+      "یادگیری عمیق و دیداری «آشنایی با مفهوم صفر (۰) و کاربرد آن» (ترم ۱ - فصل ۲)",
+      "به‌کارگیری ابزار تعاملی متناسب با هدف آموزشی درس ۱۰"
     ],
-    "visual_takeaway": "خلاصه تصویری درس 10: یادگیری گام‌به‌گام آشنایی با مفهوم صفر (۰) و کاربرد آن با کمک اشیاء ملموس.",
-    "parent_tip": "توصیه به والدین: در خانه با اشیاء واقعی مانند میوه یا اسباب‌بازی مفهوم «آشنایی با مفهوم صفر (۰) و کاربرد آن» را تمرین کنید."
+    "visual_takeaway": "جمع‌بندی دیداری درس ۱۰: تسلط گام‌به‌گام بر «آشنایی با مفهوم صفر (۰) و کاربرد آن» همراه با هانا.",
+    "parent_tip": "پیشنهاد به والدین: در زندگی روزمره با وسایل خانه یک نمونه واقعی از «آشنایی با مفهوم صفر (۰) و کاربرد آن» را با فرزندتان تمرین کنید."
   },
   "question_counts_audit": {
-    "worked_examples_count": 2,
+    "worked_examples_count": 3,
+    "guided_activities_count": 3,
     "independent_practice_count": 30,
     "remedial_practice_count": 5,
     "summative_assessment_count": 5,
-    "total_items_in_lesson": 42
+    "total_items_in_lesson": 46
   },
   "worked_examples": [
     {
       "example_id": "G1-L10-EX-01",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۱ (آشنایی با مفهوم صفر (۰) و کاربرد آن): اگر در سبد اول ۲ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با مفهوم صفر (۰) و کاربرد آن» به عدد کل می‌رسیم؟",
+      "prompt_fa": "روی میز کلاس در ظرفِ {{STUDENT_NAME}} ۱ سیب سرخ بود و همه آن‌ها برداشته شد؛ اکنون چند سیب در ظرف باقی مانده است؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۲ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۳ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با مفهوم صفر (۰) و کاربرد آن» مشخص می‌کنیم (مفهوم عدد ۰).",
+        "گام ۲ (راهبرد حل با ابزار): وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟ هیچ شیئی نمانده است، یعنی عدد ۰.",
+        "گام ۳ (نتیجه و کنترل درستی): ظرف خالی با عدد ۰ نشان داده می‌شود."
       ],
-      "final_answer": "۳ شیء (پاسخ عددی: ۳)"
+      "final_answer": "۰ سیب"
     },
     {
       "example_id": "G1-L10-EX-02",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۲ (آشنایی با مفهوم صفر (۰) و کاربرد آن): اگر در سبد اول ۳ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با مفهوم صفر (۰) و کاربرد آن» به عدد کل می‌رسیم؟",
+      "prompt_fa": "تعداد ۱ عدد مداد رنگی که سارا در قفسه کتابخانه شمرده است را با چوب‌خط استاندارد نمایش بده.",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۳ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۴ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با مفهوم صفر (۰) و کاربرد آن» مشخص می‌کنیم (چوب‌خط عدد ۱).",
+        "گام ۲ (راهبرد حل با ابزار): هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند. برای ۱ به ۰ بسته ۵تایی و ۱ خط تکی نیاز داری.",
+        "گام ۳ (نتیجه و کنترل درستی): چوب‌خط عدد ۱ به‌درستی ساخته شد."
       ],
-      "final_answer": "۴ شیء (پاسخ عددی: ۴)"
+      "final_answer": "۱"
     },
     {
       "example_id": "G1-L10-EX-03",
       "section": "worked_example",
       "counts_toward_30_quota": false,
-      "prompt_fa": "مثال حل‌شده ۳ (آشنایی با مفهوم صفر (۰) و کاربرد آن): اگر در سبد اول ۴ سیب و در کنار آن ۱ سیب دیگر داشته باشیم، چطور با «آشنایی با مفهوم صفر (۰) و کاربرد آن» به عدد کل می‌رسیم؟",
+      "prompt_fa": "در کارت تصویریِ کیان در جعبه کاردستی الگوی «🟢🟢» دیده می‌شود؛ این کارت چه عددی را نشان می‌دهد؟",
       "step_by_step_solution_fa": [
-        "گام ۱: ابتدا ۴ شیء اول را یک‌به‌یک می‌شماریم و علامت می‌زنیم.",
-        "گام ۲: سپس ۱ شیء بعدی را به آن اضافه کرده و روی ابزار تصویر می‌کنیم.",
-        "گام ۳: نتیجه نهایی برابر با ۵ می‌شود."
+        "گام ۱ (درک مسئله و مدل دیداری): داده‌های صورت مسئله را روی مدل تصویری درس «آشنایی با مفهوم صفر (۰) و کاربرد آن» مشخص می‌کنیم (نمایش تصویری عدد ۲).",
+        "گام ۲ (راهبرد حل با ابزار): مهره‌ها را از چپ به راست یک‌به‌یک بشمار. مجموع مهره‌ها برابر ۲ است.",
+        "گام ۳ (نتیجه و کنترل درستی): کارت نشان‌دهنده عدد ۲ است."
       ],
-      "final_answer": "۵ شیء (پاسخ عددی: ۵)"
+      "final_answer": "۲ مهره"
     }
   ],
-  "independent_practice_questions": [
-    {
-      "question_id": "G1-L10-IND-01",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 1,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱ (آشنایی با مفهوم صفر (۰) و کاربرد آن): در کفه چپ ترازو وزنه ۲ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-02",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 2,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲ (آشنایی با مفهوم صفر (۰) و کاربرد آن): دقیقاً ۳ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-03",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 3,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۳ (آشنایی با مفهوم صفر (۰) و کاربرد آن): روی محور اعداد از صفر شروع کن، ابتدا ۲ واحد و سپس ۲ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-04",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 4,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۴ (آشنایی با مفهوم صفر (۰) و کاربرد آن): عدد ۵ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-05",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 5,
-      "difficulty": "easy",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۵ (آشنایی با مفهوم صفر (۰) و کاربرد آن): به الگوی روبه‌رو دقت کن: «🔴 🔵 🔴 🔵 🔴 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "🔴 🔵 🔴 🔵 🔴 ؟"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔴 دایره قرمز",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🔵 دایره آبی",
-          "value": 6
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🟢 دایره سبز",
-          "value": 9
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟡 دایره زرد",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L10-IND-06",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 6,
-      "difficulty": "easy",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۶ (آشنایی با مفهوم صفر (۰) و کاربرد آن): اگر در دسته اول ۳ شکل و در دسته دوم ۴ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۶ شکل",
-          "value": 6
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۹ شکل",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L10-IND-07",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 7,
-      "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۷ (آشنایی با مفهوم صفر (۰) و کاربرد آن): در کفه چپ ترازو وزنه ۸ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-08",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 8,
-      "difficulty": "easy",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۸ (آشنایی با مفهوم صفر (۰) و کاربرد آن): دقیقاً ۹ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-09",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 9,
-      "difficulty": "easy",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۹ (آشنایی با مفهوم صفر (۰) و کاربرد آن): روی محور اعداد از صفر شروع کن، ابتدا ۵ واحد و سپس ۵ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-10",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 10,
-      "difficulty": "easy",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۰ (آشنایی با مفهوم صفر (۰) و کاربرد آن): عدد ۱ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-11",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 11,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۱ (آشنایی با مفهوم صفر (۰) و کاربرد آن): به الگوی روبه‌رو دقت کن: «🔺 🔺 🟦 🔺 🔺 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "🔺 🔺 🟦 🔺 🔺 ؟"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🔺 مثلث قرمز",
-          "value": 3
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟦 مربع آبی",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "⭐ ستاره زرد",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🟢 دایره سبز",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L10-IND-12",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 12,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۲ (آشنایی با مفهوم صفر (۰) و کاربرد آن): اگر در دسته اول ۱ شکل و در دسته دوم ۲ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۳ شکل",
-          "value": 3
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۴ شکل",
-          "value": 4
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L10-IND-13",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 13,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۳ (آشنایی با مفهوم صفر (۰) و کاربرد آن): در کفه چپ ترازو وزنه ۴ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": null,
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-14",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 14,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۱۴ (آشنایی با مفهوم صفر (۰) و کاربرد آن): دقیقاً ۵ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": null,
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-15",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 15,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۱۵ (آشنایی با مفهوم صفر (۰) و کاربرد آن): روی محور اعداد از صفر شروع کن، ابتدا ۳ واحد و سپس ۳ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-16",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 16,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۱۶ (آشنایی با مفهوم صفر (۰) و کاربرد آن): عدد ۷ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-17",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 17,
-      "difficulty": "medium",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۱۷ (آشنایی با مفهوم صفر (۰) و کاربرد آن): به الگوی روبه‌رو دقت کن: «🍎 🍌 🍎 🍌 🍎 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "🍎 🍌 🍎 🍌 🍎 ؟"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🍎 سیب سرخ",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🍌 موز زرد",
-          "value": 8
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🍇 انگور بنفش",
-          "value": 11
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🍊 پرتقال",
-          "value": 12
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L10-IND-18",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 18,
-      "difficulty": "medium",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۱۸ (آشنایی با مفهوم صفر (۰) و کاربرد آن): اگر در دسته اول ۴ شکل و در دسته دوم ۵ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۹ شکل",
-          "value": 9
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۱۰ شکل",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۸ شکل",
-          "value": 8
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۱۱ شکل",
-          "value": 11
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L10-IND-19",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 19,
-      "difficulty": "medium",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۱۹ (آشنایی با مفهوم صفر (۰) و کاربرد آن): در کفه چپ ترازو وزنه ۱۰ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-20",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 20,
-      "difficulty": "medium",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۰ (آشنایی با مفهوم صفر (۰) و کاربرد آن): دقیقاً ۱ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": null,
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-21",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 21,
-      "difficulty": "medium",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۱ (آشنایی با مفهوم صفر (۰) و کاربرد آن): روی محور اعداد از صفر شروع کن، ابتدا ۱ واحد و سپس ۱ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 2,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 2,
-        "option_id": null,
-        "canonical_form": "VAL_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-22",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 22,
-      "difficulty": "medium",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۲ (آشنایی با مفهوم صفر (۰) و کاربرد آن): عدد ۳ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 3,
-        "option_id": null,
-        "canonical_form": "VAL_3"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-23",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 23,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۳ (آشنایی با مفهوم صفر (۰) و کاربرد آن): به الگوی روبه‌رو دقت کن: «⭐ 🌙 ⭐ 🌙 ⭐ ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "⭐ 🌙 ⭐ 🌙 ⭐ ؟"
-      },
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "⭐ ستاره",
-          "value": 5
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🌙 ماه",
-          "value": 4
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "☀️ خورشید",
-          "value": 7
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "☁️ ابر",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L10-IND-24",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 24,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۲۴ (آشنایی با مفهوم صفر (۰) و کاربرد آن): اگر در دسته اول ۲ شکل و در دسته دوم ۳ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 5,
-        "items_count": 8,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 5,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_5"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۴ شکل",
-          "value": 4
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۷ شکل",
-          "value": 7
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۵ شکل",
-          "value": 5
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۶ شکل",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L10-IND-25",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 25,
-      "difficulty": "challenge",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "تمرین ۲۵ (آشنایی با مفهوم صفر (۰) و کاربرد آن): در کفه چپ ترازو وزنه ۶ قرار دارد. در کفه راست وزنه بگذار تا ترازو کاملاً متعادل شود.",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-26",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 26,
-      "difficulty": "challenge",
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "تمرین ۲۶ (آشنایی با مفهوم صفر (۰) و کاربرد آن): دقیقاً ۷ سیب را به داخل سبد بکش یا لمس کن.",
-      "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 7,
-        "option_id": null,
-        "canonical_form": "VAL_7"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-27",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 27,
-      "difficulty": "challenge",
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "تمرین ۲۷ (آشنایی با مفهوم صفر (۰) و کاربرد آن): روی محور اعداد از صفر شروع کن، ابتدا ۴ واحد و سپس ۴ واحد به راست بپر.",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-28",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 28,
-      "difficulty": "challenge",
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "تمرین ۲۸ (آشنایی با مفهوم صفر (۰) و کاربرد آن): عدد ۹ را با دسته‌های ۵تایی و چوب‌خط‌های تکی بساز.",
-      "interaction_payload": {
-        "target_value": 9,
-        "items_count": 12,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 9,
-        "option_id": null,
-        "canonical_form": "VAL_9"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": []
-    },
-    {
-      "question_id": "G1-L10-IND-29",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 29,
-      "difficulty": "challenge",
-      "interaction_type": "pattern_completer",
-      "prompt_fa": "تمرین ۲۹ (آشنایی با مفهوم صفر (۰) و کاربرد آن): به الگوی روبه‌رو دقت کن: «🟢 🟢 🟡 🟢 🟢 ؟» — شکل بعدی در جای علامت سؤال کدام است؟",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "🟢 🟢 🟡 🟢 🟢 ؟"
-      },
-      "correct_answer": {
-        "value": 10,
-        "option_id": "opt_2",
-        "canonical_form": "opt_2"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "🟢 مهره سبز",
-          "value": 11
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "🟡 مهره زرد",
-          "value": 10
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "🔴 مهره قرمز",
-          "value": 13
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "🔵 مهره آبی",
-          "value": 14
-        }
-      ]
-    },
-    {
-      "question_id": "G1-L10-IND-30",
-      "lesson_id": "G1-L10",
-      "section": "independent_practice",
-      "counts_toward_30_quota": true,
-      "sequence_number": 30,
-      "difficulty": "challenge",
-      "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "تمرین ۳۰ (آشنایی با مفهوم صفر (۰) و کاربرد آن): اگر در دسته اول ۰ شکل و در دسته دوم ۱ شکل داشته باشیم، در مجموع چند شکل داریم؟ گزینه درست را انتخاب کن.",
-      "interaction_payload": {
-        "target_value": 1,
-        "items_count": 6,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
-      },
-      "correct_answer": {
-        "value": 1,
-        "option_id": "opt_1",
-        "canonical_form": "VAL_1"
-      },
-      "feedback_policy": {
-        "show_immediate_feedback": true,
-        "max_attempts": 3,
-        "reveal_solution_after_attempt": 3,
-        "hint_on_first_error_fa": "راهنمای ۱: با دقت به صورت سؤال نگاه کن و تعداد را یک بار دیگر از اول بشمار.",
-        "success_message_fa": "آفرین قهرمان! پاسخت کاملاً درست است.",
-        "mode": "IMMEDIATE",
-        "scaffolded_hint_fa": "راهنمای ۲ (گام‌به‌گام): شکل‌ها را دسته به دسته جدا کن و هر تغییر را روی ابزار بررسی کن."
-      },
-      "skill_code": "G1_SN10",
-      "options": [
-        {
-          "id": "opt_1",
-          "label_fa": "۱ شکل",
-          "value": 1
-        },
-        {
-          "id": "opt_2",
-          "label_fa": "۲ شکل",
-          "value": 2
-        },
-        {
-          "id": "opt_3",
-          "label_fa": "۰ شکل",
-          "value": 0
-        },
-        {
-          "id": "opt_4",
-          "label_fa": "۳ شکل",
-          "value": 3
-        }
-      ]
-    }
-  ],
-  "remedial_questions_ref": "remedial/G1-L10_remedial.json",
-  "assessment_questions_ref": "assessments/G1-L10_assessment.json",
-  "skill_code": "G1_SN10",
-  "learning_objectives_fa": [
-    "آشنایی حسی و تصویری با مفهوم «آشنایی با مفهوم صفر (۰) و کاربرد آن» از طریق دست‌ورزی",
-    "توانایی حل مسائل گام‌به‌گام «آشنایی با مفهوم صفر (۰) و کاربرد آن» با ابزارهای تعاملی (محور، چوب‌خط، ترازو و شمارش)",
-    "تشخیص و اصلاح خطاهای رایج در «آشنایی با مفهوم صفر (۰) و کاربرد آن» با کمک راهنمای مرحله‌ای بدون لو رفتن پاسخ"
-  ],
-  "prerequisites_fa": [
-    "شمارش یک‌به‌یک اشیاء ملموس تا عدد متناظر فصل",
-    "تشخیص ویژگی‌های دیداری (رنگ، شکل، اندازه و جهت چپ به راست)"
-  ],
-  "warm_up_story_fa": "داستان شروع درس ۱۰: سینا و مینا در باغ ریاضی با چالش «آشنایی با مفهوم صفر (۰) و کاربرد آن» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-  "concept_discovery": {
-    "discovery_id": "G1-L10-DISC-01",
-    "story_prompt_fa": "داستان شروع درس ۱۰: سینا و مینا در باغ ریاضی با چالش «آشنایی با مفهوم صفر (۰) و کاربرد آن» روبه‌رو شدند. بیا با کمک شکل‌ها و ابزارهای رنگی به آن‌ها کمک کنیم تا راز این درس را کشف کنند!",
-    "visual_explanation_fa": "در درس «آشنایی با مفهوم صفر (۰) و کاربرد آن»، ابتدا به دسته‌های شکل‌ها با دقت نگاه می‌کنیم، سپس با لمس یک‌به‌یک هر شکل، رابطه بین تعداد و نماد ریاضی را کشف می‌کنیم.",
-    "discovery_steps_fa": [
-      "گام کشف ۱: شکل‌های صفحه را به ترتیب از راست به چپ یا چپ به راست لمس کن.",
-      "گام کشف ۲: ببین هر تغییر در تعداد شکل‌ها چه اثری روی ترازو، چوب‌خط یا محور اعداد می‌گذارد.",
-      "گام کشف ۳: نتیجه‌ای را که کشف کردی با مثال حل‌شده مقایسه کن."
-    ],
-    "visual_takeaway_fa": "خلاصه تصویری درس 10: یادگیری گام‌به‌گام آشنایی با مفهوم صفر (۰) و کاربرد آن با کمک اشیاء ملموس."
-  },
   "guided_activities": [
     {
       "question_id": "G1-L10-GUIDED-01",
@@ -1240,25 +101,27 @@
       "sequence_number": 1,
       "difficulty": "easy",
       "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "فعالیت هدایت‌شده ۱ (آشنایی با مفهوم صفر (۰) و کاربرد آن): با راهنمایی گام‌به‌گام، مقدار ۶ را روی ابزار بساز.",
+      "prompt_fa": "سبد نیلوفر باید ۳ پروانهٔ آبی داشته باشد. پروانه‌ها را بشمار و داخلش بگذار.",
       "options": [],
       "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "شمارش ۳"
       },
       "correct_answer": {
-        "value": 6,
+        "value": 3,
         "option_id": null,
-        "canonical_form": "VAL_6"
+        "canonical_form": "VAL_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۳ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۳ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۳ کاملاً درست انجام شد."
       }
     },
     {
@@ -1270,25 +133,27 @@
       "sequence_number": 2,
       "difficulty": "easy",
       "interaction_type": "tally_mark_builder",
-      "prompt_fa": "فعالیت هدایت‌شده ۲ (آشنایی با مفهوم صفر (۰) و کاربرد آن): با راهنمایی گام‌به‌گام، مقدار ۷ را روی ابزار بساز.",
+      "prompt_fa": "پویا برای مادرش ۴ گل لاله چید. به تعداد گل‌ها چوب‌خط بکش.",
       "options": [],
       "interaction_payload": {
-        "target_value": 7,
-        "items_count": 10,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "چوب‌خط عدد ۴"
       },
       "correct_answer": {
-        "value": 7,
+        "value": 4,
         "option_id": null,
-        "canonical_form": "VAL_7"
+        "canonical_form": "VAL_4"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۴ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۴ به‌درستی ساخته شد."
       }
     },
     {
@@ -1299,27 +164,1308 @@
       "counts_toward_30_quota": false,
       "sequence_number": 3,
       "difficulty": "easy",
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "فعالیت هدایت‌شده ۳ (آشنایی با مفهوم صفر (۰) و کاربرد آن): با راهنمایی گام‌به‌گام، مقدار ۸ را روی ابزار بساز.",
-      "options": [],
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در ظرفِ مینا ۲ تیله شیشه‌ای بود. همه را برداشتند. حالا چند تیله در ظرف مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ تیله",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ تیله",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ تیله",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ تیله",
+          "value": 1
+        }
+      ],
       "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "آشنایی با مفهوم صفر (۰) و کاربرد آن"
+        "target_value": 0,
+        "items_count": 5,
+        "criteria": "مفهوم عدد ۰"
       },
       "correct_answer": {
-        "value": 8,
-        "option_id": null,
-        "canonical_form": "VAL_8"
+        "value": 0,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
       },
       "feedback_policy": {
         "mode": "IMMEDIATE",
         "show_immediate_feedback": true,
         "max_attempts": 3,
-        "hint_on_first_error_fa": "راهنمای اول: دوباره شکل‌ها را یک‌به‌یک بشمار؛ هدف ما رسیدن به مقدار مشخص‌شده در صورت سؤال است.",
-        "scaffolded_hint_fa": "راهنمای گام‌به‌گام: یکی‌یکی به ابزار اضافه کن و هر بار عدد بالای صفحه را با صورت سؤال مقایسه کن.",
-        "success_message_fa": "آفرین! فعالیت هدایت‌شده را به درستی انجام دادی."
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟",
+        "scaffolded_hint_fa": "همه را برداشتند و هیچ چیزی نماند. عددی را پیدا کن که یعنی «هیچ».",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ظرف خالی با عدد ۰ نشان داده می‌شود.",
+        "post_submit_feedback_fa": "ظرف خالی با عدد ۰ نشان داده می‌شود."
       }
     }
-  ]
+  ],
+  "independent_practice_questions": [
+    {
+      "question_id": "G1-L10-IND-01",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 1,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "به آرش کمک کن: ۱ کتاب داستان بردار و در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "شمارش ۱"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۱ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۱ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۱ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-02",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "در سبد رها ۲ توپ کوچک هست. به تعداد توپ‌ها چوب‌خط بکش.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 4,
+        "criteria": "چوب‌خط عدد ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۲ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۲ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-03",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 3,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "امید کارتی دارد که روی آن این مهره‌ها هست: «🟢🟢🟢». چند مهره روی کارت است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۵ مهره",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ مهره",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ مهره",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ مهره",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 5,
+        "criteria": "نمایش تصویری عدد ۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۳ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۳ است."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-04",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 4,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "نیکا ۴ تا برگ سبز لازم دارد. آن‌ها را یکی‌یکی بشمار و در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "شمارش ۴"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۴ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۴ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۴ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-05",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 5,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در لانه‌ی امیر ۳ گنجشک بود. همه پرواز کردند و رفتند. حالا چند گنجشک در لانه مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۰ گنجشک",
+          "value": 0
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱ گنجشک",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ گنجشک",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ گنجشک",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 5,
+        "criteria": "مفهوم عدد ۰"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟",
+        "scaffolded_hint_fa": "همه را برداشتند و هیچ چیزی نماند. عددی را پیدا کن که یعنی «هیچ».",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ظرف خالی با عدد ۰ نشان داده می‌شود.",
+        "post_submit_feedback_fa": "ظرف خالی با عدد ۰ نشان داده می‌شود."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-06",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 6,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی کارتِ نرگس این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱ مهره",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ مهره",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ مهره",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ مهره",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 3,
+        "criteria": "نمایش تصویری عدد ۱"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-07",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 7,
+      "difficulty": "easy",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "پارسا ۲ ماشین اسباب‌بازی برای بازی برمی‌دارد. ماشین‌ها را یکی‌یکی در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "شمارش ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۲ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۲ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۲ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-08",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 8,
+      "difficulty": "easy",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "بهار برای جشن تولد ۳ بادکنک رنگی باد کرد. یک چوب‌خط برای هر بادکنک بکش.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 5,
+        "criteria": "چوب‌خط عدد ۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۳ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۳ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-09",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 9,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی کارتِ {{STUDENT_NAME}} این مهره‌ها هست: «🟢🟢🟢🟢». چند مهره می‌بینی؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ مهره",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱ مهره",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۴ مهره",
+          "value": 4
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۵ مهره",
+          "value": 5
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "نمایش تصویری عدد ۴"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۴ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۴ است."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-10",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 10,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در ظرفِ سارا ۴ گیلاس بود. همه را برداشتند. حالا چند گیلاس در ظرف مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۰ گیلاس",
+          "value": 0
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱ گیلاس",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ گیلاس",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ گیلاس",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 5,
+        "criteria": "مفهوم عدد ۰"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟",
+        "scaffolded_hint_fa": "همه را برداشتند و هیچ چیزی نماند. عددی را پیدا کن که یعنی «هیچ».",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ظرف خالی با عدد ۰ نشان داده می‌شود.",
+        "post_submit_feedback_fa": "ظرف خالی با عدد ۰ نشان داده می‌شود."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-11",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 11,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "کیان ۱ پرتقال شمرده است. برایش یک چوب‌خط بکش.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 3,
+        "criteria": "چوب‌خط عدد ۱"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۱ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۱ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-12",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 12,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی کارتِ ورینا این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۴ مهره",
+          "value": 4
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ مهره",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ مهره",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ مهره",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 4,
+        "criteria": "نمایش تصویری عدد ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-13",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 13,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "هیراد می‌خواهد روی میز کلاس دقیقاً ۳ عدد دفترچه بشمارد؛ آن‌ها را داخل سبد شمارش قرار بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "شمارش ۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۳ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۳ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۳ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-14",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 14,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "یاسمین ۴ سنجاقک شمرده است. برای هر کدام یک چوب‌خط بکش.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "چوب‌خط عدد ۴"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۴ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۴ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-15",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 15,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در ظرفِ آرش ۱ صدف دریایی بود. آن را برداشتند. حالا چند صدف در ظرف مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱ صدف",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۲ صدف",
+          "value": 2
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ صدف",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۰ صدف",
+          "value": 0
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 5,
+        "criteria": "مفهوم عدد ۰"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟",
+        "scaffolded_hint_fa": "همه را برداشتند و هیچ چیزی نماند. عددی را پیدا کن که یعنی «هیچ».",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ظرف خالی با عدد ۰ نشان داده می‌شود.",
+        "post_submit_feedback_fa": "ظرف خالی با عدد ۰ نشان داده می‌شود."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-16",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 16,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "رها ۱ فرفره رنگی لازم دارد. آن را بردار و در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "شمارش ۱"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۱ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۱ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۱ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-17",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 17,
+      "difficulty": "medium",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "امید ۲ مهرهٔ چوبی به نخ کشید. برای هر مهره یک چوب‌خط بکش.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 4,
+        "criteria": "چوب‌خط عدد ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۲ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۲ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-18",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 18,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی کارتِ ترانه این مهره‌ها هست: «🟢🟢🟢». چند مهره می‌بینی؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ مهره",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۵ مهره",
+          "value": 5
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۳ مهره",
+          "value": 3
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ مهره",
+          "value": 4
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 5,
+        "criteria": "نمایش تصویری عدد ۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۳ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۳ است."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-19",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 19,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "مادر امیر ۴ سیب سرخ خواست. به امیر کمک کن سیب‌ها را شمرده در سبد بگذارد.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 7,
+        "criteria": "شمارش ۴"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۴ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۴ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۴ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-20",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 20,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در ظرفِ نرگس ۲ مداد رنگی بود. همه را برداشتند. حالا چند مداد در ظرف مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ مداد",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۰ مداد",
+          "value": 0
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱ مداد",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۲ مداد",
+          "value": 2
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 5,
+        "criteria": "مفهوم عدد ۰"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟",
+        "scaffolded_hint_fa": "همه را برداشتند و هیچ چیزی نماند. عددی را پیدا کن که یعنی «هیچ».",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ظرف خالی با عدد ۰ نشان داده می‌شود.",
+        "post_submit_feedback_fa": "ظرف خالی با عدد ۰ نشان داده می‌شود."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-21",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 21,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی کارتِ آرشیدا این مهره‌ها هست: «🟢». چند مهره می‌بینی؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۳ مهره",
+          "value": 3
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱ مهره",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ مهره",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۰ مهره",
+          "value": 0
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 3,
+        "criteria": "نمایش تصویری عدد ۱"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_2",
+        "canonical_form": "opt_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۱ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۱ است."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-22",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 22,
+      "difficulty": "medium",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "بهرام ۲ تا پروانه آبی لازم دارد. آن‌ها را یکی‌یکی بشمار و در سبد بگذار.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 5,
+        "criteria": "شمارش ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": null,
+        "canonical_form": "VAL_2"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۲ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۲ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۲ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-23",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 23,
+      "difficulty": "challenge",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "به {{STUDENT_NAME}} کمک کن: برای ۳ گل لاله، برای هر کدام یک چوب‌خط بکش.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 5,
+        "criteria": "چوب‌خط عدد ۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۳ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۳ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-24",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 24,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی کارتِ پویا این مهره‌ها هست: «🟢🟢🟢🟢». چند مهره می‌بینی؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۵ مهره",
+          "value": 5
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ مهره",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۱ مهره",
+          "value": 1
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۴ مهره",
+          "value": 4
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "نمایش تصویری عدد ۴"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۴ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۴ است."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-25",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 25,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در ظرفِ کیان ۳ کتاب داستان بود. همه را برداشتند. حالا چند کتاب در ظرف مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۰ کتاب",
+          "value": 0
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۱ کتاب",
+          "value": 1
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ کتاب",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ کتاب",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 5,
+        "criteria": "مفهوم عدد ۰"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟",
+        "scaffolded_hint_fa": "همه را برداشتند و هیچ چیزی نماند. عددی را پیدا کن که یعنی «هیچ».",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ظرف خالی با عدد ۰ نشان داده می‌شود.",
+        "post_submit_feedback_fa": "ظرف خالی با عدد ۰ نشان داده می‌شود."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-26",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 26,
+      "difficulty": "challenge",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "نیلوفر ۱ توپ کوچک شمرده است. برایش یک چوب‌خط بکش.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 3,
+        "criteria": "چوب‌خط عدد ۱"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": null,
+        "canonical_form": "VAL_1"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۱ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۱ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-27",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 27,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "روی کارتِ پویا این مهره‌ها هست: «🟢🟢». چند مهره می‌بینی؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۱ مهره",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۴ مهره",
+          "value": 4
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۲ مهره",
+          "value": 2
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۳ مهره",
+          "value": 3
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 2,
+        "items_count": 4,
+        "criteria": "نمایش تصویری عدد ۲"
+      },
+      "correct_answer": {
+        "value": 2,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "مهره‌ها را یکی‌یکی بشمار.",
+        "scaffolded_hint_fa": "انگشتت را روی هر مهره بگذار و بلند بشمار.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! کارت نشان‌دهنده عدد ۲ است.",
+        "post_submit_feedback_fa": "کارت نشان‌دهنده عدد ۲ است."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-28",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 28,
+      "difficulty": "challenge",
+      "interaction_type": "drag_and_drop_count",
+      "prompt_fa": "مینا گفت: «۳ برگ سبز بیاور.» برگ‌ها را یکی‌یکی بشمار و در سبد بینداز.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 3,
+        "items_count": 6,
+        "criteria": "شمارش ۳"
+      },
+      "correct_answer": {
+        "value": 3,
+        "option_id": null,
+        "canonical_form": "VAL_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هنگام انداختن هر شیء در سبد، یک شماره جلو برو.",
+        "scaffolded_hint_fa": "تعداد داخل سبد باید دقیقاً ۳ شود.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! شمارش عدد ۳ کاملاً درست انجام شد.",
+        "post_submit_feedback_fa": "شمارش عدد ۳ کاملاً درست انجام شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-29",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 29,
+      "difficulty": "challenge",
+      "interaction_type": "tally_mark_builder",
+      "prompt_fa": "۴ گنجشک کنار ظرف آب نشستند و آرش آن‌ها را شمرد. چوب‌خطشان را بکش.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 4,
+        "items_count": 6,
+        "criteria": "چوب‌خط عدد ۴"
+      },
+      "correct_answer": {
+        "value": 4,
+        "option_id": null,
+        "canonical_form": "VAL_4"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "هر ۵ خط یک بسته ۵تایی می‌سازد و بقیه تکی می‌مانند.",
+        "scaffolded_hint_fa": "هر خطی که می‌کشی بلند بشمار و وقتی به عددِ گفته‌شده رسیدی، بایست.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! چوب‌خط عدد ۴ به‌درستی ساخته شد.",
+        "post_submit_feedback_fa": "چوب‌خط عدد ۴ به‌درستی ساخته شد."
+      }
+    },
+    {
+      "question_id": "G1-L10-IND-30",
+      "lesson_id": "G1-L10",
+      "skill_code": "G1_SN10",
+      "section": "independent_practice",
+      "counts_toward_30_quota": true,
+      "sequence_number": 30,
+      "difficulty": "challenge",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "در ظرفِ رها ۴ توت‌فرنگی بود. همه را برداشتند. حالا چند توت‌فرنگی در ظرف مانده است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "۲ توت‌فرنگی",
+          "value": 2
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "۳ توت‌فرنگی",
+          "value": 3
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "۰ توت‌فرنگی",
+          "value": 0
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "۱ توت‌فرنگی",
+          "value": 1
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 0,
+        "items_count": 5,
+        "criteria": "مفهوم عدد ۰"
+      },
+      "correct_answer": {
+        "value": 0,
+        "option_id": "opt_3",
+        "canonical_form": "opt_3"
+      },
+      "feedback_policy": {
+        "mode": "IMMEDIATE",
+        "show_immediate_feedback": true,
+        "max_attempts": 3,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "وقتی ظرف کاملاً خالی شود با چه عددی نمایش می‌دهیم؟",
+        "scaffolded_hint_fa": "همه را برداشتند و هیچ چیزی نماند. عددی را پیدا کن که یعنی «هیچ».",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! ظرف خالی با عدد ۰ نشان داده می‌شود.",
+        "post_submit_feedback_fa": "ظرف خالی با عدد ۰ نشان داده می‌شود."
+      }
+    }
+  ],
+  "remedial_questions_ref": "remedial/G1-L10_remedial.json",
+  "assessment_questions_ref": "assessments/G1-L10_assessment.json"
 }

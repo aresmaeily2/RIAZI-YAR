@@ -14,8 +14,8 @@ android {
         applicationId = "com.mathmvp.riazi_yar"
         minSdk = 24
         targetSdk = 35
-        versionCode = 21
-        versionName = "2.1.0-beta.1"
+        versionCode = 30
+        versionName = "3.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -47,12 +47,39 @@ android {
         }
     }
 
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("offline") {
+            dimension = "distribution"
+            buildConfigField("boolean", "MEDIA_ONLINE", "false")
+            buildConfigField("String", "MEDIA_BASE_URLS", "\"\"")
+        }
+        create("online") {
+            dimension = "distribution"
+            applicationIdSuffix = ".online"
+            versionNameSuffix = "-online"
+            buildConfigField("boolean", "MEDIA_ONLINE", "true")
+            buildConfigField(
+                "String", "MEDIA_BASE_URLS",
+                "\"https://raw.githubusercontent.com/aresmaeily2/RIAZI-YAR/v3.0.0/|https://raw.githubusercontent.com/aresmaeily2/RIAZI-YAR/master/|https://raw.githubusercontent.com/aresmaeily2/RIAZI-YAR/feat/hana-math-v3.0.0/\""
+            )
+        }
+    }
+    sourceSets {
+        // Offline edition bundles every lesson film from the repository's media/ folder (assets/video/G1-LXX.mp4).
+        getByName("offline") { assets.srcDir("../media") }
+    }
+    androidResources { noCompress += "mp4" }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
 }
 
 dependencies {

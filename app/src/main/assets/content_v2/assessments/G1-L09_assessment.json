@@ -1,176 +1,231 @@
 {
   "lesson_id": "G1-L09",
-  "section": "summative_assessment",
-  "counts_toward_30_quota": false,
   "actual_count": 5,
-  "feedback_display_policy": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+  "passing_score_percent": 80,
+  "feedback_display_policy": "POST_SUBMIT_FULL_REVIEW",
   "questions": [
     {
       "question_id": "G1-L09-ASM-01",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
+      "sequence_number": 1,
+      "difficulty": "easy",
       "interaction_type": "visual_multiple_choice",
-      "prompt_fa": "سنجش پایانی سؤال ۱ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): حاصل ترکیب ۲ و ۲ شکل برابر با کدام گزینه است؟",
-      "correct_answer": {
-        "value": 4,
-        "option_id": "opt_3",
-        "canonical_form": "VAL_4"
-      },
-      "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
-        "show_immediate_feedback": false,
-        "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۱: در این پرسش از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر»، مقدار هدف ۴ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN09",
-      "interaction_payload": {
-        "target_value": 4,
-        "items_count": 7,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
+      "prompt_fa": "ترانه تعداد ۵ مدادشمعی را با ۲ مدادشمعی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
       "options": [
         {
           "id": "opt_1",
-          "label_fa": "۳ شکل",
-          "value": 3
+          "label_fa": "⁦۵ < ۲⁩",
+          "value": 101
         },
         {
           "id": "opt_2",
-          "label_fa": "۶ شکل",
-          "value": 6
+          "label_fa": "⁦۵ = ۲⁩",
+          "value": 102
         },
         {
           "id": "opt_3",
-          "label_fa": "۴ شکل",
-          "value": 4
+          "label_fa": "⁦۲ > ۵⁩",
+          "value": 103
         },
         {
           "id": "opt_4",
-          "label_fa": "۵ شکل",
-          "value": 5
+          "label_fa": "⁦۵ > ۲⁩",
+          "value": 1
         }
-      ]
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۵ > ۲⁩"
+      },
+      "correct_answer": {
+        "value": 1,
+        "option_id": "opt_4",
+        "canonical_form": "opt_4"
+      },
+      "feedback_policy": {
+        "mode": "DEFERRED",
+        "show_immediate_feedback": false,
+        "max_attempts": 1,
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۵ > ۲⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-ASM-02",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "drag_and_drop_count",
-      "prompt_fa": "سنجش پایانی سؤال ۲ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): به تعداد ۶ سیب داخل سبد قرار بده.",
+      "sequence_number": 2,
+      "difficulty": "easy",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "{{STUDENT_NAME}} تعداد ۳ دفترچه را با ۳ دفترچه مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۳ = ۳⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۳ > ۳⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۳ < ۳⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۳ = ۴⁩",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۳ = ۳⁩"
+      },
       "correct_answer": {
-        "value": 6,
-        "option_id": null,
-        "canonical_form": "VAL_6"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۲: در این پرسش از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر»، مقدار هدف ۶ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN09",
-      "interaction_payload": {
-        "target_value": 6,
-        "items_count": 9,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۳ = ۳⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۳ = ۳⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-ASM-03",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "tally_mark_builder",
-      "prompt_fa": "سنجش پایانی سؤال ۳ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): عدد ۸ را با چوب‌خط استاندارد نشان بده.",
+      "sequence_number": 3,
+      "difficulty": "medium",
+      "interaction_type": "balance_scale_equation",
+      "prompt_fa": "در کفه چپ ترازوی مینا عدد ۱ است. در کفه راست چه عددی بگذاری تا ترازو صاف بماند؟",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۱ = ۱⁩"
+      },
       "correct_answer": {
-        "value": 8,
+        "value": 1,
         "option_id": null,
-        "canonical_form": "VAL_8"
+        "canonical_form": "VAL_1"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۳: در این پرسش از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر»، مقدار هدف ۸ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN09",
-      "interaction_payload": {
-        "target_value": 8,
-        "items_count": 11,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دو عدد مساوی وزنه یکسان دارند.",
+        "scaffolded_hint_fa": "دو کفه وقتی صاف می‌مانند که دو طرف یک عدد داشته باشند. به کفه‌ی چپ نگاه کن.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! تساوی ⁦۱ = ۱⁩ برقرار شد.",
+        "post_submit_feedback_fa": "تساوی ⁦۱ = ۱⁩ برقرار شد."
+      }
     },
     {
       "question_id": "G1-L09-ASM-04",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "number_line_jump",
-      "prompt_fa": "سنجش پایانی سؤال ۴ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): مهره را روی محور اعداد به عدد ۱۰ برسان.",
+      "sequence_number": 4,
+      "difficulty": "medium",
+      "interaction_type": "visual_multiple_choice",
+      "prompt_fa": "امیر تعداد ۴ صدف دریایی را با ۳ صدف دریایی مقایسه می‌کند؛ کدام رابطه ریاضی درست است؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "label_fa": "⁦۴ > ۳⁩",
+          "value": 1
+        },
+        {
+          "id": "opt_2",
+          "label_fa": "⁦۴ < ۳⁩",
+          "value": 102
+        },
+        {
+          "id": "opt_3",
+          "label_fa": "⁦۴ = ۳⁩",
+          "value": 103
+        },
+        {
+          "id": "opt_4",
+          "label_fa": "⁦۳ = ۵⁩",
+          "value": 104
+        }
+      ],
+      "interaction_payload": {
+        "target_value": 1,
+        "items_count": 5,
+        "criteria": "⁦۴ > ۳⁩"
+      },
       "correct_answer": {
-        "value": 10,
-        "option_id": null,
-        "canonical_form": "VAL_10"
+        "value": 1,
+        "option_id": "opt_1",
+        "canonical_form": "opt_1"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۴: در این پرسش از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر»، مقدار هدف ۱۰ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN09",
-      "interaction_payload": {
-        "target_value": 10,
-        "items_count": 13,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "دهان علامت همیشه به سمت عدد بزرگ‌تر باز می‌شود.",
+        "scaffolded_hint_fa": "اول ببین کدام عدد بزرگ‌تر است. دهانِ علامت رو به عددِ بزرگ‌تر باز می‌شود؛ اگر دو عدد یکی باشند، علامتِ مساوی می‌گذاریم.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است.",
+        "post_submit_feedback_fa": "آفرین! رابطه ⁦۴ > ۳⁩ کاملاً درست است."
+      }
     },
     {
       "question_id": "G1-L09-ASM-05",
       "lesson_id": "G1-L09",
+      "skill_code": "G1_SN09",
       "section": "summative_assessment",
       "counts_toward_30_quota": false,
-      "interaction_type": "balance_scale_equation",
-      "prompt_fa": "سنجش پایانی سؤال ۵ (مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر): ترازو را برای وزنه هدف ۳ به تعادل برسان.",
+      "sequence_number": 5,
+      "difficulty": "challenge",
+      "interaction_type": "number_line_jump",
+      "prompt_fa": "سارا دو کارت دارد: ۲ و ۵. عددِ بزرگ‌تر را روی محور اعداد نشان بده.",
+      "options": [],
+      "interaction_payload": {
+        "target_value": 5,
+        "items_count": 7,
+        "criteria": "بزرگ‌تر بین ۲ و ۵"
+      },
       "correct_answer": {
-        "value": 3,
+        "value": 5,
         "option_id": null,
-        "canonical_form": "VAL_3"
+        "canonical_form": "VAL_5"
       },
       "feedback_policy": {
-        "mode": "DEFERRED_UNTIL_ASSESSMENT_SUBMIT",
+        "mode": "DEFERRED",
         "show_immediate_feedback": false,
         "max_attempts": 1,
-        "hint_on_first_error_fa": "",
-        "scaffolded_hint_fa": "",
-        "success_message_fa": "پاسخ صحیح ثبت شد.",
-        "post_submit_feedback_fa": "تحلیل سؤال ۵: در این پرسش از درس «مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر»، مقدار هدف ۳ بود که با شمارش دقیق دسته‌ها به دست می‌آید."
-      },
-      "skill_code": "G1_SN09",
-      "interaction_payload": {
-        "target_value": 3,
-        "items_count": 6,
-        "criteria": "مقایسه اعداد ۱ تا ۵ و علامت‌های کوچک‌تر و بزرگ‌تر"
-      },
-      "options": []
+        "reveal_solution_after_attempt": 3,
+        "hint_on_first_error_fa": "روی محور اعداد، عدد سمت راست‌تر بزرگ‌تر است.",
+        "scaffolded_hint_fa": "هر دو عدد را روی محور پیدا کن؛ عددی که جلوتر (سمت راست‌تر) است بزرگ‌تر است.",
+        "success_message_fa": "آفرین {{STUDENT_NAME}} جان! عدد ۵ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است.",
+        "post_submit_feedback_fa": "عدد ۵ در سمت راستِ ۲ قرار دارد و بزرگ‌تر است."
+      }
     }
-  ],
-  "passing_score_percent": 80
+  ]
 }

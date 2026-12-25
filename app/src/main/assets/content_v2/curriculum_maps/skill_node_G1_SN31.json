@@ -1,8 +1,10 @@
 {
-  "skill_node_id": "G1-SN-31",
-  "linked_lesson_id": "G1-L31",
-  "mastery_threshold": 0.85,
-  "remedial_trigger_threshold": 0.5,
-  "technical_validation": "TECH_VALIDATED_PASS",
-  "pedagogical_review": "PEDAGOGICAL_PENDING_TEACHER_REVIEW"
+  "skill_code": "G1_SN31",
+  "lesson_id": "G1-L31",
+  "grade": 1,
+  "term": 2,
+  "chapter": 6,
+  "title_fa": "مقایسه و ترتیب اعداد تا ۲۰",
+  "visual_model_type": "comparison_bars_20",
+  "prerequisite_skill": "G1_SN30"
 }

@@ -1,0 +1,7 @@
+{
+  "interaction_type": "analog_clock_setter",
+  "title_fa": "ساعت آموزشی عقربه‌ای تعاملی",
+  "description_fa": "چرخش و تنظیم عقربه ساعت‌شمار و دقیقه‌شمار برای خواندن و ساختن ساعت‌های تمام",
+  "touch_feedback": true,
+  "version": "3.0.0"
+}

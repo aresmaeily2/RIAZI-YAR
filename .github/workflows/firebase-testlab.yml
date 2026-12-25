@@ -1,0 +1,188 @@
+name: Firebase Test Lab real devices (manual)
+
+# Manual only: Spark plan allows 5 physical + 10 virtual Test Lab runs per day.
+# One physical matrix = 5 devices = 5 runs, i.e. the whole daily physical quota.
+# The push trigger exists only so GitHub registers this workflow while it lives on a feature branch
+# (workflow_dispatch needs a registered workflow); the job is skipped on push, so no Test Lab quota is used.
+on:
+  push:
+    branches: [ "feat/hana-math-v3.0.0" ]
+    paths: [ ".github/workflows/firebase-testlab.yml" ]
+  workflow_dispatch:
+    inputs:
+      flavor:
+        description: 'App edition to test'
+        type: choice
+        options: [offline, online]
+        default: offline
+      mode:
+        description: 'physical = 5 real devices (uses the daily quota); virtual-smoke = 1 virtual device; dry-run = build + device pick only'
+        type: choice
+        options: [physical, virtual-smoke, dry-run, report-only]
+        default: physical
+      virtual_apis:
+        description: 'virtual-smoke: API levels to test, space separated (one smallest-screen virtual phone each; uses the 10/day virtual quota)'
+        type: string
+        default: '34'
+      matrix_id:
+        description: 'report-only: existing Test Lab matrix id (matrix-...) to rebuild the table from, no new test run'
+        type: string
+        default: ''
+
+concurrency:
+  group: firebase-testlab
+  cancel-in-progress: false
+
+env:
+  GCP_PROJECT: alireza-32ccf
+
+jobs:
+  testlab:
+    name: Test Lab ${{ inputs.mode }} (${{ inputs.flavor }})
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        if: inputs.mode != 'report-only'
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Android SDK
+        if: inputs.mode != 'report-only'
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+
+      - name: Setup Gradle 8.10.2
+        if: inputs.mode != 'report-only'
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Build app APK + androidTest APK (retries transient Maven 429s)
+        if: inputs.mode != 'report-only'
+        env:
+          FLAVOR: ${{ inputs.flavor }}
+        run: |
+          F="${FLAVOR^}"
+          ok=0
+          for i in 1 2 3; do
+            ./gradlew --no-daemon "assemble${F}Debug" "assemble${F}DebugAndroidTest" && { ok=1; break; }
+            echo "retry $i"; sleep $((20*i))
+          done
+          [ "$ok" = 1 ] || exit 1
+          APP="app/build/outputs/apk/${FLAVOR}/debug/app-${FLAVOR}-debug.apk"
+          TEST="app/build/outputs/apk/androidTest/${FLAVOR}/debug/app-${FLAVOR}-debug-androidTest.apk"
+          ls -l "$APP" "$TEST"
+          echo "APP_APK=$APP" >> "$GITHUB_ENV"
+          echo "TEST_APK=$TEST" >> "$GITHUB_ENV"
+
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_SA_KEY }}
+
+      - name: Set up gcloud
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Pick devices (one per Android 10/11/12/13/14)
+        if: inputs.mode != 'report-only'
+        env:
+          MODE: ${{ inputs.mode }}
+          VIRTUAL_APIS: ${{ inputs.virtual_apis }}
+        run: |
+          mkdir -p testlab_out
+          KIND=physical; FORM=PHYSICAL
+          if [ "$MODE" = "virtual-smoke" ]; then KIND=virtual; FORM=VIRTUAL; fi
+          gcloud firebase test android models list --project "$GCP_PROJECT" --filter="form=$FORM" --format=json > testlab_out/models.json
+          APIS="29 30 31 33 34"; [ "$KIND" = virtual ] && APIS="${VIRTUAL_APIS:-34}"
+          python3 tools/ci/testlab_select_devices.py testlab_out/models.json "$KIND" testlab_out/devices_note.md $APIS > testlab_out/devices.txt
+          echo "### Devices picked ($KIND)" >> "$GITHUB_STEP_SUMMARY"
+          cat testlab_out/devices_note.md | tee -a "$GITHUB_STEP_SUMMARY"
+          cat testlab_out/devices.txt
+          [ -s testlab_out/devices.txt ] || { echo "no devices picked"; exit 1; }
+
+      - name: Run instrumentation on Firebase Test Lab
+        if: inputs.mode == 'physical' || inputs.mode == 'virtual-smoke'
+        env:
+          FLAVOR: ${{ inputs.flavor }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          DEVICE_ARGS=()
+          while read -r d; do [ -n "$d" ] && DEVICE_ARGS+=(--device "$d"); done < testlab_out/devices.txt
+          RESULTS_DIR="riazi-yar/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-${FLAVOR}"
+          echo "RESULTS_DIR=$RESULTS_DIR" >> "$GITHUB_ENV"
+          EXTRA=()
+          if [ "$MODE" = physical ]; then EXTRA+=(--performance-metrics); fi
+          # --network-profile only exists for virtual devices; the offline proof on physical devices is the
+          # absence of the INTERNET permission in the offline edition (checked below with aapt).
+          set +e
+          gcloud firebase test android run \
+            --project "$GCP_PROJECT" \
+            --type instrumentation \
+            --app "$APP_APK" --test "$TEST_APK" \
+            "${DEVICE_ARGS[@]}" \
+            "${EXTRA[@]}" --record-video --timeout 10m \
+            --results-dir "$RESULTS_DIR" \
+            --client-details "matrixLabel=riazi-yar-${FLAVOR}-${GITHUB_RUN_ID}" 2>&1 | tee testlab_out/gcloud_run.log
+          RC=${PIPESTATUS[0]}
+          set -e
+          echo "GCLOUD_RC=$RC" >> "$GITHUB_ENV"
+          MATRIX=$(grep -oE 'matrix-[a-z0-9]+' testlab_out/gcloud_run.log | head -1)
+          echo "MATRIX_ID=$MATRIX" >> "$GITHUB_ENV"
+          echo "gcloud exit code $RC, matrix $MATRIX"
+          [ -n "$MATRIX" ] || exit 1
+
+      - name: Check offline edition has no INTERNET permission (airplane-mode proof on physical devices)
+        if: inputs.mode != 'report-only' && inputs.flavor == 'offline'
+        run: |
+          AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
+          "$AAPT" dump permissions "$APP_APK" | tee testlab_out/offline_permissions.txt
+          if grep -q 'android.permission.INTERNET' testlab_out/offline_permissions.txt; then
+            echo "::error::offline edition declares INTERNET"; exit 1
+          fi
+          echo "- Offline edition APK declares no INTERNET permission (aapt dump permissions)." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Use the given matrix (report-only)
+        if: inputs.mode == 'report-only'
+        env:
+          IN_MATRIX: ${{ inputs.matrix_id }}
+        run: |
+          mkdir -p testlab_out
+          echo "MATRIX_ID=$IN_MATRIX" >> "$GITHUB_ENV"
+          echo "GCLOUD_RC=report-only" >> "$GITHUB_ENV"
+
+      - name: Download results from the Test Lab bucket and build the device table
+        if: always() && env.MATRIX_ID != ''
+        env:
+          FLAVOR: ${{ inputs.flavor }}
+        run: |
+          GCS=$(curl -s -H "Authorization: Bearer $(gcloud auth print-access-token)" \
+            "https://testing.googleapis.com/v1/projects/$GCP_PROJECT/testMatrices/$MATRIX_ID" \
+            | python3 -c 'import json,sys; print(json.load(sys.stdin)["resultStorage"]["googleCloudStorage"]["gcsPath"])')
+          echo "Results bucket path: $GCS"
+          mkdir -p testlab_out/gcs
+          gcloud storage cp -r "${GCS%/}/*" testlab_out/gcs/ || gsutil -m cp -r "${GCS%/}/*" testlab_out/gcs/ || true
+          find testlab_out/gcs -maxdepth 2 | head -50
+          python3 tools/ci/testlab_report.py "$GCP_PROJECT" "$MATRIX_ID" testlab_out/gcs "$FLAVOR" testlab_out
+          cat testlab_out/testlab_report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Test Lab evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: firebase-testlab-${{ inputs.flavor }}-${{ inputs.mode }}
+          path: testlab_out/
+          if-no-files-found: ignore
+
+      - name: Fail the job if a device failed
+        if: inputs.mode != 'dry-run'
+        run: |
+          echo "gcloud exit code: $GCLOUD_RC"
+          grep -q PASS testlab_out/testlab_status.txt
