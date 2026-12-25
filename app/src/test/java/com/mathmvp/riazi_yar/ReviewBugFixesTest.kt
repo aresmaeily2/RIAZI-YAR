@@ -334,8 +334,8 @@ class ReviewBugFixesTest {
         assertFalse("«،» in prose must not be isolated", sentence.contains(lri))
 
         val isolated = "دنباله ${lri}۵ ، ۱۰ ، ۱۵ ، ؟${pdi} را کامل کن."
-        // 12-25: «؟» inside an LTR isolate is wrapped in LRO…PDF so Android draws it on the right (see QuestionMarkBidiTest).
-        assertEquals(isolated.replace("؟", "\u202D؟\u202C"), PersianMathFormatter.formatForUi(isolated))
+        // 12-25: a letter-free LTR isolate holding «؟» goes under one LRO…PDF so Android draws it as one run (see QuestionMarkBidiTest).
+        assertEquals(isolated.replace("${lri}۵", "${lri}\u202D۵").replace("؟${pdi}", "؟\u202C${pdi}"), PersianMathFormatter.formatForUi(isolated))
         assertEquals(1, PersianMathFormatter.formatForUi(isolated).count { it == lri })
 
         val mixed = PersianMathFormatter.formatForUi("حاصل ${lri}۷ + □ = ۱۰${pdi} و 3 + 4 = 7")

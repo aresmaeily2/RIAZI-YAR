@@ -60,20 +60,43 @@ object PersianMathFormatter {
     private const val PDF = '\u202C'
 
     /**
-     * «؟» (U+061F) is a strong right-to-left character. Inside an LTR math isolate such as «۳ − ۲ = ؟» the
-     * Android text stack drew it on the far LEFT («؟۳ − ۲ =», seen on the API 34 emulator 2026-12-25).
-     * Wrapping it in a left-to-right override keeps the same glyph exactly where it belongs: «۳ − ۲ = ؟».
+     * «؟» (U+061F) is a strong right-to-left character. Inside an LTR math isolate such as «۳ − ۲ = ؟» it gets a
+     * deeper bidi level than the rest of the formula, and the Android text stack drew that one-character run on the
+     * far LEFT («؟۳ − ۲ =», API 34 emulator 2026-12-25). Overriding only the «؟» (LRO…PDF around it, 730f602) still
+     * left it on its own deeper level and the API 34 screenshot of 730f602 showed the same «؟۳ − ۲ =».
+     * Fix: when an LTR isolate holds no letters (digits, operators, □, «،», «؟» only) its whole body is put under a
+     * left-to-right override, so every character of the formula is on ONE level and is drawn as one LTR run:
+     * LRI LRO «۳ − ۲ = ؟» PDF PDI. An isolate that also holds words keeps the narrow LRO…PDF around «؟».
      */
     internal fun protectQuestionMarksInLtrIsolates(text: String): String {
         if (!text.contains('؟')) return text
         val sb = StringBuilder(text.length + 8)
-        val stack = ArrayDeque<Char>()
-        for (c in text) {
-            when (c) {
-                LRI, '\u2067', '\u2068' -> { stack.addLast(c); sb.append(c) }
-                PDI -> { stack.removeLastOrNull(); sb.append(c) }
-                '؟' -> if (stack.lastOrNull() == LRI) sb.append(LRO).append(c).append(PDF) else sb.append(c)
-                else -> sb.append(c)
+        var i = 0
+        while (i < text.length) {
+            val c = text[i]
+            if (c == LRI) {
+                var depth = 1
+                var j = i + 1
+                while (j < text.length && depth > 0) {
+                    when (text[j]) {
+                        LRI, '\u2067', '\u2068' -> depth++
+                        PDI -> depth--
+                    }
+                    if (depth > 0) j++
+                }
+                val body = text.substring(i + 1, minOf(j, text.length))
+                val closed = j < text.length
+                val nested = body.any { it == LRI || it == '\u2067' || it == '\u2068' || it == LRO || it == PDF }
+                when {
+                    !body.contains('؟') -> sb.append(c).append(body)
+                    !nested && body.none { it.isLetter() } -> sb.append(c).append(LRO).append(body).append(PDF)
+                    else -> sb.append(c).append(body.replace("؟", "$LRO؟$PDF"))
+                }
+                if (closed) sb.append(PDI)
+                i = j + 1
+            } else {
+                sb.append(c)
+                i++
             }
         }
         return sb.toString()
