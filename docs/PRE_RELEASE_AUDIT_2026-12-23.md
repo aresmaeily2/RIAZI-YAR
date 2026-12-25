@@ -95,6 +95,10 @@ Recorded voice (optional, owner decision): `AudioEngine` now plays `assets/voice
 | A13 | Small touch targets: Hana «🔊» text button (~36 dp), audio bar 42–44 dp | ≥ 48 dp |
 | A14 | Empty-content crash risk (`coerceIn(0, -1)` on an empty list) in guided/practice/remedial/assessment | empty-part card with «ادامه» |
 | A15 | Unused `CHAPTER_COMPLETION` route, chapter screen duplicated the lesson list | removed / merged into the grid |
+| A16 | **Math «؟» drawn on the wrong side on Android**: «۳ − ۲ = ؟» appeared as «؟۳ − ۲ =» (seen in the API 34 emulator screenshot of the practice screen). «؟» (U+061F) is a strong RTL character and escaped the LTR isolate; affects every «… = ؟» prompt, sequences «۵، ۱۰، ؟» and the balance-scale labels | `PersianMathFormatter`: «؟» inside an LTR isolate is wrapped in LRO…PDF (same glyph, kept right of «=»); spoken text unchanged; `QuestionMarkBidiTest` |
+| A17 | Lesson-skip glyphs ⏮/⏭ pointed the LTR way in the RTL bottom bar | swapped (emoji are never mirrored) |
+| A18 | Chapter header «ترم ۱ · فصل ۱»: the middle dot looks like Persian zero («ترم ۰۱») | «فصل ۱ (ترم ۱) — ۰ از ۵ ✅» |
+| A19 | Audio transcript of the previous screen («متن استاندارد خوانش…») showed on the next screen | reset on every screen change |
 
 ### 4. Tests
 Unit (JVM): `NavigationAndAudioRulesTest` (10 tests: part order and remedial side trip, route round-trip, lesson prev/next at edges, practice-progress rule, backend re-created after release, startup speech, text fallback, recorded clip beats TTS, clip keys, chime setting) + `VoiceLinesExportTest`. Instrumented: `MainNavigationUiTest` rewritten — lesson grid, chapter filter, part chips, next/previous part, Android system back from a part and from a lesson, step next/previous/jump in practice, next/previous lesson, Home from inside a part, no Back on Home; second test waits until the audio engine leaves INITIALIZING, logs the diagnostics and opens the sound screen. Screenshots `nav_*.png` saved in the CI evidence artifacts (`emulator_evidence/nav_shots/`), plus `audio_log.txt` and `tts_engines.txt` per API level.
