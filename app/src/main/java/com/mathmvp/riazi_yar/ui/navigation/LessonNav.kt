@@ -90,10 +90,14 @@ class HanaNavigator(private val nav: NavHostController) {
     fun openLesson(lessonId: String) = openPart(lessonId, LessonPart.INTRO)
 
     fun openPart(lessonId: String, part: LessonPart) {
-        // Rebuild Home → Lessons → Lesson(intro) → part.
-        nav.navigate(AppRoutes.lessons(0)) {
-            popUpTo(AppRoutes.HOME) { inclusive = false }
-            launchSingleTop = true
+        // Rebuild Home → Lessons → Lesson(intro) → part. An existing lesson grid is kept (its chapter filter and
+        // scroll position survive), everything above it is dropped.
+        val hasGrid = runCatching { nav.getBackStackEntry(AppRoutes.LESSONS) }.isSuccess
+        if (!hasGrid || !nav.popBackStack(AppRoutes.LESSONS, inclusive = false)) {
+            nav.navigate(AppRoutes.lessons(0)) {
+                popUpTo(AppRoutes.HOME) { inclusive = false }
+                launchSingleTop = true
+            }
         }
         nav.navigate(LessonPart.INTRO.route(lessonId))
         if (part != LessonPart.INTRO) nav.navigate(part.route(lessonId))

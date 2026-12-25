@@ -49,3 +49,52 @@ Workflow `.github/workflows/firebase-testlab.yml` (manual). Run [51592927139](ht
 \* `Expected exactly '1' node … 'بازگشت به صفحه اصلی'`: on the smaller screens the back button (last item of the profiles LazyColumn) was not composed and the keyboard stayed open. Fixed in 2a80d1f (keyboard closes after creating a profile, test scrolls lists to their targets); virtual re-check run 51594456081 PASS on Generic Small Phone API 29 and Medium Phone API 30. App itself did not crash on any device.
 
 Pending: physical re-run of the offline edition on Android 10/11 (or all five) and the online edition (network bytes) — next day's quota.
+
+## Owner feedback 2026-12-25 (offline APK f632c0e) — navigation, voice, deep audit
+
+Owner report: (1) menus not attractive or simple, no back button, can't move forward/backward; (2) voices don't play; (3) wants navigation like «ریاضی‌یار ششم ۲» (child picks any lesson / any part, previous/next part and lesson, back and home everywhere, Android back works); (4) deep audit. Still: no merge, no tag, no public release.
+
+### 1. Navigation (modelled on SIX-2 `MainActivity`/`HomeScreen`/`LessonPlayerScreen`, read-only reference clone)
+| Before | After |
+|---|---|
+| Home = 12 long text buttons; Chapters → Lessons → lesson menu of 6 text buttons | Home = Hana greeting + 6 big colour tiles (درس‌ها، ادامه بده، مرور امروز، جایزه‌ها، کارنامه، پروفایل) and a small «برای بزرگترها» row |
+| No top bar, no back/home buttons; screens pushed on top of each other (`navigate(HOME)` added a new Home) | `HanaTopBar` on every screen: big «بازگشت» (→ in RTL) + title + 🏠 Home. `HanaNavigator` keeps the back stack = hierarchy Home → درس‌ها → درس → بخش, so on-screen Back and Android system Back always go exactly one level up; Home pops to the single Home |
+| Chapter list then lesson list | One lesson grid: all 39 lessons as big cards (number bubble, title, ⭐/progress, colour = new/in progress/done), chapter filter chips «همه، فصل ۱…۸»; filter and scroll are kept when coming back |
+| Lesson parts reachable only from the lesson menu; forward-only buttons | Part chips under the top bar on every lesson screen: 🎬 فیلم و شروع · 🔍 کشف · 💡 مثال · 🤝 با هم · ✏️ تمرین · 🛟 کمک بیشتر · 📝 آزمون · 🏆 جایزه — tap any part. Lesson start screen also shows the parts as big tiles |
+| — | Bottom bar inside a lesson: «درس قبل» · «قبلی» (part) · «بعدی» (part) · «درس بعد»; disabled at the first/last lesson; «بعدی» on the last part opens the next lesson. Remedial «کمک بیشتر» is a side trip (next → آزمون, previous → تمرین) |
+| Inside a part only «next example / next step» | `StepNavigator` in کشف/مثال/با هم/تمرین/کمک بیشتر: ‹ previous · «تمرین ۵ از ۳۰» · next › plus numbered circles to jump to any step. The final test keeps forward order (it is scored) and shows a progress bar |
+| — | ≥ 48 dp touch targets (bars 52–60 dp), auto-mirrored arrows (correct in RTL), Vazirmatn on every text style, `statusBarsPadding` (Android 15 edge-to-edge), `adjustResize` for the keyboard |
+
+Files: `ui/navigation/LessonNav.kt` (LessonPart, LessonOrder, HanaNavigator), `ui/components/HanaNavChrome.kt` (top bar, part chips, bottom bar, step navigator, big tiles), `ui/navigation/AppNavigation.kt` (rewritten shell + screens).
+
+### 2. Voice — root causes and fix
+What the app has: **no recorded voice files** for in-app speech (repo and APK). Hana's in-app voice is 100 % Android text-to-speech; the 39 lesson films carry their own narration (AAC mono 32 kHz, verified with ffprobe) and play through VideoView independently of TTS.
+Root causes found:
+1. **Manifest had no `<queries>` for `android.intent.action.TTS_SERVICE`.** With targetSdk 35, Android 11+ hides every TTS engine from the app (package visibility) → `TextToSpeech` finds no engine → init error → every «🔊» did nothing. Fixed in `AndroidManifest.xml`.
+2. **The engine was released when MainActivity was destroyed** (`AudioEngine.onDestroy → release()`), but the engine is a process-wide singleton: after rotation, theme change or leaving with Back and reopening, the backend stayed `null` forever → silent until the process was killed. Now `onDestroy` only stops speech; the backend is re-created on demand if it was ever released.
+3. **Most phones' default engine (Google/Samsung) has no Persian voice.** The backend now checks the voices of the default engine and then every other installed engine (eSpeak NG, etc.), picks an installed offline Persian voice (`setVoice`, then `fa-IR`/`fa`), and routes speech to the media stream (volume keys work).
+4. Text asked for while the engine was still starting was dropped; it is now spoken when Persian becomes ready (6 s window).
+Fallback when no Persian voice exists on the phone: no crash; the text stays on screen, the audio bar says «صدای فارسی روی این گوشی نصب نیست», Home shows a notice for parents, and «تنظیمات صدا» shows a diagnostic (status, installed engines, chosen engine/voice, recorded clips, last error) with buttons «تنظیمات متن به گفتار», «نصب داده صدا», «دوباره بررسی کن». New: short «correct / try again» chimes synthesised in code (no files, work without TTS; switch in sound settings).
+Recorded voice (optional, owner decision): `AudioEngine` now plays `assets/voice/<key>.m4a|mp3|ogg` instead of TTS when a clip exists for the exact sentence. `docs/voice/VOICE_LINES_G1.csv` lists **2,481 unique read-aloud lines** (stories, discovery steps, examples, questions, hints, remedial, test) with their keys; 183 question templates contain the child's name and can only be spoken by TTS. No voice was generated or invented; producing recordings needs the owner's choice of voice and approval.
+
+### 3. Deep audit — other issues found and fixed
+| # | Issue | Fix |
+|---|---|---|
+| A1 | «تلاش مجدد» on error cards in کشف/مثال/فعالیت/تمرین/جبرانی/سنجش did nothing (`onRetry = {}`) | real reload for every part |
+| A2 | Lesson completion «بازگشت به خانه», profiles «بازگشت» and parent settings pushed a NEW Home/screen on the stack (Back then walked through old screens) | `HanaNavigator.goHome()/back()` |
+| A3 | Practice: with free step navigation, solving question 20 would have counted 20 answered (inflated stars/completion) | `PracticeProgressRules`: «answered» grows only along the unbroken run from question 1 (unit-tested) |
+| A4 | Guided activity jumped straight to practice after the last step (child never saw the feedback) | stays, shows feedback and a «ادامه: تمرین» button |
+| A5 | Practice end jumped straight to the test | «همهٔ تمرین‌ها تمام شد! برو به آزمون» button |
+| A6 | Speech kept running after leaving a screen; film and TTS could overlap | speech stops on every screen change and when the film starts |
+| A7 | Assessment hint button never spoke (no speak callback) | wired |
+| A8 | Child-facing text showed Latin IDs/digits: «درس G1-L03 (G1_SN03_…)», achievements «درس G1-L01 با 3 ستاره», completion «درس G1-L15» | lesson number + title, Persian digits (old achievements reformatted on display) |
+| A9 | Only 5 typography styles used Vazirmatn; bodyMedium/bodySmall/labels (most text) fell back to the system font | all 15 styles Vazirmatn, larger line height |
+| A10 | Parent gate: text keyboard for a numeric answer; header text could push «خروج و قفل» off small screens; no scroll with keyboard open | numeric keyboard, weighted text, scrollable |
+| A11 | Progress dashboard rows not tappable, raw lesson IDs | tap opens the lesson; number + title |
+| A12 | Apple counter row (9 × 30 dp) clipped on 360 dp phones | 26 dp icons, 4 dp gaps |
+| A13 | Small touch targets: Hana «🔊» text button (~36 dp), audio bar 42–44 dp | ≥ 48 dp |
+| A14 | Empty-content crash risk (`coerceIn(0, -1)` on an empty list) in guided/practice/remedial/assessment | empty-part card with «ادامه» |
+| A15 | Unused `CHAPTER_COMPLETION` route, chapter screen duplicated the lesson list | removed / merged into the grid |
+
+### 4. Tests
+Unit (JVM): `NavigationAndAudioRulesTest` (10 tests: part order and remedial side trip, route round-trip, lesson prev/next at edges, practice-progress rule, backend re-created after release, startup speech, text fallback, recorded clip beats TTS, clip keys, chime setting) + `VoiceLinesExportTest`. Instrumented: `MainNavigationUiTest` rewritten — lesson grid, chapter filter, part chips, next/previous part, Android system back from a part and from a lesson, step next/previous/jump in practice, next/previous lesson, Home from inside a part, no Back on Home; second test waits until the audio engine leaves INITIALIZING, logs the diagnostics and opens the sound screen. Screenshots `nav_*.png` saved in the CI evidence artifacts (`emulator_evidence/nav_shots/`), plus `audio_log.txt` and `tts_engines.txt` per API level.
