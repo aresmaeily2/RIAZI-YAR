@@ -22,12 +22,28 @@ val VazirmatnFamily = FontFamily(
     Font(R.font.vazirmatn_extrabold, FontWeight.ExtraBold)
 )
 
+private val BaseTypography = Typography()
+
+/**
+ * Every text style uses Vazirmatn (before 12-25 only five styles did, so bodyMedium/labelMedium/bodySmall text —
+ * most of the app — fell back to the phone's default font and looked inconsistent).
+ */
 private val ChildTypography = Typography(
+    displayLarge = BaseTypography.displayLarge.copy(fontFamily = VazirmatnFamily),
+    displayMedium = BaseTypography.displayMedium.copy(fontFamily = VazirmatnFamily),
+    displaySmall = BaseTypography.displaySmall.copy(fontFamily = VazirmatnFamily),
+    headlineLarge = BaseTypography.headlineLarge.copy(fontFamily = VazirmatnFamily, fontWeight = FontWeight.ExtraBold),
     headlineMedium = TextStyle(fontFamily = VazirmatnFamily, fontWeight = FontWeight.ExtraBold, fontSize = 24.sp),
     headlineSmall = TextStyle(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Bold, fontSize = 20.sp),
+    titleLarge = BaseTypography.titleLarge.copy(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Bold),
     titleMedium = TextStyle(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Bold, fontSize = 18.sp),
-    bodyLarge = TextStyle(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Normal, fontSize = 16.sp),
-    labelLarge = TextStyle(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+    titleSmall = BaseTypography.titleSmall.copy(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Bold),
+    bodyLarge = TextStyle(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Normal, fontSize = 17.sp, lineHeight = 28.sp),
+    bodyMedium = TextStyle(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Normal, fontSize = 16.sp, lineHeight = 26.sp),
+    bodySmall = TextStyle(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Normal, fontSize = 14.sp, lineHeight = 22.sp),
+    labelLarge = TextStyle(fontFamily = VazirmatnFamily, fontWeight = FontWeight.Bold, fontSize = 16.sp),
+    labelMedium = BaseTypography.labelMedium.copy(fontFamily = VazirmatnFamily, fontSize = 14.sp),
+    labelSmall = BaseTypography.labelSmall.copy(fontFamily = VazirmatnFamily, fontSize = 12.sp)
 )
 
 private val ChildColorScheme = lightColorScheme(

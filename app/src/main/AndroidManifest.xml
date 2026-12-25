@@ -1,5 +1,12 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- Zero permissions in main/offline: 100% offline child-safe architecture. INTERNET is added only by src/online. -->
+    <!-- Android 11+ (targetSdk >= 30) hides text-to-speech engines from apps unless they are declared here.
+         Without this block TextToSpeech never finds an engine and Hana's voice cannot play (owner report 2026-12-25). -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
     <application
         android:name=".RiaziYarApplication"
         android:icon="@mipmap/ic_launcher"
@@ -13,6 +20,7 @@
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity
             android:name=".MainActivity"
+            android:windowSoftInputMode="adjustResize"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

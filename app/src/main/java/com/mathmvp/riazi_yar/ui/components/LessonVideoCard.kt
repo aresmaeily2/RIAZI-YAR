@@ -22,7 +22,7 @@ private sealed interface VideoState {
 
 /** Lesson film (Hana explains the lesson). Plays from the APK (offline) or from the repository cache (online). */
 @Composable
-fun LessonVideoCard(lessonId: String, modifier: Modifier = Modifier) {
+fun LessonVideoCard(lessonId: String, modifier: Modifier = Modifier, onPlay: () -> Unit = {}) {
     val context = LocalContext.current
     val sync = remember { ContentSync.get(context) }
     var attempt by remember(lessonId) { mutableIntStateOf(0) }
@@ -48,14 +48,14 @@ fun LessonVideoCard(lessonId: String, modifier: Modifier = Modifier) {
                         OutlinedButton(onClick = { attempt++ }, modifier = Modifier.testTag("lesson_video_retry")) { Text("دوباره امتحان کن") }
                     }
                 }
-                is VideoState.Ready -> LessonVideoPlayer(s.file)
+                is VideoState.Ready -> LessonVideoPlayer(s.file, onPlay)
             }
         }
     }
 }
 
 @Composable
-private fun LessonVideoPlayer(file: File) {
+private fun LessonVideoPlayer(file: File, onPlay: () -> Unit) {
     var view by remember { mutableStateOf<VideoView?>(null) }
     var playing by remember { mutableStateOf(false) }
     AndroidView(
@@ -74,9 +74,9 @@ private fun LessonVideoPlayer(file: File) {
     )
     Button(
         onClick = {
-            view?.let { v -> if (v.isPlaying) { v.pause(); playing = false } else { v.start(); playing = true } }
+            view?.let { v -> if (v.isPlaying) { v.pause(); playing = false } else { onPlay(); v.start(); playing = true } }
         },
-        modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("lesson_video_play")
+        modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("lesson_video_play")
     ) { Text(if (playing) "⏸ توقف فیلم" else "▶ پخش فیلم") }
     DisposableEffect(file) { onDispose { view?.stopPlayback() } }
 }

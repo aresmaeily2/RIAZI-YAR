@@ -1,5 +1,6 @@
 package com.mathmvp.riazi_yar.viewmodel
 
+import com.mathmvp.riazi_yar.core.PersianUtils.toFa
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
@@ -234,9 +235,17 @@ class RiaziViewModel(
             )
             if (isIndependentPractice && totalQuestions > 0) {
                 val cur = getOrInitLessonProgress(lessonId, totalQuestions)
-                val nextIndex = if (isCorrect && questionIndex + 1 < totalQuestions) questionIndex + 1 else cur.currentQuestionIndex
-                val newAnswered = maxOf(cur.practiceAnsweredCount, if (isCorrect) questionIndex + 1 else cur.practiceAnsweredCount)
-                val newCorrect = if (isCorrect) maxOf(cur.practiceCorrectCount, questionIndex + 1) else cur.practiceCorrectCount
+                val p = PracticeProgressRules.afterAnswer(
+                    currentIndex = cur.currentQuestionIndex,
+                    answered = cur.practiceAnsweredCount,
+                    correct = cur.practiceCorrectCount,
+                    questionIndex = questionIndex,
+                    totalQuestions = totalQuestions,
+                    isCorrect = isCorrect
+                )
+                val nextIndex = p.nextIndex
+                val newAnswered = p.answered
+                val newCorrect = p.correct
                 dao.upsertLessonProgress(
                     cur.copy(
                         currentQuestionIndex = nextIndex,
@@ -281,7 +290,7 @@ class RiaziViewModel(
                     AchievementEntity(
                         profileId = pid,
                         achievementId = "lesson_done_$lessonId",
-                        titleFa = "تکمیل واقعی درس $lessonId با ${updated.starsEarned} ستاره (سنجش: $scorePct٪)",
+                        titleFa = "درس ${lessonId.removePrefix("G1-L").toIntOrNull()?.toFa() ?: lessonId} تمام شد با ${updated.starsEarned.toFa()} ستاره (آزمون: ${scorePct.toFa()}٪)",
                         unlockedAtEpochMs = System.currentTimeMillis()
                     )
                 )
@@ -307,4 +316,29 @@ class RiaziViewModelFactory(
     @Suppress("UNCHECKED_CAST")
     override fun <T : ViewModel> create(modelClass: Class<T>): T =
         RiaziViewModel(contentRepo, adaptiveEngine, dao, prefsRepo) as T
+}
+
+/**
+ * Practice progress now that the child may jump to any question with the step navigator:
+ * «answered» only grows along the unbroken run of questions solved from the start, so jumping ahead and
+ * solving question 20 does not pretend that questions 1–19 were done (completion and stars stay honest).
+ */
+object PracticeProgressRules {
+    data class Result(val nextIndex: Int, val answered: Int, val correct: Int)
+
+    fun afterAnswer(
+        currentIndex: Int,
+        answered: Int,
+        correct: Int,
+        questionIndex: Int,
+        totalQuestions: Int,
+        isCorrect: Boolean
+    ): Result {
+        if (!isCorrect || totalQuestions <= 0) return Result(currentIndex, answered, correct)
+        val inRun = questionIndex <= answered
+        val newAnswered = if (inRun) maxOf(answered, questionIndex + 1).coerceAtMost(totalQuestions) else answered
+        val newCorrect = if (inRun) maxOf(correct, questionIndex + 1).coerceAtMost(totalQuestions) else correct
+        val next = (questionIndex + 1).coerceAtMost(totalQuestions - 1)
+        return Result(next, newAnswered, newCorrect)
+    }
 }

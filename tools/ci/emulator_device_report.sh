@@ -22,6 +22,11 @@ adb shell dumpsys gfxinfo $PKG > $OUT/gfxinfo_offline.txt
 STATUS=0
 ./gradlew --no-daemon connectedOfflineDebugAndroidTest || STATUS=1
 adb exec-out screencap -p > $OUT/02_after_instrumented_tests.png
+# Navigation screenshots written by MainNavigationUiTest (nav_*.png) and the audio diagnostics it logged
+mkdir -p $OUT/nav_shots
+for f in $(adb shell ls /data/local/tmp/ 2>/dev/null | tr -d '\r' | grep '^nav_.*\.png$'); do adb pull /data/local/tmp/$f $OUT/nav_shots/ >/dev/null 2>&1; done
+adb logcat -d -s RiaziAudio:V > $OUT/audio_log.txt 2>/dev/null || true
+adb shell cmd package query-services -a android.intent.action.TTS_SERVICE > $OUT/tts_engines.txt 2>/dev/null || true
 adb shell cmd connectivity airplane-mode disable 2>/dev/null || adb shell settings put global airplane_mode_on 0
 adb shell svc wifi enable; adb shell svc data enable
 # Online edition: data used on first start (content manifest + delta)

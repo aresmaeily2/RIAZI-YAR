@@ -99,9 +99,9 @@ fun HanaMascotCard(
                     TextButton(
                         onClick = onSpeakClick,
                         contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp),
-                        modifier = Modifier.testTag("hana_speak_btn")
+                        modifier = Modifier.heightIn(min = 48.dp).testTag("hana_speak_btn")
                     ) {
-                        Text("🔊 شنیدن صدای راهنما", color = Color(0xFF1565C0))
+                        Text("🔊 بشنو", color = Color(0xFF1565C0), style = MaterialTheme.typography.titleMedium)
                     }
                 }
             }

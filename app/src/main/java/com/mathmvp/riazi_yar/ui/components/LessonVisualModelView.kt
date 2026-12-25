@@ -354,7 +354,7 @@ fun LessonVisualModelView(
                 else -> {
                     val count = stepVal.coerceIn(0, 9)
                     Row(
-                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                        horizontalArrangement = Arrangement.spacedBy(4.dp),
                         verticalAlignment = Alignment.CenterVertically,
                         modifier = Modifier.heightIn(min = 42.dp)
                     ) {
@@ -365,7 +365,7 @@ fun LessonVisualModelView(
                                 Image(
                                     painter = painterResource(R.drawable.ic_apple_counter),
                                     contentDescription = null,
-                                    modifier = Modifier.size(30.dp)
+                                    modifier = Modifier.size(26.dp)
                                 )
                             }
                         }

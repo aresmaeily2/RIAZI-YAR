@@ -46,10 +46,11 @@ fun AudioControlBar(
                 val statusLabel = when {
                     lastErr != null -> "⚠️ $lastErr"
                     ttsStatus == TtsEngineStatus.FALLBACK_TEXT_ONLY || ttsStatus == TtsEngineStatus.ERROR_UNAVAILABLE ->
-                        "🔇 موتور TTS فارسی روی دستگاه یافت نشد (متن خوانش آماده است)"
+                        "🔇 صدای فارسی روی این گوشی نصب نیست؛ متن را بخوان یا از بزرگترها کمک بگیر"
                     playState == AudioPlaybackState.SPEAKING -> "🔊 در حال خواندن برای $studentName..."
-                    playState == AudioPlaybackState.PAUSED -> "⏸️ پخش صوتی موقتاً متوقف شده"
-                    else -> "🎧 دستیار صوتی فارسی آماده ($studentName)"
+                    playState == AudioPlaybackState.PAUSED -> "⏸️ مکث"
+                    ttsStatus == TtsEngineStatus.INITIALIZING -> "⏳ صدای هانا در حال آماده شدن…"
+                    else -> "🎧 برای شنیدن، «پخش» را بزن"
                 }
                 Text(
                     text = statusLabel,
@@ -65,7 +66,7 @@ fun AudioControlBar(
                 Button(
                     onClick = { audioEngine.speakQuestion(primaryTextFa, studentName) },
                     contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
-                    modifier = Modifier.weight(1.2f).heightIn(min = 44.dp).testTag("audio_btn_play")
+                    modifier = Modifier.weight(1.2f).heightIn(min = 48.dp).testTag("audio_btn_play")
                 ) {
                     Text("▶️ پخش")
                 }
@@ -74,7 +75,7 @@ fun AudioControlBar(
                     OutlinedButton(
                         onClick = { audioEngine.resume() },
                         contentPadding = PaddingValues(horizontal = 8.dp, vertical = 6.dp),
-                        modifier = Modifier.weight(1f).heightIn(min = 44.dp).testTag("audio_btn_resume")
+                        modifier = Modifier.weight(1f).heightIn(min = 48.dp).testTag("audio_btn_resume")
                     ) {
                         Text("⏯️ ادامه")
                     }
@@ -83,7 +84,7 @@ fun AudioControlBar(
                         onClick = { audioEngine.pause() },
                         enabled = playState == AudioPlaybackState.SPEAKING,
                         contentPadding = PaddingValues(horizontal = 8.dp, vertical = 6.dp),
-                        modifier = Modifier.weight(1f).heightIn(min = 44.dp).testTag("audio_btn_pause")
+                        modifier = Modifier.weight(1f).heightIn(min = 48.dp).testTag("audio_btn_pause")
                     ) {
                         Text("⏸️ مکث")
                     }
@@ -92,7 +93,7 @@ fun AudioControlBar(
                 OutlinedButton(
                     onClick = { audioEngine.stop() },
                     contentPadding = PaddingValues(horizontal = 8.dp, vertical = 6.dp),
-                    modifier = Modifier.weight(1f).heightIn(min = 44.dp).testTag("audio_btn_stop")
+                    modifier = Modifier.weight(1f).heightIn(min = 48.dp).testTag("audio_btn_stop")
                 ) {
                     Text("⏹️ توقف")
                 }
@@ -103,7 +104,7 @@ fun AudioControlBar(
                         else audioEngine.speakQuestion(primaryTextFa, studentName)
                     },
                     contentPadding = PaddingValues(horizontal = 8.dp, vertical = 6.dp),
-                    modifier = Modifier.weight(1f).heightIn(min = 44.dp).testTag("audio_btn_repeat")
+                    modifier = Modifier.weight(1f).heightIn(min = 48.dp).testTag("audio_btn_repeat")
                 ) {
                     Text("🔁 تکرار")
                 }
@@ -112,9 +113,9 @@ fun AudioControlBar(
             if (options.isNotEmpty()) {
                 OutlinedButton(
                     onClick = { audioEngine.speakOptions(options, studentName) },
-                    modifier = Modifier.fillMaxWidth().heightIn(min = 42.dp).testTag("audio_btn_options")
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("audio_btn_options")
                 ) {
-                    Text("🔢 خواندن همه گزینه‌ها با صدای فارسی")
+                    Text("🔢 خواندن گزینه‌ها")
                 }
             }
 
