@@ -135,6 +135,8 @@ fun LessonPartChips(current: LessonPart, onSelect: (LessonPart) -> Unit) {
 }
 
 /**
+ * (Emoji are never mirrored, so in RTL «درس قبل» uses ⏭ (points right) and «درس بعد» uses ⏮ (points left),
+ * matching the auto-mirrored part arrows.)
  * Bottom bar inside a lesson: previous/next PART (big) and previous/next LESSON (smaller), RTL-correct:
  * «previous» sits on the right and points right, «next» on the left and points left.
  */
@@ -164,7 +166,7 @@ fun LessonBottomBar(
                     .semantics { contentDescription = "درس قبلی" }
             ) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text("⏮", fontSize = 16.sp)
+                    Text("⏭", fontSize = 16.sp)
                     Text("درس قبل", fontSize = 12.sp, maxLines = 1)
                 }
             }
@@ -197,7 +199,7 @@ fun LessonBottomBar(
                     .semantics { contentDescription = "درس بعدی" }
             ) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text("⏭", fontSize = 16.sp)
+                    Text("⏮", fontSize = 16.sp)
                     Text("درس بعد", fontSize = 12.sp, maxLines = 1)
                 }
             }

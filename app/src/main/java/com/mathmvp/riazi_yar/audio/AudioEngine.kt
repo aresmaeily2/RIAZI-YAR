@@ -577,6 +577,17 @@ class AudioEngine internal constructor(
         if (_playbackState.value != AudioPlaybackState.IDLE) _playbackState.value = AudioPlaybackState.STOPPED
     }
 
+    /** New screen: stop speaking and forget the last sentence, so no screen shows another screen's transcript. */
+    @Synchronized
+    fun resetForNewScreen() {
+        stop()
+        currentChunks = emptyList()
+        currentClipKey = null
+        _lastSpokenPreview.value = ""
+        _lastError.value = null
+        _playbackState.value = AudioPlaybackState.IDLE
+    }
+
     override fun onPause(owner: LifecycleOwner) {
         pause()
     }

@@ -54,7 +54,30 @@ object PersianMathFormatter {
     }
 
     private fun stripIsolates(text: String): String =
-        text.filterNot { it == LRI || it == PDI || it == '\u2067' || it == '\u2068' }
+        text.filterNot { it == LRI || it == PDI || it == '\u2067' || it == '\u2068' || it == LRO || it == PDF }
+
+    private const val LRO = '\u202D'
+    private const val PDF = '\u202C'
+
+    /**
+     * «؟» (U+061F) is a strong right-to-left character. Inside an LTR math isolate such as «۳ − ۲ = ؟» the
+     * Android text stack drew it on the far LEFT («؟۳ − ۲ =», seen on the API 34 emulator 2026-12-25).
+     * Wrapping it in a left-to-right override keeps the same glyph exactly where it belongs: «۳ − ۲ = ؟».
+     */
+    internal fun protectQuestionMarksInLtrIsolates(text: String): String {
+        if (!text.contains('؟')) return text
+        val sb = StringBuilder(text.length + 8)
+        val stack = ArrayDeque<Char>()
+        for (c in text) {
+            when (c) {
+                LRI, '\u2067', '\u2068' -> { stack.addLast(c); sb.append(c) }
+                PDI -> { stack.removeLastOrNull(); sb.append(c) }
+                '؟' -> if (stack.lastOrNull() == LRI) sb.append(LRO).append(c).append(PDF) else sb.append(c)
+                else -> sb.append(c)
+            }
+        }
+        return sb.toString()
+    }
 
     /**
      * Splits [text] into runs outside and inside bidi isolates (LRI/RLI/FSI … PDI) and maps each
@@ -102,7 +125,7 @@ object PersianMathFormatter {
     fun formatForUi(rawText: String, studentName: String = StudentNames.NEUTRAL): String {
         if (rawText.isBlank()) return rawText
         val personalized = personalize(rawText, studentName)
-        return mapAroundIsolates(
+        return protectQuestionMarksInLtrIsolates(mapAroundIsolates(
             personalized,
             outside = { run ->
                 mathSpanRegex.replace(normalizeOperatorsAndDigits(run)) { match ->
@@ -113,7 +136,7 @@ object PersianMathFormatter {
                 }
             },
             inside = { run -> normalizeOperatorsAndDigits(run) }
-        )
+        ))
     }
 
     /**
@@ -121,7 +144,7 @@ object PersianMathFormatter {
      */
     fun formatEquationLtr(equation: String): String {
         val clean = normalizeOperatorsAndDigits(stripIsolates(equation)).trim()
-        return "$LRI$clean$PDI"
+        return protectQuestionMarksInLtrIsolates("$LRI$clean$PDI")
     }
 
     /**

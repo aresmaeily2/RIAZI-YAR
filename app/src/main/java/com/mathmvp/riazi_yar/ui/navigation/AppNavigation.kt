@@ -206,7 +206,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
     val currentLesson = lessonsAll.firstOrNull { it.lessonId == currentLessonId }
 
     // Leaving a screen silences Hana, so speech never runs on over the next screen.
-    LaunchedEffect(routePattern, currentLessonId) { audioEngine.stop() }
+    LaunchedEffect(routePattern, currentLessonId) { audioEngine.resetForNewScreen() }
 
     val title = when {
         currentLesson != null -> PersianMathFormatter.formatForUi("درس ${currentLesson.lessonNumber.toFa()}: ${currentLesson.titleFa}", studentName)
@@ -609,7 +609,7 @@ fun AppNavigation(viewModel: RiaziViewModel, audioEngine: AudioEngine) {
                         item(key = "header_$ch", span = { GridItemSpan(maxLineSpan) }) {
                             val done = chLessons.count { e -> progressList.any { it.lessonId == e.lessonId && it.completed } }
                             Text(
-                                "📖 ترم ${chLessons.first().termNumber.toFa()} · فصل ${ch.toFa()}  (${done.toFa()} از ${chLessons.size.toFa()} ✅)",
+                                "📖 فصل ${ch.toFa()} (ترم ${chLessons.first().termNumber.toFa()}) — ${done.toFa()} از ${chLessons.size.toFa()} ✅",
                                 style = MaterialTheme.typography.titleMedium,
                                 color = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.padding(top = 6.dp).testTag("chapter_header_$ch")

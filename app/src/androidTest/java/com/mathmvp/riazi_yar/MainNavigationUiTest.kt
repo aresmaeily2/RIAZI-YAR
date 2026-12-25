@@ -92,7 +92,7 @@ class MainNavigationUiTest {
         waitTag("lessons_list")
         assertTitleContains("درس‌ها")
         shot("02_lessons_grid")
-        composeTestRule.onNodeWithTag("chapter_chip_3").performClick()
+        composeTestRule.onNodeWithTag("chapter_chip_3").performScrollTo().performClick()
         composeTestRule.onNodeWithTag("lessons_list").performScrollToNode(hasTestTag("lesson_card_G1-L15"))
         composeTestRule.onNodeWithTag("lesson_card_G1-L15").performClick()
 
@@ -118,7 +118,7 @@ class MainNavigationUiTest {
         assertPartSelected("INTRO")
 
         // 6. Jump straight to a part with its chip, then Android system back goes one level up (to the lesson)
-        composeTestRule.onNodeWithTag("part_chip_EXAMPLES").performClick()
+        composeTestRule.onNodeWithTag("part_chip_EXAMPLES").performScrollTo().performClick()
         waitTag("examples_list")
         assertPartSelected("EXAMPLES")
         systemBack()
@@ -164,7 +164,7 @@ class MainNavigationUiTest {
         composeTestRule.onNodeWithTag("lesson_card_G1-L01").performClick()
         waitTag("lesson_intro_list")
         composeTestRule.onNodeWithTag("nav_prev_lesson").assertIsNotEnabled()
-        composeTestRule.onNodeWithTag("part_chip_ASSESSMENT").performClick()
+        composeTestRule.onNodeWithTag("part_chip_ASSESSMENT").performScrollTo().performClick()
         waitTag("assessment_list")
         composeTestRule.onNodeWithTag("nav_home").performClick()
         waitTag("home_list")
